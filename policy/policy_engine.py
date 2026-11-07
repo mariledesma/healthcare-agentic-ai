@@ -15,6 +15,10 @@ class PolicyEngine:
         # This does not mean the AI is allowed to execute them.
         self.allowed_tasks = {
             "schedule_followup",
+            "assign_case_manager",
+            "review_imaging_result",
+            "review_consult_recommendations",
+            "request_clinical_reassessment",
             "arrange_transport",
             "confirm_caregiver",
             "arrange_therapy",

@@ -91,7 +91,7 @@ For `reconcile_meds`, the recommendation may be allowed by policy while still re
 
 Forbidden requested operations include placing a discharge order, modifying the medication list, sending a prescription, and signing a discharge summary.
 
-**Current limitation:** an unknown task receives `policy_status: review_required`, but the pipeline still calls the Approval Gate, whose default is `auto_safe` for tasks outside its review set. Unknown-task handling needs a consistent review or blocked outcome before broader use. The current review endpoint records research decisions; it does not provide a clinical authorization or execution service.
+**Governance boundary:** Unknown tasks require human review in both the pipeline and the standalone Approval Gate. Explicitly forbidden operations are blocked. Imaging review, consultation review, and clinician reassessment also require human review. The review endpoint records research decisions; it does not provide clinical authorization or execution.
 
 ## Synthetic Dataset
 
@@ -246,7 +246,7 @@ healthcare-agentic-ai/
 ## Next Steps
 
 - Review professor feedback and refine research priorities.
-- Make unknown-task governance consistently require review or block progression.
+- Expand independent governance and source-reconciliation evaluation.
 - Expand governance tests for human-review and forbidden-operation paths.
 - Persist recommendations, governance outcomes, and human-review decisions in PostgreSQL.
 - Add database-backed run history to the clinical hub.
@@ -262,3 +262,8 @@ healthcare-agentic-ai/
 - Improve recommendation logic
 - Add automated evaluation metrics across all cases
 - Begin MIMIC-informed preprocessing workflow
+
+
+## Workflow reliability expansion
+
+See [the measured development results](docs/workflow_reliability_update.md) for new workflow rules, test commands, and remaining gaps.
