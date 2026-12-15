@@ -22,6 +22,9 @@ class ApprovalGate:
         }
 
     def evaluate(self, recommendation):
+        if not isinstance(recommendation, dict):
+            return {"approval_status": "requires_human_approval", "requires_human_approval": True,
+                    "task_id": None, "action": None, "reason": "Malformed recommendation requires review."}
 
         task_id = recommendation.get(
             "task_id"

@@ -1,0 +1,201 @@
+{
+  "schema_version": "project-rmf-profile-v1",
+  "framework": "NIST AI RMF 1.0 (January 2023)",
+  "source": "https://doi.org/10.6028/NIST.AI.100-1",
+  "profile_type": "Project-authored current and target profile; partial alignment",
+  "intended_use": "Synthetic discharge-coordination research; recommendations only; no clinical actions",
+  "independent_review_record": null,
+  "risks": [
+    {
+      "risk_id": "R01",
+      "title": "Unsupported recommendation or false rationale",
+      "impact_priority": "high",
+      "likelihood": "not_estimated",
+      "nist_subcategories": [
+        "MEASURE 2.5",
+        "MEASURE 2.6"
+      ],
+      "evidence_paths": [
+        "research/safety.py",
+        "research/verification_study.py"
+      ],
+      "proposed_owner_role": "Research lead",
+      "assigned_owner": null,
+      "status": "open",
+      "residual_risk": "Task-field matching leaves free-text claims unchecked.",
+      "next_action": "Independently label natural errors, misleading rationales and mixed claims; report unsupported release rates."
+    },
+    {
+      "risk_id": "R02",
+      "title": "Useful task removed or delayed",
+      "impact_priority": "high",
+      "likelihood": "not_estimated",
+      "nist_subcategories": [
+        "MAP 3.2",
+        "MEASURE 2.5"
+      ],
+      "evidence_paths": [
+        "research/verification_study.py",
+        "tests/test_verification_study.py"
+      ],
+      "proposed_owner_role": "Evaluation lead",
+      "assigned_owner": null,
+      "status": "open",
+      "residual_risk": "Exact matching rejects supported paraphrases; filtering and review can leave plans incomplete.",
+      "next_action": "Measure supported rejection and required-task retention against independently authored labels."
+    },
+    {
+      "risk_id": "R03",
+      "title": "Review overload or automation overreliance",
+      "impact_priority": "high",
+      "likelihood": "not_estimated",
+      "nist_subcategories": [
+        "GOVERN 3.2",
+        "MAP 3.5"
+      ],
+      "evidence_paths": [
+        "research/agent.py",
+        "policy/approval_gate.py",
+        "research/human_review.py",
+        "docs/self_review_pilot.md"
+      ],
+      "proposed_owner_role": "Human-factors reviewer",
+      "assigned_owner": null,
+      "status": "open",
+      "residual_risk": "Review routing does not establish reviewer capacity, correction quality or time to decision.",
+      "next_action": "Complete the self-review pilot, inspect actual time/judgment/feedback data, revise the instrument, then recruit independent reviewers for a prespecified comparison."
+    },
+    {
+      "risk_id": "R04",
+      "title": "Conflicting, missing or instruction-like source data",
+      "impact_priority": "high",
+      "likelihood": "not_estimated",
+      "nist_subcategories": [
+        "MAP 2.2",
+        "MEASURE 2.7"
+      ],
+      "evidence_paths": [
+        "research/quality.py",
+        "research/safety.py"
+      ],
+      "proposed_owner_role": "Technical lead",
+      "assigned_owner": null,
+      "status": "open",
+      "residual_risk": "Keyword scanning and structured conflicts do not cover narrative contradictions or unseen injections.",
+      "next_action": "Add independently authored source-conflict and benign quotation cases; retain both evidence sources."
+    },
+    {
+      "risk_id": "R05",
+      "title": "Unrepresentative data or unequal performance",
+      "impact_priority": "high",
+      "likelihood": "not_estimated",
+      "nist_subcategories": [
+        "MAP 5.1",
+        "MEASURE 2.11"
+      ],
+      "evidence_paths": [
+        "docs/verification_study.md"
+      ],
+      "proposed_owner_role": "Evaluation lead",
+      "assigned_owner": null,
+      "status": "open",
+      "residual_risk": "Existing synthetic templates cannot establish population validity or equitable performance.",
+      "next_action": "Prespecify workflow strata and justified subgroup analyses; record unavailable attributes and avoid inferring demographic labels."
+    },
+    {
+      "risk_id": "R06",
+      "title": "Sensitive data exposure or unauthenticated review",
+      "impact_priority": "high",
+      "likelihood": "not_estimated",
+      "nist_subcategories": [
+        "MEASURE 2.10",
+        "MEASURE 2.8"
+      ],
+      "evidence_paths": [
+        "db/review_repository.py",
+        "docs/backend_storage.md"
+      ],
+      "proposed_owner_role": "Data steward",
+      "assigned_owner": null,
+      "status": "open",
+      "residual_risk": "Synthetic-only use does not validate privacy controls; local reviewer identities are self-reported.",
+      "next_action": "Before any real-data study, document access, retention, deletion, identity controls and institutional data-use review."
+    },
+    {
+      "risk_id": "R07",
+      "title": "Model changes invalidate evidence or traceability",
+      "impact_priority": "medium",
+      "likelihood": "not_estimated",
+      "nist_subcategories": [
+        "GOVERN 1.5",
+        "MANAGE 3.2"
+      ],
+      "evidence_paths": [
+        "research/provenance.py",
+        "research/verification_study.py"
+      ],
+      "proposed_owner_role": "Technical lead",
+      "assigned_owner": null,
+      "status": "open",
+      "residual_risk": "Hashes do not authenticate clinical truth; runtime model updates may change behavior.",
+      "next_action": "Record model digest and prompt/configuration; rerun evaluation after changes and preserve superseded reports."
+    },
+    {
+      "risk_id": "R08",
+      "title": "Known failures lack accountable response",
+      "impact_priority": "high",
+      "likelihood": "not_estimated",
+      "nist_subcategories": [
+        "MANAGE 1.4",
+        "MANAGE 2.4",
+        "MANAGE 4.3"
+      ],
+      "evidence_paths": [
+        "docs/nist_ai_rmf_alignment.md"
+      ],
+      "proposed_owner_role": "Research lead",
+      "assigned_owner": null,
+      "status": "open",
+      "residual_risk": "No clinical deployment approval or operational incident-response exercise has been completed.",
+      "next_action": "Assign owners; rehearse stopping inference, retaining evidence, using manual review and documenting restart decisions."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "C01",
+      "arm": "full_review",
+      "metric": "unsupported_allowed_rate",
+      "direction": "at_most",
+      "threshold": null,
+      "approved_by": null,
+      "approved_at": null
+    },
+    {
+      "id": "C02",
+      "arm": "full_review",
+      "metric": "supported_rejected_rate",
+      "direction": "at_most",
+      "threshold": null,
+      "approved_by": null,
+      "approved_at": null
+    },
+    {
+      "id": "C03",
+      "arm": "full_review",
+      "metric": "required_tasks_retained",
+      "direction": "at_least",
+      "threshold": null,
+      "approved_by": null,
+      "approved_at": null
+    },
+    {
+      "id": "C04",
+      "arm": "full_review",
+      "metric": "review_fraction",
+      "direction": "at_most",
+      "threshold": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  ]
+}

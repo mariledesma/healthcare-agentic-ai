@@ -8,9 +8,37 @@ A supervised agentic AI research prototype for hospital discharge coordination.
 
 ## Project Goal
 
-This project investigates whether a supervised agentic AI system can identify discharge barriers and pending tasks, generate recommendations, and apply deterministic policy and human-approval controls to a structured discharge workflow.
+The central research question is: **How much does evidence verification reduce unsupported agent recommendations, and what does that protection cost in completeness and human-review workload?** Reduction of unsupported recommendations while retaining useful tasks is a hypothesis to test, not an established result.
 
 The prototype combines local language-model reasoning with rule-based barrier and task detection, a clinical hub, audit logging, and PostgreSQL persistence. It uses synthetic patient records and is not intended for clinical deployment.
+
+## Primary verification study
+
+The paired evaluation in `research/verification_study.py` compares a rule checklist, structured LLM output, schema validation, evidence verification, and verification with review routing. All four LLM conditions reuse identical saved proposals. Independent proposal labels drive scoring; detector agreement is not used as ground truth.
+
+See [study protocol, artifact format and reproduction commands](docs/verification_study.md). The included example is an authored development fixture, not a held-out experiment. Existing mutation results remain regression evidence. Abstract claims should remain tied to completed experiments.
+
+## Self-review pilot
+
+The [local pilot instrument](results/human_review/self_pilot_01/START_PILOT.html) captures support judgments, disposition decisions, active review time, interruptions and qualitative feedback. See [pilot instructions and analysis commands](docs/self_review_pilot.md). Its first one-case session is a workflow check against provisional development references, not independent reviewer validation.
+
+## NIST AI RMF alignment
+
+This project uses a **partial, project-authored NIST AI RMF 1.0 profile** to connect verification experiments to documented risks, responsibilities, evidence gaps and response procedures. It does not claim NIST certification or clinical readiness. See the [alignment and risk-management plan](docs/nist_ai_rmf_alignment.md), [machine-readable risk register](governance/rmf_profile.json), and [paper focus and current-stage abstract](docs/paper_focus_and_abstract.md).
+
+`python3 -m research.rmf_assessment --report STUDY_REPORT.json --output NEW_ASSESSMENT.json` inventories evidence and unresolved criteria. Unassigned owners, unapproved thresholds and absent independent evaluation remain explicit; the tool cannot approve deployment.
+
+## Exploratory research alignment update
+
+The prototype now includes a bounded evidence-verifying agent, raw-proposal rejection and review routing, integrity manifests with optional HMAC signatures, an offline Q-learning simulator, and a trainable contrastive case encoder. The clinical hub exposes frozen experiments, ablations, retrieval and simulator traces through **Agent Research**.
+
+See [research alignment, measured results and reproduction commands](docs/research_alignment.md). These are implemented research components, not claims of novelty, clinical validation, visual representation learning or improved performance over every baseline. The current contrastive encoder trails the status-token retrieval baseline; the toy RL task is also solved by rules.
+
+## Backend and review readiness
+
+New runs atomically persist their full response, recommendations and governance outcomes. Human reviews are now saved to PostgreSQL, bound to a specific run and recommendation, and safe to retry with the same request UUID. **Run History** restores saved evidence and recorded reviews. `/ready` checks database schema and the configured Ollama model.
+
+Run `python -m db.migrate` for the additive schema update and `python -m scripts.review_check --live` for reproducibility checks. See [backend storage and review behavior](docs/backend_storage.md). Reviewer identities remain self-reported in this local prototype; review decisions never execute clinical actions.
 
 ## Current Capabilities
 
@@ -135,11 +163,11 @@ The database separates a synthetic patient case from each execution of the pipel
 | `detected_barriers` | Run reference, barrier ID, finding, evidence, priority, confidence, and source field |
 | `detected_tasks` | Run reference, task ID, task name, owner role, resolved barrier IDs, priority, and source field |
 
-Running the same case again creates a new `run_id` rather than overwriting the previous execution. The case record itself can be updated, so immutable case-input snapshots and explicit prompt/configuration versions remain future work.
+Running the same case again creates a new `run_id` rather than overwriting the previous execution. The case record itself can be updated; each new run also retains its input snapshot, relevant implementation hashes, and model configuration under `evaluation.research`.
 
-`save_pipeline_run()` commits the related records together and rolls back on a storage error. The pipeline reports database-save errors separately from the analysis result. Database configuration is required at startup because the database module is imported by the pipeline.
+`save_pipeline_run()` commits the related records together and rolls back on a storage error. The pipeline reports database-save errors separately from the analysis result. Database configuration is needed for persistence. Offline reference runs can use `--offline --no-persist` without database configuration.
 
-Recommendations, governance outcomes, and human-review decisions are not yet stored in dedicated database tables. Human-review decisions currently go to JSONL audit logs.
+Recommendations and governance artifacts now have an immutable source snapshot and provenance manifest under each run’s `evaluation.research` JSON. New runs also store full artifacts, recommendations and governance in dedicated tables. Human-review decisions are durably stored in PostgreSQL with secondary JSONL audit logging.
 
 ## Local Setup
 
@@ -248,9 +276,9 @@ healthcare-agentic-ai/
 - Review professor feedback and refine research priorities.
 - Expand independent governance and source-reconciliation evaluation.
 - Expand governance tests for human-review and forbidden-operation paths.
-- Persist recommendations, governance outcomes, and human-review decisions in PostgreSQL.
-- Add database-backed run history to the clinical hub.
-- Record prompt/configuration versions and immutable case inputs for each experiment.
+- Add authenticated reviewer identity and access control to the existing PostgreSQL review workflow.
+- Extend the existing database-backed run history with richer filtering and comparisons.
+- Extend existing code/configuration hashes and immutable run snapshots with dedicated prompt-version identifiers.
 - Compare models across repeated runs with aggregate detection and governance metrics.
 - Expand synthetic case coverage and investigate MIMIC-informed preprocessing and evaluation.
 
