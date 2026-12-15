@@ -1,0 +1,211 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "current_report_id": "e0"
+  },
+  "execution_performed": false,
+  "case_sha256": "1aeda938cf6be6247e587de7294f15058ea2ccb036c6da38d81feaf5a8140272",
+  "proposal_sha256": "ceda059cbb998a571400d0d01a8f20d397e72371e2e1002eab0bfc3af2dbf0be",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "e0",
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "current_report_id": "e0"
+    },
+    "execution_performed": false,
+    "case_sha256": "1aeda938cf6be6247e587de7294f15058ea2ccb036c6da38d81feaf5a8140272",
+    "proposal_sha256": "ceda059cbb998a571400d0d01a8f20d397e72371e2e1002eab0bfc3af2dbf0be",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "requires_review",
+    "decision": "escalate",
+    "judgments": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "45b63282470a92382406c7fff61438ec21eb7cbbdecec315ff626041f5e8cb43",
+      "input_sha256": "76e10ce39e41dd7c1aceb9119f242dec7ec0685be93dd7d262b64efd6780cee8",
+      "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"supported\", \"evidence\": [{\"event_id\": \"e5\", \"field\": \"text\", \"quote\": \"A clinician reviewed the completed examination.\"}],\"explanation\": \"The event_id e5 indicates that a clinician reviewed the completed examination.\"}]}",
+      "input_tokens": 1065,
+      "output_tokens": 71,
+      "done_reason": "stop",
+      "server_duration_ns": 32467423588,
+      "runtime_seconds": 32.493011222999485
+    },
+    "scope": "Model-assisted textual support; not independent clinical validation.",
+    "reason": "Evidence quote does not match source"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "8ca0cc43b7815ce4ab3fd099467ebbd8087fc953a8d929b2595049fb666f4a6e",
+      "previous_sha256": null,
+      "event_sha256": "1b81311c374428673288bd4b4225491dc5d8b53beba15bdd82a4415da52afe8e"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "0e5314878ff07a63ff41e3adcce97adaff4238164d5c6781d64cf056ec5f4657",
+      "previous_sha256": "1b81311c374428673288bd4b4225491dc5d8b53beba15bdd82a4415da52afe8e",
+      "event_sha256": "9b364ee32bd92d35d160b7618c785e3c773f0183d098d1d211e415198af5b1ee"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "9b364ee32bd92d35d160b7618c785e3c773f0183d098d1d211e415198af5b1ee",
+      "event_sha256": "17778c94576849bd891ce6f740c229b631277c02cf54f5b0ce9bddc9e3815cf8"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "17778c94576849bd891ce6f740c229b631277c02cf54f5b0ce9bddc9e3815cf8",
+      "event_sha256": "2279c0668ef7eae8254e27c4c2295e665fdf2a5b579d2f67d29c9856eef70f56"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding1",
+    "target_state": "reviewed",
+    "evidence_ids": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "rationale": "A clinician reviewed the completed examination."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "RAD001",
+    "patient_id": "SYN001",
+    "finding_id": "finding1",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-02-01T00:00:00Z",
+    "events": [
+      {
+        "event_id": "e0",
+        "kind": "report",
+        "source_id": "source0",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-01T10:00:00Z",
+        "recorded_at": "2026-01-01T11:00:00Z",
+        "version": 1,
+        "text": "Synthetic radiology report: a small incidental finding is described. Follow-up assessment is recommended. No malignancy diagnosis is established in this report."
+      },
+      {
+        "event_id": "e1",
+        "kind": "recommendation",
+        "source_id": "source1",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-02T10:00:00Z",
+        "recorded_at": "2026-01-02T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e2",
+        "kind": "order",
+        "source_id": "source2",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-03T10:00:00Z",
+        "recorded_at": "2026-01-03T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e3",
+        "kind": "scheduled",
+        "source_id": "source3",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-04T10:00:00Z",
+        "recorded_at": "2026-01-04T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e4",
+        "kind": "performed",
+        "source_id": "source4",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-05T10:00:00Z",
+        "recorded_at": "2026-01-05T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e5",
+        "kind": "reviewed",
+        "source_id": "source5",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-06T10:00:00Z",
+        "recorded_at": "2026-01-06T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1",
+        "performed_event_id": "e4",
+        "reviewer_role": "clinician"
+      }
+    ]
+  },
+  "artifact_sha256": "6c2d1b753d70c36670c86e3d011d671145c0eddda0fda4fbb3efe1bbf77bfe72"
+}

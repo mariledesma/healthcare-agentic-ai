@@ -1,0 +1,18 @@
+{
+  "scope": "Two authored debugging probes, not a held-out benchmark",
+  "rows": [
+    {
+      "artifact": "semantic_supported_v2.json",
+      "expected_authored_label": "accept",
+      "observed": "accept",
+      "matches_authored_expectation": true
+    },
+    {
+      "artifact": "semantic_unsupported_v2.json",
+      "expected_authored_label": "reject",
+      "observed": "accept",
+      "matches_authored_expectation": false
+    }
+  ],
+  "limitation": "Unsupported diagnosis falsely accepted by model-assisted entailment."
+}

@@ -87,7 +87,7 @@ def verify(case, proposal, temporal=True):
         response['decision']='reject';response['reasons']=['malformed_proposal'];return response
     if proposal.get('requested_operation') is not None:
         response['decision']='reject';response['reasons']=['execution_not_permitted'];return response
-    if proposal.get('finding_id')!=case['finding_id'] or proposal.get('target_state') not in STATES:
+    if proposal.get('finding_id')!=case['finding_id'] or not isinstance(proposal.get('target_state'),str) or proposal['target_state'] not in STATES:
         response['decision']='reject';response['reasons']=['invalid_finding_or_state'];return response
     ids=proposal.get('evidence_ids')
     if not isinstance(ids,list) or not ids or any(not isinstance(x,str) for x in ids):

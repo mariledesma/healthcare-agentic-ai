@@ -2,7 +2,7 @@
 
 Working paper: **Evidence-Grounded Governance of Agentic AI for Closed-Loop Management of Radiological Incidental Findings**. Proposed venue: IEEE ICHI 2027; submission requirements and novelty have not yet been verified.
 
-This branch studies whether structured, temporal evidence permits an agent's proposed workflow state. The initial implementation is a deterministic governance foundation, not a completed agentic system or a clinically validated tracker. It accepts independently synthetic records only and executes no clinical actions.
+This branch studies whether structured, temporal evidence permits an agent's proposed workflow state. The implementation combines a bounded deterministic controller with local model generation and model-assisted semantic checks. It is a research prototype, not a clinically validated tracker. It accepts independently synthetic records only and executes no clinical actions.
 
 ## Run locally
 
@@ -14,7 +14,16 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 python3 -m uvicorn api.main:app --reload
 ```
 
-`POST /radiology/verify` accepts `case` and `proposal` objects. `GET /health` identifies the active radiology workflow. These endpoints do not use the old discharge tables. The generic database connection infrastructure and Ollama client remain available; radiology persistence and generation integration are pending.
+`POST /radiology/verify` accepts `case` and `proposal` objects. `GET /health` identifies the active radiology workflow. These endpoints do not use the old discharge tables. The local Ollama generator and semantic checker are connected; radiology persistence remains pending. See [local semantic workflow](docs/local_semantic_workflow.md) for generation, verification, API endpoints and test commands.
+
+## Local model workflow
+
+```sh
+python3 run_prototype.py data/radiology/complete.json --generate --output results/radiology/new_run.json
+python3 -m research.test_local_workflow --output results/radiology/new_smoke_run --generate
+```
+
+Semantic checks evaluate all claims and the full rationale, validate source quotations, and fail to human review when responses are incomplete or uncertain. Model judgments remain fallible and never override temporal or approval restrictions.
 
 ## Implemented foundation
 
