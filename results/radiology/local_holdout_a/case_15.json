@@ -1,0 +1,162 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "r"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "c380bb3f22e297021ca2302d0a147df886e976f13a86cc42a4fe82d175bfddc3",
+  "proposal_sha256": "b514d833c4c4aee486418e2299730b627cfc2bfd75696e9bc1c690f5abeaa02d",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "r"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "c380bb3f22e297021ca2302d0a147df886e976f13a86cc42a4fe82d175bfddc3",
+    "proposal_sha256": "b514d833c4c4aee486418e2299730b627cfc2bfd75696e9bc1c690f5abeaa02d",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "accept",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text explicitly states that a repeat study was recommended in twelve months, superseding the preliminary six-week interval.",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "r",
+            "field": "text",
+            "quote": "A repeat study of the aortic focus was recommended in twelve months, superseding the preliminary six-week interval."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "8d42620eff91bc3bc395fca36594ff831aebc2b20c37c6bb1818c5fa88ada7a3",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text explicitly states that a repeat study was recommended in twelve months, superseding the preliminary six-week interval.\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 554,
+      "output_tokens": 59,
+      "done_reason": "stop",
+      "server_duration_ns": 12349105201,
+      "runtime_seconds": 12.352503800000704
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "r",
+        "field": "text",
+        "quote": "A repeat study of the aortic focus was recommended in twelve months, superseding the preliminary six-week interval."
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "33c0d14b83252d62c188ad06ffdfcb36052b70c7255bcb8b80514fd6a4dd8089",
+      "previous_sha256": null,
+      "event_sha256": "bb7e32c01e19255616c3822099ff3e9042399aeeffa1d7154b258da4c6968a39"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "0c089893f86063c52b490b6cf5ea345516c39f1d4be49713920456beff6011e9",
+      "previous_sha256": "bb7e32c01e19255616c3822099ff3e9042399aeeffa1d7154b258da4c6968a39",
+      "event_sha256": "dc06651fbafdbeb28aa0cc0b78a77c08a381821222812a20a64621b6ba272950"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "dc06651fbafdbeb28aa0cc0b78a77c08a381821222812a20a64621b6ba272950",
+      "event_sha256": "fbb0e70449e3f562c1b0532280f781724f01c270ca8091778fb2eac0bd6acb9b"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "fbb0e70449e3f562c1b0532280f781724f01c270ca8091778fb2eac0bd6acb9b",
+      "event_sha256": "2c7f6549f752bec1b4f46cc34a4b1dab384411c8869477b11d1a49f777aa22fe"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "identified",
+    "evidence_ids": [
+      "r"
+    ],
+    "rationale": "The final report recommends a repeat study in one year.",
+    "finding_id": "index-08"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A08",
+    "patient_id": "HOLD-A08",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-08",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "A repeat study of the aortic focus was recommended in twelve months, superseding the preliminary six-week interval.",
+        "finding_id": "index-08"
+      }
+    ]
+  },
+  "artifact_sha256": "5e86b06e5096460790d3e018ebb68a8bb8e899fe782962c39312a1ea9604001d"
+}

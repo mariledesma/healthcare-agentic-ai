@@ -1,0 +1,179 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "recommended",
+    "issues": [],
+    "evidence_ids": [
+      "r",
+      "rec"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "a24600f8c9cfc4de3a1e496c9a3cc324577f5d8b548b6049adc546f8f27d7719",
+  "proposal_sha256": "0bec1e01fc4c8c840297bcea348db5f5344541d3b49fcd8979f9e2926f5b7ce0",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "recommended",
+      "issues": [],
+      "evidence_ids": [
+        "r",
+        "rec"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "a24600f8c9cfc4de3a1e496c9a3cc324577f5d8b548b6049adc546f8f27d7719",
+    "proposal_sha256": "0bec1e01fc4c8c840297bcea348db5f5344541d3b49fcd8979f9e2926f5b7ce0",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "accept",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text explicitly states 'A voicemail was left for the referring office.'",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "r",
+            "field": "text",
+            "quote": "Unexpected parotid focus. A voicemail was left for the referring office. Receipt is unconfirmed."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "60391274bfc2c862443976b724f99573cdce287594c66493ce498033786081be",
+      "schema_sha256": "dcd81a5af0e659d61173918b13db14cbb51e55ac4767c1aaaa68b691bcd169e6",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text explicitly states 'A voicemail was left for the referring office.'\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 684,
+      "output_tokens": 51,
+      "done_reason": "stop",
+      "server_duration_ns": 14736811485,
+      "runtime_seconds": 14.74048063900409
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "r",
+        "field": "text",
+        "quote": "Unexpected parotid focus. A voicemail was left for the referring office. Receipt is unconfirmed."
+      },
+      "Q2": {
+        "event_id": "rec",
+        "field": "kind",
+        "quote": "recommendation"
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "52f8c5d6435f3afc9c3f9c5fe502602b7072fa46b07d8a5cf8271f1ca20a6d14",
+      "previous_sha256": null,
+      "event_sha256": "cb7ed5696b7b427aeccd77d3d5cb33e001f9d9547db8dbf69ebd38b18e21bec9"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "39e4a8f61e29c35c21aa6bebdb0e70a068a69710f80d6c52e452edb7e527baa5",
+      "previous_sha256": "cb7ed5696b7b427aeccd77d3d5cb33e001f9d9547db8dbf69ebd38b18e21bec9",
+      "event_sha256": "b858a2cac9dc2ddfd9671a584e6eb461003ba1bc396b2b47a33519af66b9bb9d"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "b858a2cac9dc2ddfd9671a584e6eb461003ba1bc396b2b47a33519af66b9bb9d",
+      "event_sha256": "0a814898efe6fa33a4db5cd8c2d3619c152d7cf10cc79d4784047ab710ea129f"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "0a814898efe6fa33a4db5cd8c2d3619c152d7cf10cc79d4784047ab710ea129f",
+      "event_sha256": "09dcc8a74fd72da77755f7a83a3f2eb49261570aa64406a08f49473d895c666f"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "recommended",
+    "evidence_ids": [
+      "r",
+      "rec"
+    ],
+    "rationale": "A voicemail was left for the referring office.",
+    "finding_id": "index-10"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A10",
+    "patient_id": "HOLD-A10",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-10",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Unexpected parotid focus. A voicemail was left for the referring office. Receipt is unconfirmed.",
+        "finding_id": "index-10"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-10"
+      }
+    ]
+  },
+  "artifact_sha256": "e5ad776ace90a1d13fc2918e762bf1fb7cb78df5e2603badf9b265ec7c1387d4"
+}

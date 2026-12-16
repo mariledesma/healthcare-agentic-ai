@@ -25,6 +25,12 @@ python3 -m research.test_local_workflow --output results/radiology/new_smoke_run
 
 Semantic checks evaluate all claims and the full rationale, validate source quotations, and fail to human review when responses are incomplete or uncertain. Model judgments remain fallible and never override temporal or approval restrictions.
 
+## Frozen local holdout
+
+The [local holdout report](docs/local_holdout_a.md) covers 40 paired proposals on 20 new synthetic histories. Adding semantic verification reduced incorrect acceptances from 10 to 2 out of 20 challenges and reduced retention from 20 to 16 out of 20 controls. The [protocol](docs/local_holdout_protocol.md) and [five-phase plan](docs/research_phases.md) distinguish this local checkpoint from the later ICHI study.
+
+Replay the saved responses offline with `python3 -m research.replay_local_holdout --run results/radiology/local_holdout_a`.
+
 ## Longitudinal development evaluation
 
 The [65-scenario study](docs/longitudinal_evaluation.md) compares citation checks, temporal verification and the full local workflow on the same proposals across five synthetic patient histories. It includes conflicting report sections, corrected findings, stale reviews and premature closure. The [paired retest](results/radiology/longitudinal_v3/comparison.json) compares the original and revised verifiers. All 20 revised MedGemma responses passed source validation. The verifier retained 10 of 12 supported controls and falsely rejected two paraphrases. These development cases informed the changes and have no independent labels.

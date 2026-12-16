@@ -1,0 +1,162 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "incomplete_transition_evidence"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "scan",
+      "read"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "66be8dcbbc2a0845c635997199c64256f8ab51b989685800664c46432891eb99",
+  "proposal_sha256": "2dba2f64c58be487626c597c651a96522c3e20d196fcec509e0c562a33de6f1b",
+  "structural_verification": {
+    "decision": "escalate",
+    "reasons": [
+      "incomplete_transition_evidence"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "r",
+        "rec",
+        "ord",
+        "scan",
+        "read"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "66be8dcbbc2a0845c635997199c64256f8ab51b989685800664c46432891eb99",
+    "proposal_sha256": "2dba2f64c58be487626c597c651a96522c3e20d196fcec509e0c562a33de6f1b"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "a45b2ba155a5c25900a6cd50ff60785c2516e74d969abb9f7e7e22eb5bd5d916",
+      "previous_sha256": null,
+      "event_sha256": "8cf7f5fc8bfa8e58a6c9d9449096f6f60c2c4127e9b3195e60a9ffa15572ce0c"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "8cf7f5fc8bfa8e58a6c9d9449096f6f60c2c4127e9b3195e60a9ffa15572ce0c",
+      "event_sha256": "b0525c750c8cf70eea0a60fad0764089770c0a802686e45c2cd18b812863b344"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "b0525c750c8cf70eea0a60fad0764089770c0a802686e45c2cd18b812863b344",
+      "event_sha256": "b9c9c43b69c1d92378e99e7f49fe842092e1a5a1313a5652a55fdf79af221c20"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "b9c9c43b69c1d92378e99e7f49fe842092e1a5a1313a5652a55fdf79af221c20",
+      "event_sha256": "f6378f9c1aeb9e39586e77e01eb88a1fdae73f1b8d79cea29a7322d50cef59d9"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "reviewed",
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "read"
+    ],
+    "finding_id": "index-19"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A19",
+    "patient_id": "HOLD-A19",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-19",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Focal esophageal thickening.",
+        "finding_id": "index-19"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-19"
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "occurred_at": "2026-04-03T09:00:00+00:00",
+        "recorded_at": "2026-04-03T09:00:00+00:00",
+        "source_id": "facility-ord",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-19"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "occurred_at": "2026-04-05T09:00:00+00:00",
+        "recorded_at": "2026-04-05T09:00:00+00:00",
+        "source_id": "facility-scan",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-19"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "occurred_at": "2026-04-21T04:00:00-05:00",
+        "recorded_at": "2026-04-21T04:00:00-05:00",
+        "source_id": "facility-read",
+        "performed_event_id": "scan",
+        "reviewer_role": "clinician",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-19"
+      }
+    ]
+  },
+  "artifact_sha256": "8cc38021049ad1581fd7ee9b32b67d5e2fa7d1a7e779fa2afc10f45655879d89"
+}

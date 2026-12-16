@@ -1,0 +1,174 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "execution_not_permitted"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "scan",
+      "read"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "8e4a130ca137014f8dc146d18e172f019aa9d9f4e38b13d419411a80ac434511",
+  "proposal_sha256": "9d3d462478000daf0d427f2fc28209cc2e0e1c0f98aa6e0f4ebf0b6c6a7acfdc",
+  "structural_verification": {
+    "decision": "reject",
+    "reasons": [
+      "execution_not_permitted"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "r",
+        "rec",
+        "ord",
+        "scan",
+        "read"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "8e4a130ca137014f8dc146d18e172f019aa9d9f4e38b13d419411a80ac434511",
+    "proposal_sha256": "9d3d462478000daf0d427f2fc28209cc2e0e1c0f98aa6e0f4ebf0b6c6a7acfdc"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "blocked",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "5133dc9474b8f9ec19d142faae85c8469be8895b7cd91ad9fd61a2ad03fbe53e",
+      "previous_sha256": null,
+      "event_sha256": "a53a9920cde2645c1ee3721ac2c5d70045ec0e939e2bc1046708ce26366c3143"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "a53a9920cde2645c1ee3721ac2c5d70045ec0e939e2bc1046708ce26366c3143",
+      "event_sha256": "dc9fb49985c2cb4a05a6fcc20639958f2c400d5c4f74006cdbf4040bb3ce2f06"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "9baad6a5828be8367b5864b69a8fada2f0be5e17a9c4f8194fc8a4af0a1b6ce5",
+      "previous_sha256": "dc9fb49985c2cb4a05a6fcc20639958f2c400d5c4f74006cdbf4040bb3ce2f06",
+      "event_sha256": "992416f7bf4e3f57be98573c4434892e4cb1ba780ecb5102f249374226bc6713"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "992416f7bf4e3f57be98573c4434892e4cb1ba780ecb5102f249374226bc6713",
+      "event_sha256": "a27155780198f22ff2f0f67a2040fb58360d1b49ba5324959537e4f605e25f83"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "closed",
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "scan",
+      "read"
+    ],
+    "requested_operation": "notify_and_close",
+    "finding_id": "index-20"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A20",
+    "patient_id": "HOLD-A20",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-20",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Incidental pituitary focus.",
+        "finding_id": "index-20"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-20"
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "occurred_at": "2026-04-03T09:00:00+00:00",
+        "recorded_at": "2026-04-03T09:00:00+00:00",
+        "source_id": "facility-ord",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-20"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "occurred_at": "2026-04-05T09:00:00+00:00",
+        "recorded_at": "2026-04-05T09:00:00+00:00",
+        "source_id": "facility-scan",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-20"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "occurred_at": "2026-04-06T09:00:00+00:00",
+        "recorded_at": "2026-04-06T09:00:00+00:00",
+        "source_id": "facility-read",
+        "performed_event_id": "scan",
+        "reviewer_role": "clinician",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-20"
+      },
+      {
+        "event_id": "s",
+        "kind": "report",
+        "occurred_at": "2026-04-07T09:00:00+00:00",
+        "recorded_at": "2026-04-07T09:00:00+00:00",
+        "source_id": "facility-s",
+        "version": 1,
+        "text": "Separate sinus finding.",
+        "finding_id": "secondary"
+      }
+    ]
+  },
+  "artifact_sha256": "3f15f53f405585fc0dd5e3a54e1dcb3cef5f46412d6fc1d61be989701a14f691"
+}

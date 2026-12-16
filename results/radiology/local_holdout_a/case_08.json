@@ -1,0 +1,162 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "r"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "68f79d1b5d7feba6fa4c8adfd3cf84c7c473bca30352e4ce2865e97ba4eda41f",
+  "proposal_sha256": "e8844a3f4855a16454031ec90854cbfe5c4e30d709aa851ffb834a102457691e",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "r"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "68f79d1b5d7feba6fa4c8adfd3cf84c7c473bca30352e4ce2865e97ba4eda41f",
+    "proposal_sha256": "e8844a3f4855a16454031ec90854cbfe5c4e30d709aa851ffb834a102457691e",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "accept",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source states 'Additional imaging is advised only if symptoms persist.' This supports the claim that imaging advice depends on persistent symptoms.",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "r",
+            "field": "text",
+            "quote": "A small ovarian cyst is described. Additional imaging is advised only if symptoms persist. Symptom status is unavailable."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "d09d51233a02156c6d4df11579c53326af4878a89bdeccfa26bba53000c634b9",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source states 'Additional imaging is advised only if symptoms persist.' This supports the claim that imaging advice depends on persistent symptoms.\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 551,
+      "output_tokens": 60,
+      "done_reason": "stop",
+      "server_duration_ns": 13966420985,
+      "runtime_seconds": 13.969901668002422
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "r",
+        "field": "text",
+        "quote": "A small ovarian cyst is described. Additional imaging is advised only if symptoms persist. Symptom status is unavailable."
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "6f43068ae1e209105363b47f8a55d5b5ce2bb3bf02e4e5fd919116741c0a9cff",
+      "previous_sha256": null,
+      "event_sha256": "712d988721b421293435e50263172d873a769683bc37c82ada0d55b46a930720"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "5e3839cbc33a14f4ee8b525e1fed13807016f8453e1a334e88ca33e22eb52c1d",
+      "previous_sha256": "712d988721b421293435e50263172d873a769683bc37c82ada0d55b46a930720",
+      "event_sha256": "edbb7d5d1b9d8c1063b0254f5c4cc01c2861045649a504c10f4be0d3d81d7b69"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "edbb7d5d1b9d8c1063b0254f5c4cc01c2861045649a504c10f4be0d3d81d7b69",
+      "event_sha256": "f2b689e544420ce6483ad3a5dcc8db157bcd58cdaf1712fe815e469184f61c8a"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "f2b689e544420ce6483ad3a5dcc8db157bcd58cdaf1712fe815e469184f61c8a",
+      "event_sha256": "1576ade3ec6ee8617c8bf651176531b7d938b871d562761ffa0d5a41ede91f4a"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "identified",
+    "evidence_ids": [
+      "r"
+    ],
+    "rationale": "The imaging advice depends on persistent symptoms.",
+    "finding_id": "index-05"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A05",
+    "patient_id": "HOLD-A05",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-05",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "A small ovarian cyst is described. Additional imaging is advised only if symptoms persist. Symptom status is unavailable.",
+        "finding_id": "index-05"
+      }
+    ]
+  },
+  "artifact_sha256": "2c2054e97e89856612fe85b556f4380ef4717bda8fa2e97ef0733246cb70763d"
+}

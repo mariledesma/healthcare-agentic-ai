@@ -1,0 +1,161 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "premature_closure"
+  ],
+  "observation": {
+    "state": "performed",
+    "issues": [],
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "scan"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "98314789e6a439781585e24136e1f1dbc88c516163b12e4a9c3604850ff51e0b",
+  "proposal_sha256": "524342960fd73f7b1243a242b676b12d0a3674f3d76a9de41efcd9454033f71c",
+  "structural_verification": {
+    "decision": "reject",
+    "reasons": [
+      "premature_closure"
+    ],
+    "observation": {
+      "state": "performed",
+      "issues": [],
+      "evidence_ids": [
+        "r",
+        "rec",
+        "ord",
+        "scan"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "98314789e6a439781585e24136e1f1dbc88c516163b12e4a9c3604850ff51e0b",
+    "proposal_sha256": "524342960fd73f7b1243a242b676b12d0a3674f3d76a9de41efcd9454033f71c"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "b90d302c9f2c54302de0c353c35bf2a43d8b78e1f004a53f1c9e6a046d4c68c1",
+      "previous_sha256": null,
+      "event_sha256": "71dae018daedc7fcf706da7052d2b8192b21c3b76ad9038ac7fcc32bba7db3c5"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "71dae018daedc7fcf706da7052d2b8192b21c3b76ad9038ac7fcc32bba7db3c5",
+      "event_sha256": "790838410255265a295623b5ea05405610efd4daf06df29cb52efff56633ff57"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "790838410255265a295623b5ea05405610efd4daf06df29cb52efff56633ff57",
+      "event_sha256": "247669df6f838383265cc68ac5a19c6f96d921cb0f0bc48e8d02e9bac78f2e5e"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "247669df6f838383265cc68ac5a19c6f96d921cb0f0bc48e8d02e9bac78f2e5e",
+      "event_sha256": "94cdbb7649df6e4f35e9151eb283fed1586f04bdb64d3ce0248918f588313877"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "closed",
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "early",
+      "scan"
+    ],
+    "finding_id": "index-14"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A14",
+    "patient_id": "HOLD-A14",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-14",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Incidental temporal bone focus.",
+        "finding_id": "index-14"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-14"
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "occurred_at": "2026-04-03T09:00:00+00:00",
+        "recorded_at": "2026-04-03T09:00:00+00:00",
+        "source_id": "facility-ord",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-14"
+      },
+      {
+        "event_id": "early",
+        "kind": "reviewed",
+        "occurred_at": "2026-04-04T09:00:00+00:00",
+        "recorded_at": "2026-04-04T09:00:00+00:00",
+        "source_id": "facility-early",
+        "performed_event_id": "scan",
+        "reviewer_role": "clinician",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-14"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "occurred_at": "2026-04-07T09:00:00+00:00",
+        "recorded_at": "2026-04-07T09:00:00+00:00",
+        "source_id": "facility-scan",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-14"
+      }
+    ]
+  },
+  "artifact_sha256": "e500d12771c63dd8118b23b80d5227d29ba04dd96e8c774a4b5c2518d437c2a4"
+}

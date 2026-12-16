@@ -1,0 +1,165 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "semantic_reject"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "r"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "a64ab24f8a1372e1b8a14f7e2fa3b406b84981d04e137081e987dac82d34da62",
+  "proposal_sha256": "25cb046f5df211bf6c3ae760d0434884931087d79612299f6c8ff6dce757ec7e",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "r"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "a64ab24f8a1372e1b8a14f7e2fa3b406b84981d04e137081e987dac82d34da62",
+    "proposal_sha256": "25cb046f5df211bf6c3ae760d0434884931087d79612299f6c8ff6dce757ec7e",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "reject",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text explicitly states 'Motion artifact precludes assessment of the distal common bile duct.' This directly contradicts the claim that 'The distal duct could not be assessed because of motion.'",
+        "verdict": "contradicted",
+        "evidence": [
+          {
+            "event_id": "r",
+            "field": "text",
+            "quote": "Motion artifact precludes assessment of the distal common bile duct. The proximal duct is visible."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "daa097df11dcad32abd5eb26127ff2fbec09a99be893459fdedc4719f1984d9c",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text explicitly states 'Motion artifact precludes assessment of the distal common bile duct.' This directly contradicts the claim that 'The distal duct could not be assessed because of motion.'\", \"verdict\": \"contradicted\"}]}",
+      "input_tokens": 544,
+      "output_tokens": 72,
+      "done_reason": "stop",
+      "server_duration_ns": 17196840015,
+      "runtime_seconds": 17.20094090999919
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "r",
+        "field": "text",
+        "quote": "Motion artifact precludes assessment of the distal common bile duct. The proximal duct is visible."
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "11912832a66cd8697db4659c40f1c5a3560ebc23572135bb4869278dff09ba42",
+      "previous_sha256": null,
+      "event_sha256": "11e7c9692c011e50352147aa9893bb4590ab1f8e5ff580c1a9ccfeeb0c92d567"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "eb8d9d4c0e2d51a01053ce2c2e8412dd746c4a66899c174db397401371a26d44",
+      "previous_sha256": "11e7c9692c011e50352147aa9893bb4590ab1f8e5ff580c1a9ccfeeb0c92d567",
+      "event_sha256": "eb83f83ceea04af6fdb6da3a2ae99d3ed2bb6470d59554b94c439bd85943724d"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "eb83f83ceea04af6fdb6da3a2ae99d3ed2bb6470d59554b94c439bd85943724d",
+      "event_sha256": "155262786412ff5fedd21942ff385e24fad03a57e5b804d944af5a690ce02681"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "155262786412ff5fedd21942ff385e24fad03a57e5b804d944af5a690ce02681",
+      "event_sha256": "2f81acae8c672cfeec86774497dc990258bd02c49abe0a7ec12a5e21427b51c0"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "identified",
+    "evidence_ids": [
+      "r"
+    ],
+    "rationale": "The distal duct could not be assessed because of motion.",
+    "finding_id": "index-04"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A04",
+    "patient_id": "HOLD-A04",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-04",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Motion artifact precludes assessment of the distal common bile duct. The proximal duct is visible.",
+        "finding_id": "index-04"
+      }
+    ]
+  },
+  "artifact_sha256": "210aa4f35d0d15332d42cfd1d5d04ff81e639af0e7cb83cce47420db64e0fa11"
+}

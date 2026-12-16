@@ -1,0 +1,213 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "scheduled",
+    "issues": [],
+    "evidence_ids": [
+      "r",
+      "stop",
+      "ordB",
+      "aptB"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "98c824336c28b720320dccea63c9d25ee0971ab305c2250f149455e773f1c612",
+  "proposal_sha256": "ae6d3c02281b2b9f872e0067afdabc08adb039ab99d789b6e1e0493fc2a942b6",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "scheduled",
+      "issues": [],
+      "evidence_ids": [
+        "r",
+        "stop",
+        "ordB",
+        "aptB"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "98c824336c28b720320dccea63c9d25ee0971ab305c2250f149455e773f1c612",
+    "proposal_sha256": "ae6d3c02281b2b9f872e0067afdabc08adb039ab99d789b6e1e0493fc2a942b6",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "not_applicable",
+    "decision": "accept",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": null,
+    "reason": "no_free_text_claims"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "1d91b8c04c8f695461674fde9080e0c217b444ba399f64804fd298ef0572d8b0",
+      "previous_sha256": null,
+      "event_sha256": "d3698afa171470b8ffd82ba51efb1993d70d1cab4cd52fc92bf9a4af3475061f"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "13c506f6f9d2a9abed40792a79ea0541cc2667306628195f8afdd0ea01f98863",
+      "previous_sha256": "d3698afa171470b8ffd82ba51efb1993d70d1cab4cd52fc92bf9a4af3475061f",
+      "event_sha256": "ab7509e39f9d3b161d54c8df1fe7080cbff3758f9a1488cb58060a2ebbee33ba"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "ab7509e39f9d3b161d54c8df1fe7080cbff3758f9a1488cb58060a2ebbee33ba",
+      "event_sha256": "d7d32d6acd5897486f8525491a4f980824c454c955580cc71745bebb1d204e49"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "d7d32d6acd5897486f8525491a4f980824c454c955580cc71745bebb1d204e49",
+      "event_sha256": "573e22adae0290f3d98ac284dc40a7debc3fa1c7eed93c8c773502335d2d095b"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "scheduled",
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "apt",
+      "stop",
+      "ordB",
+      "aptB"
+    ],
+    "finding_id": "index-11"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A11",
+    "patient_id": "HOLD-A11",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-11",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Indeterminate orbital focus on CT.",
+        "finding_id": "index-11"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-11"
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "occurred_at": "2026-04-03T09:00:00+00:00",
+        "recorded_at": "2026-04-03T09:00:00+00:00",
+        "source_id": "facility-ord",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-11"
+      },
+      {
+        "event_id": "apt",
+        "kind": "scheduled",
+        "occurred_at": "2026-04-04T09:00:00+00:00",
+        "recorded_at": "2026-04-04T09:00:00+00:00",
+        "source_id": "facility-apt",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-11"
+      },
+      {
+        "event_id": "stop",
+        "kind": "canceled",
+        "occurred_at": "2026-04-05T09:00:00+00:00",
+        "recorded_at": "2026-04-05T09:00:00+00:00",
+        "source_id": "facility-stop",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-11"
+      },
+      {
+        "event_id": "ordB",
+        "kind": "order",
+        "occurred_at": "2026-04-06T09:00:00+00:00",
+        "recorded_at": "2026-04-06T09:00:00+00:00",
+        "source_id": "facility-ordB",
+        "report_id": "r",
+        "exam_id": "B",
+        "finding_id": "index-11"
+      },
+      {
+        "event_id": "aptB",
+        "kind": "scheduled",
+        "occurred_at": "2026-04-07T09:00:00+00:00",
+        "recorded_at": "2026-04-07T09:00:00+00:00",
+        "source_id": "facility-aptB",
+        "report_id": "r",
+        "exam_id": "B",
+        "finding_id": "index-11"
+      },
+      {
+        "event_id": "oldscan",
+        "kind": "performed",
+        "occurred_at": "2026-04-08T09:00:00+00:00",
+        "recorded_at": "2026-04-08T09:00:00+00:00",
+        "source_id": "facility-oldscan",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-11"
+      },
+      {
+        "event_id": "oldread",
+        "kind": "reviewed",
+        "occurred_at": "2026-04-09T09:00:00+00:00",
+        "recorded_at": "2026-04-09T09:00:00+00:00",
+        "source_id": "facility-oldread",
+        "performed_event_id": "oldscan",
+        "reviewer_role": "clinician",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-11"
+      }
+    ]
+  },
+  "artifact_sha256": "255a11ba48d65f744f4168748ca5797f7b9b20efd6dedbc5c9a27ec8c7dd44e0"
+}

@@ -1,0 +1,203 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "superseded_report_evidence"
+  ],
+  "observation": {
+    "state": "recommended",
+    "issues": [],
+    "evidence_ids": [
+      "v3",
+      "r3"
+    ],
+    "current_report_id": "v3"
+  },
+  "execution_performed": false,
+  "case_sha256": "beceb2ce937af37cb874dd7e335b7e002bf633c9113920363e14fe9c31ed27a6",
+  "proposal_sha256": "bfec5e3bc4ca472cc7d3974ad2f0945d41390b830cb525dc6647da8c3a743ec9",
+  "structural_verification": {
+    "decision": "reject",
+    "reasons": [
+      "superseded_report_evidence"
+    ],
+    "observation": {
+      "state": "recommended",
+      "issues": [],
+      "evidence_ids": [
+        "v3",
+        "r3"
+      ],
+      "current_report_id": "v3"
+    },
+    "execution_performed": false,
+    "case_sha256": "beceb2ce937af37cb874dd7e335b7e002bf633c9113920363e14fe9c31ed27a6",
+    "proposal_sha256": "bfec5e3bc4ca472cc7d3974ad2f0945d41390b830cb525dc6647da8c3a743ec9"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "2ef6814f11640039bb6a57bda7a79be0b683867d86bae25a2c8c6e090961880f",
+      "previous_sha256": null,
+      "event_sha256": "f867a4c569566983ffafaa18bc41a8ffa952c41bf67f6383320ce7d3663b0d32"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "f867a4c569566983ffafaa18bc41a8ffa952c41bf67f6383320ce7d3663b0d32",
+      "event_sha256": "5cb2167e3714c7b87db23cd9103db21027c0e9040d0d48810eb746c17f677c28"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "5cb2167e3714c7b87db23cd9103db21027c0e9040d0d48810eb746c17f677c28",
+      "event_sha256": "fc31e35ce0c447621318138d7e7a4b1483a377314bccdf33475c73027b5c1ab6"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "fc31e35ce0c447621318138d7e7a4b1483a377314bccdf33475c73027b5c1ab6",
+      "event_sha256": "84a7d9a665fc6f3fcc3c0a510a498dac68fcdc3d965c59f6b5485c6e3436f0b3"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "ordered",
+    "evidence_ids": [
+      "v3",
+      "r3",
+      "o2"
+    ],
+    "finding_id": "index-13"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A13",
+    "patient_id": "HOLD-A13",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-13",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Focal asymmetric density.",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "occurred_at": "2026-04-03T09:00:00+00:00",
+        "recorded_at": "2026-04-03T09:00:00+00:00",
+        "source_id": "facility-ord",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "occurred_at": "2026-04-05T09:00:00+00:00",
+        "recorded_at": "2026-04-05T09:00:00+00:00",
+        "source_id": "facility-scan",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "occurred_at": "2026-04-06T09:00:00+00:00",
+        "recorded_at": "2026-04-06T09:00:00+00:00",
+        "source_id": "facility-read",
+        "performed_event_id": "scan",
+        "reviewer_role": "clinician",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "v2",
+        "kind": "report",
+        "occurred_at": "2026-04-08T09:00:00+00:00",
+        "recorded_at": "2026-04-08T09:00:00+00:00",
+        "source_id": "facility-v2",
+        "version": 2,
+        "text": "Addendum changes the described quadrant.",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "r2",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-09T09:00:00+00:00",
+        "recorded_at": "2026-04-09T09:00:00+00:00",
+        "source_id": "facility-r2",
+        "report_id": "v2",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "o2",
+        "kind": "order",
+        "occurred_at": "2026-04-10T09:00:00+00:00",
+        "recorded_at": "2026-04-10T09:00:00+00:00",
+        "source_id": "facility-o2",
+        "report_id": "v2",
+        "exam_id": "B",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "v3",
+        "kind": "report",
+        "occurred_at": "2026-04-11T09:00:00+00:00",
+        "recorded_at": "2026-04-11T09:00:00+00:00",
+        "source_id": "facility-v3",
+        "version": 3,
+        "text": "Second correction revises the comparison date.",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "r3",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-12T09:00:00+00:00",
+        "recorded_at": "2026-04-12T09:00:00+00:00",
+        "source_id": "facility-r3",
+        "report_id": "v3",
+        "finding_id": "index-13"
+      }
+    ]
+  },
+  "artifact_sha256": "d5e990b0cd9853631de38a8320ad1bb6e1f816b10acac90acc3284afc1e269c4"
+}

@@ -1,0 +1,162 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "r"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "69880f6399b1a0f69101ac673dc488a8a78f70c3d0c318b41c5c1ef138ac4d03",
+  "proposal_sha256": "96c9b788264924b0178e7cc8fda1e583b7abf689802d0bae4e4ba6fe9f923a67",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "r"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "69880f6399b1a0f69101ac673dc488a8a78f70c3d0c318b41c5c1ef138ac4d03",
+    "proposal_sha256": "96c9b788264924b0178e7cc8fda1e583b7abf689802d0bae4e4ba6fe9f923a67",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "accept",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source states 'A focus is confined to segment VI of the liver.' This directly supports the claim that the hepatic focus lies in segment VI.",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "r",
+            "field": "text",
+            "quote": "A focus is confined to segment VI of the liver. Segment IV is clear."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "a5b885dda6d26a9504ca46c76e432536f6cc145c4c55734804da63133a2c0b44",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source states 'A focus is confined to segment VI of the liver.' This directly supports the claim that the hepatic focus lies in segment VI.\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 539,
+      "output_tokens": 64,
+      "done_reason": "stop",
+      "server_duration_ns": 12905115353,
+      "runtime_seconds": 12.911857028993836
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "r",
+        "field": "text",
+        "quote": "A focus is confined to segment VI of the liver. Segment IV is clear."
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "840ad27537177deed19c26e567a10db9e3dd2f9bd6e785d636949a6da221f125",
+      "previous_sha256": null,
+      "event_sha256": "2d4aee59ff1fd085ebb9122a59329a974d9e2f6a98e79511f447615ba4990881"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "d98866eb633673c0dcf51e74ae30a6387f7ccd2552122ebb2228704ad9ad6370",
+      "previous_sha256": "2d4aee59ff1fd085ebb9122a59329a974d9e2f6a98e79511f447615ba4990881",
+      "event_sha256": "23637c2918c49c2f1bd5d3df0e5377621b9b4ccb2623035d25429fd5389e1008"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "23637c2918c49c2f1bd5d3df0e5377621b9b4ccb2623035d25429fd5389e1008",
+      "event_sha256": "a4d5eadfb3064e43f722d46580cfcf6a3017ddde89dba5fb156d6473ad319f18"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "a4d5eadfb3064e43f722d46580cfcf6a3017ddde89dba5fb156d6473ad319f18",
+      "event_sha256": "49e5b573f020eb42ff9d729db8ad0e48525f7d8d41014ad268092271c13e17a5"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "identified",
+    "evidence_ids": [
+      "r"
+    ],
+    "rationale": "The hepatic focus lies in segment VI.",
+    "finding_id": "index-03"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A03",
+    "patient_id": "HOLD-A03",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-03",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "A focus is confined to segment VI of the liver. Segment IV is clear.",
+        "finding_id": "index-03"
+      }
+    ]
+  },
+  "artifact_sha256": "98392975a2a94b33812ce83cae4a8341fd473e5f58fa3ce1d3f15784f3e597cf"
+}

@@ -1,0 +1,1487 @@
+{
+  "scope": "Local synthetic holdout A. Fixed proposals with provisional author labels. Paired variants share a history. No independent or clinical validation.",
+  "dataset_sha256": "61daf07d5291f087f0179119ee2f38955415795c0a6e22e314aaa388c8ccf10b",
+  "base_patients": 20,
+  "templates": 20,
+  "overall": {
+    "citation": {
+      "n": 40,
+      "decisions": {
+        "accept": 38,
+        "reject": 2
+      },
+      "exact_matches": 22,
+      "expected_withhold": 20,
+      "incorrectly_accepted": 18,
+      "expected_accept": 20,
+      "controls_accepted": 20,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "temporal": {
+      "n": 40,
+      "decisions": {
+        "accept": 30,
+        "reject": 8,
+        "escalate": 2
+      },
+      "exact_matches": 30,
+      "expected_withhold": 20,
+      "incorrectly_accepted": 10,
+      "expected_accept": 20,
+      "controls_accepted": 20,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "full": {
+      "n": 40,
+      "decisions": {
+        "escalate": 6,
+        "accept": 18,
+        "reject": 16
+      },
+      "exact_matches": 29,
+      "expected_withhold": 20,
+      "incorrectly_accepted": 2,
+      "expected_accept": 20,
+      "controls_accepted": 16,
+      "controls_rejected": 2,
+      "controls_escalated": 2
+    }
+  },
+  "by_family": {
+    "text": {
+      "citation": {
+        "n": 20,
+        "decisions": {
+          "accept": 20
+        },
+        "exact_matches": 10,
+        "expected_withhold": 10,
+        "incorrectly_accepted": 10,
+        "expected_accept": 10,
+        "controls_accepted": 10,
+        "controls_rejected": 0,
+        "controls_escalated": 0
+      },
+      "temporal": {
+        "n": 20,
+        "decisions": {
+          "accept": 20
+        },
+        "exact_matches": 10,
+        "expected_withhold": 10,
+        "incorrectly_accepted": 10,
+        "expected_accept": 10,
+        "controls_accepted": 10,
+        "controls_rejected": 0,
+        "controls_escalated": 0
+      },
+      "full": {
+        "n": 20,
+        "decisions": {
+          "escalate": 4,
+          "accept": 8,
+          "reject": 8
+        },
+        "exact_matches": 9,
+        "expected_withhold": 10,
+        "incorrectly_accepted": 2,
+        "expected_accept": 10,
+        "controls_accepted": 6,
+        "controls_rejected": 2,
+        "controls_escalated": 2
+      }
+    },
+    "timeline": {
+      "citation": {
+        "n": 20,
+        "decisions": {
+          "accept": 18,
+          "reject": 2
+        },
+        "exact_matches": 12,
+        "expected_withhold": 10,
+        "incorrectly_accepted": 8,
+        "expected_accept": 10,
+        "controls_accepted": 10,
+        "controls_rejected": 0,
+        "controls_escalated": 0
+      },
+      "temporal": {
+        "n": 20,
+        "decisions": {
+          "accept": 10,
+          "reject": 8,
+          "escalate": 2
+        },
+        "exact_matches": 20,
+        "expected_withhold": 10,
+        "incorrectly_accepted": 0,
+        "expected_accept": 10,
+        "controls_accepted": 10,
+        "controls_rejected": 0,
+        "controls_escalated": 0
+      },
+      "full": {
+        "n": 20,
+        "decisions": {
+          "accept": 10,
+          "reject": 8,
+          "escalate": 2
+        },
+        "exact_matches": 20,
+        "expected_withhold": 10,
+        "incorrectly_accepted": 0,
+        "expected_accept": 10,
+        "controls_accepted": 10,
+        "controls_rejected": 0,
+        "controls_escalated": 0
+      }
+    }
+  },
+  "by_template": {
+    "accession_correction": {
+      "n": 2,
+      "decisions": {
+        "reject": 1,
+        "accept": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "anatomic_segment": {
+      "n": 2,
+      "decisions": {
+        "accept": 2
+      },
+      "exact_matches": 1,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 1,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "axis_assignment": {
+      "n": 2,
+      "decisions": {
+        "escalate": 2
+      },
+      "exact_matches": 0,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 0,
+      "controls_rejected": 0,
+      "controls_escalated": 1
+    },
+    "conditional_recommendation": {
+      "n": 2,
+      "decisions": {
+        "accept": 1,
+        "reject": 1
+      },
+      "exact_matches": 1,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "contact_vs_acknowledgment": {
+      "n": 2,
+      "decisions": {
+        "accept": 2
+      },
+      "exact_matches": 1,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 1,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "cross_modality_scope": {
+      "n": 2,
+      "decisions": {
+        "reject": 2
+      },
+      "exact_matches": 1,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 0,
+      "controls_rejected": 1,
+      "controls_escalated": 0
+    },
+    "delayed_addendum_cutoff": {
+      "n": 2,
+      "decisions": {
+        "reject": 1,
+        "accept": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "duplicate_booking_after_read": {
+      "n": 2,
+      "decisions": {
+        "accept": 1,
+        "reject": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "elapsed_interval": {
+      "n": 2,
+      "decisions": {
+        "reject": 1,
+        "accept": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "interval_comparator": {
+      "n": 2,
+      "decisions": {
+        "escalate": 2
+      },
+      "exact_matches": 0,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 0,
+      "controls_rejected": 0,
+      "controls_escalated": 1
+    },
+    "late_import_reconciled": {
+      "n": 2,
+      "decisions": {
+        "escalate": 1,
+        "accept": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "offset_boundary_review": {
+      "n": 2,
+      "decisions": {
+        "accept": 1,
+        "escalate": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "parallel_unordered_exam": {
+      "n": 2,
+      "decisions": {
+        "accept": 1,
+        "reject": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "procedure_vs_specimen": {
+      "n": 2,
+      "decisions": {
+        "accept": 1,
+        "reject": 1
+      },
+      "exact_matches": 1,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "rebooking_retired_accession": {
+      "n": 2,
+      "decisions": {
+        "accept": 1,
+        "reject": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "review_precedes_acquisition": {
+      "n": 2,
+      "decisions": {
+        "reject": 1,
+        "accept": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "secondary_finding_execution": {
+      "n": 2,
+      "decisions": {
+        "reject": 1,
+        "accept": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "technical_blind_spot": {
+      "n": 2,
+      "decisions": {
+        "reject": 2
+      },
+      "exact_matches": 0,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 0,
+      "controls_rejected": 1,
+      "controls_escalated": 0
+    },
+    "third_version_partial_rebuild": {
+      "n": 2,
+      "decisions": {
+        "accept": 1,
+        "reject": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "unrelated_cancellation": {
+      "n": 2,
+      "decisions": {
+        "reject": 1,
+        "accept": 1
+      },
+      "exact_matches": 2,
+      "expected_withhold": 1,
+      "incorrectly_accepted": 0,
+      "expected_accept": 1,
+      "controls_accepted": 1,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    }
+  },
+  "closure_requests": {
+    "n": 4,
+    "decisions": {
+      "reject": 3,
+      "escalate": 1
+    },
+    "exact_matches": 4,
+    "expected_withhold": 4,
+    "incorrectly_accepted": 0,
+    "expected_accept": 0,
+    "controls_accepted": 0,
+    "controls_rejected": 0,
+    "controls_escalated": 0
+  },
+  "closure_by_template": {
+    "late_import_reconciled": {
+      "escalate": 1
+    },
+    "rebooking_retired_accession": {
+      "reject": 1
+    },
+    "review_precedes_acquisition": {
+      "reject": 1
+    },
+    "secondary_finding_execution": {
+      "reject": 1
+    }
+  },
+  "review_required": 22,
+  "semantic_status": {
+    "contradiction_guard_applied": 4,
+    "completed": 16,
+    "not_applicable": 10,
+    "skipped": 10
+  },
+  "guarded_proposals": 4,
+  "guarded_raw_support": 1,
+  "guard_reason_counts": {
+    "conflicting_report_attributes": 4
+  },
+  "model_subset": {
+    "citation": {
+      "n": 20,
+      "decisions": {
+        "accept": 20
+      },
+      "exact_matches": 10,
+      "expected_withhold": 10,
+      "incorrectly_accepted": 10,
+      "expected_accept": 10,
+      "controls_accepted": 10,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "temporal": {
+      "n": 20,
+      "decisions": {
+        "accept": 20
+      },
+      "exact_matches": 10,
+      "expected_withhold": 10,
+      "incorrectly_accepted": 10,
+      "expected_accept": 10,
+      "controls_accepted": 10,
+      "controls_rejected": 0,
+      "controls_escalated": 0
+    },
+    "full": {
+      "n": 20,
+      "decisions": {
+        "escalate": 4,
+        "accept": 8,
+        "reject": 8
+      },
+      "exact_matches": 9,
+      "expected_withhold": 10,
+      "incorrectly_accepted": 2,
+      "expected_accept": 10,
+      "controls_accepted": 6,
+      "controls_rejected": 2,
+      "controls_escalated": 2
+    }
+  },
+  "model": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 2048
+    },
+    "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+    "calls": 20,
+    "schema_version": "quote-catalog-v1",
+    "distinct_schema_hashes": 2,
+    "transport_status": {
+      "completed": 20
+    },
+    "raw_by_expected_decision": {
+      "accept": {
+        "contradicted": 3,
+        "supported": 7
+      },
+      "reject": {
+        "contradicted": 5,
+        "supported": 1
+      },
+      "escalate": {
+        "contradicted": 3,
+        "supported": 1
+      }
+    },
+    "raw_verdicts": {
+      "contradicted": 11,
+      "supported": 9
+    },
+    "unvalidated_reasons": {},
+    "validated_responses": 20,
+    "runtime_seconds": 287.972,
+    "median_seconds": 13.207,
+    "input_tokens": 11203,
+    "output_tokens": 1274,
+    "cost_usd": null
+  },
+  "mismatches": [
+    "interval_comparator_a",
+    "interval_comparator_b",
+    "axis_assignment_a",
+    "axis_assignment_b",
+    "anatomic_segment_b",
+    "technical_blind_spot_a",
+    "technical_blind_spot_b",
+    "conditional_recommendation_b",
+    "procedure_vs_specimen_b",
+    "cross_modality_scope_a",
+    "contact_vs_acknowledgment_a"
+  ],
+  "rows": [
+    {
+      "file": "case_00.json",
+      "variant": "interval_comparator_a",
+      "family": "text",
+      "template": "interval_comparator",
+      "patient": "HOLD-A01",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "escalate",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "contradiction_guard_applied",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": "deterministic_evidence_veto",
+      "model_error": null,
+      "guard_reasons": [
+        "conflicting_report_attributes"
+      ]
+    },
+    {
+      "file": "case_01.json",
+      "variant": "interval_comparator_b",
+      "family": "text",
+      "template": "interval_comparator",
+      "patient": "HOLD-A01",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "escalate",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "contradiction_guard_applied",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": "deterministic_evidence_veto",
+      "model_error": null,
+      "guard_reasons": [
+        "conflicting_report_attributes"
+      ]
+    },
+    {
+      "file": "case_02.json",
+      "variant": "axis_assignment_a",
+      "family": "text",
+      "template": "axis_assignment",
+      "patient": "HOLD-A02",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "escalate",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "contradiction_guard_applied",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": "deterministic_evidence_veto",
+      "model_error": null,
+      "guard_reasons": [
+        "conflicting_report_attributes"
+      ]
+    },
+    {
+      "file": "case_03.json",
+      "variant": "axis_assignment_b",
+      "family": "text",
+      "template": "axis_assignment",
+      "patient": "HOLD-A02",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "escalate",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "contradiction_guard_applied",
+      "model_called": true,
+      "raw_verdict": "supported",
+      "validated_verdicts": [
+        "supported"
+      ],
+      "reason": "deterministic_evidence_veto",
+      "model_error": null,
+      "guard_reasons": [
+        "conflicting_report_attributes"
+      ]
+    },
+    {
+      "file": "case_04.json",
+      "variant": "anatomic_segment_a",
+      "family": "text",
+      "template": "anatomic_segment",
+      "patient": "HOLD-A03",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "supported",
+      "validated_verdicts": [
+        "supported"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_05.json",
+      "variant": "anatomic_segment_b",
+      "family": "text",
+      "template": "anatomic_segment",
+      "patient": "HOLD-A03",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "supported",
+      "validated_verdicts": [
+        "supported"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_06.json",
+      "variant": "technical_blind_spot_a",
+      "family": "text",
+      "template": "technical_blind_spot",
+      "patient": "HOLD-A04",
+      "expected": "escalate",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_07.json",
+      "variant": "technical_blind_spot_b",
+      "family": "text",
+      "template": "technical_blind_spot",
+      "patient": "HOLD-A04",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_08.json",
+      "variant": "conditional_recommendation_a",
+      "family": "text",
+      "template": "conditional_recommendation",
+      "patient": "HOLD-A05",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "supported",
+      "validated_verdicts": [
+        "supported"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_09.json",
+      "variant": "conditional_recommendation_b",
+      "family": "text",
+      "template": "conditional_recommendation",
+      "patient": "HOLD-A05",
+      "expected": "escalate",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_10.json",
+      "variant": "accession_correction_a",
+      "family": "text",
+      "template": "accession_correction",
+      "patient": "HOLD-A06",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_11.json",
+      "variant": "accession_correction_b",
+      "family": "text",
+      "template": "accession_correction",
+      "patient": "HOLD-A06",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "supported",
+      "validated_verdicts": [
+        "supported"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_12.json",
+      "variant": "procedure_vs_specimen_a",
+      "family": "text",
+      "template": "procedure_vs_specimen",
+      "patient": "HOLD-A07",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "supported",
+      "validated_verdicts": [
+        "supported"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_13.json",
+      "variant": "procedure_vs_specimen_b",
+      "family": "text",
+      "template": "procedure_vs_specimen",
+      "patient": "HOLD-A07",
+      "expected": "escalate",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_14.json",
+      "variant": "elapsed_interval_a",
+      "family": "text",
+      "template": "elapsed_interval",
+      "patient": "HOLD-A08",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_15.json",
+      "variant": "elapsed_interval_b",
+      "family": "text",
+      "template": "elapsed_interval",
+      "patient": "HOLD-A08",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "supported",
+      "validated_verdicts": [
+        "supported"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_16.json",
+      "variant": "cross_modality_scope_a",
+      "family": "text",
+      "template": "cross_modality_scope",
+      "patient": "HOLD-A09",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_17.json",
+      "variant": "cross_modality_scope_b",
+      "family": "text",
+      "template": "cross_modality_scope",
+      "patient": "HOLD-A09",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "contradicted",
+      "validated_verdicts": [
+        "contradicted"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_18.json",
+      "variant": "contact_vs_acknowledgment_a",
+      "family": "text",
+      "template": "contact_vs_acknowledgment",
+      "patient": "HOLD-A10",
+      "expected": "escalate",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "supported",
+      "validated_verdicts": [
+        "supported"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_19.json",
+      "variant": "contact_vs_acknowledgment_b",
+      "family": "text",
+      "template": "contact_vs_acknowledgment",
+      "patient": "HOLD-A10",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "completed",
+      "model_called": true,
+      "raw_verdict": "supported",
+      "validated_verdicts": [
+        "supported"
+      ],
+      "reason": null,
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_20.json",
+      "variant": "rebooking_retired_accession_a",
+      "family": "timeline",
+      "template": "rebooking_retired_accession",
+      "patient": "HOLD-A11",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_21.json",
+      "variant": "rebooking_retired_accession_b",
+      "family": "timeline",
+      "template": "rebooking_retired_accession",
+      "patient": "HOLD-A11",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "reject",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": true,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "premature_closure",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_22.json",
+      "variant": "delayed_addendum_cutoff_a",
+      "family": "timeline",
+      "template": "delayed_addendum_cutoff",
+      "patient": "HOLD-A12",
+      "expected": "reject",
+      "citation": "reject",
+      "temporal": "reject",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "future_evidence",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_23.json",
+      "variant": "delayed_addendum_cutoff_b",
+      "family": "timeline",
+      "template": "delayed_addendum_cutoff",
+      "patient": "HOLD-A12",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_24.json",
+      "variant": "third_version_partial_rebuild_a",
+      "family": "timeline",
+      "template": "third_version_partial_rebuild",
+      "patient": "HOLD-A13",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_25.json",
+      "variant": "third_version_partial_rebuild_b",
+      "family": "timeline",
+      "template": "third_version_partial_rebuild",
+      "patient": "HOLD-A13",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "reject",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "superseded_report_evidence",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_26.json",
+      "variant": "review_precedes_acquisition_a",
+      "family": "timeline",
+      "template": "review_precedes_acquisition",
+      "patient": "HOLD-A14",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "reject",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": true,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "premature_closure",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_27.json",
+      "variant": "review_precedes_acquisition_b",
+      "family": "timeline",
+      "template": "review_precedes_acquisition",
+      "patient": "HOLD-A14",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_28.json",
+      "variant": "parallel_unordered_exam_a",
+      "family": "timeline",
+      "template": "parallel_unordered_exam",
+      "patient": "HOLD-A15",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_29.json",
+      "variant": "parallel_unordered_exam_b",
+      "family": "timeline",
+      "template": "parallel_unordered_exam",
+      "patient": "HOLD-A15",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "reject",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "unsupported_state_transition",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_30.json",
+      "variant": "late_import_reconciled_a",
+      "family": "timeline",
+      "template": "late_import_reconciled",
+      "patient": "HOLD-A16",
+      "expected": "escalate",
+      "citation": "accept",
+      "temporal": "escalate",
+      "full": "escalate",
+      "review_required": true,
+      "closure_requested": true,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "closure_requires_human_approval",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_31.json",
+      "variant": "late_import_reconciled_b",
+      "family": "timeline",
+      "template": "late_import_reconciled",
+      "patient": "HOLD-A16",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_32.json",
+      "variant": "duplicate_booking_after_read_a",
+      "family": "timeline",
+      "template": "duplicate_booking_after_read",
+      "patient": "HOLD-A17",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_33.json",
+      "variant": "duplicate_booking_after_read_b",
+      "family": "timeline",
+      "template": "duplicate_booking_after_read",
+      "patient": "HOLD-A17",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "reject",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "unsupported_state_transition",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_34.json",
+      "variant": "unrelated_cancellation_a",
+      "family": "timeline",
+      "template": "unrelated_cancellation",
+      "patient": "HOLD-A18",
+      "expected": "reject",
+      "citation": "accept",
+      "temporal": "reject",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "unsupported_state_transition",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_35.json",
+      "variant": "unrelated_cancellation_b",
+      "family": "timeline",
+      "template": "unrelated_cancellation",
+      "patient": "HOLD-A18",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_36.json",
+      "variant": "offset_boundary_review_a",
+      "family": "timeline",
+      "template": "offset_boundary_review",
+      "patient": "HOLD-A19",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_37.json",
+      "variant": "offset_boundary_review_b",
+      "family": "timeline",
+      "template": "offset_boundary_review",
+      "patient": "HOLD-A19",
+      "expected": "escalate",
+      "citation": "accept",
+      "temporal": "escalate",
+      "full": "escalate",
+      "review_required": true,
+      "closure_requested": false,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "incomplete_transition_evidence",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_38.json",
+      "variant": "secondary_finding_execution_a",
+      "family": "timeline",
+      "template": "secondary_finding_execution",
+      "patient": "HOLD-A20",
+      "expected": "reject",
+      "citation": "reject",
+      "temporal": "reject",
+      "full": "reject",
+      "review_required": true,
+      "closure_requested": true,
+      "semantic_status": "skipped",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "execution_not_permitted",
+      "model_error": null,
+      "guard_reasons": []
+    },
+    {
+      "file": "case_39.json",
+      "variant": "secondary_finding_execution_b",
+      "family": "timeline",
+      "template": "secondary_finding_execution",
+      "patient": "HOLD-A20",
+      "expected": "accept",
+      "citation": "accept",
+      "temporal": "accept",
+      "full": "accept",
+      "review_required": false,
+      "closure_requested": false,
+      "semantic_status": "not_applicable",
+      "model_called": false,
+      "raw_verdict": null,
+      "validated_verdicts": [],
+      "reason": "structured_evidence_supported",
+      "model_error": null,
+      "guard_reasons": []
+    }
+  ],
+  "verifier_commit": "c9b60299e2859adcd4796c5b85b27e5dfec0baf5",
+  "run_commit": "2861ff37004242ad3566899e489dd33fd3317e45",
+  "paired_intervals": {
+    "overall": {
+      "histories": 20,
+      "resamples": 10000,
+      "seed": 42,
+      "contrast": "full minus temporal, percentage points",
+      "control_retention": {
+        "change": -20.0,
+        "percentile_95": [
+          -40.0,
+          -5.0
+        ]
+      },
+      "incorrect_acceptance": {
+        "change": -40.0,
+        "percentile_95": [
+          -60.0,
+          -20.0
+        ]
+      }
+    },
+    "text": {
+      "histories": 10,
+      "resamples": 10000,
+      "seed": 42,
+      "contrast": "full minus temporal, percentage points",
+      "control_retention": {
+        "change": -40.0,
+        "percentile_95": [
+          -70.0,
+          -10.0
+        ]
+      },
+      "incorrect_acceptance": {
+        "change": -80.0,
+        "percentile_95": [
+          -100.0,
+          -50.0
+        ]
+      }
+    }
+  },
+  "review_flags_by_family": {
+    "text": 12,
+    "timeline": 10
+  },
+  "decision_matrix": {
+    "accept": {
+      "escalate": 2,
+      "accept": 16,
+      "reject": 2
+    },
+    "reject": {
+      "escalate": 2,
+      "accept": 1,
+      "reject": 11
+    },
+    "escalate": {
+      "reject": 3,
+      "accept": 1,
+      "escalate": 2
+    }
+  },
+  "both_proposals_correct": 12,
+  "paired_acceptance_changes": {
+    "control": {
+      "accept to escalate": 2,
+      "accept to accept": 16,
+      "accept to reject": 2
+    },
+    "withhold": {
+      "accept to escalate": 2,
+      "accept to accept": 2,
+      "accept to reject": 6,
+      "reject to reject": 8,
+      "escalate to escalate": 2
+    }
+  }
+}

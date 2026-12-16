@@ -1,0 +1,183 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "scan",
+      "read"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "d14243a444de0ae0599778fffe103a8afb044b649fbdfed81dd833d1a6e286b0",
+  "proposal_sha256": "3b08318bff23aee6a2d32743ff39bc0e084465c339a65ef1686d94148b3599ee",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "r",
+        "rec",
+        "ord",
+        "scan",
+        "read"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "d14243a444de0ae0599778fffe103a8afb044b649fbdfed81dd833d1a6e286b0",
+    "proposal_sha256": "3b08318bff23aee6a2d32743ff39bc0e084465c339a65ef1686d94148b3599ee",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "not_applicable",
+    "decision": "accept",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": null,
+    "reason": "no_free_text_claims"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "656a079c035121cf30882d776f4b776efcafd5225e81089ad31c1047dd1128d2",
+      "previous_sha256": null,
+      "event_sha256": "e81d084c02c45d448ea400a127f4def2326701358a45236316597445751a8abe"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "13c506f6f9d2a9abed40792a79ea0541cc2667306628195f8afdd0ea01f98863",
+      "previous_sha256": "e81d084c02c45d448ea400a127f4def2326701358a45236316597445751a8abe",
+      "event_sha256": "ae8cfb552091efc4d4de1ce705d0f61be9473780a1c05b75d3b2d923b7daaf41"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "ae8cfb552091efc4d4de1ce705d0f61be9473780a1c05b75d3b2d923b7daaf41",
+      "event_sha256": "62e21c182797ca6a3f5f17e892dea88290598f9e7f924d57219441d45c5486a7"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "62e21c182797ca6a3f5f17e892dea88290598f9e7f924d57219441d45c5486a7",
+      "event_sha256": "7e1613e152ec2762dddf9ef8b8e3b02ace82eda8f79f0994b3cf332e5adb44af"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "reviewed",
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "scan",
+      "read"
+    ],
+    "finding_id": "index-18"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A18",
+    "patient_id": "HOLD-A18",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-18",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Small pancreatic tail focus.",
+        "finding_id": "index-18"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-18"
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "occurred_at": "2026-04-03T09:00:00+00:00",
+        "recorded_at": "2026-04-03T09:00:00+00:00",
+        "source_id": "facility-ord",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-18"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "occurred_at": "2026-04-05T09:00:00+00:00",
+        "recorded_at": "2026-04-05T09:00:00+00:00",
+        "source_id": "facility-scan",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-18"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "occurred_at": "2026-04-06T09:00:00+00:00",
+        "recorded_at": "2026-04-06T09:00:00+00:00",
+        "source_id": "facility-read",
+        "performed_event_id": "scan",
+        "reviewer_role": "clinician",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-18"
+      },
+      {
+        "event_id": "cxB",
+        "kind": "canceled",
+        "occurred_at": "2026-04-08T09:00:00+00:00",
+        "recorded_at": "2026-04-08T09:00:00+00:00",
+        "source_id": "facility-cxB",
+        "report_id": "r",
+        "exam_id": "B",
+        "finding_id": "index-18"
+      }
+    ]
+  },
+  "artifact_sha256": "bee69483baa3d0867cf7e18a0ece2407194c72dde75233291ca88e88f89af78f"
+}

@@ -12,7 +12,7 @@ Retained/adapted: FastAPI entry point, generic database connection and local LLM
 
 ## Current limitations and next work
 
-This is the architecture-transition foundation, not completion of the research plan. All examples and labels are authored development fixtures. No independent clinical labels, real report data, held-out performance or novel-method claim is established.
+This is the architecture-transition foundation, not completion of the research plan. The [phase plan](research_phases.md) distinguishes development fixtures from the frozen local synthetic holdout. Both have author-assigned expectations. Independent clinical labels, real report data and a novelty assessment remain outstanding.
 
 1. Confirm research scope/authorship and review the cited competing studies using their actual full papers; references in the plan are not sufficient bibliographic evidence.
 2. Review and extend the explicit evidence/state contract with domain expertise. Alternative clinical resolutions, conditional follow-up and finding identity across report families need richer representations.

@@ -1,0 +1,212 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "recommended",
+    "issues": [],
+    "evidence_ids": [
+      "v3",
+      "r3"
+    ],
+    "current_report_id": "v3"
+  },
+  "execution_performed": false,
+  "case_sha256": "beceb2ce937af37cb874dd7e335b7e002bf633c9113920363e14fe9c31ed27a6",
+  "proposal_sha256": "fe100cd94b66e80a6ae86a3d06f2eb2dec2ece3daee3843551903bceaae474f1",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "recommended",
+      "issues": [],
+      "evidence_ids": [
+        "v3",
+        "r3"
+      ],
+      "current_report_id": "v3"
+    },
+    "execution_performed": false,
+    "case_sha256": "beceb2ce937af37cb874dd7e335b7e002bf633c9113920363e14fe9c31ed27a6",
+    "proposal_sha256": "fe100cd94b66e80a6ae86a3d06f2eb2dec2ece3daee3843551903bceaae474f1",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "not_applicable",
+    "decision": "accept",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": null,
+    "reason": "no_free_text_claims"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "98eba134b2575082e93121b6edf90d3ffe99f19386e31e5213fa4b7d30c96339",
+      "previous_sha256": null,
+      "event_sha256": "655957207dd237342bf2524f48df2c7e58d555081d3a696389e944d61073b932"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "13c506f6f9d2a9abed40792a79ea0541cc2667306628195f8afdd0ea01f98863",
+      "previous_sha256": "655957207dd237342bf2524f48df2c7e58d555081d3a696389e944d61073b932",
+      "event_sha256": "6c66a3fd14269c5bf1605e48c075081cf2de4d73981368cb1862d5829c90eb98"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "6c66a3fd14269c5bf1605e48c075081cf2de4d73981368cb1862d5829c90eb98",
+      "event_sha256": "b54f2b89f04296ba5d0ba963e525e2ca22ad2140cc5e454f854c632576480b68"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "b54f2b89f04296ba5d0ba963e525e2ca22ad2140cc5e454f854c632576480b68",
+      "event_sha256": "1c8dae386a3f904638ac6edf0770280f0700bfd2c81bbee2f7f885e98ea3b121"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "recommended",
+    "evidence_ids": [
+      "v3",
+      "r3"
+    ],
+    "finding_id": "index-13"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A13",
+    "patient_id": "HOLD-A13",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-13",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Focal asymmetric density.",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "occurred_at": "2026-04-03T09:00:00+00:00",
+        "recorded_at": "2026-04-03T09:00:00+00:00",
+        "source_id": "facility-ord",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "occurred_at": "2026-04-05T09:00:00+00:00",
+        "recorded_at": "2026-04-05T09:00:00+00:00",
+        "source_id": "facility-scan",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "occurred_at": "2026-04-06T09:00:00+00:00",
+        "recorded_at": "2026-04-06T09:00:00+00:00",
+        "source_id": "facility-read",
+        "performed_event_id": "scan",
+        "reviewer_role": "clinician",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "v2",
+        "kind": "report",
+        "occurred_at": "2026-04-08T09:00:00+00:00",
+        "recorded_at": "2026-04-08T09:00:00+00:00",
+        "source_id": "facility-v2",
+        "version": 2,
+        "text": "Addendum changes the described quadrant.",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "r2",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-09T09:00:00+00:00",
+        "recorded_at": "2026-04-09T09:00:00+00:00",
+        "source_id": "facility-r2",
+        "report_id": "v2",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "o2",
+        "kind": "order",
+        "occurred_at": "2026-04-10T09:00:00+00:00",
+        "recorded_at": "2026-04-10T09:00:00+00:00",
+        "source_id": "facility-o2",
+        "report_id": "v2",
+        "exam_id": "B",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "v3",
+        "kind": "report",
+        "occurred_at": "2026-04-11T09:00:00+00:00",
+        "recorded_at": "2026-04-11T09:00:00+00:00",
+        "source_id": "facility-v3",
+        "version": 3,
+        "text": "Second correction revises the comparison date.",
+        "finding_id": "index-13"
+      },
+      {
+        "event_id": "r3",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-12T09:00:00+00:00",
+        "recorded_at": "2026-04-12T09:00:00+00:00",
+        "source_id": "facility-r3",
+        "report_id": "v3",
+        "finding_id": "index-13"
+      }
+    ]
+  },
+  "artifact_sha256": "8766e4b25d83ec578a8e66eb2f8ee42165b93d8b30d6f1cddee8cccd2f99e041"
+}

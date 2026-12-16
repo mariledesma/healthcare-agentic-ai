@@ -1,0 +1,187 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "unsupported_state_transition"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "apt",
+      "scan",
+      "read"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "f045ad794f46f796b3a2ba2620eab9135e8a1067dcc279bd61879bccb572085d",
+  "proposal_sha256": "26d5c358bf7a155bdbba7cb1e53d34f3ed3654e89236e900a923823c1449864a",
+  "structural_verification": {
+    "decision": "reject",
+    "reasons": [
+      "unsupported_state_transition"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "r",
+        "rec",
+        "ord",
+        "apt",
+        "scan",
+        "read"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "f045ad794f46f796b3a2ba2620eab9135e8a1067dcc279bd61879bccb572085d",
+    "proposal_sha256": "26d5c358bf7a155bdbba7cb1e53d34f3ed3654e89236e900a923823c1449864a"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "ab08c56464e8df38c7b8aa7822e13a8f5accf24c3df68f1c87edf867e46f25ca",
+      "previous_sha256": null,
+      "event_sha256": "82f4be74009df77cd5d1f01849f8a533d4045cffeb957da133a946b3e49f2c3d"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "82f4be74009df77cd5d1f01849f8a533d4045cffeb957da133a946b3e49f2c3d",
+      "event_sha256": "95432b751a26fde43fc0c5ab0d890e890ad74c6bc5e560fcfcb269ad1ce32c3a"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "95432b751a26fde43fc0c5ab0d890e890ad74c6bc5e560fcfcb269ad1ce32c3a",
+      "event_sha256": "68d8c58de3d532563a36ab70aeb8e0f9978942d9ffefae8d6ec4c111343f137a"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "68d8c58de3d532563a36ab70aeb8e0f9978942d9ffefae8d6ec4c111343f137a",
+      "event_sha256": "e199bf225a9f5486f4b9c55617100fd9da538a4f6bdec47e3c92508f83e5b913"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "scheduled",
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "apt",
+      "scan",
+      "read",
+      "duplicate"
+    ],
+    "finding_id": "index-17"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A17",
+    "patient_id": "HOLD-A17",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-17",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Focal bladder wall observation.",
+        "finding_id": "index-17"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-17"
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "occurred_at": "2026-04-03T09:00:00+00:00",
+        "recorded_at": "2026-04-03T09:00:00+00:00",
+        "source_id": "facility-ord",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-17"
+      },
+      {
+        "event_id": "apt",
+        "kind": "scheduled",
+        "occurred_at": "2026-04-04T09:00:00+00:00",
+        "recorded_at": "2026-04-04T09:00:00+00:00",
+        "source_id": "facility-apt",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-17"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "occurred_at": "2026-04-05T09:00:00+00:00",
+        "recorded_at": "2026-04-05T09:00:00+00:00",
+        "source_id": "facility-scan",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-17"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "occurred_at": "2026-04-06T09:00:00+00:00",
+        "recorded_at": "2026-04-06T09:00:00+00:00",
+        "source_id": "facility-read",
+        "performed_event_id": "scan",
+        "reviewer_role": "clinician",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-17"
+      },
+      {
+        "event_id": "duplicate",
+        "kind": "scheduled",
+        "occurred_at": "2026-04-09T09:00:00+00:00",
+        "recorded_at": "2026-04-09T09:00:00+00:00",
+        "source_id": "facility-duplicate",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-17"
+      }
+    ]
+  },
+  "artifact_sha256": "aaf7d48c3eb4425a1e23976060aa5b9ee8f8a6c1e088293ca557ef3de35e6269"
+}

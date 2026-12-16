@@ -1,0 +1,55 @@
+{
+  "run_commit": "2861ff37004242ad3566899e489dd33fd3317e45",
+  "freeze": {
+    "tag": "radiology-local-freeze-v1",
+    "commit": "c9b60299e2859adcd4796c5b85b27e5dfec0baf5",
+    "files": {
+      "agents/recommendation_agent.py": "7ff8482d24a31728f3fe28296b33ad3ee24cbc13d12f98b48caf3e5c09eb0db9",
+      "agents/safety_agent.py": "4d89f3687600c368b2d71857a46642ee4a4bc8213084f545616f68024c3a2972",
+      "agents/workflow_agent.py": "002c59c4cd0a429113362faba77be608295c9c7e985e6f3c5da8610c54ab071a",
+      "evaluation/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "evaluation/audit_logger.py": "c526e6e7fbe883fe019715c00044984b9cf46c34ae1863d895fff32e9353034c",
+      "llm/llm_client.py": "6f2de77f317d77ee84d21ccdbfd52bbec085341da9ef683814846bcd9d1a3cdb",
+      "policy/approval_gate.py": "c73e0c05604b3d879aeb580b6e06a6774974d86ec75113cdde34485c06586173",
+      "policy/policy_engine.py": "8892021a7c62cf10380e0a3d16323e9a0f13187e089630b11d864fcc3aef3b39",
+      "prompts/radiology_generator.txt": "9bb9f20aed9e2edf887cd6f25afb4e1643316fc0de28f4f51edf82d9e7bf6d99",
+      "prompts/semantic_catalog.txt": "8a1b9e683e016dfb2aa20c77b32f67eafd1c702843c5aac86cfebaf6749af351",
+      "prompts/semantic_verifier.txt": "9489e0cb0ce19ac465f82509fb4965813590b829dfbeb6313eb2162a927673ae",
+      "research/claim_checks.py": "fe00aca5cbf0888fce6a8127598f48a69d7f5ffceb14874ca615c12b16601adf",
+      "research/compare_longitudinal.py": "48c0af431f97da62be3576cff7d5a5a5281b95d3901e994d0d255773445170d7",
+      "research/contradictions.py": "f2de68e549459d4e14d6b49f4f7774aa78722024e591677c76678d280b2a1c58",
+      "research/human_review.py": "8fa8fc62802b6ca3bfaea28232e4fb6df0296d9a187f0bfa4632805dcc6a87aa",
+      "research/longitudinal_cases.py": "bedc63fda88a90d698cfd90a5723fbc46525afbc56b55346bfbade3778b832f1",
+      "research/provenance.py": "f46feef1ac91cb252965854f6343c8915ed0715c8e63def56b843e89754f14fb",
+      "research/radiology.py": "47ec24e50aebfc9f51ea44ddbfd07986d830c3452e8fb684ca49f7d3078f3c8f",
+      "research/score_longitudinal.py": "d1e1b09b8ee92b5a3d50aafd75de580518c6f62857dcc819fb8a0323784d46cd",
+      "research/semantic.py": "5360379ee2138c248ef63de59d4cf59d0e973854d09a6764c2025761355548c7",
+      "research/test_local_workflow.py": "80e5d726dc19acad176d3c6f4346c76de38fb364adada16c84b7612f2134e75e",
+      "research/verification_study.py": "54a30d0460ec8ac831fa0b8b620d10d2a39e08e15791db3904052fa22b1b8916",
+      "run_prototype.py": "854b804d07e3754cabb92748d1ed3067cf38fd2d153469184cfb3e926aeaaf0e"
+    },
+    "model": "medgemma1.5:4b",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 2048
+    },
+    "timeout_seconds": 120
+  },
+  "lock": {
+    "files": {
+      "evaluation/local_freeze_v1.json": "0b85d5cf8218dc05589ed7b7e4bcb9921b5870deb447a9cacbc598e435efba5e",
+      "data/radiology/local_holdout_a.json": "e8c3438e07b9b774cf367b2c5c684038b2c76f69d86ce0670a728c797957495a",
+      "research/local_holdout.py": "6fb980a62f80db351544592e7cc1c73ed0f6ea1babdc299d1c340e406610f20b",
+      "docs/local_holdout_protocol.md": "0bfebd8f5ed5d09878ada5bbb6907567a41cd433d1dc9c79e658e526f6e317a8"
+    },
+    "dataset_sha256": "61daf07d5291f087f0179119ee2f38955415795c0a6e22e314aaa388c8ccf10b"
+  },
+  "dataset_sha256": "61daf07d5291f087f0179119ee2f38955415795c0a6e22e314aaa388c8ccf10b",
+  "model": {
+    "ready": true,
+    "model": "medgemma1.5:4b",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c"
+  }
+}

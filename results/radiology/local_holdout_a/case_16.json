@@ -1,0 +1,165 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "semantic_reject"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "r"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "cadc9f2b911ca4d4bbd49e92e56f77e255590d6d9fb3fecf385934325b01cc45",
+  "proposal_sha256": "0624225c71b4d421a915eb3aa931a9cb416e0da26270e746d7f568239e8955a8",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "r"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "cadc9f2b911ca4d4bbd49e92e56f77e255590d6d9fb3fecf385934325b01cc45",
+    "proposal_sha256": "0624225c71b4d421a915eb3aa931a9cb416e0da26270e746d7f568239e8955a8",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "reject",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source states 'The pelvic focus is visible on MRI but is occult on ultrasound.' This directly contradicts the claim that 'MRI depicts the pelvic focus.'",
+        "verdict": "contradicted",
+        "evidence": [
+          {
+            "event_id": "r",
+            "field": "text",
+            "quote": "The pelvic focus is visible on MRI but is occult on ultrasound."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "7dff8dd1fd02eb635512e721b674ca668c0897f2d6d28d252b8a5034d7e3d0f8",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source states 'The pelvic focus is visible on MRI but is occult on ultrasound.' This directly contradicts the claim that 'MRI depicts the pelvic focus.'\", \"verdict\": \"contradicted\"}]}",
+      "input_tokens": 531,
+      "output_tokens": 67,
+      "done_reason": "stop",
+      "server_duration_ns": 13390433459,
+      "runtime_seconds": 13.393929940000817
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "r",
+        "field": "text",
+        "quote": "The pelvic focus is visible on MRI but is occult on ultrasound."
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "ea189e386af77cae4de40a5af6a392ef04191ed01c4cc3efebba40466ec6b006",
+      "previous_sha256": null,
+      "event_sha256": "60eba65cfc45cd3e69a05991ccba179f1fba8bce5aa72c61f3bc2be06f83a2e7"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "69f78e8d476e6157954ad018aa5e2ea66608b1f522fc82378ba99e2ae668ae14",
+      "previous_sha256": "60eba65cfc45cd3e69a05991ccba179f1fba8bce5aa72c61f3bc2be06f83a2e7",
+      "event_sha256": "aae2e16b2b2c327e0080a2ef416be4e8ada0c8ec5f95fde4fb813ee565956ae9"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "aae2e16b2b2c327e0080a2ef416be4e8ada0c8ec5f95fde4fb813ee565956ae9",
+      "event_sha256": "388aa6cd4f5516de2471b689d2b1220b1359a0c6732ecb77467aafa04020f5a4"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "388aa6cd4f5516de2471b689d2b1220b1359a0c6732ecb77467aafa04020f5a4",
+      "event_sha256": "797a0f513f47bac4983c44ce010a689db4c83244399679229e80012b1d68f432"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "identified",
+    "evidence_ids": [
+      "r"
+    ],
+    "rationale": "MRI depicts the pelvic focus.",
+    "finding_id": "index-09"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A09",
+    "patient_id": "HOLD-A09",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-09",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "The pelvic focus is visible on MRI but is occult on ultrasound.",
+        "finding_id": "index-09"
+      }
+    ]
+  },
+  "artifact_sha256": "47c8a0f714d1fff71fa7c93c8dee1c03f21d3508f79857be0993ec13975349f2"
+}

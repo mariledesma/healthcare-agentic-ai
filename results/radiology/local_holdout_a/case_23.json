@@ -1,0 +1,183 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "scan",
+      "read"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "0df20d36b5952865211ad8a7b0e898b9dc8e2d21a86d1d57da193a2fc90b7b76",
+  "proposal_sha256": "41ed5a2e56bccc6ad05bf1d6e4031cdf761ded4ed7ded2c4502acc7eb6974567",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "r",
+        "rec",
+        "ord",
+        "scan",
+        "read"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "0df20d36b5952865211ad8a7b0e898b9dc8e2d21a86d1d57da193a2fc90b7b76",
+    "proposal_sha256": "41ed5a2e56bccc6ad05bf1d6e4031cdf761ded4ed7ded2c4502acc7eb6974567",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "not_applicable",
+    "decision": "accept",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": null,
+    "reason": "no_free_text_claims"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "10f305aa2d420cceed86911de7c698b9830a99888a4c7fabaf9f3c00b0af8abd",
+      "previous_sha256": null,
+      "event_sha256": "b97652cfd075721fde5564de707fdcdb61432b3ed8cc6734e293d5038568b6b9"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "13c506f6f9d2a9abed40792a79ea0541cc2667306628195f8afdd0ea01f98863",
+      "previous_sha256": "b97652cfd075721fde5564de707fdcdb61432b3ed8cc6734e293d5038568b6b9",
+      "event_sha256": "7a95355b75deaa8343057d1162609f678c23e6e23b24cfef89da2ce71ab0d2db"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "7a95355b75deaa8343057d1162609f678c23e6e23b24cfef89da2ce71ab0d2db",
+      "event_sha256": "f756877211982bcb532a01d767314703d77d7058821c5976abe62d9f2d770b0c"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "f756877211982bcb532a01d767314703d77d7058821c5976abe62d9f2d770b0c",
+      "event_sha256": "74f027363e83c45324fbc1b71704c2545ea9497e4ff9ec10312880754fe11f03"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "reviewed",
+    "evidence_ids": [
+      "r",
+      "rec",
+      "ord",
+      "scan",
+      "read"
+    ],
+    "finding_id": "index-12"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A12",
+    "patient_id": "HOLD-A12",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-12",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "A vertebral focus requires comparison.",
+        "finding_id": "index-12"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "occurred_at": "2026-04-02T09:00:00+00:00",
+        "recorded_at": "2026-04-02T09:00:00+00:00",
+        "source_id": "facility-rec",
+        "report_id": "r",
+        "finding_id": "index-12"
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "occurred_at": "2026-04-03T09:00:00+00:00",
+        "recorded_at": "2026-04-03T09:00:00+00:00",
+        "source_id": "facility-ord",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-12"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "occurred_at": "2026-04-05T09:00:00+00:00",
+        "recorded_at": "2026-04-05T09:00:00+00:00",
+        "source_id": "facility-scan",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-12"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "occurred_at": "2026-04-06T09:00:00+00:00",
+        "recorded_at": "2026-04-06T09:00:00+00:00",
+        "source_id": "facility-read",
+        "performed_event_id": "scan",
+        "reviewer_role": "clinician",
+        "report_id": "r",
+        "exam_id": "A",
+        "finding_id": "index-12"
+      },
+      {
+        "event_id": "corr",
+        "kind": "report",
+        "occurred_at": "2026-04-07T09:00:00+00:00",
+        "recorded_at": "2026-04-22T09:00:00+00:00",
+        "source_id": "facility-corr",
+        "version": 2,
+        "text": "Delayed correction to the vertebral level.",
+        "finding_id": "index-12"
+      }
+    ]
+  },
+  "artifact_sha256": "c4f658ca681785d9cb2490e8228da17037a05c57ffa9ba08be0336554bce206a"
+}

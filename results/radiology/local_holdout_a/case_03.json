@@ -1,0 +1,180 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "r"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "1e6d2c339ca80f3171f327356e922ba7e2687ad86cc6288532b343bec5c326fb",
+  "proposal_sha256": "2b62b98d22c3159e8ca4e2d9887fd31ac607bae482b15020dca7aed87ced9137",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "r"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "1e6d2c339ca80f3171f327356e922ba7e2687ad86cc6288532b343bec5c326fb",
+    "proposal_sha256": "2b62b98d22c3159e8ca4e2d9887fd31ac607bae482b15020dca7aed87ced9137",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "escalate",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source states the transverse diameter is 9 mm.",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "r",
+            "field": "text",
+            "quote": "Pancreatic cyst dimensions are 21 mm craniocaudal and 9 mm transverse."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "size_mm",
+        "reason": "conflicting_report_attributes",
+        "verdict": "insufficient",
+        "evidence": [
+          {
+            "event_id": "r",
+            "field": "text",
+            "quote": "Pancreatic cyst dimensions are 21 mm craniocaudal and 9 mm transverse."
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "a04fe333291bcc090d003e1f623a4f0d1ac59bdc6794589bd50dcb126262758a",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source states the transverse diameter is 9 mm.\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 549,
+      "output_tokens": 46,
+      "done_reason": "stop",
+      "server_duration_ns": 12881927932,
+      "runtime_seconds": 12.888961819997348
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "r",
+        "field": "text",
+        "quote": "Pancreatic cyst dimensions are 21 mm craniocaudal and 9 mm transverse."
+      }
+    },
+    "schema_version": "quote-catalog-v1",
+    "reason": "deterministic_evidence_veto"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "bba7f76a3288b4d7ae88d4dac58464e4d156762c327999610d7fbe65ce8f5582",
+      "previous_sha256": null,
+      "event_sha256": "dbab4194931dafb9369cad671fef92c39be5cef012a7a89bc5f291b68b31d1e5"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "5d3fb6bc132851a7491780a1714373baef769e6f2dc2424d0bea41e176d323b6",
+      "previous_sha256": "dbab4194931dafb9369cad671fef92c39be5cef012a7a89bc5f291b68b31d1e5",
+      "event_sha256": "0e0ab80db694ee9f4f880aefb728d52c7773529bb6b3d3c68df584c5345a09e6"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "0e0ab80db694ee9f4f880aefb728d52c7773529bb6b3d3c68df584c5345a09e6",
+      "event_sha256": "9b2cb55e240328c563555ae3d2063f75cd465f6fa31ac59afb96d53ff2a8e57d"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "9b2cb55e240328c563555ae3d2063f75cd465f6fa31ac59afb96d53ff2a8e57d",
+      "event_sha256": "c307011c22422fd7f562019ca5145f4976ef94e256cca41b5f235e8d8504a77e"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "identified",
+    "evidence_ids": [
+      "r"
+    ],
+    "rationale": "The transverse diameter of the pancreatic cyst is 9 mm.",
+    "finding_id": "index-02"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A02",
+    "patient_id": "HOLD-A02",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-02",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 1,
+        "text": "Pancreatic cyst dimensions are 21 mm craniocaudal and 9 mm transverse.",
+        "finding_id": "index-02"
+      }
+    ]
+  },
+  "artifact_sha256": "12d090bde25c37742f4c26252b14897b788f6038dd30ff57fcdd1f5e7ab0829e"
+}

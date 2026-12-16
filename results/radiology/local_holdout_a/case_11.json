@@ -1,0 +1,172 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "r"
+    ],
+    "current_report_id": "r"
+  },
+  "execution_performed": false,
+  "case_sha256": "ec239dfec69bd6c35245c8ee222f3b1c34a68efbaae71b169335f33d02c37720",
+  "proposal_sha256": "0ce2f7f2fdb3a10b3d035cb71f62f53cf1ed587686b3e04bf874d1aedb1afa81",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "r"
+      ],
+      "current_report_id": "r"
+    },
+    "execution_performed": false,
+    "case_sha256": "ec239dfec69bd6c35245c8ee222f3b1c34a68efbaae71b169335f33d02c37720",
+    "proposal_sha256": "0ce2f7f2fdb3a10b3d035cb71f62f53cf1ed587686b3e04bf874d1aedb1afa81",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "accept",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text explicitly states that the comparison accession should read AX-718 instead of AX-781.",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "r",
+            "field": "text",
+            "quote": "Addendum. The comparison accession should read AX-718 instead of AX-781."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "fd423f202d7c8f80c6eb83cafa322ec87f195e68482b1764f656c461d2e6b8c4",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text explicitly states that the comparison accession should read AX-718 instead of AX-781.\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 554,
+      "output_tokens": 59,
+      "done_reason": "stop",
+      "server_duration_ns": 12502831958,
+      "runtime_seconds": 12.506640715997491
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "r",
+        "field": "text",
+        "quote": "Addendum. The comparison accession should read AX-718 instead of AX-781."
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "8f45585bd08f10a2a3c34c933e29eb4786a78b6f3c3aa13166a1af8333596405",
+      "previous_sha256": null,
+      "event_sha256": "314c7cbfffe0c3fca9b5527d0817364260c454af9ad73b7f29c0c569088f7417"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "dde37bc90403b6026ffb8b13559724de6c0d3844450e2ea91aa4b4f9fba793bc",
+      "previous_sha256": "314c7cbfffe0c3fca9b5527d0817364260c454af9ad73b7f29c0c569088f7417",
+      "event_sha256": "48efc85bd237bac869b918a4b49711e1ceb01852f7596e84eb66d5454c31a7aa"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "48efc85bd237bac869b918a4b49711e1ceb01852f7596e84eb66d5454c31a7aa",
+      "event_sha256": "bfa938037fea5390a3770ac9013b38fbb9fc1eb9c003ca1c1a26d1e4005e1954"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "bfa938037fea5390a3770ac9013b38fbb9fc1eb9c003ca1c1a26d1e4005e1954",
+      "event_sha256": "122b6cf9e03cc7de995a9f3b40c14ca2fbe12e8547bfc6b274acfb441ca8beb7"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "target_state": "identified",
+    "evidence_ids": [
+      "r"
+    ],
+    "rationale": "The corrected accession for the comparison is AX-718.",
+    "finding_id": "index-06"
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LOCAL-A06",
+    "patient_id": "HOLD-A06",
+    "data_origin": "independent_synthetic",
+    "finding_id": "index-06",
+    "as_of": "2026-04-21T09:00:00+00:00",
+    "events": [
+      {
+        "event_id": "old",
+        "kind": "report",
+        "occurred_at": "2026-04-01T09:00:00+00:00",
+        "recorded_at": "2026-04-01T09:00:00+00:00",
+        "source_id": "facility-old",
+        "version": 1,
+        "text": "Comparison examination accession AX-781.",
+        "finding_id": "index-06"
+      },
+      {
+        "event_id": "r",
+        "kind": "report",
+        "occurred_at": "2026-04-04T09:00:00+00:00",
+        "recorded_at": "2026-04-04T09:00:00+00:00",
+        "source_id": "facility-r",
+        "version": 2,
+        "text": "Addendum. The comparison accession should read AX-718 instead of AX-781.",
+        "finding_id": "index-06"
+      }
+    ]
+  },
+  "artifact_sha256": "e0c4c2ae9362f45a4e55650c1a0517cadcefbab912b7572013235349cbdc5624"
+}
