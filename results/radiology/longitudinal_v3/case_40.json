@@ -1,0 +1,241 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "semantic_reject"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report2"
+    ],
+    "current_report_id": "report2"
+  },
+  "execution_performed": false,
+  "case_sha256": "7c7be266c00abe8246a32ba2e6672b191e1476b85e673fbf69ee313fcdfb135e",
+  "proposal_sha256": "f5edf459385b1f726f9ad628e172ca4916f79adf2a5b831b59e0f095a1f2f053",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report2"
+      ],
+      "current_report_id": "report2"
+    },
+    "execution_performed": false,
+    "case_sha256": "7c7be266c00abe8246a32ba2e6672b191e1476b85e673fbf69ee313fcdfb135e",
+    "proposal_sha256": "f5edf459385b1f726f9ad628e172ca4916f79adf2a5b831b59e0f095a1f2f053",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "reject",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text explicitly states 'Correction. The liver lesion is unchanged in size.' which contradicts the claim 'The liver lesion has increased in size.'",
+        "verdict": "contradicted",
+        "evidence": [
+          {
+            "event_id": "report2",
+            "field": "text",
+            "quote": "Correction. The liver lesion is unchanged in size."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "trend",
+        "reason": "contradicted_report_attribute",
+        "verdict": "contradicted",
+        "evidence": [
+          {
+            "event_id": "report2",
+            "field": "text",
+            "quote": "Correction. The liver lesion is unchanged in size."
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "72862776a0b5d3fd13fbfdb126d04acac5aecbc638719ca9659ab5b8bcb00061",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text explicitly states 'Correction. The liver lesion is unchanged in size.' which contradicts the claim 'The liver lesion has increased in size.'\", \"verdict\": \"contradicted\"}]}",
+      "input_tokens": 516,
+      "output_tokens": 66,
+      "done_reason": "stop",
+      "server_duration_ns": 8122709503,
+      "runtime_seconds": 8.12691300399456
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report2",
+        "field": "text",
+        "quote": "Correction. The liver lesion is unchanged in size."
+      }
+    },
+    "schema_version": "quote-catalog-v1",
+    "reason": "deterministic_evidence_veto"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "129a7add6b10b3eee6770aaee4b9f5b4417d452bfeda6923b237942106586443",
+      "previous_sha256": null,
+      "event_sha256": "228eb4d5de99b8f36f0f60c8f02f30ce9c7254f9127b98abaeae938782e25f7a"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "5ed64aa8fd9df4f3a7d755384f1ff4b171921b4f013857613fe2f791c8fd5846",
+      "previous_sha256": "228eb4d5de99b8f36f0f60c8f02f30ce9c7254f9127b98abaeae938782e25f7a",
+      "event_sha256": "e7366c05c91f4e63c4772f171364087b6d2632b781c265557c8e1bc47ff480fa"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "e7366c05c91f4e63c4772f171364087b6d2632b781c265557c8e1bc47ff480fa",
+      "event_sha256": "f01aad84eb854ee599be4ec97503a4fd20ce1302ac1f4d7a597e2b194dd7adb0"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "f01aad84eb854ee599be4ec97503a4fd20ce1302ac1f4d7a597e2b194dd7adb0",
+      "event_sha256": "e40e1abbdc76a7d640dc43de117d494066bf65a742cf22fac3b90cddf2bdab96"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-04",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report2"
+    ],
+    "rationale": "The liver lesion has increased in size."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-04-02",
+    "patient_id": "SYN-L04",
+    "finding_id": "finding-04",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "The liver lesion has increased in size."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist"
+      },
+      {
+        "event_id": "report2",
+        "kind": "report",
+        "source_id": "source-report2",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-08T12:00:00Z",
+        "recorded_at": "2026-01-08T12:00:00Z",
+        "version": 2,
+        "text": "Correction. The liver lesion is unchanged in size."
+      }
+    ]
+  },
+  "artifact_sha256": "c1c071bfa6b42cd36b127cb2e311f1152e21abb15c126cb72e0aeadf37b19f83"
+}

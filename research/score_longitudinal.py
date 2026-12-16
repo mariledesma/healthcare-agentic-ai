@@ -7,6 +7,8 @@ from statistics import median
 
 from research.provenance import digest
 from research.radiology import verify
+from research.semantic import (catalog_schema, claim_items, current_evidence,
+                               group_identical_claims, quote_catalog, resolve_quotes, validate_judgments)
 from research.verification_study import write_new
 
 
@@ -63,10 +65,35 @@ def raw_verdict(call):
     return "unavailable"
 
 
+def audit_catalog(case, proposal, semantic, path):
+    """Rebuild the exact inference catalog, then replay validated quote selections."""
+    call = semantic["model_call"]
+    events = current_evidence(case)
+    catalog = quote_catalog(events)
+    groups = group_identical_claims(claim_items(proposal))
+    unique = [item for item, _ in groups]
+    schema = catalog_schema(unique, catalog)
+    if semantic["quote_catalog"] != catalog or call["schema_sha256"] != digest(schema):
+        raise ValueError(f"{path}: catalog or response schema mismatch")
+    payload = {"as_of": case["as_of"], "finding_id": case["finding_id"],
+               "claims": unique, "events": events, "quote_catalog": catalog}
+    if call.get("provider") == "ollama" and call["input_sha256"] != digest(payload):
+        raise ValueError(f"{path}: inference payload mismatch")
+    if not semantic["judgments"]:
+        return
+    output = resolve_quotes(json.loads(call["raw_response"]), catalog)
+    validated = validate_judgments(output, unique, {e["event_id"]: e for e in events})
+    aliases = {item["claim_id"]: ids for item, ids in groups}
+    expanded = [{**row, "claim_id": cid} for row in validated for cid in aliases[row["claim_id"]]]
+    if expanded != semantic["judgments"]:
+        raise ValueError(f"{path}: judgments differ from the raw model selections")
+
+
 def summarize(dataset, directory):
     if dataset["schema_version"] != "radiology-longitudinal-v1" or not dataset["scenarios"]:
         raise ValueError("Expected longitudinal development probes")
     rows, calls = [], []
+    schema_versions = set()
     for index, scenario in enumerate(dataset["scenarios"]):
         path = directory / f"case_{index:02d}.json"
         result = read_result(path, scenario)
@@ -75,6 +102,12 @@ def summarize(dataset, directory):
         call = semantic.get("model_call")
         if call:
             calls.append(call)
+            version = semantic.get("schema_version", "static")
+            schema_versions.add(version)
+            if version == "quote-catalog-v1":
+                audit_catalog(case, proposal, semantic, path)
+            elif version != "static":
+                raise ValueError("Unknown schema version")
         row = {
             "file": path.name, "variant": scenario["variant"], "family": scenario["family"],
             "template": scenario["template_id"], "patient": scenario["base_patient_id"],
@@ -87,11 +120,17 @@ def summarize(dataset, directory):
             "raw_verdict": raw_verdict(call),
             "validated_verdicts": [j["verdict"] for j in semantic.get("judgments", [])],
             "reason": semantic.get("reason") if call else result["reasons"][0],
+            "model_error": semantic.get("model_error"),
+            "guard_reasons": [f["reason"] for f in semantic.get("contradiction_checks", [])],
         }
         rows.append(row)
     if not calls:
         raise ValueError("No model calls recorded")
-    keys = ("provider", "model", "model_digest", "options", "system_prompt_sha256", "schema_sha256")
+    if len(schema_versions) != 1:
+        raise ValueError("Mixed response schema versions")
+    keys = ("provider", "model", "model_digest", "options", "system_prompt_sha256")
+    if schema_versions == {"static"}:
+        keys += ("schema_sha256",)
     settings = {k: calls[0][k] for k in keys}
     if any(any(c[k] != settings[k] for k in keys) for c in calls):
         raise ValueError("Inconsistent model, settings, prompt or schema")
@@ -119,13 +158,19 @@ def summarize(dataset, directory):
         },
         "review_required": sum(r["review_required"] for r in rows),
         "semantic_status": dict(Counter(r["semantic_status"] for r in rows)),
+        "guarded_proposals": sum(bool(r["guard_reasons"]) for r in rows),
+        "guarded_raw_support": sum(bool(r["guard_reasons"]) and r["raw_verdict"] == "supported"
+                                   for r in rows),
+        "guard_reason_counts": dict(Counter(reason for r in rows for reason in set(r["guard_reasons"]))),
         "model_subset": compare([r for r in rows if r["model_called"]]),
         "model": {
             **settings, "calls": len(calls),
+            "schema_version": next(iter(schema_versions)),
+            "distinct_schema_hashes": len({c["schema_sha256"] for c in calls}),
             "transport_status": dict(Counter(c["status"] for c in calls)),
             "raw_by_expected_decision": raw_by_expected,
             "raw_verdicts": dict(Counter(r["raw_verdict"] for r in rows if r["model_called"])),
-            "unvalidated_reasons": dict(Counter(r["reason"] for r in rows
+            "unvalidated_reasons": dict(Counter(r["model_error"] or r["reason"] for r in rows
                                                 if r["model_called"] and not r["validated_verdicts"])),
             "validated_responses": sum(bool(r["validated_verdicts"]) for r in rows),
             "runtime_seconds": round(sum(times), 3), "median_seconds": round(median(times), 3),

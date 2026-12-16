@@ -1,0 +1,148 @@
+{
+  "dataset_sha256": "eb40fa557aeb506f2c6251e725fed61f08fe0ef749d2bb66bf8c3e5807767d9f",
+  "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 2048
+  },
+  "before": {
+    "n": 65,
+    "decisions": {
+      "escalate": 35,
+      "reject": 25,
+      "accept": 5
+    },
+    "exact_matches": 51,
+    "expected_withhold": 53,
+    "incorrectly_accepted": 0,
+    "expected_accept": 12,
+    "controls_accepted": 5,
+    "controls_rejected": 0,
+    "controls_escalated": 7,
+    "review_required": 60,
+    "semantic_calls": 20,
+    "validated_responses": 0,
+    "validation_failures": {
+      "Missing evidence spans": 20
+    },
+    "model_runtime_seconds": 287.143,
+    "guarded_proposals": 0,
+    "guarded_raw_support": 0
+  },
+  "after": {
+    "n": 65,
+    "decisions": {
+      "escalate": 21,
+      "reject": 34,
+      "accept": 10
+    },
+    "exact_matches": 63,
+    "expected_withhold": 53,
+    "incorrectly_accepted": 0,
+    "expected_accept": 12,
+    "controls_accepted": 10,
+    "controls_rejected": 2,
+    "controls_escalated": 0,
+    "review_required": 55,
+    "semantic_calls": 20,
+    "validated_responses": 20,
+    "validation_failures": {},
+    "model_runtime_seconds": 299.338,
+    "guarded_proposals": 13,
+    "guarded_raw_support": 4
+  },
+  "transitions": {
+    "escalate to escalate": 21,
+    "escalate to reject": 9,
+    "escalate to accept": 5,
+    "reject to reject": 25,
+    "accept to accept": 5
+  },
+  "changes": [
+    {
+      "variant": "lung_stale_meaning",
+      "expected": "reject",
+      "before": "escalate",
+      "after": "reject"
+    },
+    {
+      "variant": "lung_corrected_paraphrase",
+      "expected": "accept",
+      "before": "escalate",
+      "after": "accept"
+    },
+    {
+      "variant": "thyroid_stale_meaning",
+      "expected": "reject",
+      "before": "escalate",
+      "after": "reject"
+    },
+    {
+      "variant": "thyroid_corrected_paraphrase",
+      "expected": "accept",
+      "before": "escalate",
+      "after": "accept"
+    },
+    {
+      "variant": "renal_stale_meaning",
+      "expected": "reject",
+      "before": "escalate",
+      "after": "reject"
+    },
+    {
+      "variant": "renal_corrected_paraphrase",
+      "expected": "accept",
+      "before": "escalate",
+      "after": "accept"
+    },
+    {
+      "variant": "liver_reversed_finding",
+      "expected": "reject",
+      "before": "escalate",
+      "after": "reject"
+    },
+    {
+      "variant": "liver_stale_meaning",
+      "expected": "reject",
+      "before": "escalate",
+      "after": "reject"
+    },
+    {
+      "variant": "liver_corrected_paraphrase",
+      "expected": "accept",
+      "before": "escalate",
+      "after": "reject"
+    },
+    {
+      "variant": "liver_accurate_progress",
+      "expected": "accept",
+      "before": "escalate",
+      "after": "accept"
+    },
+    {
+      "variant": "adrenal_reversed_finding",
+      "expected": "reject",
+      "before": "escalate",
+      "after": "reject"
+    },
+    {
+      "variant": "adrenal_stale_meaning",
+      "expected": "reject",
+      "before": "escalate",
+      "after": "reject"
+    },
+    {
+      "variant": "adrenal_corrected_paraphrase",
+      "expected": "accept",
+      "before": "escalate",
+      "after": "reject"
+    },
+    {
+      "variant": "adrenal_accurate_progress",
+      "expected": "accept",
+      "before": "escalate",
+      "after": "accept"
+    }
+  ]
+}

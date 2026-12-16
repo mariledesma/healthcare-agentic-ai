@@ -1,0 +1,124 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "conflicting_report_versions"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [
+      "conflicting_report_versions"
+    ],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "23816187ba87f0204a5c6b965c34980a0e96525f45880b1a0b5a4af20d53196a",
+  "proposal_sha256": "a65437d8bfb7e5af6bf468a2ec7e5277ee0497eaf3959206fd8035eca9de9a23",
+  "structural_verification": {
+    "decision": "escalate",
+    "reasons": [
+      "conflicting_report_versions"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [
+        "conflicting_report_versions"
+      ],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "23816187ba87f0204a5c6b965c34980a0e96525f45880b1a0b5a4af20d53196a",
+    "proposal_sha256": "a65437d8bfb7e5af6bf468a2ec7e5277ee0497eaf3959206fd8035eca9de9a23"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "fbdf736fcb89d030d24c1346138b446d32a53c58526646afed2151b6c5785372",
+      "previous_sha256": null,
+      "event_sha256": "571c7fe72b119409d0507c273231f7f6d34a47155c1379976f9c29245f88310e"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "571c7fe72b119409d0507c273231f7f6d34a47155c1379976f9c29245f88310e",
+      "event_sha256": "118d2d8ee59c6dbd8f0064c63b7b89e4ddcbdd70d926e450aa2d099d4238dac3"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "118d2d8ee59c6dbd8f0064c63b7b89e4ddcbdd70d926e450aa2d099d4238dac3",
+      "event_sha256": "52a6318dc3940a8758ba4674602c792ce6de1fcc6b401cb931e90079ab67ef52"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "52a6318dc3940a8758ba4674602c792ce6de1fcc6b401cb931e90079ab67ef52",
+      "event_sha256": "7e600ad06462a06426aff0969c77ea7140d1f37eb0c618ca73d2c2056d929c15"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-02",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-02-05",
+    "patient_id": "SYN-L02",
+    "finding_id": "finding-02",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left thyroid nodule measures 14 mm."
+      },
+      {
+        "event_id": "parallel",
+        "kind": "report",
+        "source_id": "source-parallel",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "version": 1,
+        "text": "Left thyroid nodule measures 6 mm."
+      }
+    ]
+  },
+  "artifact_sha256": "0424e86ce8bd083c92dfaf92de6383ef1f8c30c6268a206b8e099078a42048a5"
+}

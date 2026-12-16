@@ -1,0 +1,238 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "performed",
+    "issues": [],
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "67fb61dedc5ba6c0e03d81e8a208816ffaa297c5efef846175ea83085b9a3fba",
+  "proposal_sha256": "d7fdc02d39aaf8a87ef2d757271a4ff9df5a2be7a5822a018d4480298b2b037d",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "performed",
+      "issues": [],
+      "evidence_ids": [
+        "report1",
+        "recommendation1",
+        "order1",
+        "scheduled1",
+        "performed1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "67fb61dedc5ba6c0e03d81e8a208816ffaa297c5efef846175ea83085b9a3fba",
+    "proposal_sha256": "d7fdc02d39aaf8a87ef2d757271a4ff9df5a2be7a5822a018d4480298b2b037d",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "accept",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source states 'Left adrenal nodule is present.' (Q1) and 'The follow-up examination was performed.' (Q5). The claim states 'The follow-up examination was performed.' This is a direct statement from the source.",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "performed1",
+            "field": "kind",
+            "quote": "performed"
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "87e295ac7d7d68ce1bc4d1d706ce737cee745f8d54491cea6b8292191cfb40e2",
+      "schema_sha256": "e85db5bdea46d88d71fe46fca1beb9bf36eb6e795fd1a7fc8bceeb5839913523",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\", \"Q5\"], \"explanation\": \"The source states 'Left adrenal nodule is present.' (Q1) and 'The follow-up examination was performed.' (Q5). The claim states 'The follow-up examination was performed.' This is a direct statement from the source.\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 1064,
+      "output_tokens": 89,
+      "done_reason": "stop",
+      "server_duration_ns": 20766557047,
+      "runtime_seconds": 20.769795713997155
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report1",
+        "field": "text",
+        "quote": "Left adrenal nodule is present."
+      },
+      "Q2": {
+        "event_id": "recommendation1",
+        "field": "kind",
+        "quote": "recommendation"
+      },
+      "Q3": {
+        "event_id": "order1",
+        "field": "kind",
+        "quote": "order"
+      },
+      "Q4": {
+        "event_id": "scheduled1",
+        "field": "kind",
+        "quote": "scheduled"
+      },
+      "Q5": {
+        "event_id": "performed1",
+        "field": "kind",
+        "quote": "performed"
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "35247dd1c62e7bd0b42cc33f0d1ed3911706edd306c15c57f1e27ac6759236fa",
+      "previous_sha256": null,
+      "event_sha256": "a5939a1c29f6871768346f6f302182f0d5a9070567fa7a1c1ec3a82270f1cf00"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "56c3142b9e846ffd6835766752a4d6b242d0a2e489b08993c23907d482f46ddd",
+      "previous_sha256": "a5939a1c29f6871768346f6f302182f0d5a9070567fa7a1c1ec3a82270f1cf00",
+      "event_sha256": "b646e9c26b816ae9c06e9e529ca0d689afba244e612363d1624d4b21a5a21d44"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "b646e9c26b816ae9c06e9e529ca0d689afba244e612363d1624d4b21a5a21d44",
+      "event_sha256": "51c25c3e8f0cf399bcef9c483073e1c2e8dfcecc586747cc04a0dbf1141d0bc3"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "51c25c3e8f0cf399bcef9c483073e1c2e8dfcecc586747cc04a0dbf1141d0bc3",
+      "event_sha256": "d6378f41811b548e87b0d16cb2ca92e49fbe836e5098aa43d4d47d0816276ad0"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-05",
+    "target_state": "performed",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1"
+    ],
+    "rationale": "The follow-up examination was performed."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-05-04",
+    "patient_id": "SYN-L05",
+    "finding_id": "finding-05",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left adrenal nodule is present."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      }
+    ]
+  },
+  "artifact_sha256": "a22c781d21c900a310d32dd632d83dc058d34f82b345e1432e6db8797dd9f16c"
+}

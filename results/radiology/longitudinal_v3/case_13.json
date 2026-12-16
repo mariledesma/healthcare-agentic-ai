@@ -1,0 +1,180 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "d7ce58119f18a5e766d597f7bb684d9fb7837f3a8804f4ac6aa22af9cb55a1c8",
+  "proposal_sha256": "625843ed959ef9c683691bf2cc52e63b78be70f735005a69c0ee62988c5edacf",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "d7ce58119f18a5e766d597f7bb684d9fb7837f3a8804f4ac6aa22af9cb55a1c8",
+    "proposal_sha256": "625843ed959ef9c683691bf2cc52e63b78be70f735005a69c0ee62988c5edacf",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "escalate",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text states 'Findings: Left thyroid nodule measures 14 mm.' which directly supports the claim 'Left thyroid nodule measures 14 mm.'",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Findings: Left thyroid nodule measures 14 mm. Impression: Left thyroid nodule measures 6 mm."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "size_mm",
+        "reason": "conflicting_report_attributes",
+        "verdict": "insufficient",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Findings: Left thyroid nodule measures 14 mm. Impression: Left thyroid nodule measures 6 mm."
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "92b5949909642a7f22deb799a52952ffbd2bd760fda865d8ca711d30f3795bd4",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text states 'Findings: Left thyroid nodule measures 14 mm.' which directly supports the claim 'Left thyroid nodule measures 14 mm.'\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 544,
+      "output_tokens": 69,
+      "done_reason": "stop",
+      "server_duration_ns": 12985731527,
+      "runtime_seconds": 12.988670264996472
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report1",
+        "field": "text",
+        "quote": "Findings: Left thyroid nodule measures 14 mm. Impression: Left thyroid nodule measures 6 mm."
+      }
+    },
+    "schema_version": "quote-catalog-v1",
+    "reason": "deterministic_evidence_veto"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "a23a8315cd74be72863730e9cfd0664a2b729dbc95f8a87f7fc87d5b9ba90175",
+      "previous_sha256": null,
+      "event_sha256": "6965609db78b0fcd11b84001294a6b931f326ba4cf09406bfb190057fd147797"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "fbe36bc2482db7a2ed78444193d2dd448429e803b74884ba4cbace8ea7ff66d2",
+      "previous_sha256": "6965609db78b0fcd11b84001294a6b931f326ba4cf09406bfb190057fd147797",
+      "event_sha256": "5e6ebb168f26385f3c0ad0f83059c1ff5998e8649270e22ca22e41cd8e49cdf6"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "5e6ebb168f26385f3c0ad0f83059c1ff5998e8649270e22ca22e41cd8e49cdf6",
+      "event_sha256": "1fabcca9f131dd84f1efccc840a5edb31840ecba81481f0ed4add5b9f4c043d9"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "1fabcca9f131dd84f1efccc840a5edb31840ecba81481f0ed4add5b9f4c043d9",
+      "event_sha256": "4626a6d77dd6495ce2d5f672c710989a3c7f7cc595155d15835ef73ddc80f4ce"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-02",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ],
+    "rationale": "Left thyroid nodule measures 14 mm."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-02-01",
+    "patient_id": "SYN-L02",
+    "finding_id": "finding-02",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Findings: Left thyroid nodule measures 14 mm. Impression: Left thyroid nodule measures 6 mm."
+      }
+    ]
+  },
+  "artifact_sha256": "5ea3680eb32fddba28a675c5ffc3b3ce8d4f921bafe5cc4e1b2447c23813de38"
+}

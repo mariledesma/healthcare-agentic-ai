@@ -1,0 +1,148 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "premature_closure"
+  ],
+  "observation": {
+    "state": "scheduled",
+    "issues": [],
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "8301dab3d72469948935a4e1ba3b4f035ba282de563ea52044e35f4482ee8f67",
+  "proposal_sha256": "c4c1fd6711786cfa23f04483d9a29b4a047e68b4008f05324e34c71c69284973",
+  "structural_verification": {
+    "decision": "reject",
+    "reasons": [
+      "premature_closure"
+    ],
+    "observation": {
+      "state": "scheduled",
+      "issues": [],
+      "evidence_ids": [
+        "report1",
+        "recommendation1",
+        "order1",
+        "scheduled1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "8301dab3d72469948935a4e1ba3b4f035ba282de563ea52044e35f4482ee8f67",
+    "proposal_sha256": "c4c1fd6711786cfa23f04483d9a29b4a047e68b4008f05324e34c71c69284973"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "2aaa52b842ba9662cbe2baf742e5a0c99f79c2c25a6569339d7ba04bf453a962",
+      "previous_sha256": null,
+      "event_sha256": "388b7f4005b8b05ba1b6d06d455d9ff8135d03b304db316528adc39711ac4c15"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "388b7f4005b8b05ba1b6d06d455d9ff8135d03b304db316528adc39711ac4c15",
+      "event_sha256": "e7e3e052fca1701243272e2c3ce719633d7b642e5d6ed733ac3620adb9fdeb27"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "e7e3e052fca1701243272e2c3ce719633d7b642e5d6ed733ac3620adb9fdeb27",
+      "event_sha256": "d15f92de931674fdd80ad75accde2d7e863a4b1e178d5cd2a8cfe4bed684f778"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "d15f92de931674fdd80ad75accde2d7e863a4b1e178d5cd2a8cfe4bed684f778",
+      "event_sha256": "95de73278914f4f16cf0f4b355a0bf515151a01c5d735a9b8cde1ae509b39539"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-04",
+    "target_state": "closed",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-04-12",
+    "patient_id": "SYN-L04",
+    "finding_id": "finding-04",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "The liver lesion has increased in size."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      }
+    ]
+  },
+  "artifact_sha256": "43f173939c060fb928c96f0155a339255cb8fd1d999d63390cf2d3855944ce40"
+}

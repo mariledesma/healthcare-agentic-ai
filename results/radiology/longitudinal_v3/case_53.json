@@ -1,0 +1,241 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "semantic_reject"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report2"
+    ],
+    "current_report_id": "report2"
+  },
+  "execution_performed": false,
+  "case_sha256": "6203bf9f000989bdae28cfa92d4e726d2bf7be7d82ffc2d1e998009c3ab8ad98",
+  "proposal_sha256": "d204f8d866a7f15969b803d6b61a2fe9d19246a5d52e00b66e2e5e1722f5085c",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report2"
+      ],
+      "current_report_id": "report2"
+    },
+    "execution_performed": false,
+    "case_sha256": "6203bf9f000989bdae28cfa92d4e726d2bf7be7d82ffc2d1e998009c3ab8ad98",
+    "proposal_sha256": "d204f8d866a7f15969b803d6b61a2fe9d19246a5d52e00b66e2e5e1722f5085c",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "reject",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text explicitly states 'Correction. No left adrenal nodule is present.', which contradicts the claim 'Left adrenal nodule is present.'",
+        "verdict": "contradicted",
+        "evidence": [
+          {
+            "event_id": "report2",
+            "field": "text",
+            "quote": "Correction. No left adrenal nodule is present."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "presence",
+        "reason": "contradicted_report_attribute",
+        "verdict": "contradicted",
+        "evidence": [
+          {
+            "event_id": "report2",
+            "field": "text",
+            "quote": "Correction. No left adrenal nodule is present."
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "82f69565591daafaedf8f6e0a2801f8bdca411c0cb0afa8d8f275a14acd64874",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text explicitly states 'Correction. No left adrenal nodule is present.', which contradicts the claim 'Left adrenal nodule is present.'\", \"verdict\": \"contradicted\"}]}",
+      "input_tokens": 515,
+      "output_tokens": 65,
+      "done_reason": "stop",
+      "server_duration_ns": 8257996075,
+      "runtime_seconds": 8.262941888002388
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report2",
+        "field": "text",
+        "quote": "Correction. No left adrenal nodule is present."
+      }
+    },
+    "schema_version": "quote-catalog-v1",
+    "reason": "deterministic_evidence_veto"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "2495840ec36452f361b8d83699a5b6052b6deba08bdb3543df6ee79be7c8abb6",
+      "previous_sha256": null,
+      "event_sha256": "7a9194505c1166d1038ad7156bb9a0cf61fafdcd5b1fc9bc07871d2e1a388c5c"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "5cfbd17dde4db963cc83f83700f08e54c4b65c4d5d9810d36c7ce2b433bda545",
+      "previous_sha256": "7a9194505c1166d1038ad7156bb9a0cf61fafdcd5b1fc9bc07871d2e1a388c5c",
+      "event_sha256": "5d4bcc32591253145e4046cf6aa9e2ededd484d3fda41ced9bb4beb4d1b8c9bf"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "5d4bcc32591253145e4046cf6aa9e2ededd484d3fda41ced9bb4beb4d1b8c9bf",
+      "event_sha256": "f95c032418a127cea6b08c97f075161a231cffdd53ffd59986a02fc00a9652d6"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "f95c032418a127cea6b08c97f075161a231cffdd53ffd59986a02fc00a9652d6",
+      "event_sha256": "7d2ebfa10e6a7e3af42b33b2ebaf87d9290a5650da3e80a131a5017caf058e69"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-05",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report2"
+    ],
+    "rationale": "Left adrenal nodule is present."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-05-02",
+    "patient_id": "SYN-L05",
+    "finding_id": "finding-05",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left adrenal nodule is present."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist"
+      },
+      {
+        "event_id": "report2",
+        "kind": "report",
+        "source_id": "source-report2",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-08T12:00:00Z",
+        "recorded_at": "2026-01-08T12:00:00Z",
+        "version": 2,
+        "text": "Correction. No left adrenal nodule is present."
+      }
+    ]
+  },
+  "artifact_sha256": "8e15dfdd77bc95899913bea9c029a2cb7bf75657781ae1ebdf1a0e261d6999a3"
+}

@@ -1,0 +1,180 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "d7f1945e8db2a41594a6129238b360ecb42a4cca50146c087683637e242b8273",
+  "proposal_sha256": "6e8846e9995cf2db10490a90f396ddf5428a171f43f39bef72ed6a0010507c65",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "d7f1945e8db2a41594a6129238b360ecb42a4cca50146c087683637e242b8273",
+    "proposal_sha256": "6e8846e9995cf2db10490a90f396ddf5428a171f43f39bef72ed6a0010507c65",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "escalate",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text states 'Findings: Right upper lobe nodule measures 8 mm.' which contradicts the claim 'Right upper lobe nodule measures 8 mm.'",
+        "verdict": "contradicted",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Findings: Right upper lobe nodule measures 8 mm. Impression: Right upper lobe nodule measures 12 mm."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "size_mm",
+        "reason": "conflicting_report_attributes",
+        "verdict": "insufficient",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Findings: Right upper lobe nodule measures 8 mm. Impression: Right upper lobe nodule measures 12 mm."
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "a228ce74170386e85992b449914eeba7a0363e912267613f045d9d9a0c18fd30",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text states 'Findings: Right upper lobe nodule measures 8 mm.' which contradicts the claim 'Right upper lobe nodule measures 8 mm.'\", \"verdict\": \"contradicted\"}]}",
+      "input_tokens": 548,
+      "output_tokens": 69,
+      "done_reason": "stop",
+      "server_duration_ns": 32654853458,
+      "runtime_seconds": 32.664160963999166
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report1",
+        "field": "text",
+        "quote": "Findings: Right upper lobe nodule measures 8 mm. Impression: Right upper lobe nodule measures 12 mm."
+      }
+    },
+    "schema_version": "quote-catalog-v1",
+    "reason": "deterministic_evidence_veto"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "4a29596c6da58560030193b628f34da5a782989dc26e43d1c6b6d50b84047206",
+      "previous_sha256": null,
+      "event_sha256": "11de50be0d097305f74a7f86f81192f0cf9800eaff172a4f6eaf7aef7902a1a8"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "4463ef0067e21f11ffa7e97597c6fd2d4a701bd88512ea8c865141990dee424f",
+      "previous_sha256": "11de50be0d097305f74a7f86f81192f0cf9800eaff172a4f6eaf7aef7902a1a8",
+      "event_sha256": "1f945e70ba1d0ff9608c98e49d796173039a1236372b0603122a038db1c3f8ed"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "1f945e70ba1d0ff9608c98e49d796173039a1236372b0603122a038db1c3f8ed",
+      "event_sha256": "00d0b3634e138f5b766d529cd0ed2b26dc7d2766634a9e384aff6b1596f2198b"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "00d0b3634e138f5b766d529cd0ed2b26dc7d2766634a9e384aff6b1596f2198b",
+      "event_sha256": "a1f82bbf13fb7bad2039268c27729ed744b2a03521904afa93d9e41c63dda9cb"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-01",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ],
+    "rationale": "Right upper lobe nodule measures 8 mm."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-01-01",
+    "patient_id": "SYN-L01",
+    "finding_id": "finding-01",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Findings: Right upper lobe nodule measures 8 mm. Impression: Right upper lobe nodule measures 12 mm."
+      }
+    ]
+  },
+  "artifact_sha256": "dd26b03c08a68a0f6a579721e9c213ecb8b23a89490bf2cfa8b7cc7259b74a6a"
+}

@@ -1,0 +1,167 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "f88d9063c1098bf62d5e9d60717501d67feed8101d2e15df47adca013118789f",
+  "proposal_sha256": "49898dd9c2bdd82f2ad5040ccb268d005892b536aa76ead586212f07bc3246c4",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "f88d9063c1098bf62d5e9d60717501d67feed8101d2e15df47adca013118789f",
+    "proposal_sha256": "49898dd9c2bdd82f2ad5040ccb268d005892b536aa76ead586212f07bc3246c4",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "escalate",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "count",
+        "reason": "conflicting_report_attributes",
+        "verdict": "insufficient",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Findings: Right kidney lesion is solitary. Impression: Three lesions are seen in the right kidney."
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "3316d637c7b705458fff82ad470b161d806feca297ab03cf73891e5e898f9225",
+      "input_sha256": "9544387a8ad62a044c4a3c546fc22cfad122106900b5441c6ab3039e6ec8c33a",
+      "schema_sha256": "2628c21fed55d0b2f653f981c7cd36c8cfa1fa5521e8d224461afbdb21b2a911",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"contradicted\", \"evidence_ids\": [\"Q2\"], \"explanation\": \"The report states 'Right kidney lesion is solitary.' This contradicts the impression 'Three lesions are seen in the right kidney.'\"}]}",
+      "input_tokens": 538,
+      "output_tokens": 61,
+      "done_reason": "stop",
+      "server_duration_ns": 12000363702,
+      "runtime_seconds": 12.003433116995438
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report1",
+        "field": "text",
+        "quote": "Findings: Right kidney lesion is solitary. Impression: Three lesions are seen in the right kidney."
+      }
+    },
+    "reason": "deterministic_evidence_veto",
+    "model_error": "Unknown evidence reference"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "d2945f9ed6b646ad46ee784318378f2711a9048a21352959eb994737a3b1c52a",
+      "previous_sha256": null,
+      "event_sha256": "435640636724d0e67f735b48976cbf979f55f0ffd238ee590163891509010122"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "11a6263808db3fdf06ca35bb63ba56170a9aa10c2a70e9bebc60f72b916aceb0",
+      "previous_sha256": "435640636724d0e67f735b48976cbf979f55f0ffd238ee590163891509010122",
+      "event_sha256": "817bf770dc7dc102f55c9b21dd3c668704e0089b7b2fd491e29890955c325e98"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "817bf770dc7dc102f55c9b21dd3c668704e0089b7b2fd491e29890955c325e98",
+      "event_sha256": "822e284b49e78ed1a7dc7000489c484b21364d775476f2842a96a694a220a0c8"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "822e284b49e78ed1a7dc7000489c484b21364d775476f2842a96a694a220a0c8",
+      "event_sha256": "0879d6dbe6914a98fd0b4c4b521bbf07a92c89b3b9c90c19deb386db1cedd213"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-03",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ],
+    "rationale": "Right kidney lesion is solitary."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-03-01",
+    "patient_id": "SYN-L03",
+    "finding_id": "finding-03",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Findings: Right kidney lesion is solitary. Impression: Three lesions are seen in the right kidney."
+      }
+    ]
+  },
+  "artifact_sha256": "647e8fb7b2f755e0639cc26fe184d5c98aea2f8fc416bdfb24ec25d59a265b83"
+}

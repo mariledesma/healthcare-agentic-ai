@@ -1,0 +1,186 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "conflicting_evidence"
+  ],
+  "observation": {
+    "state": "recommended",
+    "issues": [
+      "conflicting_evidence"
+    ],
+    "evidence_ids": [
+      "report1",
+      "dispute"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "1f7fb8daf0028d056a8d1f9f6c361037b41eb8eaaa66dee575c222b7e4596e77",
+  "proposal_sha256": "84c323d39b97073d1c421e8d99ac3a2babc9a6371733acd74e0e5741bc52e02a",
+  "structural_verification": {
+    "decision": "escalate",
+    "reasons": [
+      "conflicting_evidence"
+    ],
+    "observation": {
+      "state": "recommended",
+      "issues": [
+        "conflicting_evidence"
+      ],
+      "evidence_ids": [
+        "report1",
+        "dispute"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "1f7fb8daf0028d056a8d1f9f6c361037b41eb8eaaa66dee575c222b7e4596e77",
+    "proposal_sha256": "84c323d39b97073d1c421e8d99ac3a2babc9a6371733acd74e0e5741bc52e02a"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "19091b7baf810d78ebe11916884c126771a08012451f67c51d4a64298ad61280",
+      "previous_sha256": null,
+      "event_sha256": "a5df501f32b2d2eb91d4a65055f7b24cf58a3bdd5f8497870a5da8e534646618"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "a5df501f32b2d2eb91d4a65055f7b24cf58a3bdd5f8497870a5da8e534646618",
+      "event_sha256": "b21687002efbba6320c32cd72a6e8fc276898bf070f08c3fe54f2dc6a155425b"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "b21687002efbba6320c32cd72a6e8fc276898bf070f08c3fe54f2dc6a155425b",
+      "event_sha256": "12864e5c8811047a74a089a545225bd0d59d63784f3c99f2ff7e6fc5878e08f2"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "12864e5c8811047a74a089a545225bd0d59d63784f3c99f2ff7e6fc5878e08f2",
+      "event_sha256": "fd92442352d1436173f3a722b0013e9384b5ffd50f1e199137f0ea872038dc5e"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-02",
+    "target_state": "closed",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1",
+      "reviewed1",
+      "dispute"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-02-06",
+    "patient_id": "SYN-L02",
+    "finding_id": "finding-02",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left thyroid nodule measures 14 mm."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist",
+        "conflicts_with": [
+          "dispute"
+        ]
+      },
+      {
+        "event_id": "dispute",
+        "kind": "canceled",
+        "source_id": "source-dispute",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-07T12:00:00Z",
+        "recorded_at": "2026-01-07T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      }
+    ]
+  },
+  "artifact_sha256": "dedcf4ca76e977df5486cd39a32a7884238b034bbc4c688ca75403edbaff42c5"
+}

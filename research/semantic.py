@@ -8,15 +8,60 @@ from pathlib import Path
 from research.radiology import inspect, timestamp
 from llm.llm_client import LLMClient, ModelError
 from research.contradictions import certainty_conflicts
+from research.claim_checks import asserted_steps, attributes, evidence_conflicts
 
 ROOT=Path(__file__).resolve().parents[1]
-SPAN={'type':'object','properties':{k:{'type':'string'} for k in ('event_id','field','quote')},
-      'required':['event_id','field','quote'],'additionalProperties':False}
-SCHEMA={'type':'object','properties':{'judgments':{'type':'array','items':{'type':'object','properties':{
-    'claim_id':{'type':'string'},'verdict':{'type':'string','enum':['supported','contradicted','insufficient']},
-    'evidence':{'type':'array','items':SPAN},'explanation':{'type':'string'}},
-    'required':['claim_id','verdict','evidence','explanation'],'additionalProperties':False}}},
-    'required':['judgments'],'additionalProperties':False}
+def catalog_schema(claims, catalog):
+    """Bound both identifiers and judgment count to this specific inference."""
+    properties = {
+        "claim_id": {"type": "string", "enum": [c["claim_id"] for c in claims]},
+        "evidence_ids": {"type": "array", "minItems": 1, "maxItems": len(catalog),
+                         "items": {"type": "string", "enum": list(catalog)}},
+        "explanation": {"type": "string"},
+        "verdict": {"type": "string", "enum": ["supported", "contradicted", "insufficient"]},
+    }
+    return {
+        "type": "object", "additionalProperties": False, "required": ["judgments"],
+        "properties": {"judgments": {
+            "type": "array", "minItems": len(claims), "maxItems": len(claims),
+            "items": {"type": "object", "additionalProperties": False,
+                      "required": list(properties), "properties": properties},
+        }},
+    }
+
+
+def quote_catalog(events):
+    """Assign local keys only to substantive, available source fields."""
+    spans = []
+    for event in events:
+        fields = ("text",) if event["kind"] == "report" else ("kind", "text", "reviewer_role", "assertion_status")
+        for field in fields:
+            value = event.get(field)
+            if isinstance(value, str) and value.strip():
+                spans.append({"event_id": event["event_id"], "field": field, "quote": value})
+    return {f"Q{i}": span for i, span in enumerate(spans, 1)}
+
+
+def resolve_quotes(output, catalog):
+    """Expand only model-selected references. Never infer a missing selection."""
+    resolved = copy.deepcopy(output)
+    if not isinstance(resolved, dict) or not isinstance(resolved.get("judgments"), list):
+        raise ValueError("Malformed semantic response")
+    for row in resolved["judgments"]:
+        if not isinstance(row, dict):
+            raise ValueError("Invalid judgment")
+        if "evidence_ids" not in row:
+            # Historical replay can supply literal spans. They still undergo source validation.
+            continue
+        if "evidence" in row:
+            raise ValueError("Ambiguous evidence representation")
+        refs = row.pop("evidence_ids")
+        if not isinstance(refs, list) or not refs:
+            raise ValueError("Missing evidence spans")
+        if any(not isinstance(ref, str) or ref not in catalog for ref in refs):
+            raise ValueError("Unknown evidence reference")
+        row["evidence"] = [catalog[ref] for ref in dict.fromkeys(refs)]
+    return resolved
 
 
 def current_evidence(case):
@@ -103,11 +148,14 @@ def check(case, proposal, client=None):
                 raise ValueError('Missing, stale, future or wrong-finding claim citation')
 
         flags = certainty_conflicts(claims, events)
+        observation = inspect(case)
+        flags.extend(evidence_conflicts(claims, events, observation))
         result['contradiction_checks'] = flags
         client = client or LLMClient()
-        catalog = [{'event_id': e['event_id'], 'field': field, 'quote': e[field]}
-                   for e in events for field in ('text', 'kind', 'assertion_status', 'reviewer_role')
-                   if isinstance(e.get(field), str)]
+        catalog = quote_catalog(events)
+        if not catalog:
+            raise ValueError('No quotable source fields')
+        result['quote_catalog'] = catalog
 
         groups = group_identical_claims(claims)
         unique = [item for item, _ in groups]
@@ -118,12 +166,36 @@ def check(case, proposal, client=None):
         # Preserve the model assessment even when a rule overrides it.
         payload = {'as_of': case['as_of'], 'finding_id': case['finding_id'],
                    'claims': unique, 'events': events, 'quote_catalog': catalog}
-        prompt = (ROOT/'prompts/semantic_verifier.txt').read_text()
+        prompt = (ROOT/'prompts/semantic_catalog.txt').read_text()
+        schema = catalog_schema(unique, catalog)
+        result['schema_version'] = 'quote-catalog-v1'
         try:
-            answer = client.generate_json(prompt, payload, 'radiology_entailment', SCHEMA)
+            answer = client.generate_json(prompt, payload, 'radiology_entailment', schema)
         finally:
             result['model_call'] = copy.deepcopy(client.last_call)
-        rows = validate_judgments(answer, unique, by_id)
+        rows = validate_judgments(resolve_quotes(answer, catalog), unique, by_id)
+        # A real quote from the wrong step is not evidence of completion.
+        by_claim = {c['claim_id']: c for c in unique}
+        for row in rows:
+            if row['verdict'] != 'supported':
+                continue
+            text = by_claim[row['claim_id']]['text']
+            sources = [by_id[span['event_id']] for span in row['evidence']]
+            linked_ids = set(observation['evidence_ids'])
+            kinds = {e['kind'] for e in sources if e['event_id'] in linked_ids}
+            # A linked review presupposes performance in this workflow.
+            if 'reviewed' in kinds:
+                kinds.add('performed')
+            # Keep a syntactically valid model verdict for audit even if the
+            # evidence check independently routes the assertion to review.
+            missing = asserted_steps(text) - kinds
+            if attributes(text) and not any(span['field'] == 'text' and
+                    by_id[span['event_id']]['kind'] == 'report' for span in row['evidence']):
+                missing.add('report')
+            for step in sorted(missing):
+                if not any(f['claim_id'] == row['claim_id'] and f['concept'] == step for f in flags):
+                    flags.append(dict(claim_id=row['claim_id'], concept=step, verdict='insufficient',
+                                      reason='irrelevant_selected_evidence', evidence=row['evidence']))
         result['judgments'] = [{**row, 'claim_id': cid} for row in rows
                                for cid in aliases[row['claim_id']]]
         verdicts = {row['verdict'] for row in rows}
@@ -144,5 +216,5 @@ def check(case, proposal, client=None):
             # Uncertain or missing documentation alone cannot prove a contradiction.
             result['decision'] = 'escalate'
         result['status'] = 'contradiction_guard_applied'
-        result['reason'] = 'deterministic_certainty_veto'
+        result['reason'] = 'deterministic_evidence_veto'
     return result

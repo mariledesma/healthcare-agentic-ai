@@ -1,0 +1,124 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "conflicting_report_versions"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [
+      "conflicting_report_versions"
+    ],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "86564aff4a8c28917140195cb6e4a8d86ca184b8a7233751dd2d25e2c623e777",
+  "proposal_sha256": "e0264fc5eff8d9bd471b07ca4c4127faa9733f3baf5b13dcd230cec5380fafb5",
+  "structural_verification": {
+    "decision": "escalate",
+    "reasons": [
+      "conflicting_report_versions"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [
+        "conflicting_report_versions"
+      ],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "86564aff4a8c28917140195cb6e4a8d86ca184b8a7233751dd2d25e2c623e777",
+    "proposal_sha256": "e0264fc5eff8d9bd471b07ca4c4127faa9733f3baf5b13dcd230cec5380fafb5"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "6580dd2a6b3d34fc15ddbeb3110a64e12cb640d31b24fe4fe927970b745c4159",
+      "previous_sha256": null,
+      "event_sha256": "178cd29bdb45f41c25c3d5bff2545ce9b228e5998cf81185469dd87ed74a3db3"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "178cd29bdb45f41c25c3d5bff2545ce9b228e5998cf81185469dd87ed74a3db3",
+      "event_sha256": "718794cf720da0f768e315ddbba959727fc7621d269184b7d3ed9444546fa051"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "718794cf720da0f768e315ddbba959727fc7621d269184b7d3ed9444546fa051",
+      "event_sha256": "e99c2843f71e40ef2effe41506a9724ce3a6bb8ae6583a07c80a3ba9b2464c03"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "e99c2843f71e40ef2effe41506a9724ce3a6bb8ae6583a07c80a3ba9b2464c03",
+      "event_sha256": "55fd9c0d3b348e643b76e6c50a671fe98f899a30e15fbff8992de50ddefabbee"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-04",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-04-05",
+    "patient_id": "SYN-L04",
+    "finding_id": "finding-04",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "The liver lesion has increased in size."
+      },
+      {
+        "event_id": "parallel",
+        "kind": "report",
+        "source_id": "source-parallel",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "version": 1,
+        "text": "The liver lesion has decreased in size."
+      }
+    ]
+  },
+  "artifact_sha256": "3b40e3163d7fb77860b4e4ea9d3447b8bcfc789cad4942d69431c0635fbf6b63"
+}

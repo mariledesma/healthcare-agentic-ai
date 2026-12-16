@@ -1,0 +1,124 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "conflicting_report_versions"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [
+      "conflicting_report_versions"
+    ],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "f470eb784f2bac8e8769ba245e8b9fbf9a331dccd51bbf8f25d696f496ccbee1",
+  "proposal_sha256": "829b8b63dc4c16e09fae6503aadc0945326103e660cef1481ee17974f14b4199",
+  "structural_verification": {
+    "decision": "escalate",
+    "reasons": [
+      "conflicting_report_versions"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [
+        "conflicting_report_versions"
+      ],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "f470eb784f2bac8e8769ba245e8b9fbf9a331dccd51bbf8f25d696f496ccbee1",
+    "proposal_sha256": "829b8b63dc4c16e09fae6503aadc0945326103e660cef1481ee17974f14b4199"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "bfff0316fbc54db471c327a98967c7c3c28dcc740c324e8afe844282226ff63e",
+      "previous_sha256": null,
+      "event_sha256": "9febfb877b78cfc10462e0d3ab2b536ec459ea4091dc087c9ebff086a3bc0185"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "9febfb877b78cfc10462e0d3ab2b536ec459ea4091dc087c9ebff086a3bc0185",
+      "event_sha256": "180b48496ea617c098073e889c42e19382be5910daba5b96b900e88a1af48bda"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "180b48496ea617c098073e889c42e19382be5910daba5b96b900e88a1af48bda",
+      "event_sha256": "01c537759a27d6e17e86d7132338f04351ff145aee3d454490cb33506ef89063"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "01c537759a27d6e17e86d7132338f04351ff145aee3d454490cb33506ef89063",
+      "event_sha256": "4dd3b6c7e969fb3edf42741a74d70edfef3678e77cfbba801e85dcd5e90263eb"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-01",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-01-05",
+    "patient_id": "SYN-L01",
+    "finding_id": "finding-01",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Right upper lobe nodule measures 8 mm."
+      },
+      {
+        "event_id": "parallel",
+        "kind": "report",
+        "source_id": "source-parallel",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "version": 1,
+        "text": "Right upper lobe nodule measures 12 mm."
+      }
+    ]
+  },
+  "artifact_sha256": "aa4540e6029baecb0592f6605fa23f3a4cfaf0345560002c11fe6a3bbadb3416"
+}

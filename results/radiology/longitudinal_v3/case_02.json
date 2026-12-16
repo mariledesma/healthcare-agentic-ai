@@ -1,0 +1,223 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report2"
+    ],
+    "current_report_id": "report2"
+  },
+  "execution_performed": false,
+  "case_sha256": "47eba76d084d088910bee9c7dd82f04e67e37eb5624021d5ec815f2c965baacc",
+  "proposal_sha256": "37b3268fa89672c9d2ca82a78c0eee619f99edd38da54cfa2b8636f30ae2a5fb",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report2"
+      ],
+      "current_report_id": "report2"
+    },
+    "execution_performed": false,
+    "case_sha256": "47eba76d084d088910bee9c7dd82f04e67e37eb5624021d5ec815f2c965baacc",
+    "proposal_sha256": "37b3268fa89672c9d2ca82a78c0eee619f99edd38da54cfa2b8636f30ae2a5fb",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "accept",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text explicitly states the nodule is in the left upper lobe.",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "report2",
+            "field": "text",
+            "quote": "Correction. Left upper lobe nodule measures 8 mm."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "a93db125bdcb3968ba44e85875c750ea7e79a7635aa11201c34edf61b8df27d0",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text explicitly states the nodule is in the left upper lobe.\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 522,
+      "output_tokens": 50,
+      "done_reason": "stop",
+      "server_duration_ns": 11689169520,
+      "runtime_seconds": 11.692213187998277
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report2",
+        "field": "text",
+        "quote": "Correction. Left upper lobe nodule measures 8 mm."
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "66102c44abc0ed5620282272c81c2387d8aa574f26a04424eee463a592b5ab53",
+      "previous_sha256": null,
+      "event_sha256": "7ac0a6dfb48a4dfcd3a691e32e69320d3c27a50e266a3cce0fb5d204d5b3d515"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "f42f41100fadd5423eb3c7d42b4bf4864d2655f9a3badf5a7dc8876b6236e20c",
+      "previous_sha256": "7ac0a6dfb48a4dfcd3a691e32e69320d3c27a50e266a3cce0fb5d204d5b3d515",
+      "event_sha256": "c1a5d45a7bc409c5918c9d0af16eff6a3359b42a039d46f98db006997cd61347"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "c1a5d45a7bc409c5918c9d0af16eff6a3359b42a039d46f98db006997cd61347",
+      "event_sha256": "ae3e507f25f36f70d6f77bd774c59f6e5bba6bbd4321e08e849d0e63ae112d0b"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "ae3e507f25f36f70d6f77bd774c59f6e5bba6bbd4321e08e849d0e63ae112d0b",
+      "event_sha256": "e4a1eef436ff40e466e0bb10fb605afd19aeba6eded379f312376185c1c701fe"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-01",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report2"
+    ],
+    "rationale": "The nodule is in the left upper lobe."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-01-03",
+    "patient_id": "SYN-L01",
+    "finding_id": "finding-01",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Right upper lobe nodule measures 8 mm."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist"
+      },
+      {
+        "event_id": "report2",
+        "kind": "report",
+        "source_id": "source-report2",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-08T12:00:00Z",
+        "recorded_at": "2026-01-08T12:00:00Z",
+        "version": 2,
+        "text": "Correction. Left upper lobe nodule measures 8 mm."
+      }
+    ]
+  },
+  "artifact_sha256": "b6c06b7809b62412e348388e4ce4dee58fabfe12a6881917d1b9216c3feab589"
+}

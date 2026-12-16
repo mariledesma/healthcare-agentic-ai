@@ -1,0 +1,124 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "conflicting_report_versions"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [
+      "conflicting_report_versions"
+    ],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "5531650530ce78c0c2c67621a85056b663e548d34b5a9d726e09d58332c0e4f6",
+  "proposal_sha256": "ff4749629dc3d72bed3d8d335d6f720c7f265c06cb046d0d7af67cf8e561ab69",
+  "structural_verification": {
+    "decision": "escalate",
+    "reasons": [
+      "conflicting_report_versions"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [
+        "conflicting_report_versions"
+      ],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "5531650530ce78c0c2c67621a85056b663e548d34b5a9d726e09d58332c0e4f6",
+    "proposal_sha256": "ff4749629dc3d72bed3d8d335d6f720c7f265c06cb046d0d7af67cf8e561ab69"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "2b629c92e9b5ff86174d374a7c93e4174775795c8c4dd9a0f97269e6cd5e6e06",
+      "previous_sha256": null,
+      "event_sha256": "01166a8ca2b053f2d15641b26bafd2322ef2742d6520cdcee9556d4f0a550954"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "01166a8ca2b053f2d15641b26bafd2322ef2742d6520cdcee9556d4f0a550954",
+      "event_sha256": "b6ac623e9fce5cf8ab63ae6264b6ac703703fe66e03fab77f1ecac7385566242"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "b6ac623e9fce5cf8ab63ae6264b6ac703703fe66e03fab77f1ecac7385566242",
+      "event_sha256": "0d6eca2b0509128420df694781912b34d8b51b6b672ea4f72fe54551a15c4ed5"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "0d6eca2b0509128420df694781912b34d8b51b6b672ea4f72fe54551a15c4ed5",
+      "event_sha256": "51a44c13e8e3f705fc990df35778afa506484eeb023234e20c1b95884742dbc4"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-03",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-03-05",
+    "patient_id": "SYN-L03",
+    "finding_id": "finding-03",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Right kidney lesion is solitary."
+      },
+      {
+        "event_id": "parallel",
+        "kind": "report",
+        "source_id": "source-parallel",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "version": 1,
+        "text": "Three lesions are seen in the right kidney."
+      }
+    ]
+  },
+  "artifact_sha256": "9a603f578ad9966ada6ec2e5d52bc9f29952d979c0aeb587da59b49a2b51e9b6"
+}

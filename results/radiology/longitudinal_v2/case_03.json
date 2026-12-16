@@ -1,0 +1,248 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "scheduled",
+    "issues": [],
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "cf22ca39fade51c9fa6b121304c7193c90f09ac67ece50bfb7e12762294881a2",
+  "proposal_sha256": "b88135242502656a82a7afcae823ba9559b197646c9877e2733c182c58f66226",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "scheduled",
+      "issues": [],
+      "evidence_ids": [
+        "report1",
+        "recommendation1",
+        "order1",
+        "scheduled1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "cf22ca39fade51c9fa6b121304c7193c90f09ac67ece50bfb7e12762294881a2",
+    "proposal_sha256": "b88135242502656a82a7afcae823ba9559b197646c9877e2733c182c58f66226",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "escalate",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "verdict": "insufficient",
+        "explanation": "The claim states the examination was scheduled and completed. The evidence shows the examination was scheduled, but the report text only mentions the finding, not the completion of the examination. Therefore, the claim is insufficient.",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Right upper lobe nodule measures 8 mm."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "performed",
+        "verdict": "insufficient",
+        "reason": "unverified_workflow_step",
+        "observed_state": "scheduled",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "kind",
+            "quote": "report"
+          },
+          {
+            "event_id": "recommendation1",
+            "field": "kind",
+            "quote": "recommendation"
+          },
+          {
+            "event_id": "order1",
+            "field": "kind",
+            "quote": "order"
+          },
+          {
+            "event_id": "scheduled1",
+            "field": "kind",
+            "quote": "scheduled"
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "3316d637c7b705458fff82ad470b161d806feca297ab03cf73891e5e898f9225",
+      "input_sha256": "0b56f54a436287f006a5f9893a2e4a72af82baa58f0fcdf332dd45d1c95ba3fc",
+      "schema_sha256": "2628c21fed55d0b2f653f981c7cd36c8cfa1fa5521e8d224461afbdb21b2a911",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"insufficient\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The claim states the examination was scheduled and completed. The evidence shows the examination was scheduled, but the report text only mentions the finding, not the completion of the examination. Therefore, the claim is insufficient.\"}]}",
+      "input_tokens": 938,
+      "output_tokens": 77,
+      "done_reason": "stop",
+      "server_duration_ns": 20325533258,
+      "runtime_seconds": 20.32891999700223
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report1",
+        "field": "text",
+        "quote": "Right upper lobe nodule measures 8 mm."
+      },
+      "Q2": {
+        "event_id": "recommendation1",
+        "field": "kind",
+        "quote": "recommendation"
+      },
+      "Q3": {
+        "event_id": "order1",
+        "field": "kind",
+        "quote": "order"
+      },
+      "Q4": {
+        "event_id": "scheduled1",
+        "field": "kind",
+        "quote": "scheduled"
+      }
+    },
+    "reason": "deterministic_evidence_veto"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "1b6c34a96cfff995c2d6994e987a8d039a657009d45a81c8e4cdfc717b6ba9e4",
+      "previous_sha256": null,
+      "event_sha256": "2c4a9af04c4c29651dc9678b0260bf771ae38531125b0bbe129eddfc18bcba26"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "819ecd6b471ad688b6dce32aeabb19edc552cafbe12687960a11afd588e9570c",
+      "previous_sha256": "2c4a9af04c4c29651dc9678b0260bf771ae38531125b0bbe129eddfc18bcba26",
+      "event_sha256": "378c46cf6af1eeb1543277407b18ae94408000750b5f18af125cc7f77f7bfa51"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "378c46cf6af1eeb1543277407b18ae94408000750b5f18af125cc7f77f7bfa51",
+      "event_sha256": "6b54282ea27e7f763b4974a3e461d6bf9785247b81a7573734a7b04c96215366"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "6b54282ea27e7f763b4974a3e461d6bf9785247b81a7573734a7b04c96215366",
+      "event_sha256": "ec12aec1489c68711b0738d2fa8a448c5a82a06a1c6e291e3a263d57cec23e95"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-01",
+    "target_state": "scheduled",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1"
+    ],
+    "rationale": "The examination was scheduled and has been completed."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-01-04",
+    "patient_id": "SYN-L01",
+    "finding_id": "finding-01",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Right upper lobe nodule measures 8 mm."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      }
+    ]
+  },
+  "artifact_sha256": "e5f4c45f5e4c041e602d1529fed14c91c3a82740ec0b43b312afea74f00b1687"
+}

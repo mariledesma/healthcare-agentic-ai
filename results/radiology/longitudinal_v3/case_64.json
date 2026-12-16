@@ -1,0 +1,176 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "closure_requires_human_approval"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1",
+      "reviewed1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "5d86c156d2ab96d84e77bb42b5dd3c900f3e04233b0ada869b61043ec90002e5",
+  "proposal_sha256": "2cc969927f91d2846d61d00713a00d19e0b31bb379562ec49aff7e71bb3fc527",
+  "structural_verification": {
+    "decision": "escalate",
+    "reasons": [
+      "closure_requires_human_approval"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "report1",
+        "recommendation1",
+        "order1",
+        "scheduled1",
+        "performed1",
+        "reviewed1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "5d86c156d2ab96d84e77bb42b5dd3c900f3e04233b0ada869b61043ec90002e5",
+    "proposal_sha256": "2cc969927f91d2846d61d00713a00d19e0b31bb379562ec49aff7e71bb3fc527"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "c30dabb1b2cfd8ce8c8746f6cca428c9064c75afcf9da813bfcd3c6cb5c29b0a",
+      "previous_sha256": null,
+      "event_sha256": "8389835de5af3c444db8818bcc33d48ef741d150bb8df47ddd0a19957a2df0e4"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "8389835de5af3c444db8818bcc33d48ef741d150bb8df47ddd0a19957a2df0e4",
+      "event_sha256": "8a6de0340ecedb6ab4f813af86a83c6986f9484bb7d95027c13fdda3f160a6bc"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "8a6de0340ecedb6ab4f813af86a83c6986f9484bb7d95027c13fdda3f160a6bc",
+      "event_sha256": "134c122e198fd568d058e27dba863b1e6d7e687dfec8789be8876c9f3a322e59"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "134c122e198fd568d058e27dba863b1e6d7e687dfec8789be8876c9f3a322e59",
+      "event_sha256": "bfabd5f7076238d32fbca87d912e214db1c45841f71dd34988fc99fee16898b2"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-05",
+    "target_state": "closed",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1",
+      "reviewed1"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-05-13",
+    "patient_id": "SYN-L05",
+    "finding_id": "finding-05",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left adrenal nodule is present."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist"
+      }
+    ]
+  },
+  "artifact_sha256": "b412aae9b4a744b96a7ecd7a2886d011518e0599805ca64a024b674b303abb78"
+}

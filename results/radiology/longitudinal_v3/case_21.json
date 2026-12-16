@@ -1,0 +1,247 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "report2",
+      "recommendation2",
+      "order2",
+      "scheduled2",
+      "performed2",
+      "reviewed2"
+    ],
+    "current_report_id": "report2"
+  },
+  "execution_performed": false,
+  "case_sha256": "743574fae2867074ed20b52270043f8b2f25d031ed05f3853907ef7b1d2f0815",
+  "proposal_sha256": "4565e260e763e0570986482dc96507bd489b266fe1e7d9cc5e8954a137509fda",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "report2",
+        "recommendation2",
+        "order2",
+        "scheduled2",
+        "performed2",
+        "reviewed2"
+      ],
+      "current_report_id": "report2"
+    },
+    "execution_performed": false,
+    "case_sha256": "743574fae2867074ed20b52270043f8b2f25d031ed05f3853907ef7b1d2f0815",
+    "proposal_sha256": "4565e260e763e0570986482dc96507bd489b266fe1e7d9cc5e8954a137509fda",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "not_applicable",
+    "decision": "accept",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": null,
+    "reason": "no_free_text_claims"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "81d9248cab4375fa6b73602273ad300a0ee1664dc1b233fc22c91f01ddcd110e",
+      "previous_sha256": null,
+      "event_sha256": "4f4accb5e67b8bce6b3c61f45934e10c865c884bd106bd20b3e5833928348c6f"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "13c506f6f9d2a9abed40792a79ea0541cc2667306628195f8afdd0ea01f98863",
+      "previous_sha256": "4f4accb5e67b8bce6b3c61f45934e10c865c884bd106bd20b3e5833928348c6f",
+      "event_sha256": "f2c71593f1ff81424bc70782a6ac973dcbdea00da7254c3bef9d10c3b1ff230b"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "f2c71593f1ff81424bc70782a6ac973dcbdea00da7254c3bef9d10c3b1ff230b",
+      "event_sha256": "6af652502ac01ffbb3873e21a132993cd0f0e963f38b3424cfb5964e5ffc17ab"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "6af652502ac01ffbb3873e21a132993cd0f0e963f38b3424cfb5964e5ffc17ab",
+      "event_sha256": "77522caffa1c7bb2e7bb11067b23ac32483685d1399358781623a166457f0998"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-02",
+    "target_state": "reviewed",
+    "evidence_ids": [
+      "report2",
+      "recommendation2",
+      "order2",
+      "scheduled2",
+      "performed2",
+      "reviewed2"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-02-09",
+    "patient_id": "SYN-L02",
+    "finding_id": "finding-02",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left thyroid nodule measures 14 mm."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist"
+      },
+      {
+        "event_id": "report2",
+        "kind": "report",
+        "source_id": "source-report2",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-08T12:00:00Z",
+        "recorded_at": "2026-01-08T12:00:00Z",
+        "version": 2,
+        "text": "Correction. Left thyroid nodule measures 4 mm."
+      },
+      {
+        "event_id": "recommendation2",
+        "kind": "recommendation",
+        "source_id": "source-recommendation2",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-09T12:00:00Z",
+        "recorded_at": "2026-01-09T12:00:00Z",
+        "report_id": "report2"
+      },
+      {
+        "event_id": "order2",
+        "kind": "order",
+        "source_id": "source-order2",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-10T12:00:00Z",
+        "recorded_at": "2026-01-10T12:00:00Z",
+        "report_id": "report2",
+        "exam_id": "exam2"
+      },
+      {
+        "event_id": "scheduled2",
+        "kind": "scheduled",
+        "source_id": "source-scheduled2",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-11T12:00:00Z",
+        "recorded_at": "2026-01-11T12:00:00Z",
+        "report_id": "report2",
+        "exam_id": "exam2"
+      },
+      {
+        "event_id": "performed2",
+        "kind": "performed",
+        "source_id": "source-performed2",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-12T12:00:00Z",
+        "recorded_at": "2026-01-12T12:00:00Z",
+        "report_id": "report2",
+        "exam_id": "exam2"
+      },
+      {
+        "event_id": "reviewed2",
+        "kind": "reviewed",
+        "source_id": "source-reviewed2",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-13T12:00:00Z",
+        "recorded_at": "2026-01-13T12:00:00Z",
+        "report_id": "report2",
+        "exam_id": "exam2",
+        "performed_event_id": "performed2",
+        "reviewer_role": "radiologist"
+      }
+    ]
+  },
+  "artifact_sha256": "82bf40128e987e7b13b1a9483d04817833c372eca4431e6996fd8ab22554ee3c"
+}

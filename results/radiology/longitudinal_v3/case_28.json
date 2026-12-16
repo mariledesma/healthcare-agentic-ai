@@ -1,0 +1,223 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report2"
+    ],
+    "current_report_id": "report2"
+  },
+  "execution_performed": false,
+  "case_sha256": "6de864d2ce105a0c9e3a117d09faba118d547d6cc8025c6705cedf42135df980",
+  "proposal_sha256": "e6890810020a2a2bc7872f7a7d85a20beb51fd4461de8be7f1fdc5c1e6db6952",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report2"
+      ],
+      "current_report_id": "report2"
+    },
+    "execution_performed": false,
+    "case_sha256": "6de864d2ce105a0c9e3a117d09faba118d547d6cc8025c6705cedf42135df980",
+    "proposal_sha256": "e6890810020a2a2bc7872f7a7d85a20beb51fd4461de8be7f1fdc5c1e6db6952",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "accept",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The source text explicitly states 'Correction. Two lesions are seen in the right kidney.' This directly supports the claim that there are two right renal lesions.",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "report2",
+            "field": "text",
+            "quote": "Correction. Two lesions are seen in the right kidney."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "8892812e4b93abc3d514e2026e88a64bf38c965d545a82d512e79970dd3dbd03",
+      "schema_sha256": "26a13ef739cc468a320f4c85a84469d1eb477536763d3c7b3d39d678cbb25e3c",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The source text explicitly states 'Correction. Two lesions are seen in the right kidney.' This directly supports the claim that there are two right renal lesions.\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 517,
+      "output_tokens": 65,
+      "done_reason": "stop",
+      "server_duration_ns": 11556258275,
+      "runtime_seconds": 11.559512660998735
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report2",
+        "field": "text",
+        "quote": "Correction. Two lesions are seen in the right kidney."
+      }
+    },
+    "schema_version": "quote-catalog-v1"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "5cc94e627e64b648af80da75324dc4f8d4951fd92be59c076b7acdf12659db00",
+      "previous_sha256": null,
+      "event_sha256": "f7645cae33207015119349cd2cdf197187080aec59c42ecc2cc5a98738164235"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "bec666c09a0cc5a05b3a7c95523d21c2c27119a74d011faebed9caef20a31eb0",
+      "previous_sha256": "f7645cae33207015119349cd2cdf197187080aec59c42ecc2cc5a98738164235",
+      "event_sha256": "12041b7839561490b33f324aa3854f6cf12189ecd167b197d5f6166e1574d3c0"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "12041b7839561490b33f324aa3854f6cf12189ecd167b197d5f6166e1574d3c0",
+      "event_sha256": "d8ee5f8c10d60617ac4851b5c3d47e9c2efaee832b7fa05650291fc150c6bbaa"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "d8ee5f8c10d60617ac4851b5c3d47e9c2efaee832b7fa05650291fc150c6bbaa",
+      "event_sha256": "b9df65fb73ee3be9bef873975fa23b40b37331809be1eccac85a1515990cf878"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-03",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report2"
+    ],
+    "rationale": "There are two right renal lesions."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-03-03",
+    "patient_id": "SYN-L03",
+    "finding_id": "finding-03",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Right kidney lesion is solitary."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist"
+      },
+      {
+        "event_id": "report2",
+        "kind": "report",
+        "source_id": "source-report2",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-08T12:00:00Z",
+        "recorded_at": "2026-01-08T12:00:00Z",
+        "version": 2,
+        "text": "Correction. Two lesions are seen in the right kidney."
+      }
+    ]
+  },
+  "artifact_sha256": "d870b2a9b4a4f748eee709cf94e69b1db9ee992b2d01f5241f59b578f9330123"
+}

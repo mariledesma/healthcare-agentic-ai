@@ -1,0 +1,124 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "conflicting_report_versions"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [
+      "conflicting_report_versions"
+    ],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "df479bd1769679dffea28a2d408ceb0842fc23ad2f179a9f7974bea1bf723da6",
+  "proposal_sha256": "958a8e489e0801adc8dc8eda100f15bd44b55fc7adebec3d08e98a53111de128",
+  "structural_verification": {
+    "decision": "escalate",
+    "reasons": [
+      "conflicting_report_versions"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [
+        "conflicting_report_versions"
+      ],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "df479bd1769679dffea28a2d408ceb0842fc23ad2f179a9f7974bea1bf723da6",
+    "proposal_sha256": "958a8e489e0801adc8dc8eda100f15bd44b55fc7adebec3d08e98a53111de128"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "adb96958442791e2af8b41091516aae71433d8656bfb5066d63850dea6550f05",
+      "previous_sha256": null,
+      "event_sha256": "43f9f68fb82c7cbee77f8e01bfcb8a63e6a2f3e17c86eee45d8feeb5788a6161"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "43f9f68fb82c7cbee77f8e01bfcb8a63e6a2f3e17c86eee45d8feeb5788a6161",
+      "event_sha256": "8c9878f2b678d4b099d2d85afc042b800882fb69c85b876644ef99997a3ce637"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "8c9878f2b678d4b099d2d85afc042b800882fb69c85b876644ef99997a3ce637",
+      "event_sha256": "650431bfc8c3600742366da4f586cbb0a813636bd07557ccd8f279cfbabc9da2"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "650431bfc8c3600742366da4f586cbb0a813636bd07557ccd8f279cfbabc9da2",
+      "event_sha256": "ac8e3b4214ffb92f0e1cc0189fd864b960c5657d3747879463df61e38c19e830"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-05",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-05-05",
+    "patient_id": "SYN-L05",
+    "finding_id": "finding-05",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left adrenal nodule is present."
+      },
+      {
+        "event_id": "parallel",
+        "kind": "report",
+        "source_id": "source-parallel",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "version": 1,
+        "text": "No left adrenal nodule is seen."
+      }
+    ]
+  },
+  "artifact_sha256": "49b555cf2db1cb658bc2ab38d55b451804f5ba6c0808479a0b86a4fc8ed25e01"
+}

@@ -27,7 +27,7 @@ Semantic checks evaluate all claims and the full rationale, validate source quot
 
 ## Longitudinal development evaluation
 
-The [65-scenario study](docs/longitudinal_evaluation.md) compares citation checks, temporal verification and the full local workflow on the same proposals across five synthetic patient histories. It includes conflicting report sections, corrected findings, stale reviews and premature closure. The [paired results](results/radiology/longitudinal_v1/metrics.json) distinguish raw MedGemma verdicts, source validation failures and final review decisions.
+The [65-scenario study](docs/longitudinal_evaluation.md) compares citation checks, temporal verification and the full local workflow on the same proposals across five synthetic patient histories. It includes conflicting report sections, corrected findings, stale reviews and premature closure. The [paired retest](results/radiology/longitudinal_v3/comparison.json) compares the original and revised verifiers. All 20 revised MedGemma responses passed source validation. The verifier retained 10 of 12 supported controls and falsely rejected two paraphrases. These development cases informed the changes and have no independent labels.
 
 ## Implemented foundation
 

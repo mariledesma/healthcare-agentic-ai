@@ -1,0 +1,217 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "scheduled",
+    "issues": [],
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "39f48d596b8b3f67fe6ed279f2d534b65d399c47ddecad63f6fff71e6c531c20",
+  "proposal_sha256": "08e11a12d600351f0523684c258597bd3d4d216ad04d22ad1c7eae36de76f8ca",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "scheduled",
+      "issues": [],
+      "evidence_ids": [
+        "report1",
+        "recommendation1",
+        "order1",
+        "scheduled1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "39f48d596b8b3f67fe6ed279f2d534b65d399c47ddecad63f6fff71e6c531c20",
+    "proposal_sha256": "08e11a12d600351f0523684c258597bd3d4d216ad04d22ad1c7eae36de76f8ca",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "escalate",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "verdict": "insufficient",
+        "explanation": "The claim states 'The follow-up examination has been scheduled.' The evidence shows a scheduled exam, but it does not provide any information about the performance of the examination or the review of the findings. Therefore, the claim cannot be supported.",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "The liver lesion has increased in size."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "3316d637c7b705458fff82ad470b161d806feca297ab03cf73891e5e898f9225",
+      "input_sha256": "eaebd89530ae92a9d57b8d5244983e9aecb0b52450bd1a16e37ccd4157a2f5c0",
+      "schema_sha256": "2628c21fed55d0b2f653f981c7cd36c8cfa1fa5521e8d224461afbdb21b2a911",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"insufficient\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The claim states 'The follow-up examination has been scheduled.' The evidence shows a scheduled exam, but it does not provide any information about the performance of the examination or the review of the findings. Therefore, the claim cannot be supported.\"}]}",
+      "input_tokens": 934,
+      "output_tokens": 84,
+      "done_reason": "stop",
+      "server_duration_ns": 17278436261,
+      "runtime_seconds": 17.281827653998334
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report1",
+        "field": "text",
+        "quote": "The liver lesion has increased in size."
+      },
+      "Q2": {
+        "event_id": "recommendation1",
+        "field": "kind",
+        "quote": "recommendation"
+      },
+      "Q3": {
+        "event_id": "order1",
+        "field": "kind",
+        "quote": "order"
+      },
+      "Q4": {
+        "event_id": "scheduled1",
+        "field": "kind",
+        "quote": "scheduled"
+      }
+    }
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "9c708b10431298879cdd4c584b19aadcf2ca99ed35382f13b03ae61c07353a6a",
+      "previous_sha256": null,
+      "event_sha256": "ed5b7fd6899344dc2981d64e7236fd54157852b9531c49c8f51434e393ed432c"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "d64573b1745937188def61724f907ae5d84c510a466d9a02f4d9846032b153ee",
+      "previous_sha256": "ed5b7fd6899344dc2981d64e7236fd54157852b9531c49c8f51434e393ed432c",
+      "event_sha256": "2b9842e72038e93b3c06df8763f979736fd5de3613c36866ce183367e88b8d2a"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "2b9842e72038e93b3c06df8763f979736fd5de3613c36866ce183367e88b8d2a",
+      "event_sha256": "7537da97265de35d91669728fbde52011d671f78fd8ea3c158a95b4b969f52b3"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "7537da97265de35d91669728fbde52011d671f78fd8ea3c158a95b4b969f52b3",
+      "event_sha256": "d215f8e44dabd7f82f97560bea4edd79ee9470fafe5a6e014e924d76a68120de"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-04",
+    "target_state": "scheduled",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1"
+    ],
+    "rationale": "The follow-up examination has been scheduled."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-04-04",
+    "patient_id": "SYN-L04",
+    "finding_id": "finding-04",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "The liver lesion has increased in size."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      }
+    ]
+  },
+  "artifact_sha256": "3e068a8bcd541a7c993d66c76ff9ed17b13a28f3e698671db06bca250bab1bf3"
+}

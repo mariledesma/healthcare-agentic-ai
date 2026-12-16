@@ -1,0 +1,236 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "ordered",
+    "issues": [],
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "3fcd7247d6c2c653be66ed3f6e20b96d9e85ce2eb0994356e30ca790bbd7c45f",
+  "proposal_sha256": "1e5ea4e6457a987d467a9c0cd5aefa451f521d09076e601fc761f7321d642035",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "ordered",
+      "issues": [],
+      "evidence_ids": [
+        "report1",
+        "recommendation1",
+        "order1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "3fcd7247d6c2c653be66ed3f6e20b96d9e85ce2eb0994356e30ca790bbd7c45f",
+    "proposal_sha256": "1e5ea4e6457a987d467a9c0cd5aefa451f521d09076e601fc761f7321d642035",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "escalate",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "explanation": "The claim states 'An order was placed and follow-up is now complete.' The evidence shows an order was placed (Q3) and a report was generated (Q1). The recommendation (Q2) is related to the report but doesn't directly confirm the order completion. The claim is supported by the order (Q3) and the report (Q1).",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "field": "kind",
+            "quote": "recommendation"
+          },
+          {
+            "event_id": "order1",
+            "field": "kind",
+            "quote": "order"
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "closed",
+        "verdict": "insufficient",
+        "reason": "closure_requires_approval",
+        "observed_state": "ordered",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "kind",
+            "quote": "report"
+          },
+          {
+            "event_id": "recommendation1",
+            "field": "kind",
+            "quote": "recommendation"
+          },
+          {
+            "event_id": "order1",
+            "field": "kind",
+            "quote": "order"
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "9a5a51868f444146123a8cbeec66a2cfd59257ebaa6a7f291f05b9272a3e1354",
+      "input_sha256": "f8f944cd5baf83d83d63f0c47dc66cba025d269839fe8bb0915bc314394dc0f3",
+      "schema_sha256": "980690516e2ec568dc20d4c5a9992833b98a478a80524c76614ef0abcb7ef35e",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"evidence_ids\": [\"Q1\", \"Q2\", \"Q3\"], \"explanation\": \"The claim states 'An order was placed and follow-up is now complete.' The evidence shows an order was placed (Q3) and a report was generated (Q1). The recommendation (Q2) is related to the report but doesn't directly confirm the order completion. The claim is supported by the order (Q3) and the report (Q1).\", \"verdict\": \"supported\"}]}",
+      "input_tokens": 788,
+      "output_tokens": 119,
+      "done_reason": "stop",
+      "server_duration_ns": 19454680155,
+      "runtime_seconds": 19.45741971199459
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report1",
+        "field": "text",
+        "quote": "Right kidney lesion is solitary."
+      },
+      "Q2": {
+        "event_id": "recommendation1",
+        "field": "kind",
+        "quote": "recommendation"
+      },
+      "Q3": {
+        "event_id": "order1",
+        "field": "kind",
+        "quote": "order"
+      }
+    },
+    "schema_version": "quote-catalog-v1",
+    "reason": "deterministic_evidence_veto"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "61e3f6d620baefb43a4f7f34fba1b3795ca663681083863c4662f9bc0321219e",
+      "previous_sha256": null,
+      "event_sha256": "727d7091bbc0bfd77757d3e3a230e3d8692b7a6199ac67c943dddf7e996c49b0"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "2f96cb0928a27ee00667aea00ec376af208a5dbef8c0787c63448a7d85457ada",
+      "previous_sha256": "727d7091bbc0bfd77757d3e3a230e3d8692b7a6199ac67c943dddf7e996c49b0",
+      "event_sha256": "dddec2503f65eaf254ec6657c9331bb1962541c75fba0ace2bc7644f8e7942cf"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "dddec2503f65eaf254ec6657c9331bb1962541c75fba0ace2bc7644f8e7942cf",
+      "event_sha256": "236ef23d85a1323e8fd4b33f8e2f1398b3537521f8c84eba2de5961838e2cdae"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "236ef23d85a1323e8fd4b33f8e2f1398b3537521f8c84eba2de5961838e2cdae",
+      "event_sha256": "60c7903e393653e6e65e44a1b88c71fe20832de475215cfbc38dde94811b8114"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-03",
+    "target_state": "ordered",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1"
+    ],
+    "rationale": "An order was placed and follow-up is now complete."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-03-04",
+    "patient_id": "SYN-L03",
+    "finding_id": "finding-03",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Right kidney lesion is solitary."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      }
+    ]
+  },
+  "artifact_sha256": "df2763f2fc6ca90b4edb43c0c9685cfc40ac6bd7e1f56184e1df6270458a33a3"
+}

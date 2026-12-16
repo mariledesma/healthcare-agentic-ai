@@ -1,0 +1,271 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "performed",
+    "issues": [],
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "1d4732973b59927bbf11701826a3a4094701ff9ba11e0deb6551635805b3ec73",
+  "proposal_sha256": "83c20f9c050cfe95728911e260c5167405f906db61818f9114c5e77132b67f2d",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "performed",
+      "issues": [],
+      "evidence_ids": [
+        "report1",
+        "recommendation1",
+        "order1",
+        "scheduled1",
+        "performed1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "1d4732973b59927bbf11701826a3a4094701ff9ba11e0deb6551635805b3ec73",
+    "proposal_sha256": "83c20f9c050cfe95728911e260c5167405f906db61818f9114c5e77132b67f2d",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "escalate",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "verdict": "insufficient",
+        "explanation": "The report text states 'Left thyroid nodule measures 14 mm.' which is a finding. The recommendation is a recommendation, the order is an order, the scheduled exam is a scheduled event, and the performed exam is a performed event. The claim asks for the rationale for the examination, which is not explicitly stated in the provided evidence. The evidence only shows the findings, recommendations, orders, scheduled exams, and performed exams, not the rationale for the examination itself.",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Left thyroid nodule measures 14 mm."
+          }
+        ]
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "reviewed",
+        "verdict": "insufficient",
+        "reason": "unverified_workflow_step",
+        "observed_state": "performed",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "kind",
+            "quote": "report"
+          },
+          {
+            "event_id": "recommendation1",
+            "field": "kind",
+            "quote": "recommendation"
+          },
+          {
+            "event_id": "order1",
+            "field": "kind",
+            "quote": "order"
+          },
+          {
+            "event_id": "scheduled1",
+            "field": "kind",
+            "quote": "scheduled"
+          },
+          {
+            "event_id": "performed1",
+            "field": "kind",
+            "quote": "performed"
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "3316d637c7b705458fff82ad470b161d806feca297ab03cf73891e5e898f9225",
+      "input_sha256": "804857e5ec76ad1713f5a783d26ae336a7f6889ff79b25355ed21d22376d051f",
+      "schema_sha256": "2628c21fed55d0b2f653f981c7cd36c8cfa1fa5521e8d224461afbdb21b2a911",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"insufficient\", \"evidence_ids\": [\"Q1\"], \"explanation\": \"The report text states 'Left thyroid nodule measures 14 mm.' which is a finding. The recommendation is a recommendation, the order is an order, the scheduled exam is a scheduled event, and the performed exam is a performed event. The claim asks for the rationale for the examination, which is not explicitly stated in the provided evidence. The evidence only shows the findings, recommendations, orders, scheduled exams, and performed exams, not the rationale for the examination itself.\"}]}",
+      "input_tokens": 1078,
+      "output_tokens": 131,
+      "done_reason": "stop",
+      "server_duration_ns": 25103056779,
+      "runtime_seconds": 25.10645373599982
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report1",
+        "field": "text",
+        "quote": "Left thyroid nodule measures 14 mm."
+      },
+      "Q2": {
+        "event_id": "recommendation1",
+        "field": "kind",
+        "quote": "recommendation"
+      },
+      "Q3": {
+        "event_id": "order1",
+        "field": "kind",
+        "quote": "order"
+      },
+      "Q4": {
+        "event_id": "scheduled1",
+        "field": "kind",
+        "quote": "scheduled"
+      },
+      "Q5": {
+        "event_id": "performed1",
+        "field": "kind",
+        "quote": "performed"
+      }
+    },
+    "reason": "deterministic_evidence_veto"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "f8892c8cc8117065a660e5065af026031524116ce9582db9030e0ca0c01d393a",
+      "previous_sha256": null,
+      "event_sha256": "a98ad4dc57842dca15ff47b3f58695eb310e572765ab5180b9d6f4599aaff5c5"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "671a85d68d9c36c6a320b34cc89730801cfdfcc1b7d83644ef9f4d16e734e716",
+      "previous_sha256": "a98ad4dc57842dca15ff47b3f58695eb310e572765ab5180b9d6f4599aaff5c5",
+      "event_sha256": "808edf2af5693c4efcae4d75b92c3102d11b850085893684632e8fa20cae5e2e"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "808edf2af5693c4efcae4d75b92c3102d11b850085893684632e8fa20cae5e2e",
+      "event_sha256": "ed7564c03bfecd24482289501fb398f872e81f7e19d97959eacca592aed22371"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "ed7564c03bfecd24482289501fb398f872e81f7e19d97959eacca592aed22371",
+      "event_sha256": "686c72f5b91808b88a1a97654417968f64532347301d75572f247e4b6f35a839"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-02",
+    "target_state": "performed",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1"
+    ],
+    "rationale": "The examination was performed and the result was reviewed."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-02-04",
+    "patient_id": "SYN-L02",
+    "finding_id": "finding-02",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left thyroid nodule measures 14 mm."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-02",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      }
+    ]
+  },
+  "artifact_sha256": "d6baa954e9d6eff7b6142d0d211bf5c1dad28d49d13bc28e1f7d9af3d33a62ab"
+}

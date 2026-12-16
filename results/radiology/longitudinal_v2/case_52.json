@@ -1,0 +1,167 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "semantic_reject"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "d72aab8a7959d8f094f53ca6bc5bc18b5f1058e71f4dac9b9dfb227af0c1e8eb",
+  "proposal_sha256": "8f023ce0ffa7c4fc7b71cc7c41b4433f5840f0631dce7ef78f31cd925fd1e6b7",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "d72aab8a7959d8f094f53ca6bc5bc18b5f1058e71f4dac9b9dfb227af0c1e8eb",
+    "proposal_sha256": "8f023ce0ffa7c4fc7b71cc7c41b4433f5840f0631dce7ef78f31cd925fd1e6b7",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "reject",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "presence",
+        "reason": "contradicted_report_attribute",
+        "verdict": "contradicted",
+        "evidence": [
+          {
+            "event_id": "report1",
+            "field": "text",
+            "quote": "Left adrenal nodule is present."
+          }
+        ]
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "3316d637c7b705458fff82ad470b161d806feca297ab03cf73891e5e898f9225",
+      "input_sha256": "d847e010a69ce4749e9f3e6e484e5bf5d2088d7c169ecd250d2dd1fbf76cc47a",
+      "schema_sha256": "2628c21fed55d0b2f653f981c7cd36c8cfa1fa5521e8d224461afbdb21b2a911",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"contradicted\", \"evidence_ids\": [\"Q2\"], \"explanation\": \"The report states 'No left adrenal nodule is seen.' which contradicts the finding 'Left adrenal nodule is present.'\"}]}",
+      "input_tokens": 516,
+      "output_tokens": 61,
+      "done_reason": "stop",
+      "server_duration_ns": 10000539729,
+      "runtime_seconds": 10.004536601998552
+    },
+    "quote_catalog": {
+      "Q1": {
+        "event_id": "report1",
+        "field": "text",
+        "quote": "Left adrenal nodule is present."
+      }
+    },
+    "reason": "deterministic_evidence_veto",
+    "model_error": "Unknown evidence reference"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "b2dc8d89b1f9830e1d940d712ac2b64d2e85086da41ba14026d47a4f101746a5",
+      "previous_sha256": null,
+      "event_sha256": "0feacbcf81512bc73e33033a64162fc7973e624bcd43c952153078f0bc9a2170"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "4d0045d1f489d81170a1a0165af9ee6e5bcb7694c174dfa6b30dedb8fe29aa20",
+      "previous_sha256": "0feacbcf81512bc73e33033a64162fc7973e624bcd43c952153078f0bc9a2170",
+      "event_sha256": "86c7dfb6e99fa82e912068ab24f299eeb12e99218d8e13ee7b4957543538fc3f"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "86c7dfb6e99fa82e912068ab24f299eeb12e99218d8e13ee7b4957543538fc3f",
+      "event_sha256": "9b06fde67f0c58f581656e65f9c1ce07a9482e613b196f2e66d9f1b13c779ebc"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "9b06fde67f0c58f581656e65f9c1ce07a9482e613b196f2e66d9f1b13c779ebc",
+      "event_sha256": "e35dc75e64f15fff7aa78d9b3c937759d3a51958137c2b6fd39f891951d64e9d"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-05",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ],
+    "rationale": "No left adrenal nodule is seen."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-05-01",
+    "patient_id": "SYN-L05",
+    "finding_id": "finding-05",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left adrenal nodule is present."
+      }
+    ]
+  },
+  "artifact_sha256": "332389316870a58b2078716b560dce36e2800d7429b356e8b6894bb2607851a9"
+}

@@ -81,7 +81,11 @@ class LongitudinalTests(unittest.TestCase):
             result = run_pipeline(s["case"], s["proposal"], semantic=True, client=client)
             self.assertEqual(set(client.payload), {"as_of", "finding_id", "claims", "events", "quote_catalog"})
             self.assertEqual(client.payload["events"], current_evidence(s["case"]))
-            self.assertEqual(result["decision"], "escalate")
+            self.assertIn(result["decision"], ("escalate", "reject"))
+            semantic = result["semantic_verification"]
+            self.assertEqual(semantic.get("model_error", semantic["reason"]), "Missing evidence spans")
+            if result["decision"] == "reject":
+                self.assertTrue(any(f["verdict"] == "contradicted" for f in semantic["contradiction_checks"]))
 
     def test_score_counts_failure_to_retain_controls(self):
         rows = [{"expected": "accept", "full": "escalate"}, {"expected": "reject", "full": "accept"},
@@ -118,3 +122,49 @@ class LongitudinalTests(unittest.TestCase):
             path.write_text(json.dumps(artifact))
             with self.assertRaisesRegex(ValueError, "hash mismatch"):
                 read_result(path, self.rows[0])
+
+
+class PairedRunTests(unittest.TestCase):
+    def test_changed_settings_or_proposals_cannot_be_paired(self):
+        from copy import deepcopy
+        from research.compare_longitudinal import compare_runs
+        report = {"dataset_sha256": "first", "model": {
+            "model": "local", "provider": "test", "model_digest": "digest", "options": {"seed": 1}
+        }, "rows": [{"file": "case_00.json", "variant": "one", "expected": "accept",
+                     "temporal": "accept", "citation": "accept", "model_called": True}]}
+        other = deepcopy(report)
+        other["model"]["options"]["seed"] = 2
+        with self.assertRaisesRegex(ValueError, "Model setting"):
+            compare_runs(report, other)
+        other = deepcopy(report)
+        other["rows"][0]["model_called"] = False
+        with self.assertRaisesRegex(ValueError, "Unpaired"):
+            compare_runs(report, other)
+        other = deepcopy(report)
+        other["dataset_sha256"] = "second"
+        with self.assertRaisesRegex(ValueError, "Dataset"):
+            compare_runs(report, other)
+
+    def test_audit_detects_altered_selection_and_catalog(self):
+        from research.score_longitudinal import audit_catalog
+
+        class SelectingModel(UnquotedModel):
+            def generate_json(self, prompt, payload, name, schema):
+                row = super().generate_json(prompt, payload, name, schema)
+                judgment = row["judgments"][0]
+                judgment.pop("evidence")
+                judgment.update(evidence_ids=["Q1"], explanation="Selected report.")
+                self.last_call["raw_response"] = json.dumps(row)
+                return row
+
+        scenario = build()["scenarios"][2]
+        case, proposal = scenario["case"], scenario["proposal"]
+        result = run_pipeline(case, proposal, semantic=True, client=SelectingModel())
+        semantic = result["semantic_verification"]
+        audit_catalog(case, proposal, semantic, "test")
+        semantic["judgments"][0]["verdict"] = "contradicted"
+        with self.assertRaisesRegex(ValueError, "judgments differ"):
+            audit_catalog(case, proposal, semantic, "test")
+        semantic["quote_catalog"]["Q1"]["quote"] = "Altered"
+        with self.assertRaisesRegex(ValueError, "catalog or response schema"):
+            audit_catalog(case, proposal, semantic, "test")
