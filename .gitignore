@@ -221,3 +221,6 @@ __marimo__/
 
 # Runtime radiology audit records
 results/radiology/audit/
+
+results/radiology/audit_v2/
+results/radiology/audit_v3/

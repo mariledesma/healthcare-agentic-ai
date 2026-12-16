@@ -1,6 +1,6 @@
 # Radiology research phases
 
-The current stage is Phase 1. Some Phase 2 components are already implemented on the radiology branch. The local holdout is an engineering checkpoint for those components. It does not replace the final study.
+The project is at the Phase 2 to Phase 3 decision point. The [local pilot report](pilot_c_results.md) documents completed engineering checks, model failures and remaining conditions. The commercial comparison has not run.
 
 | Phase | Models | Work and decision point | Planned API spend |
 |---|---|---|---:|

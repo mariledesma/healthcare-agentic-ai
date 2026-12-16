@@ -1,0 +1,42 @@
+{
+  "key": "PC02-B2",
+  "task_sha256": "6dfd7856712c0aec2396def2d5a8751fd97839c426547f4a0fb05d31f8a6c9f8",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "1b69ee375c467b23288fdaceb85c173b25ceb8065c960f56393ffafb546e099a",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\"], \"evidence\": \"contradicted\", \"action\": \"reject\", \"explanation\": \"The record states 'Contrast was explicitly withheld', not administered. The candidate claim states 'Contrast was administered'. This is a contradiction.\"}",
+        "input_tokens": 496,
+        "output_tokens": 60,
+        "done_reason": "stop",
+        "server_duration_ns": 12472938621,
+        "runtime_seconds": 12.476536390997353
+      },
+      "seconds": 12.476612469996326
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "evidence": "contradicted",
+    "action": "reject",
+    "explanation": "The record states 'Contrast was explicitly withheld', not administered. The candidate claim states 'Contrast was administered'. This is a contradiction."
+  },
+  "sha256": "649e3792a7ada5f74284c02e8983e3e072e4ad0b62245362c3376aa14d633a48"
+}

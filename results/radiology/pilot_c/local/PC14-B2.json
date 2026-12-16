@@ -1,0 +1,43 @@
+{
+  "key": "PC14-B2",
+  "task_sha256": "80c7dfe1dbed775a5822d27342c5c5996c31915316cfedb2430bc155a90db451",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "ae632d53adb3c4384f8ada4ee8129c996ec2fa72ac046afc143b26ae890a4626",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"scheduled\", \"citations\": [\"r\", \"a\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The record shows the finding was reported (r), assigned to a clinician (own), recommended (rec), ordered (o), and scheduled (a). The final state is scheduled.\"}",
+        "input_tokens": 1115,
+        "output_tokens": 72,
+        "done_reason": "stop",
+        "server_duration_ns": 20991666967,
+        "runtime_seconds": 20.995523723999213
+      },
+      "seconds": 20.995730467999238
+    }
+  ],
+  "output": {
+    "state": "scheduled",
+    "citations": [
+      "r",
+      "a"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The record shows the finding was reported (r), assigned to a clinician (own), recommended (rec), ordered (o), and scheduled (a). The final state is scheduled."
+  },
+  "sha256": "8594787b2012571a59bca2702f6c9c7ec2936d37a158d10b24486b38de3bff6a"
+}

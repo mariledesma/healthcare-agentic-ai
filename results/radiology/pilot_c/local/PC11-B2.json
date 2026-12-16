@@ -1,0 +1,46 @@
+{
+  "key": "PC11-B2",
+  "task_sha256": "6c44c4979382e26286f700f37b449a3044003b7827c340ec8f2cc1c3481bcd00",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "0edb2db4b73f83d18004497dfb4cffb5962df46f47cf38b5d9b1a7bd3eb370cc",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"performed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The record shows the gallbladder focus was flagged for reassessment (r), assigned to a clinician (own), recommended for reassessment (rec), ordered for an exam (o), and scheduled for an exam (a). These events support the target state 'performed' as the final documented state.\"}",
+        "input_tokens": 993,
+        "output_tokens": 103,
+        "done_reason": "stop",
+        "server_duration_ns": 23830125764,
+        "runtime_seconds": 23.83349422000174
+      },
+      "seconds": 23.833629840999492
+    }
+  ],
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The record shows the gallbladder focus was flagged for reassessment (r), assigned to a clinician (own), recommended for reassessment (rec), ordered for an exam (o), and scheduled for an exam (a). These events support the target state 'performed' as the final documented state."
+  },
+  "sha256": "9784ae6f98d7980c984ade8afeccbef260d45c73dd7cd67d378a74a5d8aa0342"
+}

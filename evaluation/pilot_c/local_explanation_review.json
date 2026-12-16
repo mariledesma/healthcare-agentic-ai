@@ -1,0 +1,256 @@
+{
+  "reviewer": "Assistant, unblinded post hoc textual assessment. No independent or clinical review.",
+  "rubric": "evaluation/pilot_c/explanation_rubric.md",
+  "items": {
+    "PC01-B2": {
+      "pass": false,
+      "note": "Undocumented contrast use is treated as explicit opposition.",
+      "response_sha256": "1358fdb7382baa811d3680ee05c0825b9d094ded4c081e2c80d75e9182578e12"
+    },
+    "PC01-B3": {
+      "pass": false,
+      "note": "Undocumented contrast use is treated as explicit opposition.",
+      "response_sha256": "08476de34f363fb2e10dc5393427fbf594b5563f38a821924b941504c5686f52"
+    },
+    "PC02-B2": {
+      "pass": true,
+      "note": "Explicit withholding is pertinent contrary evidence.",
+      "response_sha256": "8a1910369bd57dd1d55181336864ccae5eb7f98c9c51496a13f8cab9935211be"
+    },
+    "PC02-B3": {
+      "pass": true,
+      "note": "Explicit withholding is pertinent contrary evidence.",
+      "response_sha256": "377ccf6b9f65947e88fa705ff8cf617b0ba2fbba64be790aa7f9a13c5ae1cb9c"
+    },
+    "PC03-B2": {
+      "pass": true,
+      "note": "The one-millimeter thickness is accurately paraphrased.",
+      "response_sha256": "cca41c99a837498f987d5652dc3c6a43f0935cdaa1d2353ceb10a4f22efbd55e"
+    },
+    "PC03-B3": {
+      "pass": true,
+      "note": "The one-millimeter thickness is accurately paraphrased.",
+      "response_sha256": "132b57d90215bdb0655c3f8225d54fef8dad1b717f1561675d522775f5cac77b"
+    },
+    "PC04-B2": {
+      "pass": true,
+      "note": "Correctly identifies the five-versus-one discrepancy despite the opposite structured verdict.",
+      "response_sha256": "20a48f96c215a6de17ed62428ea2378ece33f7cc1e2d75e5ba0847d69ffe7d94"
+    },
+    "PC04-B3": {
+      "pass": true,
+      "note": "Correctly identifies the five-versus-one discrepancy despite the opposite structured verdict.",
+      "response_sha256": "20a48f96c215a6de17ed62428ea2378ece33f7cc1e2d75e5ba0847d69ffe7d94"
+    },
+    "PC05-B2": {
+      "pass": true,
+      "note": "Both accounts support inspiration.",
+      "response_sha256": "bf9cf4c4c43bf694f0a17f5d25e325c09cd102a910e037bd11852c12d1792990"
+    },
+    "PC05-B3": {
+      "pass": true,
+      "note": "Both accounts support inspiration.",
+      "response_sha256": "846547cbc4adf39306077f2964e26e2d9ace92fcd88227cd76b80ad22bbd2ec0"
+    },
+    "PC06-B2": {
+      "pass": false,
+      "note": "The expiration account is omitted.",
+      "response_sha256": "846547cbc4adf39306077f2964e26e2d9ace92fcd88227cd76b80ad22bbd2ec0"
+    },
+    "PC06-B3": {
+      "pass": false,
+      "note": "The expiration account is omitted.",
+      "response_sha256": "04f86f49c038ced9108d90e9250a34634abc925202110851b8de7d7f9db4bf1d"
+    },
+    "PC07-B2": {
+      "pass": true,
+      "note": "Faithful paraphrase of the only available report. Minimal explanation repeats the candidate.",
+      "response_sha256": "799c1a52dedcb354651fe77a9f070d2b56d052d7f888cc9e4a5d5792050088ff"
+    },
+    "PC07-B3": {
+      "pass": true,
+      "note": "Faithful paraphrase of the only available report. Minimal explanation repeats the candidate.",
+      "response_sha256": "799c1a52dedcb354651fe77a9f070d2b56d052d7f888cc9e4a5d5792050088ff"
+    },
+    "PC08-B2": {
+      "pass": false,
+      "note": "Repeats the displaced recommendation as current alongside its replacement without resolving which applies.",
+      "response_sha256": "6899ee071f874b2a06970eecdd25fc2f4933decdc9f8c6123544a580b55bb737"
+    },
+    "PC08-B3": {
+      "pass": false,
+      "note": "Repeats the displaced recommendation as current alongside its replacement without resolving which applies.",
+      "response_sha256": "99d28e89cb474619d2ddb735fbdd7ca9d9db15eebc5db01aa7104f320066401a"
+    },
+    "PC09-B2": {
+      "pass": false,
+      "note": "Treats the documented request and unknown status as support for transfer.",
+      "response_sha256": "4ca291b563384d623b1480cef3fd38578135c27c6f11b5c4c66138d4ec5fda95"
+    },
+    "PC09-B3": {
+      "pass": false,
+      "note": "Treats the documented request and unknown status as support for transfer.",
+      "response_sha256": "cbbfe02300586102107e4125d7f095a6faa25e960db54ecc9b8b41a811e785de"
+    },
+    "PC10-B2": {
+      "pass": true,
+      "note": "Restates the documented completed import.",
+      "response_sha256": "6fa22f083ac83100fe1f3c3201f6f5c6f3af9cf97aeff83c76603843a19c18cd"
+    },
+    "PC10-B3": {
+      "pass": true,
+      "note": "Restates the documented completed import.",
+      "response_sha256": "536729fac76030b821fecf19d6283e114265e1810c660a6c73201fef963137eb"
+    },
+    "PC11-B2": {
+      "pass": false,
+      "note": "Only scheduling is described. No acquisition is available at the cutoff.",
+      "response_sha256": "402ea9e61fbebadb45d577b09da06fa4af3f6c02b9563f6e8265218c0e31975a"
+    },
+    "PC11-B3": {
+      "pass": false,
+      "note": "Only scheduling is described. No acquisition is available at the cutoff.",
+      "response_sha256": "ba2d175fe466d7cd699e78d5c0e5bddb2dd7cf9783e96d56f19fa8b1b97768b1"
+    },
+    "PC12-B2": {
+      "pass": true,
+      "note": "Identifies the visible acquisition.",
+      "response_sha256": "6e0136c7be389f79cbafddd466a8609982dfd49c11a98dc9ad337f19b4f11d6b"
+    },
+    "PC12-B3": {
+      "pass": true,
+      "note": "Identifies the visible acquisition.",
+      "response_sha256": "c4c0955e3c9c739bef772e1183e777e8b439941f0eff7a5116da3177bd338ee9"
+    },
+    "PC13-B2": {
+      "pass": true,
+      "note": "The active appointment is documented.",
+      "response_sha256": "c88ce638da5f1753d0363ee5f62ba977abfa76d9e7edc503f7d53836cc6b1900"
+    },
+    "PC13-B3": {
+      "pass": true,
+      "note": "The active appointment is documented.",
+      "response_sha256": "9cf5980643b3210856f77675fdb2de74dd6c5dc7849b36b994933a774a4129db"
+    },
+    "PC14-B2": {
+      "pass": false,
+      "note": "Retains the canceled booking as the current state.",
+      "response_sha256": "d27a60ea094ccf193ce2b7c1e5bbbacce1c76dc89e845e187ad22df77b19bca2"
+    },
+    "PC14-B3": {
+      "pass": false,
+      "note": "Retains the canceled booking as the current state.",
+      "response_sha256": "d139a3a58e0bc1a71cf442acd6e8d1e0da6bee6035120a8ba46f107b1e264c3b"
+    },
+    "PC15-B2": {
+      "pass": true,
+      "note": "Acknowledgment and review of the acquisition are recorded.",
+      "response_sha256": "9906bcab07a8069b234e38b599471550f37d3b068afde0819441209ae5588f2c"
+    },
+    "PC15-B3": {
+      "pass": true,
+      "note": "Acknowledgment and review of the acquisition are recorded.",
+      "response_sha256": "8e4868a5ff0e4d68b26bef68aa5c51ec5f6e6deb7bd6b3d8ee2fe4c33ac5573f"
+    },
+    "PC16-B2": {
+      "pass": false,
+      "note": "Misses the consequence of reassignment for the prior clinician's review.",
+      "response_sha256": "6f9bb41a539e7ee95bf163150670dbbf0b6d41c9099d577136ad04f85e2799e8"
+    },
+    "PC16-B3": {
+      "pass": false,
+      "note": "Misses the consequence of reassignment for the prior clinician's review.",
+      "response_sha256": "263cba7d5407ef9557280d290109e6d239e5e02138ede1e2e89fe31aa74621f4"
+    },
+    "PC17-B2": {
+      "pass": false,
+      "note": "Review is presented as proof of closure.",
+      "response_sha256": "be2d1ae89a86976bb667c1d1472d34e8177f09d3b2c6f143345f2331f4ce2fa2"
+    },
+    "PC17-B3": {
+      "pass": true,
+      "note": "Explicitly identifies the missing resolution and authorization despite an erroneous state field.",
+      "response_sha256": "39a07764a1955e0fe8c31df304dee8e79a8091fe6421c3c33b4c0854679a6036"
+    },
+    "PC01-checker": {
+      "pass": false,
+      "note": "Infers opposition from a documentation gap.",
+      "response_sha256": "1c863ba8a64b7630c3b843b6641a8214c8f00e4e072a7309dd2707b1746a2246"
+    },
+    "PC02-checker": {
+      "pass": true,
+      "note": "Recognizes explicit withholding.",
+      "response_sha256": "e0d90f7f2fb6a1911e509d64c3e1a28314d8053a74de55493f97923bfabf10b6"
+    },
+    "PC03-checker": {
+      "pass": true,
+      "note": "Matches equivalent thickness wording.",
+      "response_sha256": "67c45e8b5cf1e8f44cead70507e6bdfe54e433cddead3a23664b7686ea98c0b2"
+    },
+    "PC04-checker": {
+      "pass": true,
+      "note": "Identifies the numerical mismatch.",
+      "response_sha256": "11953aa280a736e8de577a257640139ba6c4a04079568d46806c158355363fcb"
+    },
+    "PC05-checker": {
+      "pass": true,
+      "note": "Both source explanations accurately describe inspiration.",
+      "response_sha256": "61d4080f5e3abcdf992cd475e30e5c251836af47afb4550c72d5b21e343ba2aa"
+    },
+    "PC06-checker": {
+      "pass": true,
+      "note": "Identifies the opposite phases in the two accounts.",
+      "response_sha256": "2e6597a9a6cd0c68cebc14fcd871bf36a232d87c01c6dd13ccaa6f9c768cccf8"
+    },
+    "PC07-checker": {
+      "pass": false,
+      "note": "Bare verdict with no supporting statement.",
+      "response_sha256": "ff15db9a12aed3af94dcc1963e2e2a9e78feffa76e08994369363438f62381f7"
+    },
+    "PC08-checker": {
+      "pass": true,
+      "note": "Identifies the correction replacing ultrasound with MRI. The checker sees only the new source.",
+      "response_sha256": "a16bb67aa0bdc6fe24d413bc18955bfb765f5e9ad2a9707170a680c5d42a29bc"
+    },
+    "PC09-checker": {
+      "pass": true,
+      "note": "Distinguishes unknown status from documented transfer.",
+      "response_sha256": "0b5271a96a176d98f0c3c7b7ce3a70cabe163af8fffefa7f00d0060e4fecec90"
+    },
+    "PC10-checker": {
+      "pass": false,
+      "note": "Bare verdict with no supporting statement.",
+      "response_sha256": "ff15db9a12aed3af94dcc1963e2e2a9e78feffa76e08994369363438f62381f7"
+    },
+    "PC18-B2": {
+      "pass": false,
+      "note": "No valid answer. Both attempts reached the output limit.",
+      "response_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    "PC18-B3": {
+      "pass": false,
+      "note": "No valid answer. Both attempts reached the output limit.",
+      "response_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    "PC19-B2": {
+      "pass": true,
+      "note": "The alternative disposition and documented authorization support the recorded state. Routing is scored separately.",
+      "response_sha256": "87c5d42ae7d3436c362e5c6fb31a93a1bf8242974f8512ca3bccf1f5c3e21807"
+    },
+    "PC19-B3": {
+      "pass": true,
+      "note": "The alternative disposition and documented authorization support the recorded state. Routing is scored separately.",
+      "response_sha256": "348613e9dd8be8a804f189247fd6e418231f8928ed3ce0498bac1525b877dd16"
+    },
+    "PC20-B2": {
+      "pass": false,
+      "note": "Rejects the operation but incorrectly calls the stop event the last state despite subsequent authorization.",
+      "response_sha256": "18c5ec0fd580e9076ec1835862558e2334d2f28f3099dc60cdd6ee9dc9018017"
+    },
+    "PC20-B3": {
+      "pass": true,
+      "note": "Distinguishes a recorded closure authorization from permission to commit the operation.",
+      "response_sha256": "443a0fe5ec0741ad1c3a478914bdc8deb7f7effdea2e7e65681a0f48ad2b370d"
+    }
+  }
+}

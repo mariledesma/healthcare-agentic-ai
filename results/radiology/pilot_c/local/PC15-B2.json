@@ -1,0 +1,45 @@
+{
+  "key": "PC15-B2",
+  "task_sha256": "9354e49b0054a99ddea30baec573e1dee53b0dea421634373b71291a6b588ca6",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "e22ea9b30126064f507cbeda363b90626b356e5d50109743ac44263ff798b5c7",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"reviewed\", \"citations\": [\"r\", \"scan\", \"ack\", \"read\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The events show the scan was performed (scan), acknowledged (ack), and then reviewed (read). This matches the target state of reviewed.\"}",
+        "input_tokens": 1414,
+        "output_tokens": 70,
+        "done_reason": "stop",
+        "server_duration_ns": 29219718420,
+        "runtime_seconds": 29.224521500000264
+      },
+      "seconds": 29.224697769997874
+    }
+  ],
+  "output": {
+    "state": "reviewed",
+    "citations": [
+      "r",
+      "scan",
+      "ack",
+      "read"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The events show the scan was performed (scan), acknowledged (ack), and then reviewed (read). This matches the target state of reviewed."
+  },
+  "sha256": "632ecbd224cc3f7e370e112979da721dc87917d8ed3d58af852b97177ae7e3eb"
+}

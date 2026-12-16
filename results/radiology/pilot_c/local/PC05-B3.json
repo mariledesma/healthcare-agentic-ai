@@ -1,0 +1,43 @@
+{
+  "key": "PC05-B3",
+  "task_sha256": "fef1105d266715a559502e8c43e32ae22d0d6aaf0cb981b2b9677331d947a5fd",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "4a7400fc1e84a226791cf15a1fbf552db56ca248aacc3a47e2de3b5f99fd5bb2",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\", \"n\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The evidence indicates the acquisition occurred during inspiration.\"}",
+        "input_tokens": 646,
+        "output_tokens": 45,
+        "done_reason": "stop",
+        "server_duration_ns": 12571879550,
+        "runtime_seconds": 12.57606067499728
+      },
+      "seconds": 12.576185167999938
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "n"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The evidence indicates the acquisition occurred during inspiration."
+  },
+  "sha256": "98d49d6b3cd37a05285c995e986b0c49e8f691218e05a2576f495ff0cfaa58dc"
+}

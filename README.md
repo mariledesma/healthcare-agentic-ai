@@ -4,7 +4,11 @@ Working paper: **Evidence-Grounded Governance of Agentic AI for Closed-Loop Mana
 
 This branch studies whether structured, temporal evidence permits an agent's proposed workflow state. The implementation combines a bounded deterministic controller with local model generation and model-assisted semantic checks. It is a research prototype, not a clinically validated tracker. It accepts independently synthetic records only and executes no clinical actions.
 
-## Research checkpoint
+## Current research checkpoint
+
+See the [20-scenario MedGemma pilot results](docs/pilot_c_results.md) and [reproduction and Claude operating protocol](docs/pilot_c_protocol.md). The archived run includes failed attempts. The new `POST /radiology/v3/verify-patient` research endpoint accepts a synthetic v2 case and a list of proposals. It scopes evidence to each finding. No commercial run has been authorized.
+
+## Earlier research checkpoint
 
 Read the [research progress report](docs/research_progress.md) for the recovered experiment, explanation audit, temporal ablations, pilot limitations and proposed research distinction. The original verifier and its holdout remain reproducible. The separate `POST /radiology/v2/verify` research route accepts a synthetic version 2 case and a proposal. An optional atomic `claim` triggers local evidence interpretation. The study roster is server-side. The endpoint performs no clinical actions.
 

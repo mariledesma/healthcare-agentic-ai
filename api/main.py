@@ -54,3 +54,22 @@ def verify_longitudinal(request: LongitudinalRequest):
                       audit_directory="results/radiology/audit_v2")
     except (ValueError, TypeError, KeyError, AttributeError) as error:
         raise HTTPException(status_code=422, detail="Invalid synthetic longitudinal input") from error
+
+
+class PatientVerificationRequest(BaseModel):
+    model_config = {"extra": "forbid"}
+    case: dict
+    proposals: list[dict]
+
+
+@app.post("/radiology/v3/verify-patient")
+def verify_patient_route(request: PatientVerificationRequest):
+    """Verify synthetic finding-scoped assertions with local inference and no clinical writes."""
+    from llm.research_providers import local_provider
+    from research.governance_c import verify_patient
+    from research.temporal_study import ROSTER
+    try:
+        return verify_patient(request.case, request.proposals, ROSTER, local_provider(),
+                              audit_directory="results/radiology/audit_v3")
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise HTTPException(status_code=422, detail="Invalid synthetic patient or proposal") from error
