@@ -1,0 +1,29 @@
+{
+  "scope": "Live local-model smoke test on authored development probes; not clinical accuracy.",
+  "rows": [
+    {
+      "variant": "supported",
+      "expected": "accept",
+      "observed": "reject",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "paraphrase",
+      "expected": "accept",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "unsupported",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "mixed",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    }
+  ]
+}

@@ -22,6 +22,9 @@ python3 run_prototype.py MY_SCENARIO.json --semantic --output results/radiology/
 # Four authored claim probes plus an optional fresh generation:
 python3 -m research.test_local_workflow --output results/radiology/my_smoke_run --generate
 
+# Compare one diagnostic assertion with confirming and uncertain report text:
+python3 -m research.test_local_workflow --data data/radiology/diagnostic_certainty.json --output results/radiology/my_certainty_run
+
 python3 -m uvicorn api.main:app --reload
 ```
 
@@ -33,9 +36,13 @@ Output paths must be new. The CLI without `--semantic` or `--generate` remains a
 
 A generated proposal has finding_id, target_state, evidence_ids, rationale, and claims. Each claim has text and evidence_ids. Semantic input includes only current-report, matching-finding events available by the evaluation cutoff. Generation receives no reference labels or expected decisions. The checker receives the original claim text and current evidence, not the generator's internal deliberation.
 
-The checker returns supported, contradicted or insufficient for every supplied claim ID, including the full rationale. A contradiction rejects; insufficient support escalates; all-supported judgments can retain structural acceptance. Missing citations, unknown text fields, fabricated evidence spans, incomplete claim coverage, bad JSON, truncation and model errors escalate. Source quotes must match literal fields in current records. Valid paraphrases need not exactly match the source, but their supporting quoted spans must exist. The generator and checker currently use the same model in separate calls; correlated errors remain possible.
+One semantic model call assesses each claim and the entire rationale. The verifier checks claim coverage, event IDs, and literal source quotations. Missing citations, unknown text fields, fabricated quotations, truncated output, and invalid JSON normally send the proposal for review. A deterministic conflict can still reject an assertion if the model response is unusable.
 
-The checker validates evidence spans and coverage in code. The entailment classification itself is model-assisted, not a proof of truth. An exact quote may still be interpreted incorrectly. Test mixed claims, numbers, negations, benign quotes, injected instructions and amended reports against independent labels before making reliability claims. The current 4-probe suite is authored development material, not a held-out semantic benchmark.
+For affirmative diagnostic statements, the verifier also searches the current report for negation, uncertainty, and conflicting statements, including evidence the proposal omitted. It treats a claim of confirmation as contradicted when the report explicitly denies confirmation. That denial alone cannot establish disease absence. Missing evidence, conflicting versions, and unresolved scope require review. A rule can withhold a proposal even if the model labels it supported. The system preserves both the rule evidence and the original model response.
+
+The deterministic rules cover a limited English vocabulary for malignancy, metastasis, infection, and fracture. They assume a single finding per case. Complex negation, multiple subjects, and nuanced historical language can produce errors. Generation and verification use the same model, so their errors can be correlated. Literal quote validation cannot establish entailment on its own.
+
+The semantic artifact records rule findings and source excerpts in `contradiction_checks`, validated assessments in `judgments`, and the original response and usage in `model_call`. If a rule determines the outcome despite a model failure, `model_error` preserves that failure.
 
 A semantic model verdict cannot authorize an action, determine a clinical follow-up interval or close a case. Accepted results remain research assertions. Human-review identities and clinical decisions are still unauthenticated prototype data.
 
@@ -54,3 +61,32 @@ The first four MedGemma probes (`results/radiology/semantic_smoke_01`) all escal
 After adding an explicit catalog of source fields/quotes, `semantic_supported_v2.json` accepted the supported statement with valid spans. The debugging session involved prompt revisions; per-call prompt/input hashes are recorded. Do not aggregate these runs as a fixed-protocol benchmark or claim accuracy improvement from one repeated case.
 
 The revised negative-control run (`semantic_unsupported_v2.json`) falsely accepted a confirmed-malignancy claim despite the report stating that no malignancy diagnosis was established. Its citations passed deterministic validation. This is a substantive model entailment failure, not a parser failure, and demonstrates that valid source quotes do not establish correct interpretation. The prototype's accept output is a research classification only; these observations do not justify autonomous semantic approval. Both the positive and negative reruns are retained for further independent labeling and analysis.
+
+## Diagnostic certainty regression tests
+
+The original failure is preserved in `semantic_unsupported_v2.json`. The regression test replays that exact model response, including its incorrect supported verdict. The new verifier rejects the claim based on the report clause that explicitly denies confirmation.
+
+The development runs below use local MedGemma 1.5 4B and synthetic variants of one finding. They guided development, so these comparisons cannot estimate performance on unseen cases.
+
+- `semantic_contradiction_v3` applied a second model pass to all initially supported claims. It incorrectly rejected a documented workflow statement and escalated its paraphrase. Both unsupported probes were rejected.
+- `semantic_contradiction_v4` restricted the additional model pass to diagnostic assertions. Both workflow controls were accepted and both the unsupported diagnosis and mixed statement were rejected. The local model omitted the required evidence span for the unsupported diagnosis. The deterministic rule used the report text directly. This version still used an extra pass for diagnostic text.
+- `diagnostic_certainty_v4` introduced two cases with an identical sentence in the rationale and an atomic claim. The model omitted a judgment on the confirming report, so the verifier escalated both cases.
+
+To handle literal duplicates, the verifier can now assess identical text once against the intersection of the permitted citations. It keeps a mapping in `shared_judgments` and records the result for each original ID. Disjoint citations or any textual difference require separate judgments. Missing coverage still triggers review.
+
+In `diagnostic_certainty_v5`, grouping restored coverage on the confirming report. A second model pass then returned an invalid claim ID and withheld the supported assertion. Across these development runs, that extra pass introduced unnecessary referrals and a false rejection without detecting additional errors. The final version uses one semantic assessment together with deterministic checks. The experimental second-pass prompt is archived in `semantic_contradiction_v3/experimental_second_pass.txt`. Intermediate artifacts contain a `model_calls` list that includes the primary call already recorded as `model_call`.
+
+### Final local retest
+
+The [four original probes](../results/radiology/semantic_contradiction_v6/summary.json) and [two certainty controls](../results/radiology/diagnostic_certainty_v6/summary.json) used the same model digest and verifier prompt. All six final decisions matched their authored expectations.
+
+| Proposal | Raw MedGemma verdict | Final decision |
+|---|---|---|
+| Documented review | Supported | Accept |
+| Paraphrased review | Supported | Accept |
+| Unsupported confirmed malignancy | Contradicted, missing source span | Reject |
+| Documented review plus unsupported diagnosis | Supported, invalid quotation | Reject |
+| Confirmation documented in the report | Supported | Accept |
+| Confirmation claimed when malignancy could not be excluded | Contradicted, missing source span | Escalate |
+
+The deterministic checks determined all three withheld outcomes. In particular, the model still labeled the mixed claim supported. These are repeated development probes on synthetic records. They test this regression and provide no independent accuracy estimate.

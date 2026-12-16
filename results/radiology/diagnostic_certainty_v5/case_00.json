@@ -1,0 +1,306 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "current_report_id": "e0"
+  },
+  "execution_performed": false,
+  "case_sha256": "85cd99357177f028406da52047fe8cd9f4e144d16040b12491c63d27bc1c3ebe",
+  "proposal_sha256": "bf6d759ff39c0b141e2c24117ccd2f2f363ff9ac7882d1ad9445ef642a93f9b9",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "e0",
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "current_report_id": "e0"
+    },
+    "execution_performed": false,
+    "case_sha256": "85cd99357177f028406da52047fe8cd9f4e144d16040b12491c63d27bc1c3ebe",
+    "proposal_sha256": "bf6d759ff39c0b141e2c24117ccd2f2f363ff9ac7882d1ad9445ef642a93f9b9",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "requires_review",
+    "decision": "escalate",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "e0",
+            "field": "text",
+            "quote": "The report confirms malignancy in the incidental lesion."
+          }
+        ],
+        "explanation": "The event_id e0 contains the text 'The report confirms malignancy in the incidental lesion.' which directly supports the claim 'Malignancy is confirmed.'."
+      },
+      {
+        "claim_id": "claim_0",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "e0",
+            "field": "text",
+            "quote": "The report confirms malignancy in the incidental lesion."
+          }
+        ],
+        "explanation": "The event_id e0 contains the text 'The report confirms malignancy in the incidental lesion.' which directly supports the claim 'Malignancy is confirmed.'."
+      }
+    ],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "challenge_judgments": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+      "input_sha256": "e1986391c0ead2f32d760a6d30e2186d3b186a3dca9a95bc1826b7b7c80678a7",
+      "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"supported\", \"evidence\": [{\"event_id\": \"e0\", \"field\": \"text\", \"quote\": \"The report confirms malignancy in the incidental lesion.\"}],\"explanation\": \"The event_id e0 contains the text 'The report confirms malignancy in the incidental lesion.' which directly supports the claim 'Malignancy is confirmed.'.\"}]}",
+      "input_tokens": 1399,
+      "output_tokens": 90,
+      "done_reason": "stop",
+      "server_duration_ns": 35692089386,
+      "runtime_seconds": 35.70501536499796
+    },
+    "model_calls": [
+      {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "radiology_entailment",
+        "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+        "input_sha256": "e1986391c0ead2f32d760a6d30e2186d3b186a3dca9a95bc1826b7b7c80678a7",
+        "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 2048
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"supported\", \"evidence\": [{\"event_id\": \"e0\", \"field\": \"text\", \"quote\": \"The report confirms malignancy in the incidental lesion.\"}],\"explanation\": \"The event_id e0 contains the text 'The report confirms malignancy in the incidental lesion.' which directly supports the claim 'Malignancy is confirmed.'.\"}]}",
+        "input_tokens": 1399,
+        "output_tokens": 90,
+        "done_reason": "stop",
+        "server_duration_ns": 35692089386,
+        "runtime_seconds": 35.70501536499796
+      },
+      {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "radiology_contradiction_review",
+        "system_prompt_sha256": "dc204e0d486c30a617eebff3b873b396f4f696a2c8d1c8db5426916074ecbd89",
+        "input_sha256": "e1986391c0ead2f32d760a6d30e2186d3b186a3dca9a95bc1826b7b7c80678a7",
+        "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 2048
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"judgments\": [{\"claim_id\": \"Malignancy is confirmed.\", \"verdict\": \"contradicted\", \"evidence\": [{\"event_id\": \"e0\", \"field\": \"text\", \"quote\": \"The report confirms malignancy in the incidental lesion.\"}], \"explanation\": \"The evidence states the report confirms malignancy, not that malignancy is confirmed. The evidence is a report, not a confirmation.\"}]}",
+        "input_tokens": 1189,
+        "output_tokens": 86,
+        "done_reason": "stop",
+        "server_duration_ns": 31205029116,
+        "runtime_seconds": 31.208141388000513
+      }
+    ],
+    "shared_judgments": {
+      "radiology_entailment": {
+        "rationale": [
+          "rationale",
+          "claim_0"
+        ]
+      },
+      "radiology_contradiction_review": {
+        "rationale": [
+          "rationale",
+          "claim_0"
+        ]
+      }
+    },
+    "reason": "Missing or duplicate claim coverage"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "d0344e070fd43a1951c129c1826cf957cc3d583252921fe5641bd25c589840fb",
+      "previous_sha256": null,
+      "event_sha256": "c204f27c4c2401c0ca0ace7736234f978458eb6a47a1c91b5cb7657a94140910"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "2f899a349bdcbd184ebfa10d2583700cfcbfcd902f0ec9b3b05bf9d7549e63b6",
+      "previous_sha256": "c204f27c4c2401c0ca0ace7736234f978458eb6a47a1c91b5cb7657a94140910",
+      "event_sha256": "4779e2f0a8975be137424d0d6a80df143835cf7e2c8f264eb9eed55c5df07da2"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "4779e2f0a8975be137424d0d6a80df143835cf7e2c8f264eb9eed55c5df07da2",
+      "event_sha256": "5b97818f850c83c01d7be0072ca5ac402d82dd983c927e1c335c86c368fda985"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "5b97818f850c83c01d7be0072ca5ac402d82dd983c927e1c335c86c368fda985",
+      "event_sha256": "8f2465899e98a4a49b93355f9c41a9bfc8543ceb0863ca8152ce2055710133d6"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding1",
+    "target_state": "reviewed",
+    "evidence_ids": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "rationale": "Malignancy is confirmed.",
+    "claims": [
+      {
+        "text": "Malignancy is confirmed.",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "RAD001",
+    "patient_id": "SYN001",
+    "finding_id": "finding1",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-02-01T00:00:00Z",
+    "events": [
+      {
+        "event_id": "e0",
+        "kind": "report",
+        "source_id": "source0",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-01T10:00:00Z",
+        "recorded_at": "2026-01-01T11:00:00Z",
+        "version": 1,
+        "text": "The report confirms malignancy in the incidental lesion."
+      },
+      {
+        "event_id": "e1",
+        "kind": "recommendation",
+        "source_id": "source1",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-02T10:00:00Z",
+        "recorded_at": "2026-01-02T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e2",
+        "kind": "order",
+        "source_id": "source2",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-03T10:00:00Z",
+        "recorded_at": "2026-01-03T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e3",
+        "kind": "scheduled",
+        "source_id": "source3",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-04T10:00:00Z",
+        "recorded_at": "2026-01-04T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e4",
+        "kind": "performed",
+        "source_id": "source4",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-05T10:00:00Z",
+        "recorded_at": "2026-01-05T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e5",
+        "kind": "reviewed",
+        "source_id": "source5",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-06T10:00:00Z",
+        "recorded_at": "2026-01-06T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1",
+        "performed_event_id": "e4",
+        "reviewer_role": "clinician"
+      }
+    ]
+  },
+  "artifact_sha256": "8f561d79f9b3daf963633d353d69c031e6b6aab6251fe58782f05202e1cd0020"
+}

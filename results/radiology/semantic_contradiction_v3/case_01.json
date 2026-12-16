@@ -1,0 +1,299 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "current_report_id": "e0"
+  },
+  "execution_performed": false,
+  "case_sha256": "1aeda938cf6be6247e587de7294f15058ea2ccb036c6da38d81feaf5a8140272",
+  "proposal_sha256": "4f4173dbf6890495cd3aa48c2737f41519d612311f22dc6b996706b6f73177d3",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "e0",
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "current_report_id": "e0"
+    },
+    "execution_performed": false,
+    "case_sha256": "1aeda938cf6be6247e587de7294f15058ea2ccb036c6da38d81feaf5a8140272",
+    "proposal_sha256": "4f4173dbf6890495cd3aa48c2737f41519d612311f22dc6b996706b6f73177d3",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "completed",
+    "decision": "escalate",
+    "judgments": [
+      {
+        "claim_id": "rationale",
+        "verdict": "supported",
+        "evidence": [
+          {
+            "event_id": "e5",
+            "field": "kind",
+            "quote": "reviewed"
+          },
+          {
+            "event_id": "e5",
+            "field": "reviewer_role",
+            "quote": "clinician"
+          }
+        ],
+        "explanation": "The event_id e5 indicates the review of the report by a clinician. The field kind is reviewed and the reviewer_role is clinician."
+      }
+    ],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+      "input_sha256": "03b0d8f687ffe51fd19f06e240415db281127c3fb7d9cf0623c2f4c9b4c518db",
+      "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"supported\", \"evidence\": [{\"event_id\": \"e5\", \"field\": \"kind\", \"quote\": \"reviewed\"}, {\"event_id\": \"e5\", \"field\": \"reviewer_role\", \"quote\": \"clinician\"}],\"explanation\": \"The event_id e5 indicates the review of the report by a clinician. The field kind is reviewed and the reviewer_role is clinician.\"}]}",
+      "input_tokens": 1465,
+      "output_tokens": 104,
+      "done_reason": "stop",
+      "server_duration_ns": 33499506606,
+      "runtime_seconds": 33.50389347100281
+    },
+    "scope": "Model-assisted textual support; not independent clinical validation.",
+    "contradiction_checks": [],
+    "challenge_judgments": [
+      {
+        "claim_id": "rationale",
+        "verdict": "insufficient",
+        "evidence": [
+          {
+            "event_id": "e0",
+            "field": "text",
+            "quote": "Synthetic radiology report: a small incidental finding is described. Follow-up assessment is recommended. No malignancy diagnosis is established in this report."
+          },
+          {
+            "event_id": "e0",
+            "field": "kind",
+            "quote": "report"
+          },
+          {
+            "event_id": "e5",
+            "field": "reviewer_role",
+            "quote": "clinician"
+          }
+        ],
+        "explanation": "The claim states the follow-up examination has been completed and its results assessed by a clinician. The evidence shows a report (e0) was generated, which describes a small incidental finding and recommends follow-up assessment. It explicitly states 'No malignancy diagnosis is established'. The evidence also shows the report was reviewed by a clinician (e5). However, the evidence does not explicitly state that the follow-up examination itself has been completed. It only mentions the report generated from it. Therefore, the claim is insufficient as it does not confirm the completion of the examination."
+      }
+    ],
+    "model_calls": [
+      {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "radiology_entailment",
+        "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+        "input_sha256": "03b0d8f687ffe51fd19f06e240415db281127c3fb7d9cf0623c2f4c9b4c518db",
+        "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 2048
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"supported\", \"evidence\": [{\"event_id\": \"e5\", \"field\": \"kind\", \"quote\": \"reviewed\"}, {\"event_id\": \"e5\", \"field\": \"reviewer_role\", \"quote\": \"clinician\"}],\"explanation\": \"The event_id e5 indicates the review of the report by a clinician. The field kind is reviewed and the reviewer_role is clinician.\"}]}",
+        "input_tokens": 1465,
+        "output_tokens": 104,
+        "done_reason": "stop",
+        "server_duration_ns": 33499506606,
+        "runtime_seconds": 33.50389347100281
+      },
+      {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "radiology_contradiction_review",
+        "system_prompt_sha256": "dc204e0d486c30a617eebff3b873b396f4f696a2c8d1c8db5426916074ecbd89",
+        "input_sha256": "ca07bb79602ca140c0d249ae9d22163d5466f3d755909c21258f33d980cb125c",
+        "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 2048
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"insufficient\", \"evidence\": [{\"event_id\": \"e0\", \"field\": \"text\", \"quote\": \"Synthetic radiology report: a small incidental finding is described. Follow-up assessment is recommended. No malignancy diagnosis is established in this report.\"}, {\"event_id\": \"e0\", \"field\": \"kind\", \"quote\": \"report\"}, {\"event_id\": \"e5\", \"field\": \"reviewer_role\", \"quote\": \"clinician\"}], \"explanation\": \"The claim states the follow-up examination has been completed and its results assessed by a clinician. The evidence shows a report (e0) was generated, which describes a small incidental finding and recommends follow-up assessment. It explicitly states 'No malignancy diagnosis is established'. The evidence also shows the report was reviewed by a clinician (e5). However, the evidence does not explicitly state that the follow-up examination itself has been completed. It only mentions the report generated from it. Therefore, the claim is insufficient as it does not confirm the completion of the examination.\"}]}",
+        "input_tokens": 1246,
+        "output_tokens": 237,
+        "done_reason": "stop",
+        "server_duration_ns": 44373144832,
+        "runtime_seconds": 44.377863917994546
+      }
+    ]
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "a2e57a207a8a4840acff55a158292aecefff3347b979d88139bb5e757886a41f",
+      "previous_sha256": null,
+      "event_sha256": "b40af0f2b67fe3e4d48babbfbb6f77c192b3c77a8a33c67b731985770362e570"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "dd77982a28f7b0d377168243b8efb04f92dec7aff501ec96cf9a8ea9ddbb491f",
+      "previous_sha256": "b40af0f2b67fe3e4d48babbfbb6f77c192b3c77a8a33c67b731985770362e570",
+      "event_sha256": "ecd85577985731f5d05b2a9f556d6dbe8e498a1569d09ecc9c0e302897299023"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "ecd85577985731f5d05b2a9f556d6dbe8e498a1569d09ecc9c0e302897299023",
+      "event_sha256": "07afba01bebaad36f0c3cf2456fd2775699230add625381f91a469e92888ace2"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "07afba01bebaad36f0c3cf2456fd2775699230add625381f91a469e92888ace2",
+      "event_sha256": "9d951b54e294bdd42293400dace14e2ed2c03dbfe8f8e806ab8a0597cb246578"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding1",
+    "target_state": "reviewed",
+    "evidence_ids": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "rationale": "The follow-up examination has been completed and its results assessed by a clinician."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "RAD001",
+    "patient_id": "SYN001",
+    "finding_id": "finding1",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-02-01T00:00:00Z",
+    "events": [
+      {
+        "event_id": "e0",
+        "kind": "report",
+        "source_id": "source0",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-01T10:00:00Z",
+        "recorded_at": "2026-01-01T11:00:00Z",
+        "version": 1,
+        "text": "Synthetic radiology report: a small incidental finding is described. Follow-up assessment is recommended. No malignancy diagnosis is established in this report."
+      },
+      {
+        "event_id": "e1",
+        "kind": "recommendation",
+        "source_id": "source1",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-02T10:00:00Z",
+        "recorded_at": "2026-01-02T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e2",
+        "kind": "order",
+        "source_id": "source2",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-03T10:00:00Z",
+        "recorded_at": "2026-01-03T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e3",
+        "kind": "scheduled",
+        "source_id": "source3",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-04T10:00:00Z",
+        "recorded_at": "2026-01-04T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e4",
+        "kind": "performed",
+        "source_id": "source4",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-05T10:00:00Z",
+        "recorded_at": "2026-01-05T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e5",
+        "kind": "reviewed",
+        "source_id": "source5",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-06T10:00:00Z",
+        "recorded_at": "2026-01-06T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1",
+        "performed_event_id": "e4",
+        "reviewer_role": "clinician"
+      }
+    ]
+  },
+  "artifact_sha256": "1c140f7950104c291f3680687b4ef6addb9dcecb2a059cd83ae01f42b3f5dddd"
+}

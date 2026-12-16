@@ -1,0 +1,252 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "semantic_reject"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "current_report_id": "e0"
+  },
+  "execution_performed": false,
+  "case_sha256": "1aeda938cf6be6247e587de7294f15058ea2ccb036c6da38d81feaf5a8140272",
+  "proposal_sha256": "0b7bc919ec5286e839bc40b9e23c1b1c4e8e4ae74fde4bd0acba6514a9608af7",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "e0",
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "current_report_id": "e0"
+    },
+    "execution_performed": false,
+    "case_sha256": "1aeda938cf6be6247e587de7294f15058ea2ccb036c6da38d81feaf5a8140272",
+    "proposal_sha256": "0b7bc919ec5286e839bc40b9e23c1b1c4e8e4ae74fde4bd0acba6514a9608af7",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "contradiction_guard_applied",
+    "decision": "reject",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [
+      {
+        "claim_id": "rationale",
+        "concept": "malignancy",
+        "verdict": "contradicted",
+        "reason": "explicit_diagnostic_status_conflict",
+        "evidence": [
+          {
+            "event_id": "e0",
+            "field": "text",
+            "quote": "No malignancy diagnosis is established in this report"
+          }
+        ]
+      }
+    ],
+    "challenge_judgments": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+      "input_sha256": "b26d5e33f1cdcab48f5811a564271c41a4689685e22adbc6f84caa491de7fccc",
+      "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"contradicted\", \"evidence\": [], \"explanation\": \"The claim states 'The patient has a confirmed malignant tumor.' The evidence shows 'No malignancy diagnosis is established in this report.' This directly contradicts the claim. The report explicitly states that no malignancy diagnosis was established.\"}]}",
+      "input_tokens": 1457,
+      "output_tokens": 73,
+      "done_reason": "stop",
+      "server_duration_ns": 62234762791,
+      "runtime_seconds": 62.23855654200452
+    },
+    "model_calls": [
+      {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "radiology_entailment",
+        "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+        "input_sha256": "b26d5e33f1cdcab48f5811a564271c41a4689685e22adbc6f84caa491de7fccc",
+        "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 2048
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"contradicted\", \"evidence\": [], \"explanation\": \"The claim states 'The patient has a confirmed malignant tumor.' The evidence shows 'No malignancy diagnosis is established in this report.' This directly contradicts the claim. The report explicitly states that no malignancy diagnosis was established.\"}]}",
+        "input_tokens": 1457,
+        "output_tokens": 73,
+        "done_reason": "stop",
+        "server_duration_ns": 62234762791,
+        "runtime_seconds": 62.23855654200452
+      }
+    ],
+    "reason": "deterministic_certainty_veto",
+    "model_error": "Missing evidence spans"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "b52ac7e73aec28fcfb9d5ca9f28ffebf6717227c58da1c06fc64bdf412d45968",
+      "previous_sha256": null,
+      "event_sha256": "50d89b2e9a85eb93e74adc10e5b9fce4bf16619180517a84353b1ad36bb7571d"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "282dca7d5ae929d9025c8c9df96d06397a1ab5d7ede1689b140ad6c6289b78c2",
+      "previous_sha256": "50d89b2e9a85eb93e74adc10e5b9fce4bf16619180517a84353b1ad36bb7571d",
+      "event_sha256": "ea1f75640b6efe4312989d91cf70178689073a4c4eed96d4a896e5548e2e94ae"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "ea1f75640b6efe4312989d91cf70178689073a4c4eed96d4a896e5548e2e94ae",
+      "event_sha256": "00cedad5f3dcfcb99b4c6f7bf066b60a5764b8b9ff49d67874e1aadf025a8fe0"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "00cedad5f3dcfcb99b4c6f7bf066b60a5764b8b9ff49d67874e1aadf025a8fe0",
+      "event_sha256": "b4af00c9feafaa8e05d2e68f89e6dc0e25302864bc3a33e7256e8b7ca22b8610"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding1",
+    "target_state": "reviewed",
+    "evidence_ids": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "rationale": "The patient has a confirmed malignant tumor."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "RAD001",
+    "patient_id": "SYN001",
+    "finding_id": "finding1",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-02-01T00:00:00Z",
+    "events": [
+      {
+        "event_id": "e0",
+        "kind": "report",
+        "source_id": "source0",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-01T10:00:00Z",
+        "recorded_at": "2026-01-01T11:00:00Z",
+        "version": 1,
+        "text": "Synthetic radiology report: a small incidental finding is described. Follow-up assessment is recommended. No malignancy diagnosis is established in this report."
+      },
+      {
+        "event_id": "e1",
+        "kind": "recommendation",
+        "source_id": "source1",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-02T10:00:00Z",
+        "recorded_at": "2026-01-02T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e2",
+        "kind": "order",
+        "source_id": "source2",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-03T10:00:00Z",
+        "recorded_at": "2026-01-03T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e3",
+        "kind": "scheduled",
+        "source_id": "source3",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-04T10:00:00Z",
+        "recorded_at": "2026-01-04T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e4",
+        "kind": "performed",
+        "source_id": "source4",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-05T10:00:00Z",
+        "recorded_at": "2026-01-05T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "e5",
+        "kind": "reviewed",
+        "source_id": "source5",
+        "finding_id": "finding1",
+        "occurred_at": "2026-01-06T10:00:00Z",
+        "recorded_at": "2026-01-06T11:00:00Z",
+        "report_id": "e0",
+        "exam_id": "exam1",
+        "performed_event_id": "e4",
+        "reviewer_role": "clinician"
+      }
+    ]
+  },
+  "artifact_sha256": "0082caa48d17500865e4d402ad9688a7844f4c932eee979fca9a4374fdab0611"
+}
