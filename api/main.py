@@ -34,3 +34,23 @@ def generate_route(request:GenerationRequest):
     try:return run_pipeline(request.case,audit_directory='results/radiology/audit',generate=True)
     except (ValueError,TypeError,KeyError,AttributeError) as error:
         raise HTTPException(status_code=422,detail='Invalid case or local model configuration') from error
+
+
+class LongitudinalRequest(BaseModel):
+    model_config = {"extra": "forbid"}
+    case: dict
+    proposal: dict
+
+
+@app.post("/radiology/v2/verify")
+def verify_longitudinal(request: LongitudinalRequest):
+    """Synthetic research only. The client cannot specify the roster or a paid provider."""
+    from llm.research_providers import local_provider
+    from research.longitudinal import govern
+    from research.temporal_study import ROSTER
+
+    try:
+        return govern(request.case, request.proposal, ROSTER, client=local_provider(),
+                      audit_directory="results/radiology/audit_v2")
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise HTTPException(status_code=422, detail="Invalid synthetic longitudinal input") from error

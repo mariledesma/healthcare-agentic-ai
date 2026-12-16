@@ -191,3 +191,12 @@ class PreservationTests(unittest.TestCase):
         a, b = [prepare(provider, "fixture") for provider in ("anthropic", "openai")]
         self.assertEqual(a["outbound_requests"] + b["outbound_requests"], 0)
         self.assertEqual([r["input_sha256"] for r in a["pairs"]], [r["input_sha256"] for r in b["pairs"]])
+
+
+class ProgressClaimTests(unittest.TestCase):
+    def test_scheduled_assertion_cannot_smuggle_performance(self):
+        row = development()[4]
+        proposal = {**row["proposal"], "claim": "The examination was scheduled and completed."}
+        result = govern(row["case"], proposal, ROSTER, MockProvider(output("supports")))
+        self.assertEqual(result["action"], "clarify")
+        self.assertEqual(result["semantic"]["unverified_steps"], ["performed"])

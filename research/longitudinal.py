@@ -3,6 +3,7 @@ from dataclasses import dataclass, field
 from evaluation.audit_logger import AuditLogger
 from policy.policy_engine import PolicyEngine
 from research.provenance import digest
+from research.claim_checks import asserted_steps
 from research.radiology import timestamp, validate
 from research.relations import assess
 
@@ -226,7 +227,18 @@ def govern(case, proposal, roster, client=None, audit_directory=None):
         semantic = assess(proposal["claim"], h.sources, client)
         category = semantic["classification"]
         links = set(proposal["evidence_ids"])
-        if category == "supported" and not any(r["relation"] == "supports" and r["event_id"] in links
+        # Text cannot attest to a later step than the active linked chain.
+        documented = {h.active[key]["kind"] for key in h.chain
+                      if key in links and h.active[key].get("exam_id") == h.exam and h.exam}
+        if "external_confirmed" in documented:
+            documented.add("performed")
+        if h.state not in ("acknowledged", "reviewed"):
+            documented.discard("reviewed")
+        missing = asserted_steps(proposal["claim"]) - documented
+        if category == "supported" and missing:
+            action, reason = "clarify", "undocumented_progress"
+            semantic["unverified_steps"] = sorted(missing)
+        elif category == "supported" and not any(r["relation"] == "supports" and r["event_id"] in links
                                                for r in semantic["evidence"]):
             action, reason = "clarify", "uncited_support"
         elif semantic["status"] == "failed":
