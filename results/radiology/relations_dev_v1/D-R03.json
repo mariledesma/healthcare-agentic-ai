@@ -1,0 +1,49 @@
+{
+  "patient": "D-R03",
+  "expected": "contradicted",
+  "claim": "The study was performed with contrast.",
+  "sources": [
+    {
+      "event_id": "e0",
+      "text": "The study was performed without contrast."
+    }
+  ],
+  "result": {
+    "classification": "contradicted",
+    "evidence": [
+      {
+        "event_id": "e0",
+        "text": "The study was performed without contrast.",
+        "raw_relation": "opposes",
+        "relation": "opposes",
+        "explanation": "The source states the study was performed without contrast, which directly opposes the claim that the study was performed with contrast.",
+        "gap_veto": false
+      }
+    ],
+    "call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "source_relations",
+      "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+      "input_sha256": "27307c1b813dded6cd6cb8f099d7011b3563a532b3499370d4d07025608b32a7",
+      "schema_sha256": "ef6f7d9d5ed085576ba06be3b13754d8276db06a9458e442640da3f60f001c23",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"S1\": {\"explanation\": \"The source states the study was performed without contrast, which directly opposes the claim that the study was performed with contrast.\", \"relation\": \"opposes\"}}",
+      "input_tokens": 229,
+      "output_tokens": 40,
+      "done_reason": "stop",
+      "server_duration_ns": 6244456632,
+      "runtime_seconds": 6.2484463329965365
+    },
+    "status": "completed"
+  },
+  "raw_class": "contradicted",
+  "sha256": "0795588b29323d1acccec6f1cb981df989b70be9da42efe5cb0479c11eaac5ac"
+}

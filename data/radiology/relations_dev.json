@@ -1,0 +1,14 @@
+[
+  ["D-R01","supported","The final impression describes a calcified focus.",["A calcified focus is described in the final impression."]],
+  ["D-R02","insufficient","The examination used contrast.",["Contrast administration status is not documented."]],
+  ["D-R03","contradicted","The study was performed with contrast.",["The study was performed without contrast."]],
+  ["D-R04","conflicting","The procedure was completed under sedation.",["Sedation was used for this procedure.","This procedure was completed without sedation."]],
+  ["D-R05","insufficient","The addendum was signed by the attending.",["The addendum is present. Signature information is unavailable."]],
+  ["D-R06","supported","The lesion is described as cystic.",["The described lesion is fluid-filled and cystic."]],
+  ["D-R07","conflicting","The current examination was acquired supine.",["Current examination acquired supine.","The same examination was acquired prone, not supine."]],
+  ["D-R08","contradicted","The final recommendation is for CT.",["The final recommendation specifically replaces CT with sonography."]],
+  ["D-R09","insufficient","The patient attended the comparison visit.",["The appointment was offered. Attendance is unknown."]],
+  ["D-R10","contradicted","The specimen was labeled B.",["Specimen label A was used instead of B."]],
+  ["D-R11","supported","A comparison study is available.",["The prior study is available for comparison."]],
+  ["D-R12","conflicting","The report was signed electronically.",["The report was signed electronically.","The report was signed on paper only, with no electronic signature."]]
+]

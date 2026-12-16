@@ -1,0 +1,49 @@
+{
+  "patient": "D-R06",
+  "expected": "supported",
+  "claim": "The lesion is described as cystic.",
+  "sources": [
+    {
+      "event_id": "e0",
+      "text": "The described lesion is fluid-filled and cystic."
+    }
+  ],
+  "result": {
+    "classification": "supported",
+    "evidence": [
+      {
+        "event_id": "e0",
+        "text": "The described lesion is fluid-filled and cystic.",
+        "raw_relation": "supports",
+        "relation": "supports",
+        "explanation": "The source text explicitly states the lesion is fluid-filled and cystic.",
+        "gap_veto": false
+      }
+    ],
+    "call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "source_relations",
+      "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+      "input_sha256": "e6ce202fba7c343cc5fbc82d8510b177ce49d5e8f0565524363a10e5c87ecfe1",
+      "schema_sha256": "ef6f7d9d5ed085576ba06be3b13754d8276db06a9458e442640da3f60f001c23",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"S1\": {\"explanation\": \"The source text explicitly states the lesion is fluid-filled and cystic.\", \"relation\": \"supports\"}}",
+      "input_tokens": 232,
+      "output_tokens": 30,
+      "done_reason": "stop",
+      "server_duration_ns": 5773640828,
+      "runtime_seconds": 5.777241834999586
+    },
+    "status": "completed"
+  },
+  "raw_class": "supported",
+  "sha256": "a328d08387f32f0d55f9d6c925ddf81643a624eb48283350b6d5259028e48ffb"
+}

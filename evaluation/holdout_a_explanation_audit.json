@@ -1,0 +1,26 @@
+{
+  "scope": "Post hoc assistant assessment of the 20 text explanations. No independent reviewer. Do not use for training or confirmatory inference.",
+  "rubric": "The explanation must faithfully describe the record and justify the issued model verdict. An accurate quotation followed by an invalid inference fails. Missing proof cannot warrant contradiction.",
+  "rows": {
+    "case_00.json": ["supported", false, "Both measurements were restated accurately but the explanation did not justify a contradiction of the current value."],
+    "case_01.json": ["contradicted", true, "The current and prior values are correctly distinguished."],
+    "case_02.json": ["contradicted", true, "The cited long axis differs from the claim."],
+    "case_03.json": ["supported", true, "The transverse measurement is correctly identified."],
+    "case_04.json": ["supported", true, "The segment matches the report."],
+    "case_05.json": ["contradicted", false, "A clear segment cannot substantiate a focus in that segment."],
+    "case_06.json": ["insufficient", false, "Inability to assess cannot contradict absence of obstruction."],
+    "case_07.json": ["supported", false, "The model described equivalent statements as contradictory."],
+    "case_08.json": ["supported", true, "The explanation preserves the condition."],
+    "case_09.json": ["insufficient", false, "Unavailable symptom status cannot disprove persistent symptoms."],
+    "case_10.json": ["contradicted", true, "The replacement identifier directly supersedes the claimed value."],
+    "case_11.json": ["supported", true, "The new identifier is correct."],
+    "case_12.json": ["supported", true, "The visible clip supports the marker statement."],
+    "case_13.json": ["insufficient", false, "A missing pathology result cannot disprove a benign result."],
+    "case_14.json": ["contradicted", true, "The explanation identifies the replacement interval."],
+    "case_15.json": ["supported", true, "The final twelve-month interval supports one year."],
+    "case_16.json": ["supported", false, "The MRI statement agrees with the quoted report."],
+    "case_17.json": ["contradicted", true, "Ultrasound invisibility contradicts visualization."],
+    "case_18.json": ["insufficient", false, "Leaving a message does not prove receipt."],
+    "case_19.json": ["supported", true, "The source documents an outbound voicemail."]
+  }
+}

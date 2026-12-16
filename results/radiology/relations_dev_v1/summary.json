@@ -1,0 +1,33 @@
+{
+  "scope": "Synthetic development examples only",
+  "dataset_sha256": "6419fd75fc0b5516cb56193ad47710385aa1f4550f6bd9394f6f2c19bcbe74f5",
+  "model": {
+    "ready": true,
+    "model": "medgemma1.5:4b",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c"
+  },
+  "n": 12,
+  "validated": 12,
+  "failed": 0,
+  "correct": 11,
+  "raw_correct": 9,
+  "confusion": {
+    "conflicting": {
+      "conflicting": 3
+    },
+    "contradicted": {
+      "contradicted": 3
+    },
+    "insufficient": {
+      "insufficient": 2,
+      "supported": 1
+    },
+    "supported": {
+      "supported": 3
+    }
+  },
+  "input_tokens": 2849,
+  "output_tokens": 520,
+  "runtime_seconds": 88.98308283799997,
+  "cost_usd": null
+}
