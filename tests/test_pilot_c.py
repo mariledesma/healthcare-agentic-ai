@@ -153,8 +153,9 @@ class EvidenceSafety(unittest.TestCase):
             log.assert_called_once()
 
 
+@patch("research.run_pilot_c.subprocess.check_output", return_value="offline-fixture")
 class CommercialReplay(unittest.TestCase):
-    def test_offline_interruption_retry_invalid_schema_scoring_and_tamper(self):
+    def test_offline_interruption_retry_invalid_schema_scoring_and_tamper(self, _git):
         import contextlib
         import io
         from research.run_pilot_c import collect
@@ -193,7 +194,7 @@ class CommercialReplay(unittest.TestCase):
             with self.assertRaises(ValueError):
                 score(path)
 
-    def test_canary_and_resume_offline(self):
+    def test_canary_and_resume_offline(self, _git):
         import contextlib
         import io
         from research.portable_pilot import main

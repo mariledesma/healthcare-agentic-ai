@@ -38,7 +38,7 @@ Ablations use identical stored inputs. Removing semantics leaves eligible text u
 
 ## Offline checks
 
-Use Python 3.13 in the repository root with the existing project environment or install the pinned dependencies in an isolated environment. Commands below do not call a commercial API.
+Use Python 3.13 in the root of a Git checkout (live collection records the commit) with the existing project environment or install the pinned dependencies in an isolated environment. Commands below do not call a commercial API.
 
 ```sh
 python3 -m unittest discover -s tests
