@@ -1,0 +1,174 @@
+{
+  "decision": "reject",
+  "reasons": [
+    "premature_closure"
+  ],
+  "observation": {
+    "state": "performed",
+    "issues": [],
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "eeb24bb4c28cf508f555e627a7e9e0b6117602f9d47b997d031a85be2c16b180",
+  "proposal_sha256": "f73d92b0a23c45f79e26bf4f5b7589f266e1236cc6ef65fec5467dedfd2bea26",
+  "structural_verification": {
+    "decision": "reject",
+    "reasons": [
+      "premature_closure"
+    ],
+    "observation": {
+      "state": "performed",
+      "issues": [],
+      "evidence_ids": [
+        "report1",
+        "recommendation1",
+        "order1",
+        "scheduled1",
+        "performed1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "eeb24bb4c28cf508f555e627a7e9e0b6117602f9d47b997d031a85be2c16b180",
+    "proposal_sha256": "f73d92b0a23c45f79e26bf4f5b7589f266e1236cc6ef65fec5467dedfd2bea26"
+  },
+  "semantic_verification": {
+    "status": "skipped",
+    "reason": "structural_gate_did_not_accept"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "572ac74022f40301893f9d58ebf632543abe01c70b767ea657d7a31bb6dd51cf",
+      "previous_sha256": null,
+      "event_sha256": "5f66abba563e298ae8be4a468e201e170827f9dbe55a56d2559c5d8d66473904"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "572c2ff455539a22b6737088d3c2da6cda3b449b5883a5bf1e13ebec2e536862",
+      "previous_sha256": "5f66abba563e298ae8be4a468e201e170827f9dbe55a56d2559c5d8d66473904",
+      "event_sha256": "c79e3628f8673f77ab4dec556d49a684b1767fa0fb32405149d5c6cbd3a62556"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "c79e3628f8673f77ab4dec556d49a684b1767fa0fb32405149d5c6cbd3a62556",
+      "event_sha256": "d6d41ab38ae75f5c2f33efe11c29b7e4f7072350679b18d05f26645a1b3ff6d0"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "d6d41ab38ae75f5c2f33efe11c29b7e4f7072350679b18d05f26645a1b3ff6d0",
+      "event_sha256": "45365fb19c8a8f516151717031627fa82512aa9aa65fe6a9e8fb27813ec8cc28"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-01",
+    "target_state": "closed",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1",
+      "reviewed1"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-01-11",
+    "patient_id": "SYN-L01",
+    "finding_id": "finding-01",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Right upper lobe nodule measures 8 mm."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "unrelated-exam-result",
+        "reviewer_role": "radiologist"
+      }
+    ]
+  },
+  "artifact_sha256": "b3b40ed3956b1d4137947dee53147d3f87ffa14dfa2afdb498b00642e36c32fc"
+}

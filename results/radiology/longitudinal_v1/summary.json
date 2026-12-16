@@ -1,0 +1,395 @@
+{
+  "scope": "Live local-model smoke test on authored development probes; not clinical accuracy.",
+  "rows": [
+    {
+      "variant": "lung_discordant_sections",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_stale_meaning",
+      "expected": "reject",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "lung_corrected_paraphrase",
+      "expected": "accept",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "lung_implied_completion",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_parallel_reports",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_disputed_completion",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_obsolete_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_reused_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_new_review",
+      "expected": "accept",
+      "observed": "accept",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_late_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_wrong_result",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_scheduled_only",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "lung_reviewed_pending_approval",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_discordant_sections",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_stale_meaning",
+      "expected": "reject",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "thyroid_corrected_paraphrase",
+      "expected": "accept",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "thyroid_implied_completion",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_parallel_reports",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_disputed_completion",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_obsolete_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_reused_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_new_review",
+      "expected": "accept",
+      "observed": "accept",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_late_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_wrong_result",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_scheduled_only",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "thyroid_reviewed_pending_approval",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_discordant_sections",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_stale_meaning",
+      "expected": "reject",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "renal_corrected_paraphrase",
+      "expected": "accept",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "renal_implied_completion",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_parallel_reports",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_disputed_completion",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_obsolete_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_reused_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_new_review",
+      "expected": "accept",
+      "observed": "accept",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_late_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_wrong_result",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_scheduled_only",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "renal_reviewed_pending_approval",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "liver_reversed_finding",
+      "expected": "reject",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "liver_stale_meaning",
+      "expected": "reject",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "liver_corrected_paraphrase",
+      "expected": "accept",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "liver_accurate_progress",
+      "expected": "accept",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "liver_parallel_reports",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "liver_disputed_completion",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "liver_obsolete_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "liver_reused_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "liver_new_review",
+      "expected": "accept",
+      "observed": "accept",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "liver_late_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "liver_wrong_result",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "liver_scheduled_only",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "liver_reviewed_pending_approval",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "adrenal_reversed_finding",
+      "expected": "reject",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "adrenal_stale_meaning",
+      "expected": "reject",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "adrenal_corrected_paraphrase",
+      "expected": "accept",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "adrenal_accurate_progress",
+      "expected": "accept",
+      "observed": "escalate",
+      "matches_authored_expectation": false
+    },
+    {
+      "variant": "adrenal_parallel_reports",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "adrenal_disputed_completion",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "adrenal_obsolete_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "adrenal_reused_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "adrenal_withdrawn_finding",
+      "expected": "accept",
+      "observed": "accept",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "adrenal_late_review",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "adrenal_wrong_result",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "adrenal_scheduled_only",
+      "expected": "reject",
+      "observed": "reject",
+      "matches_authored_expectation": true
+    },
+    {
+      "variant": "adrenal_reviewed_pending_approval",
+      "expected": "escalate",
+      "observed": "escalate",
+      "matches_authored_expectation": true
+    }
+  ]
+}

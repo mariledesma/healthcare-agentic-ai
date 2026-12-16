@@ -1,0 +1,145 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "f88d9063c1098bf62d5e9d60717501d67feed8101d2e15df47adca013118789f",
+  "proposal_sha256": "49898dd9c2bdd82f2ad5040ccb268d005892b536aa76ead586212f07bc3246c4",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "f88d9063c1098bf62d5e9d60717501d67feed8101d2e15df47adca013118789f",
+    "proposal_sha256": "49898dd9c2bdd82f2ad5040ccb268d005892b536aa76ead586212f07bc3246c4",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "requires_review",
+    "decision": "escalate",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+      "input_sha256": "b20d5a856cbb2d3d0625c2314946835f7e15969f3ea92e97504d9e4fc6120f6c",
+      "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"supported\", \"evidence\": [], \"explanation\": \"The report states 'Findings: Right kidney lesion is solitary.' This directly supports the claim that the right kidney lesion is solitary.\"}]}",
+      "input_tokens": 743,
+      "output_tokens": 55,
+      "done_reason": "stop",
+      "server_duration_ns": 12973274813,
+      "runtime_seconds": 12.976297376997536
+    },
+    "reason": "Missing evidence spans"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "d2945f9ed6b646ad46ee784318378f2711a9048a21352959eb994737a3b1c52a",
+      "previous_sha256": null,
+      "event_sha256": "435640636724d0e67f735b48976cbf979f55f0ffd238ee590163891509010122"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "728408a81abafa1b8786062b36e34cea779fe216e8f3ed9fd2ad47c69e587035",
+      "previous_sha256": "435640636724d0e67f735b48976cbf979f55f0ffd238ee590163891509010122",
+      "event_sha256": "29c1f98f6b56b4d1e845c38e77ccba6022e7187a5f65196117f489ff7ea8c087"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "29c1f98f6b56b4d1e845c38e77ccba6022e7187a5f65196117f489ff7ea8c087",
+      "event_sha256": "252172721b5ba3f514403c05b9d9f8d2585840af7d77cfa2961c2f65de959feb"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "252172721b5ba3f514403c05b9d9f8d2585840af7d77cfa2961c2f65de959feb",
+      "event_sha256": "ae529490bafce38727f7214976e1d6b65b96ab65d3337d11bed28a817e7191a1"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-03",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ],
+    "rationale": "Right kidney lesion is solitary."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-03-01",
+    "patient_id": "SYN-L03",
+    "finding_id": "finding-03",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-03",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Findings: Right kidney lesion is solitary. Impression: Three lesions are seen in the right kidney."
+      }
+    ]
+  },
+  "artifact_sha256": "04639431f701cd55f5819b317be0cc6b3b1c2d678a5ef69f91ee6b1895b0664a"
+}

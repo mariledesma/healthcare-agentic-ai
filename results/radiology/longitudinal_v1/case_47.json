@@ -1,0 +1,247 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "reviewed",
+    "issues": [],
+    "evidence_ids": [
+      "report2",
+      "recommendation2",
+      "order2",
+      "scheduled2",
+      "performed2",
+      "reviewed2"
+    ],
+    "current_report_id": "report2"
+  },
+  "execution_performed": false,
+  "case_sha256": "60d14c19c0b539f97841263fd274e8113cf697b3b76c1e2c60ea9fc0afe085a8",
+  "proposal_sha256": "dd1c8ceed4933c4b05abb9e3b256e68ab5eab09a7f918536d0d1fb48513ae456",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "reviewed",
+      "issues": [],
+      "evidence_ids": [
+        "report2",
+        "recommendation2",
+        "order2",
+        "scheduled2",
+        "performed2",
+        "reviewed2"
+      ],
+      "current_report_id": "report2"
+    },
+    "execution_performed": false,
+    "case_sha256": "60d14c19c0b539f97841263fd274e8113cf697b3b76c1e2c60ea9fc0afe085a8",
+    "proposal_sha256": "dd1c8ceed4933c4b05abb9e3b256e68ab5eab09a7f918536d0d1fb48513ae456",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "not_applicable",
+    "decision": "accept",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": null,
+    "reason": "no_free_text_claims"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "142964e621cf7c26b8910b62feb4d107cae68c223bb541f19b61a1028373f168",
+      "previous_sha256": null,
+      "event_sha256": "9f4c5b641f2326709ec3049499baa3a56b2cf628977f1b10dee4f3aeb7e8630f"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "13c506f6f9d2a9abed40792a79ea0541cc2667306628195f8afdd0ea01f98863",
+      "previous_sha256": "9f4c5b641f2326709ec3049499baa3a56b2cf628977f1b10dee4f3aeb7e8630f",
+      "event_sha256": "d00bbdf976df910bd073264be34911ba24b64facf37a4d97deb9636eb8aaa8c7"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "d00bbdf976df910bd073264be34911ba24b64facf37a4d97deb9636eb8aaa8c7",
+      "event_sha256": "501366dc4dd452f99ff5e4275cbc040ff798622fc5b90a9d0c57388db7a9fe71"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "501366dc4dd452f99ff5e4275cbc040ff798622fc5b90a9d0c57388db7a9fe71",
+      "event_sha256": "74ccb0132ae5ae3c34bfeebb26d78f3ef9b47f3f92d6efdb4781d1579060125f"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-04",
+    "target_state": "reviewed",
+    "evidence_ids": [
+      "report2",
+      "recommendation2",
+      "order2",
+      "scheduled2",
+      "performed2",
+      "reviewed2"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-04-09",
+    "patient_id": "SYN-L04",
+    "finding_id": "finding-04",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "The liver lesion has increased in size."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist"
+      },
+      {
+        "event_id": "report2",
+        "kind": "report",
+        "source_id": "source-report2",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-08T12:00:00Z",
+        "recorded_at": "2026-01-08T12:00:00Z",
+        "version": 2,
+        "text": "Correction. The liver lesion is unchanged in size."
+      },
+      {
+        "event_id": "recommendation2",
+        "kind": "recommendation",
+        "source_id": "source-recommendation2",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-09T12:00:00Z",
+        "recorded_at": "2026-01-09T12:00:00Z",
+        "report_id": "report2"
+      },
+      {
+        "event_id": "order2",
+        "kind": "order",
+        "source_id": "source-order2",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-10T12:00:00Z",
+        "recorded_at": "2026-01-10T12:00:00Z",
+        "report_id": "report2",
+        "exam_id": "exam2"
+      },
+      {
+        "event_id": "scheduled2",
+        "kind": "scheduled",
+        "source_id": "source-scheduled2",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-11T12:00:00Z",
+        "recorded_at": "2026-01-11T12:00:00Z",
+        "report_id": "report2",
+        "exam_id": "exam2"
+      },
+      {
+        "event_id": "performed2",
+        "kind": "performed",
+        "source_id": "source-performed2",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-12T12:00:00Z",
+        "recorded_at": "2026-01-12T12:00:00Z",
+        "report_id": "report2",
+        "exam_id": "exam2"
+      },
+      {
+        "event_id": "reviewed2",
+        "kind": "reviewed",
+        "source_id": "source-reviewed2",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-13T12:00:00Z",
+        "recorded_at": "2026-01-13T12:00:00Z",
+        "report_id": "report2",
+        "exam_id": "exam2",
+        "performed_event_id": "performed2",
+        "reviewer_role": "radiologist"
+      }
+    ]
+  },
+  "artifact_sha256": "6e6792b653307b899351b358b615087c2eb8b83d385306a16d16648a813bdd69"
+}

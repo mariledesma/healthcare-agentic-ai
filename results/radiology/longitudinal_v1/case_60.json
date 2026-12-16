@@ -1,0 +1,181 @@
+{
+  "decision": "accept",
+  "reasons": [
+    "structured_evidence_supported"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report2"
+    ],
+    "current_report_id": "report2"
+  },
+  "execution_performed": false,
+  "case_sha256": "afbaa747b64dcfda056f7f44c3f5668c0a37c8be07f1eec9c99344c396f88d1c",
+  "proposal_sha256": "de86ef43933d4823b7dcc48370c79cace82c9a05727488e9a4d514a5e61424dc",
+  "unverified_fields": [],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report2"
+      ],
+      "current_report_id": "report2"
+    },
+    "execution_performed": false,
+    "case_sha256": "afbaa747b64dcfda056f7f44c3f5668c0a37c8be07f1eec9c99344c396f88d1c",
+    "proposal_sha256": "de86ef43933d4823b7dcc48370c79cace82c9a05727488e9a4d514a5e61424dc",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "not_applicable",
+    "decision": "accept",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": null,
+    "reason": "no_free_text_claims"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": false,
+    "recipient_role": null,
+    "status": "supported_research_assertion",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "a5749f65f41f26d30fef1847b94a9ad016050b832aefb3606dcab01fd85905f8",
+      "previous_sha256": null,
+      "event_sha256": "70404dbde7c114c1850400a6c6b4a6c650906908fb91891580d68920ed13cd0a"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "13c506f6f9d2a9abed40792a79ea0541cc2667306628195f8afdd0ea01f98863",
+      "previous_sha256": "70404dbde7c114c1850400a6c6b4a6c650906908fb91891580d68920ed13cd0a",
+      "event_sha256": "7df6d1d752c7bd4fb2b3f98cbcbc637c44292db53f25c0679bcf99ceff169cda"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "7df6d1d752c7bd4fb2b3f98cbcbc637c44292db53f25c0679bcf99ceff169cda",
+      "event_sha256": "a77472a0b089786a04e523e3173af2f04e1e8375f7e4d16b9e87ac50f6ea64b9"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "354d2c7e16cb1504908a720acd79519093744424692e712d7f25e22239c6089a",
+      "previous_sha256": "a77472a0b089786a04e523e3173af2f04e1e8375f7e4d16b9e87ac50f6ea64b9",
+      "event_sha256": "457f0449b4add3a201a8a3206e9374ae5d1c2c1c324694ac6877d81c824959e2"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-05",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report2"
+    ]
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-05-09",
+    "patient_id": "SYN-L05",
+    "finding_id": "finding-05",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left adrenal nodule is present."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist"
+      },
+      {
+        "event_id": "report2",
+        "kind": "report",
+        "source_id": "source-report2",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-08T12:00:00Z",
+        "recorded_at": "2026-01-08T12:00:00Z",
+        "version": 2,
+        "text": "Correction. No left adrenal nodule is present."
+      }
+    ]
+  },
+  "artifact_sha256": "7ad2b6ff65a8775c8f030a24ab6a854b148bc4050fe291ac43ee911edfdf63c7"
+}

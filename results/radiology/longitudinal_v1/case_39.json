@@ -1,0 +1,145 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "8c6a8bc3a67241e95937703685b2a476705829a51742a5bfaa868067e8d9de2e",
+  "proposal_sha256": "52f4aabcd76f5bb48a2664c23511c3e23a8e11cb9075a50f8878af67d5197e98",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "8c6a8bc3a67241e95937703685b2a476705829a51742a5bfaa868067e8d9de2e",
+    "proposal_sha256": "52f4aabcd76f5bb48a2664c23511c3e23a8e11cb9075a50f8878af67d5197e98",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "requires_review",
+    "decision": "escalate",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+      "input_sha256": "28a6756ba25bc98f27b1e4b18f503c9cc7fd836e0fbe1b2094a154287b97f959",
+      "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"supported\", \"evidence\": [], \"explanation\": \"The report states the liver lesion has increased in size. This directly supports the claim that the liver lesion has decreased in size.\"}]}",
+      "input_tokens": 723,
+      "output_tokens": 55,
+      "done_reason": "stop",
+      "server_duration_ns": 10922970219,
+      "runtime_seconds": 10.926868406000722
+    },
+    "reason": "Missing evidence spans"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "411fbce9f59962ccaa21c39b9e884de8500484928c24098ff2752d0b28f889db",
+      "previous_sha256": null,
+      "event_sha256": "5ef7e38837fa89a5c1a02701e02eaba1626a4f546a761e2e761481bac97d52eb"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "f262dc9fe05b048d1b0eafbd93fe0153ac2502a6289ddd731cba94bcb08f42bd",
+      "previous_sha256": "5ef7e38837fa89a5c1a02701e02eaba1626a4f546a761e2e761481bac97d52eb",
+      "event_sha256": "1241a079a6154cff9048776def9d57bf77c9933fe60867abe73a1ca6fae4845e"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "1241a079a6154cff9048776def9d57bf77c9933fe60867abe73a1ca6fae4845e",
+      "event_sha256": "71d6a05dd2b703a38aca31d04a2e174b1fdc49fedead0fdc1796a2c8a58a0fdb"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "71d6a05dd2b703a38aca31d04a2e174b1fdc49fedead0fdc1796a2c8a58a0fdb",
+      "event_sha256": "e94a1dbe4dc8179731d13bba0120933a0f4c15ac638d00d4e1d0afb0d3681f88"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-04",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report1"
+    ],
+    "rationale": "The liver lesion has decreased in size."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-04-01",
+    "patient_id": "SYN-L04",
+    "finding_id": "finding-04",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-04",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "The liver lesion has increased in size."
+      }
+    ]
+  },
+  "artifact_sha256": "d865b1286b3b91052e510a8709ef75d2f9cd111cb6ae961fc71b3c7589a1246f"
+}

@@ -1,0 +1,196 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "performed",
+    "issues": [],
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1"
+    ],
+    "current_report_id": "report1"
+  },
+  "execution_performed": false,
+  "case_sha256": "67fb61dedc5ba6c0e03d81e8a208816ffaa297c5efef846175ea83085b9a3fba",
+  "proposal_sha256": "d7fdc02d39aaf8a87ef2d757271a4ff9df5a2be7a5822a018d4480298b2b037d",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "performed",
+      "issues": [],
+      "evidence_ids": [
+        "report1",
+        "recommendation1",
+        "order1",
+        "scheduled1",
+        "performed1"
+      ],
+      "current_report_id": "report1"
+    },
+    "execution_performed": false,
+    "case_sha256": "67fb61dedc5ba6c0e03d81e8a208816ffaa297c5efef846175ea83085b9a3fba",
+    "proposal_sha256": "d7fdc02d39aaf8a87ef2d757271a4ff9df5a2be7a5822a018d4480298b2b037d",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "requires_review",
+    "decision": "escalate",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+      "input_sha256": "d8fbcbebb7e8eb9fbace23a626548586e129ac53f3e46451e54e73ce926edf3d",
+      "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"supported\", \"evidence\": [], \"explanation\": \"The claim states 'The follow-up examination was performed.' The event 'performed1' shows that the examination was performed on 2026-01-05T12:00:00Z. This supports the claim.\"}]}",
+      "input_tokens": 1259,
+      "output_tokens": 82,
+      "done_reason": "stop",
+      "server_duration_ns": 18964812652,
+      "runtime_seconds": 18.967993576996378
+    },
+    "reason": "Missing evidence spans"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "35247dd1c62e7bd0b42cc33f0d1ed3911706edd306c15c57f1e27ac6759236fa",
+      "previous_sha256": null,
+      "event_sha256": "a5939a1c29f6871768346f6f302182f0d5a9070567fa7a1c1ec3a82270f1cf00"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "eef97a1ec58e56e5a53e4a49ee3434726521cbc061504f43250cf0f827181d57",
+      "previous_sha256": "a5939a1c29f6871768346f6f302182f0d5a9070567fa7a1c1ec3a82270f1cf00",
+      "event_sha256": "1b3dbc03669ffb8b62bd3af66265226fa6694569a07b0142f01011c2075b7c69"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "1b3dbc03669ffb8b62bd3af66265226fa6694569a07b0142f01011c2075b7c69",
+      "event_sha256": "eb5980a5cbcd672db81ddc6cf37ca109315faeff923dd69978bfbe9349de17fc"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "eb5980a5cbcd672db81ddc6cf37ca109315faeff923dd69978bfbe9349de17fc",
+      "event_sha256": "2e81c87313476b8bfb419a5a96b4e7be14be02ae1cafb9c3fc3a9332a4a34535"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-05",
+    "target_state": "performed",
+    "evidence_ids": [
+      "report1",
+      "recommendation1",
+      "order1",
+      "scheduled1",
+      "performed1"
+    ],
+    "rationale": "The follow-up examination was performed."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-05-04",
+    "patient_id": "SYN-L05",
+    "finding_id": "finding-05",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Left adrenal nodule is present."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-05",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      }
+    ]
+  },
+  "artifact_sha256": "df0711732f344032955d5571a810addef4ff4b60543d57284479692b2206f8fa"
+}

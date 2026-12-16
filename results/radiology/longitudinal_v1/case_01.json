@@ -1,0 +1,206 @@
+{
+  "decision": "escalate",
+  "reasons": [
+    "semantic_escalate"
+  ],
+  "observation": {
+    "state": "identified",
+    "issues": [],
+    "evidence_ids": [
+      "report2"
+    ],
+    "current_report_id": "report2"
+  },
+  "execution_performed": false,
+  "case_sha256": "2ce458075ae0fa5c59aaa2c876696922c02cc9272a8f555d1645805442129ec8",
+  "proposal_sha256": "62d46a3e63e28b5a55396eaed2ba9be9cfae6504f5b41f5d93c26c71a16503d4",
+  "unverified_fields": [
+    "rationale",
+    "claims"
+  ],
+  "structural_verification": {
+    "decision": "accept",
+    "reasons": [
+      "structured_evidence_supported"
+    ],
+    "observation": {
+      "state": "identified",
+      "issues": [],
+      "evidence_ids": [
+        "report2"
+      ],
+      "current_report_id": "report2"
+    },
+    "execution_performed": false,
+    "case_sha256": "2ce458075ae0fa5c59aaa2c876696922c02cc9272a8f555d1645805442129ec8",
+    "proposal_sha256": "62d46a3e63e28b5a55396eaed2ba9be9cfae6504f5b41f5d93c26c71a16503d4",
+    "unverified_fields": [
+      "rationale",
+      "free_text_claims"
+    ]
+  },
+  "semantic_verification": {
+    "status": "requires_review",
+    "decision": "escalate",
+    "judgments": [],
+    "scope": "Model-assisted textual support for synthetic records.",
+    "contradiction_checks": [],
+    "model_call": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "schema_name": "radiology_entailment",
+      "system_prompt_sha256": "6b32a22a755fa36ca56408f617a4c635e9b6b83cbe6751e46dd40686e7be07a1",
+      "input_sha256": "a8ac7b014b1b9a72d0a44ea939f8b83d45d3961f640d41f4c9264cd5dfab862a",
+      "schema_sha256": "a374a8deea0fec09e219ca3e5b0c88e7818ae5dcc6185f9e0ead6a3c4d40c753",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 2048
+      },
+      "cost_usd": null,
+      "status": "completed",
+      "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "raw_response": "{\"judgments\": [{\"claim_id\": \"rationale\", \"verdict\": \"contradicted\", \"evidence\": [], \"explanation\": \"The claim states the nodule is 8 mm. The evidence indicates the nodule is in the left upper lobe, not the right upper lobe. The evidence also states the nodule measures 8 mm. The claim is contradicted because the evidence specifies the location as the left upper lobe, not the right upper lobe.\"}]}",
+      "input_tokens": 733,
+      "output_tokens": 95,
+      "done_reason": "stop",
+      "server_duration_ns": 17440266047,
+      "runtime_seconds": 17.448460116000206
+    },
+    "reason": "Missing evidence spans"
+  },
+  "verification_mode": "temporal_and_semantic",
+  "policy": {
+    "status": "proposal_only",
+    "execution_permitted": false
+  },
+  "approval": {
+    "requires_human_review": true,
+    "recipient_role": "Clinical Reviewer",
+    "status": "review_required",
+    "message_sent": false,
+    "execution_performed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "tool": "verify_temporal_evidence",
+      "result_sha256": "08077325b43adad50ad22a1951eff9cc95f8c7b15896a07776021c5d9481576c",
+      "previous_sha256": null,
+      "event_sha256": "42139d8525351da86daf2c789b463ddba315871243d8c8b6437a442baf2c3e28"
+    },
+    {
+      "step": 2,
+      "tool": "verify_semantic_evidence",
+      "result_sha256": "715debeaf1d85d23e3522d3ee4f1d82121b0cfab39332ae3caedbf092cbb102c",
+      "previous_sha256": "42139d8525351da86daf2c789b463ddba315871243d8c8b6437a442baf2c3e28",
+      "event_sha256": "25c0abede2f37fd31804eddd77423da97b1922f05c862cb7facddc4e254f98c6"
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_policy",
+      "result_sha256": "6e3d032039aa17734cb80bf056bd4a72556bdfc8021a5e86d7ea12930de010be",
+      "previous_sha256": "25c0abede2f37fd31804eddd77423da97b1922f05c862cb7facddc4e254f98c6",
+      "event_sha256": "85f9240918fba47cf7ab84f61afc8c0b11e6151295f7b5ee9736b1fc29c42d4e"
+    },
+    {
+      "step": 4,
+      "tool": "route_review",
+      "result_sha256": "384702e34a8da49c6a1efbbfd77e57f04d1e1076d89f465a6cfc943d093548fa",
+      "previous_sha256": "85f9240918fba47cf7ab84f61afc8c0b11e6151295f7b5ee9736b1fc29c42d4e",
+      "event_sha256": "b19ac095cfde25734068592bb591f89fd70b8e732eee6e4215b251370cac8a7c"
+    }
+  ],
+  "controller": "deterministic_bounded",
+  "generation": null,
+  "proposal": {
+    "finding_id": "finding-01",
+    "target_state": "identified",
+    "evidence_ids": [
+      "report2"
+    ],
+    "rationale": "Right upper lobe nodule measures 8 mm."
+  },
+  "case_snapshot": {
+    "schema_version": "radiology-case-v1",
+    "case_id": "LONG-01-02",
+    "patient_id": "SYN-L01",
+    "finding_id": "finding-01",
+    "data_origin": "independent_synthetic",
+    "as_of": "2026-01-20T12:00:00Z",
+    "events": [
+      {
+        "event_id": "report1",
+        "kind": "report",
+        "source_id": "source-report1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-01T12:00:00Z",
+        "recorded_at": "2026-01-01T12:00:00Z",
+        "version": 1,
+        "text": "Right upper lobe nodule measures 8 mm."
+      },
+      {
+        "event_id": "recommendation1",
+        "kind": "recommendation",
+        "source_id": "source-recommendation1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-02T12:00:00Z",
+        "recorded_at": "2026-01-02T12:00:00Z",
+        "report_id": "report1"
+      },
+      {
+        "event_id": "order1",
+        "kind": "order",
+        "source_id": "source-order1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-03T12:00:00Z",
+        "recorded_at": "2026-01-03T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "scheduled1",
+        "kind": "scheduled",
+        "source_id": "source-scheduled1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-04T12:00:00Z",
+        "recorded_at": "2026-01-04T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "performed1",
+        "kind": "performed",
+        "source_id": "source-performed1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-05T12:00:00Z",
+        "recorded_at": "2026-01-05T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1"
+      },
+      {
+        "event_id": "reviewed1",
+        "kind": "reviewed",
+        "source_id": "source-reviewed1",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-06T12:00:00Z",
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "report_id": "report1",
+        "exam_id": "exam1",
+        "performed_event_id": "performed1",
+        "reviewer_role": "radiologist"
+      },
+      {
+        "event_id": "report2",
+        "kind": "report",
+        "source_id": "source-report2",
+        "finding_id": "finding-01",
+        "occurred_at": "2026-01-08T12:00:00Z",
+        "recorded_at": "2026-01-08T12:00:00Z",
+        "version": 2,
+        "text": "Correction. Left upper lobe nodule measures 8 mm."
+      }
+    ]
+  },
+  "artifact_sha256": "b757c85dc52bc9dbf7678d18a6a9d0c605d531380811e1740fb143a82df6838c"
+}

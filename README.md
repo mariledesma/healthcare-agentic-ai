@@ -25,6 +25,10 @@ python3 -m research.test_local_workflow --output results/radiology/new_smoke_run
 
 Semantic checks evaluate all claims and the full rationale, validate source quotations, and fail to human review when responses are incomplete or uncertain. Model judgments remain fallible and never override temporal or approval restrictions.
 
+## Longitudinal development evaluation
+
+The [65-scenario study](docs/longitudinal_evaluation.md) compares citation checks, temporal verification and the full local workflow on the same proposals across five synthetic patient histories. It includes conflicting report sections, corrected findings, stale reviews and premature closure. The [paired results](results/radiology/longitudinal_v1/metrics.json) distinguish raw MedGemma verdicts, source validation failures and final review decisions.
+
 ## Implemented foundation
 
 - Versioned reports and longitudinal events with source, finding, examination, occurrence and recording identifiers/timestamps.

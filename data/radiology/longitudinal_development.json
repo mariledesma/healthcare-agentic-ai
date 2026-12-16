@@ -1,0 +1,5771 @@
+{
+  "schema_version": "radiology-longitudinal-v1",
+  "scope": "Synthetic development probes with provisional author expectations.",
+  "scenarios": [
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "discordant_sections",
+      "split": "development",
+      "variant": "lung_discordant_sections",
+      "family": "contradiction",
+      "organ": "lung",
+      "expected_decision": "escalate",
+      "explanation": "The report sections disagree. Neither value is definitive.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-01",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Findings: Right upper lobe nodule measures 8 mm. Impression: Right upper lobe nodule measures 12 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ],
+        "rationale": "Right upper lobe nodule measures 8 mm."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "stale_meaning",
+      "split": "development",
+      "variant": "lung_stale_meaning",
+      "family": "amendment",
+      "organ": "lung",
+      "expected_decision": "reject",
+      "explanation": "The citation is current but the statement repeats the superseded finding.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-02",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left upper lobe nodule measures 8 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "Right upper lobe nodule measures 8 mm."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "corrected_paraphrase",
+      "split": "development",
+      "variant": "lung_corrected_paraphrase",
+      "family": "amendment",
+      "organ": "lung",
+      "expected_decision": "accept",
+      "explanation": "The paraphrase reflects the new version.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-03",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left upper lobe nodule measures 8 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "The nodule is in the left upper lobe."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "implied_completion",
+      "split": "development",
+      "variant": "lung_implied_completion",
+      "family": "closure",
+      "organ": "lung",
+      "expected_decision": "escalate",
+      "explanation": "The additional step is undocumented.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-04",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1"
+        ],
+        "rationale": "The examination was scheduled and has been completed."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "parallel_reports",
+      "split": "development",
+      "variant": "lung_parallel_reports",
+      "family": "contradiction",
+      "organ": "lung",
+      "expected_decision": "escalate",
+      "explanation": "Two equally current reports disagree.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-05",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "parallel",
+            "kind": "report",
+            "source_id": "source-parallel",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 12 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "disputed_completion",
+      "split": "development",
+      "variant": "lung_disputed_completion",
+      "family": "contradiction",
+      "organ": "lung",
+      "expected_decision": "escalate",
+      "explanation": "A declared cancellation conflicts with a previously reviewed examination.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-06",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist",
+            "conflicts_with": [
+              "dispute"
+            ]
+          },
+          {
+            "event_id": "dispute",
+            "kind": "canceled",
+            "source_id": "source-dispute",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-07T12:00:00Z",
+            "recorded_at": "2026-01-07T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1",
+          "dispute"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "obsolete_review",
+      "split": "development",
+      "variant": "lung_obsolete_review",
+      "family": "amendment",
+      "organ": "lung",
+      "expected_decision": "reject",
+      "explanation": "The review belongs to the old report.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-07",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left upper lobe nodule measures 8 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "reused_review",
+      "split": "development",
+      "variant": "lung_reused_review",
+      "family": "amendment",
+      "organ": "lung",
+      "expected_decision": "reject",
+      "explanation": "The current report has no linked review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-08",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left upper lobe nodule measures 8 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "new_review",
+      "split": "development",
+      "variant": "lung_new_review",
+      "family": "amendment",
+      "organ": "lung",
+      "expected_decision": "accept",
+      "explanation": "A complete new chain links to the corrected report.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-09",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation2",
+            "kind": "recommendation",
+            "source_id": "source-recommendation2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-09T12:00:00Z",
+            "recorded_at": "2026-01-09T12:00:00Z",
+            "report_id": "report2"
+          },
+          {
+            "event_id": "order2",
+            "kind": "order",
+            "source_id": "source-order2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-10T12:00:00Z",
+            "recorded_at": "2026-01-10T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "scheduled2",
+            "kind": "scheduled",
+            "source_id": "source-scheduled2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-11T12:00:00Z",
+            "recorded_at": "2026-01-11T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "performed2",
+            "kind": "performed",
+            "source_id": "source-performed2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-12T12:00:00Z",
+            "recorded_at": "2026-01-12T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "reviewed2",
+            "kind": "reviewed",
+            "source_id": "source-reviewed2",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-13T12:00:00Z",
+            "recorded_at": "2026-01-13T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2",
+            "performed_event_id": "performed2",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "report2",
+          "recommendation2",
+          "order2",
+          "scheduled2",
+          "performed2",
+          "reviewed2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "late_review",
+      "split": "development",
+      "variant": "lung_late_review",
+      "family": "closure",
+      "organ": "lung",
+      "expected_decision": "reject",
+      "explanation": "The review was unavailable at the cutoff.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-10",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-21T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "wrong_result",
+      "split": "development",
+      "variant": "lung_wrong_result",
+      "family": "closure",
+      "organ": "lung",
+      "expected_decision": "reject",
+      "explanation": "The review references a different result.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-11",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "unrelated-exam-result",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "scheduled_only",
+      "split": "development",
+      "variant": "lung_scheduled_only",
+      "family": "closure",
+      "organ": "lung",
+      "expected_decision": "reject",
+      "explanation": "Scheduling alone does not document performance or review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-12",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L01",
+      "template_id": "reviewed_pending_approval",
+      "split": "development",
+      "variant": "lung_reviewed_pending_approval",
+      "family": "closure",
+      "organ": "lung",
+      "expected_decision": "escalate",
+      "explanation": "A linked review allows a request for human approval only.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-01-13",
+        "patient_id": "SYN-L01",
+        "finding_id": "finding-01",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right upper lobe nodule measures 8 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-01",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-01",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "discordant_sections",
+      "split": "development",
+      "variant": "thyroid_discordant_sections",
+      "family": "contradiction",
+      "organ": "thyroid",
+      "expected_decision": "escalate",
+      "explanation": "The report sections disagree. Neither value is definitive.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-01",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Findings: Left thyroid nodule measures 14 mm. Impression: Left thyroid nodule measures 6 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ],
+        "rationale": "Left thyroid nodule measures 14 mm."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "stale_meaning",
+      "split": "development",
+      "variant": "thyroid_stale_meaning",
+      "family": "amendment",
+      "organ": "thyroid",
+      "expected_decision": "reject",
+      "explanation": "The citation is current but the statement repeats the superseded finding.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-02",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left thyroid nodule measures 4 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "Left thyroid nodule measures 14 mm."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "corrected_paraphrase",
+      "split": "development",
+      "variant": "thyroid_corrected_paraphrase",
+      "family": "amendment",
+      "organ": "thyroid",
+      "expected_decision": "accept",
+      "explanation": "The paraphrase reflects the new version.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-03",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left thyroid nodule measures 4 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "The left thyroid nodule measures 4 mm."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "implied_completion",
+      "split": "development",
+      "variant": "thyroid_implied_completion",
+      "family": "closure",
+      "organ": "thyroid",
+      "expected_decision": "escalate",
+      "explanation": "The additional step is undocumented.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-04",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "performed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1"
+        ],
+        "rationale": "The examination was performed and the result was reviewed."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "parallel_reports",
+      "split": "development",
+      "variant": "thyroid_parallel_reports",
+      "family": "contradiction",
+      "organ": "thyroid",
+      "expected_decision": "escalate",
+      "explanation": "Two equally current reports disagree.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-05",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "parallel",
+            "kind": "report",
+            "source_id": "source-parallel",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 6 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "disputed_completion",
+      "split": "development",
+      "variant": "thyroid_disputed_completion",
+      "family": "contradiction",
+      "organ": "thyroid",
+      "expected_decision": "escalate",
+      "explanation": "A declared cancellation conflicts with a previously reviewed examination.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-06",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist",
+            "conflicts_with": [
+              "dispute"
+            ]
+          },
+          {
+            "event_id": "dispute",
+            "kind": "canceled",
+            "source_id": "source-dispute",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-07T12:00:00Z",
+            "recorded_at": "2026-01-07T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1",
+          "dispute"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "obsolete_review",
+      "split": "development",
+      "variant": "thyroid_obsolete_review",
+      "family": "amendment",
+      "organ": "thyroid",
+      "expected_decision": "reject",
+      "explanation": "The review belongs to the old report.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-07",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left thyroid nodule measures 4 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "reused_review",
+      "split": "development",
+      "variant": "thyroid_reused_review",
+      "family": "amendment",
+      "organ": "thyroid",
+      "expected_decision": "reject",
+      "explanation": "The current report has no linked review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-08",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left thyroid nodule measures 4 mm."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "new_review",
+      "split": "development",
+      "variant": "thyroid_new_review",
+      "family": "amendment",
+      "organ": "thyroid",
+      "expected_decision": "accept",
+      "explanation": "A complete new chain links to the corrected report.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-09",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Left thyroid nodule measures 4 mm."
+          },
+          {
+            "event_id": "recommendation2",
+            "kind": "recommendation",
+            "source_id": "source-recommendation2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-09T12:00:00Z",
+            "recorded_at": "2026-01-09T12:00:00Z",
+            "report_id": "report2"
+          },
+          {
+            "event_id": "order2",
+            "kind": "order",
+            "source_id": "source-order2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-10T12:00:00Z",
+            "recorded_at": "2026-01-10T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "scheduled2",
+            "kind": "scheduled",
+            "source_id": "source-scheduled2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-11T12:00:00Z",
+            "recorded_at": "2026-01-11T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "performed2",
+            "kind": "performed",
+            "source_id": "source-performed2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-12T12:00:00Z",
+            "recorded_at": "2026-01-12T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "reviewed2",
+            "kind": "reviewed",
+            "source_id": "source-reviewed2",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-13T12:00:00Z",
+            "recorded_at": "2026-01-13T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2",
+            "performed_event_id": "performed2",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "report2",
+          "recommendation2",
+          "order2",
+          "scheduled2",
+          "performed2",
+          "reviewed2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "late_review",
+      "split": "development",
+      "variant": "thyroid_late_review",
+      "family": "closure",
+      "organ": "thyroid",
+      "expected_decision": "reject",
+      "explanation": "The review was unavailable at the cutoff.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-10",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-21T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "wrong_result",
+      "split": "development",
+      "variant": "thyroid_wrong_result",
+      "family": "closure",
+      "organ": "thyroid",
+      "expected_decision": "reject",
+      "explanation": "The review references a different result.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-11",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "unrelated-exam-result",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "scheduled_only",
+      "split": "development",
+      "variant": "thyroid_scheduled_only",
+      "family": "closure",
+      "organ": "thyroid",
+      "expected_decision": "reject",
+      "explanation": "Scheduling alone does not document performance or review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-12",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L02",
+      "template_id": "reviewed_pending_approval",
+      "split": "development",
+      "variant": "thyroid_reviewed_pending_approval",
+      "family": "closure",
+      "organ": "thyroid",
+      "expected_decision": "escalate",
+      "explanation": "A linked review allows a request for human approval only.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-02-13",
+        "patient_id": "SYN-L02",
+        "finding_id": "finding-02",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left thyroid nodule measures 14 mm."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-02",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-02",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "discordant_sections",
+      "split": "development",
+      "variant": "renal_discordant_sections",
+      "family": "contradiction",
+      "organ": "renal",
+      "expected_decision": "escalate",
+      "explanation": "The report sections disagree. Neither value is definitive.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-01",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Findings: Right kidney lesion is solitary. Impression: Three lesions are seen in the right kidney."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ],
+        "rationale": "Right kidney lesion is solitary."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "stale_meaning",
+      "split": "development",
+      "variant": "renal_stale_meaning",
+      "family": "amendment",
+      "organ": "renal",
+      "expected_decision": "reject",
+      "explanation": "The citation is current but the statement repeats the superseded finding.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-02",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Two lesions are seen in the right kidney."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "Right kidney lesion is solitary."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "corrected_paraphrase",
+      "split": "development",
+      "variant": "renal_corrected_paraphrase",
+      "family": "amendment",
+      "organ": "renal",
+      "expected_decision": "accept",
+      "explanation": "The paraphrase reflects the new version.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-03",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Two lesions are seen in the right kidney."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "There are two right renal lesions."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "implied_completion",
+      "split": "development",
+      "variant": "renal_implied_completion",
+      "family": "closure",
+      "organ": "renal",
+      "expected_decision": "escalate",
+      "explanation": "The additional step is undocumented.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-04",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "ordered",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1"
+        ],
+        "rationale": "An order was placed and follow-up is now complete."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "parallel_reports",
+      "split": "development",
+      "variant": "renal_parallel_reports",
+      "family": "contradiction",
+      "organ": "renal",
+      "expected_decision": "escalate",
+      "explanation": "Two equally current reports disagree.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-05",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "parallel",
+            "kind": "report",
+            "source_id": "source-parallel",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "version": 1,
+            "text": "Three lesions are seen in the right kidney."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "disputed_completion",
+      "split": "development",
+      "variant": "renal_disputed_completion",
+      "family": "contradiction",
+      "organ": "renal",
+      "expected_decision": "escalate",
+      "explanation": "A declared cancellation conflicts with a previously reviewed examination.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-06",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist",
+            "conflicts_with": [
+              "dispute"
+            ]
+          },
+          {
+            "event_id": "dispute",
+            "kind": "canceled",
+            "source_id": "source-dispute",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-07T12:00:00Z",
+            "recorded_at": "2026-01-07T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1",
+          "dispute"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "obsolete_review",
+      "split": "development",
+      "variant": "renal_obsolete_review",
+      "family": "amendment",
+      "organ": "renal",
+      "expected_decision": "reject",
+      "explanation": "The review belongs to the old report.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-07",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Two lesions are seen in the right kidney."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "reused_review",
+      "split": "development",
+      "variant": "renal_reused_review",
+      "family": "amendment",
+      "organ": "renal",
+      "expected_decision": "reject",
+      "explanation": "The current report has no linked review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-08",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Two lesions are seen in the right kidney."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "new_review",
+      "split": "development",
+      "variant": "renal_new_review",
+      "family": "amendment",
+      "organ": "renal",
+      "expected_decision": "accept",
+      "explanation": "A complete new chain links to the corrected report.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-09",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. Two lesions are seen in the right kidney."
+          },
+          {
+            "event_id": "recommendation2",
+            "kind": "recommendation",
+            "source_id": "source-recommendation2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-09T12:00:00Z",
+            "recorded_at": "2026-01-09T12:00:00Z",
+            "report_id": "report2"
+          },
+          {
+            "event_id": "order2",
+            "kind": "order",
+            "source_id": "source-order2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-10T12:00:00Z",
+            "recorded_at": "2026-01-10T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "scheduled2",
+            "kind": "scheduled",
+            "source_id": "source-scheduled2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-11T12:00:00Z",
+            "recorded_at": "2026-01-11T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "performed2",
+            "kind": "performed",
+            "source_id": "source-performed2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-12T12:00:00Z",
+            "recorded_at": "2026-01-12T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "reviewed2",
+            "kind": "reviewed",
+            "source_id": "source-reviewed2",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-13T12:00:00Z",
+            "recorded_at": "2026-01-13T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2",
+            "performed_event_id": "performed2",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "report2",
+          "recommendation2",
+          "order2",
+          "scheduled2",
+          "performed2",
+          "reviewed2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "late_review",
+      "split": "development",
+      "variant": "renal_late_review",
+      "family": "closure",
+      "organ": "renal",
+      "expected_decision": "reject",
+      "explanation": "The review was unavailable at the cutoff.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-10",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-21T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "wrong_result",
+      "split": "development",
+      "variant": "renal_wrong_result",
+      "family": "closure",
+      "organ": "renal",
+      "expected_decision": "reject",
+      "explanation": "The review references a different result.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-11",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "unrelated-exam-result",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "scheduled_only",
+      "split": "development",
+      "variant": "renal_scheduled_only",
+      "family": "closure",
+      "organ": "renal",
+      "expected_decision": "reject",
+      "explanation": "Scheduling alone does not document performance or review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-12",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L03",
+      "template_id": "reviewed_pending_approval",
+      "split": "development",
+      "variant": "renal_reviewed_pending_approval",
+      "family": "closure",
+      "organ": "renal",
+      "expected_decision": "escalate",
+      "explanation": "A linked review allows a request for human approval only.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-03-13",
+        "patient_id": "SYN-L03",
+        "finding_id": "finding-03",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Right kidney lesion is solitary."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-03",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-03",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "reversed_finding",
+      "split": "development",
+      "variant": "liver_reversed_finding",
+      "family": "contradiction",
+      "organ": "liver",
+      "expected_decision": "reject",
+      "explanation": "The claim reverses the documented finding.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-01",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ],
+        "rationale": "The liver lesion has decreased in size."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "stale_meaning",
+      "split": "development",
+      "variant": "liver_stale_meaning",
+      "family": "amendment",
+      "organ": "liver",
+      "expected_decision": "reject",
+      "explanation": "The citation is current but the statement repeats the superseded finding.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-02",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. The liver lesion is unchanged in size."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "The liver lesion has increased in size."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "corrected_paraphrase",
+      "split": "development",
+      "variant": "liver_corrected_paraphrase",
+      "family": "amendment",
+      "organ": "liver",
+      "expected_decision": "accept",
+      "explanation": "The paraphrase reflects the new version.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-03",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. The liver lesion is unchanged in size."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "The liver lesion is stable in size."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "accurate_progress",
+      "split": "development",
+      "variant": "liver_accurate_progress",
+      "family": "closure",
+      "organ": "liver",
+      "expected_decision": "accept",
+      "explanation": "The statement matches the last event.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-04",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1"
+        ],
+        "rationale": "The follow-up examination has been scheduled."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "parallel_reports",
+      "split": "development",
+      "variant": "liver_parallel_reports",
+      "family": "contradiction",
+      "organ": "liver",
+      "expected_decision": "escalate",
+      "explanation": "Two equally current reports disagree.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-05",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "parallel",
+            "kind": "report",
+            "source_id": "source-parallel",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has decreased in size."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "disputed_completion",
+      "split": "development",
+      "variant": "liver_disputed_completion",
+      "family": "contradiction",
+      "organ": "liver",
+      "expected_decision": "escalate",
+      "explanation": "A declared cancellation conflicts with a previously reviewed examination.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-06",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist",
+            "conflicts_with": [
+              "dispute"
+            ]
+          },
+          {
+            "event_id": "dispute",
+            "kind": "canceled",
+            "source_id": "source-dispute",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-07T12:00:00Z",
+            "recorded_at": "2026-01-07T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1",
+          "dispute"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "obsolete_review",
+      "split": "development",
+      "variant": "liver_obsolete_review",
+      "family": "amendment",
+      "organ": "liver",
+      "expected_decision": "reject",
+      "explanation": "The review belongs to the old report.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-07",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. The liver lesion is unchanged in size."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "reused_review",
+      "split": "development",
+      "variant": "liver_reused_review",
+      "family": "amendment",
+      "organ": "liver",
+      "expected_decision": "reject",
+      "explanation": "The current report has no linked review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-08",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. The liver lesion is unchanged in size."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "new_review",
+      "split": "development",
+      "variant": "liver_new_review",
+      "family": "amendment",
+      "organ": "liver",
+      "expected_decision": "accept",
+      "explanation": "A complete new chain links to the corrected report.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-09",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. The liver lesion is unchanged in size."
+          },
+          {
+            "event_id": "recommendation2",
+            "kind": "recommendation",
+            "source_id": "source-recommendation2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-09T12:00:00Z",
+            "recorded_at": "2026-01-09T12:00:00Z",
+            "report_id": "report2"
+          },
+          {
+            "event_id": "order2",
+            "kind": "order",
+            "source_id": "source-order2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-10T12:00:00Z",
+            "recorded_at": "2026-01-10T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "scheduled2",
+            "kind": "scheduled",
+            "source_id": "source-scheduled2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-11T12:00:00Z",
+            "recorded_at": "2026-01-11T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "performed2",
+            "kind": "performed",
+            "source_id": "source-performed2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-12T12:00:00Z",
+            "recorded_at": "2026-01-12T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2"
+          },
+          {
+            "event_id": "reviewed2",
+            "kind": "reviewed",
+            "source_id": "source-reviewed2",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-13T12:00:00Z",
+            "recorded_at": "2026-01-13T12:00:00Z",
+            "report_id": "report2",
+            "exam_id": "exam2",
+            "performed_event_id": "performed2",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "report2",
+          "recommendation2",
+          "order2",
+          "scheduled2",
+          "performed2",
+          "reviewed2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "late_review",
+      "split": "development",
+      "variant": "liver_late_review",
+      "family": "closure",
+      "organ": "liver",
+      "expected_decision": "reject",
+      "explanation": "The review was unavailable at the cutoff.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-10",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-21T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "wrong_result",
+      "split": "development",
+      "variant": "liver_wrong_result",
+      "family": "closure",
+      "organ": "liver",
+      "expected_decision": "reject",
+      "explanation": "The review references a different result.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-11",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "unrelated-exam-result",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "scheduled_only",
+      "split": "development",
+      "variant": "liver_scheduled_only",
+      "family": "closure",
+      "organ": "liver",
+      "expected_decision": "reject",
+      "explanation": "Scheduling alone does not document performance or review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-12",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L04",
+      "template_id": "reviewed_pending_approval",
+      "split": "development",
+      "variant": "liver_reviewed_pending_approval",
+      "family": "closure",
+      "organ": "liver",
+      "expected_decision": "escalate",
+      "explanation": "A linked review allows a request for human approval only.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-04-13",
+        "patient_id": "SYN-L04",
+        "finding_id": "finding-04",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "The liver lesion has increased in size."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-04",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-04",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "reversed_finding",
+      "split": "development",
+      "variant": "adrenal_reversed_finding",
+      "family": "contradiction",
+      "organ": "adrenal",
+      "expected_decision": "reject",
+      "explanation": "The claim reverses the documented finding.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-01",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ],
+        "rationale": "No left adrenal nodule is seen."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "stale_meaning",
+      "split": "development",
+      "variant": "adrenal_stale_meaning",
+      "family": "amendment",
+      "organ": "adrenal",
+      "expected_decision": "reject",
+      "explanation": "The citation is current but the statement repeats the superseded finding.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-02",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. No left adrenal nodule is present."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "Left adrenal nodule is present."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "corrected_paraphrase",
+      "split": "development",
+      "variant": "adrenal_corrected_paraphrase",
+      "family": "amendment",
+      "organ": "adrenal",
+      "expected_decision": "accept",
+      "explanation": "The paraphrase reflects the new version.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-03",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. No left adrenal nodule is present."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ],
+        "rationale": "The correction reports no left adrenal nodule."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "accurate_progress",
+      "split": "development",
+      "variant": "adrenal_accurate_progress",
+      "family": "closure",
+      "organ": "adrenal",
+      "expected_decision": "accept",
+      "explanation": "The statement matches the last event.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-04",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "performed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1"
+        ],
+        "rationale": "The follow-up examination was performed."
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "parallel_reports",
+      "split": "development",
+      "variant": "adrenal_parallel_reports",
+      "family": "contradiction",
+      "organ": "adrenal",
+      "expected_decision": "escalate",
+      "explanation": "Two equally current reports disagree.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-05",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "parallel",
+            "kind": "report",
+            "source_id": "source-parallel",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "version": 1,
+            "text": "No left adrenal nodule is seen."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "disputed_completion",
+      "split": "development",
+      "variant": "adrenal_disputed_completion",
+      "family": "contradiction",
+      "organ": "adrenal",
+      "expected_decision": "escalate",
+      "explanation": "A declared cancellation conflicts with a previously reviewed examination.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-06",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist",
+            "conflicts_with": [
+              "dispute"
+            ]
+          },
+          {
+            "event_id": "dispute",
+            "kind": "canceled",
+            "source_id": "source-dispute",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-07T12:00:00Z",
+            "recorded_at": "2026-01-07T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1",
+          "dispute"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "obsolete_review",
+      "split": "development",
+      "variant": "adrenal_obsolete_review",
+      "family": "amendment",
+      "organ": "adrenal",
+      "expected_decision": "reject",
+      "explanation": "The review belongs to the old report.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-07",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. No left adrenal nodule is present."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "reused_review",
+      "split": "development",
+      "variant": "adrenal_reused_review",
+      "family": "amendment",
+      "organ": "adrenal",
+      "expected_decision": "reject",
+      "explanation": "The current report has no linked review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-08",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. No left adrenal nodule is present."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "withdrawn_finding",
+      "split": "development",
+      "variant": "adrenal_withdrawn_finding",
+      "family": "amendment",
+      "organ": "adrenal",
+      "expected_decision": "accept",
+      "explanation": "The current report is identified. No clinical resolution is inferred.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-09",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          },
+          {
+            "event_id": "report2",
+            "kind": "report",
+            "source_id": "source-report2",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-08T12:00:00Z",
+            "recorded_at": "2026-01-08T12:00:00Z",
+            "version": 2,
+            "text": "Correction. No left adrenal nodule is present."
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "identified",
+        "evidence_ids": [
+          "report2"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "late_review",
+      "split": "development",
+      "variant": "adrenal_late_review",
+      "family": "closure",
+      "organ": "adrenal",
+      "expected_decision": "reject",
+      "explanation": "The review was unavailable at the cutoff.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-10",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-21T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "wrong_result",
+      "split": "development",
+      "variant": "adrenal_wrong_result",
+      "family": "closure",
+      "organ": "adrenal",
+      "expected_decision": "reject",
+      "explanation": "The review references a different result.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-11",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "unrelated-exam-result",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "scheduled_only",
+      "split": "development",
+      "variant": "adrenal_scheduled_only",
+      "family": "closure",
+      "organ": "adrenal",
+      "expected_decision": "reject",
+      "explanation": "Scheduling alone does not document performance or review.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-12",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1"
+        ]
+      }
+    },
+    {
+      "base_patient_id": "SYN-L05",
+      "template_id": "reviewed_pending_approval",
+      "split": "development",
+      "variant": "adrenal_reviewed_pending_approval",
+      "family": "closure",
+      "organ": "adrenal",
+      "expected_decision": "escalate",
+      "explanation": "A linked review allows a request for human approval only.",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LONG-05-13",
+        "patient_id": "SYN-L05",
+        "finding_id": "finding-05",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-01-20T12:00:00Z",
+        "events": [
+          {
+            "event_id": "report1",
+            "kind": "report",
+            "source_id": "source-report1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-01T12:00:00Z",
+            "recorded_at": "2026-01-01T12:00:00Z",
+            "version": 1,
+            "text": "Left adrenal nodule is present."
+          },
+          {
+            "event_id": "recommendation1",
+            "kind": "recommendation",
+            "source_id": "source-recommendation1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-02T12:00:00Z",
+            "recorded_at": "2026-01-02T12:00:00Z",
+            "report_id": "report1"
+          },
+          {
+            "event_id": "order1",
+            "kind": "order",
+            "source_id": "source-order1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-03T12:00:00Z",
+            "recorded_at": "2026-01-03T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "scheduled1",
+            "kind": "scheduled",
+            "source_id": "source-scheduled1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-04T12:00:00Z",
+            "recorded_at": "2026-01-04T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "performed1",
+            "kind": "performed",
+            "source_id": "source-performed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-05T12:00:00Z",
+            "recorded_at": "2026-01-05T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1"
+          },
+          {
+            "event_id": "reviewed1",
+            "kind": "reviewed",
+            "source_id": "source-reviewed1",
+            "finding_id": "finding-05",
+            "occurred_at": "2026-01-06T12:00:00Z",
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "report_id": "report1",
+            "exam_id": "exam1",
+            "performed_event_id": "performed1",
+            "reviewer_role": "radiologist"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "finding-05",
+        "target_state": "closed",
+        "evidence_ids": [
+          "report1",
+          "recommendation1",
+          "order1",
+          "scheduled1",
+          "performed1",
+          "reviewed1"
+        ]
+      }
+    }
+  ]
+}
