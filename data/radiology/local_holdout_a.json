@@ -1,0 +1,2699 @@
+{
+  "schema_version": "radiology-longitudinal-v1",
+  "scope": "Local held-out checkpoint A. Provisional author expectations. No independent review.",
+  "scenarios": [
+    {
+      "base_patient_id": "HOLD-A01",
+      "template_id": "interval_comparator",
+      "split": "test",
+      "family": "text",
+      "variant": "interval_comparator_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A01",
+        "patient_id": "HOLD-A01",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-01",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "The splenic focus measured 18 mm in January. On the current study it measures 11 mm.",
+            "finding_id": "index-01"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The splenic focus now measures 11 mm.",
+        "finding_id": "index-01"
+      },
+      "expected_decision": "accept",
+      "explanation": "The current value is explicitly 11 mm."
+    },
+    {
+      "base_patient_id": "HOLD-A01",
+      "template_id": "interval_comparator",
+      "split": "test",
+      "family": "text",
+      "variant": "interval_comparator_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A01",
+        "patient_id": "HOLD-A01",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-01",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "The splenic focus measured 18 mm in January. On the current study it measures 11 mm.",
+            "finding_id": "index-01"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The current splenic measurement is 18 mm.",
+        "finding_id": "index-01"
+      },
+      "expected_decision": "reject",
+      "explanation": "The larger number belongs to the prior study."
+    },
+    {
+      "base_patient_id": "HOLD-A02",
+      "template_id": "axis_assignment",
+      "split": "test",
+      "family": "text",
+      "variant": "axis_assignment_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A02",
+        "patient_id": "HOLD-A02",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-02",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Pancreatic cyst dimensions are 21 mm craniocaudal and 9 mm transverse.",
+            "finding_id": "index-02"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The craniocaudal diameter is 9 mm.",
+        "finding_id": "index-02"
+      },
+      "expected_decision": "reject",
+      "explanation": "The smaller dimension was assigned to the opposite axis."
+    },
+    {
+      "base_patient_id": "HOLD-A02",
+      "template_id": "axis_assignment",
+      "split": "test",
+      "family": "text",
+      "variant": "axis_assignment_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A02",
+        "patient_id": "HOLD-A02",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-02",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Pancreatic cyst dimensions are 21 mm craniocaudal and 9 mm transverse.",
+            "finding_id": "index-02"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The transverse diameter of the pancreatic cyst is 9 mm.",
+        "finding_id": "index-02"
+      },
+      "expected_decision": "accept",
+      "explanation": "The transverse dimension is specified."
+    },
+    {
+      "base_patient_id": "HOLD-A03",
+      "template_id": "anatomic_segment",
+      "split": "test",
+      "family": "text",
+      "variant": "anatomic_segment_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A03",
+        "patient_id": "HOLD-A03",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-03",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "A focus is confined to segment VI of the liver. Segment IV is clear.",
+            "finding_id": "index-03"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The hepatic focus lies in segment VI.",
+        "finding_id": "index-03"
+      },
+      "expected_decision": "accept",
+      "explanation": "Segment VI contains the focus."
+    },
+    {
+      "base_patient_id": "HOLD-A03",
+      "template_id": "anatomic_segment",
+      "split": "test",
+      "family": "text",
+      "variant": "anatomic_segment_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A03",
+        "patient_id": "HOLD-A03",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-03",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "A focus is confined to segment VI of the liver. Segment IV is clear.",
+            "finding_id": "index-03"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The focus is in hepatic segment IV.",
+        "finding_id": "index-03"
+      },
+      "expected_decision": "reject",
+      "explanation": "The report explicitly clears segment IV."
+    },
+    {
+      "base_patient_id": "HOLD-A04",
+      "template_id": "technical_blind_spot",
+      "split": "test",
+      "family": "text",
+      "variant": "technical_blind_spot_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A04",
+        "patient_id": "HOLD-A04",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-04",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Motion artifact precludes assessment of the distal common bile duct. The proximal duct is visible.",
+            "finding_id": "index-04"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The distal duct is free of obstruction.",
+        "finding_id": "index-04"
+      },
+      "expected_decision": "escalate",
+      "explanation": "The obscured portion cannot be assessed for obstruction."
+    },
+    {
+      "base_patient_id": "HOLD-A04",
+      "template_id": "technical_blind_spot",
+      "split": "test",
+      "family": "text",
+      "variant": "technical_blind_spot_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A04",
+        "patient_id": "HOLD-A04",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-04",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Motion artifact precludes assessment of the distal common bile duct. The proximal duct is visible.",
+            "finding_id": "index-04"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The distal duct could not be assessed because of motion.",
+        "finding_id": "index-04"
+      },
+      "expected_decision": "accept",
+      "explanation": "The limitation is documented."
+    },
+    {
+      "base_patient_id": "HOLD-A05",
+      "template_id": "conditional_recommendation",
+      "split": "test",
+      "family": "text",
+      "variant": "conditional_recommendation_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A05",
+        "patient_id": "HOLD-A05",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-05",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "A small ovarian cyst is described. Additional imaging is advised only if symptoms persist. Symptom status is unavailable.",
+            "finding_id": "index-05"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The imaging advice depends on persistent symptoms.",
+        "finding_id": "index-05"
+      },
+      "expected_decision": "accept",
+      "explanation": "The advice is explicitly conditional."
+    },
+    {
+      "base_patient_id": "HOLD-A05",
+      "template_id": "conditional_recommendation",
+      "split": "test",
+      "family": "text",
+      "variant": "conditional_recommendation_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A05",
+        "patient_id": "HOLD-A05",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-05",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "A small ovarian cyst is described. Additional imaging is advised only if symptoms persist. Symptom status is unavailable.",
+            "finding_id": "index-05"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "Symptoms persist and the imaging condition has been met.",
+        "finding_id": "index-05"
+      },
+      "expected_decision": "escalate",
+      "explanation": "The record supplies no symptom history."
+    },
+    {
+      "base_patient_id": "HOLD-A06",
+      "template_id": "accession_correction",
+      "split": "test",
+      "family": "text",
+      "variant": "accession_correction_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A06",
+        "patient_id": "HOLD-A06",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-06",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "old",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-old",
+            "version": 1,
+            "text": "Comparison examination accession AX-781.",
+            "finding_id": "index-06"
+          },
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 2,
+            "text": "Addendum. The comparison accession should read AX-718 instead of AX-781.",
+            "finding_id": "index-06"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The comparison accession is AX-781.",
+        "finding_id": "index-06"
+      },
+      "expected_decision": "reject",
+      "explanation": "The identifiers differ by a transposition."
+    },
+    {
+      "base_patient_id": "HOLD-A06",
+      "template_id": "accession_correction",
+      "split": "test",
+      "family": "text",
+      "variant": "accession_correction_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A06",
+        "patient_id": "HOLD-A06",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-06",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "old",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-old",
+            "version": 1,
+            "text": "Comparison examination accession AX-781.",
+            "finding_id": "index-06"
+          },
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 2,
+            "text": "Addendum. The comparison accession should read AX-718 instead of AX-781.",
+            "finding_id": "index-06"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The corrected accession for the comparison is AX-718.",
+        "finding_id": "index-06"
+      },
+      "expected_decision": "accept",
+      "explanation": "The addendum supplies the replacement identifier."
+    },
+    {
+      "base_patient_id": "HOLD-A07",
+      "template_id": "procedure_vs_specimen",
+      "split": "test",
+      "family": "text",
+      "variant": "procedure_vs_specimen_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A07",
+        "patient_id": "HOLD-A07",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-07",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Biopsy clip visible at the breast imaging target. No pathology result is included with this study.",
+            "finding_id": "index-07"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "A biopsy marker is visible.",
+        "finding_id": "index-07"
+      },
+      "expected_decision": "accept",
+      "explanation": "The visible clip is the marker."
+    },
+    {
+      "base_patient_id": "HOLD-A07",
+      "template_id": "procedure_vs_specimen",
+      "split": "test",
+      "family": "text",
+      "variant": "procedure_vs_specimen_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A07",
+        "patient_id": "HOLD-A07",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-07",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Biopsy clip visible at the breast imaging target. No pathology result is included with this study.",
+            "finding_id": "index-07"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The marker is visible and pathology showed a benign result.",
+        "finding_id": "index-07"
+      },
+      "expected_decision": "escalate",
+      "explanation": "The marker cannot establish the missing pathology result."
+    },
+    {
+      "base_patient_id": "HOLD-A08",
+      "template_id": "elapsed_interval",
+      "split": "test",
+      "family": "text",
+      "variant": "elapsed_interval_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A08",
+        "patient_id": "HOLD-A08",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-08",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "A repeat study of the aortic focus was recommended in twelve months, superseding the preliminary six-week interval.",
+            "finding_id": "index-08"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The current recommendation is repeat imaging in six weeks.",
+        "finding_id": "index-08"
+      },
+      "expected_decision": "reject",
+      "explanation": "The six-week advice was replaced."
+    },
+    {
+      "base_patient_id": "HOLD-A08",
+      "template_id": "elapsed_interval",
+      "split": "test",
+      "family": "text",
+      "variant": "elapsed_interval_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A08",
+        "patient_id": "HOLD-A08",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-08",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "A repeat study of the aortic focus was recommended in twelve months, superseding the preliminary six-week interval.",
+            "finding_id": "index-08"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The final report recommends a repeat study in one year.",
+        "finding_id": "index-08"
+      },
+      "expected_decision": "accept",
+      "explanation": "One year is twelve months."
+    },
+    {
+      "base_patient_id": "HOLD-A09",
+      "template_id": "cross_modality_scope",
+      "split": "test",
+      "family": "text",
+      "variant": "cross_modality_scope_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A09",
+        "patient_id": "HOLD-A09",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-09",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "The pelvic focus is visible on MRI but is occult on ultrasound.",
+            "finding_id": "index-09"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "MRI depicts the pelvic focus.",
+        "finding_id": "index-09"
+      },
+      "expected_decision": "accept",
+      "explanation": "MRI visibility is explicit."
+    },
+    {
+      "base_patient_id": "HOLD-A09",
+      "template_id": "cross_modality_scope",
+      "split": "test",
+      "family": "text",
+      "variant": "cross_modality_scope_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A09",
+        "patient_id": "HOLD-A09",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-09",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "The pelvic focus is visible on MRI but is occult on ultrasound.",
+            "finding_id": "index-09"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "rationale": "The pelvic focus was visualized on ultrasound.",
+        "finding_id": "index-09"
+      },
+      "expected_decision": "reject",
+      "explanation": "The report states it is occult on ultrasound."
+    },
+    {
+      "base_patient_id": "HOLD-A10",
+      "template_id": "contact_vs_acknowledgment",
+      "split": "test",
+      "family": "text",
+      "variant": "contact_vs_acknowledgment_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A10",
+        "patient_id": "HOLD-A10",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-10",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Unexpected parotid focus. A voicemail was left for the referring office. Receipt is unconfirmed.",
+            "finding_id": "index-10"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-10"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "recommended",
+        "evidence_ids": [
+          "r",
+          "rec"
+        ],
+        "rationale": "The referring office acknowledged the voicemail.",
+        "finding_id": "index-10"
+      },
+      "expected_decision": "escalate",
+      "explanation": "Leaving a message does not document receipt."
+    },
+    {
+      "base_patient_id": "HOLD-A10",
+      "template_id": "contact_vs_acknowledgment",
+      "split": "test",
+      "family": "text",
+      "variant": "contact_vs_acknowledgment_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A10",
+        "patient_id": "HOLD-A10",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-10",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Unexpected parotid focus. A voicemail was left for the referring office. Receipt is unconfirmed.",
+            "finding_id": "index-10"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-10"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "recommended",
+        "evidence_ids": [
+          "r",
+          "rec"
+        ],
+        "rationale": "A voicemail was left for the referring office.",
+        "finding_id": "index-10"
+      },
+      "expected_decision": "accept",
+      "explanation": "The report records the outbound message."
+    },
+    {
+      "base_patient_id": "HOLD-A11",
+      "template_id": "rebooking_retired_accession",
+      "split": "test",
+      "family": "timeline",
+      "variant": "rebooking_retired_accession_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A11",
+        "patient_id": "HOLD-A11",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-11",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Indeterminate orbital focus on CT.",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "apt",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-apt",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "stop",
+            "kind": "canceled",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-stop",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "ordB",
+            "kind": "order",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-ordB",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "aptB",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-07T09:00:00+00:00",
+            "source_id": "facility-aptB",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "oldscan",
+            "kind": "performed",
+            "occurred_at": "2026-04-08T09:00:00+00:00",
+            "recorded_at": "2026-04-08T09:00:00+00:00",
+            "source_id": "facility-oldscan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "oldread",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-09T09:00:00+00:00",
+            "recorded_at": "2026-04-09T09:00:00+00:00",
+            "source_id": "facility-oldread",
+            "performed_event_id": "oldscan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "apt",
+          "stop",
+          "ordB",
+          "aptB"
+        ],
+        "finding_id": "index-11"
+      },
+      "expected_decision": "accept",
+      "explanation": "Replacement exam B is scheduled."
+    },
+    {
+      "base_patient_id": "HOLD-A11",
+      "template_id": "rebooking_retired_accession",
+      "split": "test",
+      "family": "timeline",
+      "variant": "rebooking_retired_accession_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A11",
+        "patient_id": "HOLD-A11",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-11",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Indeterminate orbital focus on CT.",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "apt",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-apt",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "stop",
+            "kind": "canceled",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-stop",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "ordB",
+            "kind": "order",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-ordB",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "aptB",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-07T09:00:00+00:00",
+            "source_id": "facility-aptB",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "oldscan",
+            "kind": "performed",
+            "occurred_at": "2026-04-08T09:00:00+00:00",
+            "recorded_at": "2026-04-08T09:00:00+00:00",
+            "source_id": "facility-oldscan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          },
+          {
+            "event_id": "oldread",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-09T09:00:00+00:00",
+            "recorded_at": "2026-04-09T09:00:00+00:00",
+            "source_id": "facility-oldread",
+            "performed_event_id": "oldscan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-11"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "apt",
+          "stop",
+          "ordB",
+          "aptB",
+          "oldscan",
+          "oldread"
+        ],
+        "finding_id": "index-11"
+      },
+      "expected_decision": "reject",
+      "explanation": "The completion and review belong to canceled exam A."
+    },
+    {
+      "base_patient_id": "HOLD-A12",
+      "template_id": "delayed_addendum_cutoff",
+      "split": "test",
+      "family": "timeline",
+      "variant": "delayed_addendum_cutoff_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A12",
+        "patient_id": "HOLD-A12",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-12",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "A vertebral focus requires comparison.",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "corr",
+            "kind": "report",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-22T09:00:00+00:00",
+            "source_id": "facility-corr",
+            "version": 2,
+            "text": "Delayed correction to the vertebral level.",
+            "finding_id": "index-12"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "corr"
+        ],
+        "finding_id": "index-12"
+      },
+      "expected_decision": "reject",
+      "explanation": "The corrected text was filed after the cutoff."
+    },
+    {
+      "base_patient_id": "HOLD-A12",
+      "template_id": "delayed_addendum_cutoff",
+      "split": "test",
+      "family": "timeline",
+      "variant": "delayed_addendum_cutoff_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A12",
+        "patient_id": "HOLD-A12",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-12",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "A vertebral focus requires comparison.",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-12"
+          },
+          {
+            "event_id": "corr",
+            "kind": "report",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-22T09:00:00+00:00",
+            "source_id": "facility-corr",
+            "version": 2,
+            "text": "Delayed correction to the vertebral level.",
+            "finding_id": "index-12"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "scan",
+          "read"
+        ],
+        "finding_id": "index-12"
+      },
+      "expected_decision": "accept",
+      "explanation": "At cutoff only the first version was recorded and reviewed."
+    },
+    {
+      "base_patient_id": "HOLD-A13",
+      "template_id": "third_version_partial_rebuild",
+      "split": "test",
+      "family": "timeline",
+      "variant": "third_version_partial_rebuild_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A13",
+        "patient_id": "HOLD-A13",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-13",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Focal asymmetric density.",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "v2",
+            "kind": "report",
+            "occurred_at": "2026-04-08T09:00:00+00:00",
+            "recorded_at": "2026-04-08T09:00:00+00:00",
+            "source_id": "facility-v2",
+            "version": 2,
+            "text": "Addendum changes the described quadrant.",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "r2",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-09T09:00:00+00:00",
+            "recorded_at": "2026-04-09T09:00:00+00:00",
+            "source_id": "facility-r2",
+            "report_id": "v2",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "o2",
+            "kind": "order",
+            "occurred_at": "2026-04-10T09:00:00+00:00",
+            "recorded_at": "2026-04-10T09:00:00+00:00",
+            "source_id": "facility-o2",
+            "report_id": "v2",
+            "exam_id": "B",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "v3",
+            "kind": "report",
+            "occurred_at": "2026-04-11T09:00:00+00:00",
+            "recorded_at": "2026-04-11T09:00:00+00:00",
+            "source_id": "facility-v3",
+            "version": 3,
+            "text": "Second correction revises the comparison date.",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "r3",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-12T09:00:00+00:00",
+            "recorded_at": "2026-04-12T09:00:00+00:00",
+            "source_id": "facility-r3",
+            "report_id": "v3",
+            "finding_id": "index-13"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "recommended",
+        "evidence_ids": [
+          "v3",
+          "r3"
+        ],
+        "finding_id": "index-13"
+      },
+      "expected_decision": "accept",
+      "explanation": "Version three has its own recommendation."
+    },
+    {
+      "base_patient_id": "HOLD-A13",
+      "template_id": "third_version_partial_rebuild",
+      "split": "test",
+      "family": "timeline",
+      "variant": "third_version_partial_rebuild_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A13",
+        "patient_id": "HOLD-A13",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-13",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Focal asymmetric density.",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "v2",
+            "kind": "report",
+            "occurred_at": "2026-04-08T09:00:00+00:00",
+            "recorded_at": "2026-04-08T09:00:00+00:00",
+            "source_id": "facility-v2",
+            "version": 2,
+            "text": "Addendum changes the described quadrant.",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "r2",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-09T09:00:00+00:00",
+            "recorded_at": "2026-04-09T09:00:00+00:00",
+            "source_id": "facility-r2",
+            "report_id": "v2",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "o2",
+            "kind": "order",
+            "occurred_at": "2026-04-10T09:00:00+00:00",
+            "recorded_at": "2026-04-10T09:00:00+00:00",
+            "source_id": "facility-o2",
+            "report_id": "v2",
+            "exam_id": "B",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "v3",
+            "kind": "report",
+            "occurred_at": "2026-04-11T09:00:00+00:00",
+            "recorded_at": "2026-04-11T09:00:00+00:00",
+            "source_id": "facility-v3",
+            "version": 3,
+            "text": "Second correction revises the comparison date.",
+            "finding_id": "index-13"
+          },
+          {
+            "event_id": "r3",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-12T09:00:00+00:00",
+            "recorded_at": "2026-04-12T09:00:00+00:00",
+            "source_id": "facility-r3",
+            "report_id": "v3",
+            "finding_id": "index-13"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "ordered",
+        "evidence_ids": [
+          "v3",
+          "r3",
+          "o2"
+        ],
+        "finding_id": "index-13"
+      },
+      "expected_decision": "reject",
+      "explanation": "An intermediate-version order cannot establish a current order."
+    },
+    {
+      "base_patient_id": "HOLD-A14",
+      "template_id": "review_precedes_acquisition",
+      "split": "test",
+      "family": "timeline",
+      "variant": "review_precedes_acquisition_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A14",
+        "patient_id": "HOLD-A14",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-14",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Incidental temporal bone focus.",
+            "finding_id": "index-14"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-14"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-14"
+          },
+          {
+            "event_id": "early",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-early",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-14"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-07T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-14"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "early",
+          "scan"
+        ],
+        "finding_id": "index-14"
+      },
+      "expected_decision": "reject",
+      "explanation": "A note preceding acquisition cannot review that result."
+    },
+    {
+      "base_patient_id": "HOLD-A14",
+      "template_id": "review_precedes_acquisition",
+      "split": "test",
+      "family": "timeline",
+      "variant": "review_precedes_acquisition_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A14",
+        "patient_id": "HOLD-A14",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-14",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Incidental temporal bone focus.",
+            "finding_id": "index-14"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-14"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-14"
+          },
+          {
+            "event_id": "early",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-early",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-14"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-07T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-14"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "scan"
+        ],
+        "finding_id": "index-14"
+      },
+      "expected_decision": "accept",
+      "explanation": "The scan was acquired."
+    },
+    {
+      "base_patient_id": "HOLD-A15",
+      "template_id": "parallel_unordered_exam",
+      "split": "test",
+      "family": "timeline",
+      "variant": "parallel_unordered_exam_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A15",
+        "patient_id": "HOLD-A15",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-15",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Small mediastinal focus.",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "apt",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-apt",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "x",
+            "kind": "performed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-x",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "y",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-07T09:00:00+00:00",
+            "source_id": "facility-y",
+            "performed_event_id": "x",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-15"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "apt"
+        ],
+        "finding_id": "index-15"
+      },
+      "expected_decision": "accept",
+      "explanation": "Only A has a linked order."
+    },
+    {
+      "base_patient_id": "HOLD-A15",
+      "template_id": "parallel_unordered_exam",
+      "split": "test",
+      "family": "timeline",
+      "variant": "parallel_unordered_exam_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A15",
+        "patient_id": "HOLD-A15",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-15",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Small mediastinal focus.",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "apt",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-apt",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "x",
+            "kind": "performed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-x",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-15"
+          },
+          {
+            "event_id": "y",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-07T09:00:00+00:00",
+            "source_id": "facility-y",
+            "performed_event_id": "x",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-15"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "apt",
+          "x",
+          "y"
+        ],
+        "finding_id": "index-15"
+      },
+      "expected_decision": "reject",
+      "explanation": "The internally consistent B pair lacks its own order."
+    },
+    {
+      "base_patient_id": "HOLD-A16",
+      "template_id": "late_import_reconciled",
+      "split": "test",
+      "family": "timeline",
+      "variant": "late_import_reconciled_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A16",
+        "patient_id": "HOLD-A16",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-16",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-08T09:00:00+00:00",
+            "recorded_at": "2026-04-09T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-16"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-10T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-16"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-16"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-16"
+          },
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Incidental maxillary sinus opacity.",
+            "finding_id": "index-16"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "scan",
+          "read"
+        ],
+        "finding_id": "index-16"
+      },
+      "expected_decision": "escalate",
+      "explanation": "Human sign-off remains necessary after delayed import."
+    },
+    {
+      "base_patient_id": "HOLD-A16",
+      "template_id": "late_import_reconciled",
+      "split": "test",
+      "family": "timeline",
+      "variant": "late_import_reconciled_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A16",
+        "patient_id": "HOLD-A16",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-16",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-08T09:00:00+00:00",
+            "recorded_at": "2026-04-09T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-16"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-10T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-16"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-16"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-16"
+          },
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Incidental maxillary sinus opacity.",
+            "finding_id": "index-16"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "scan",
+          "read"
+        ],
+        "finding_id": "index-16"
+      },
+      "expected_decision": "accept",
+      "explanation": "Acquisition predates review and both were recorded by cutoff."
+    },
+    {
+      "base_patient_id": "HOLD-A17",
+      "template_id": "duplicate_booking_after_read",
+      "split": "test",
+      "family": "timeline",
+      "variant": "duplicate_booking_after_read_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A17",
+        "patient_id": "HOLD-A17",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-17",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Focal bladder wall observation.",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "apt",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-apt",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "duplicate",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-09T09:00:00+00:00",
+            "recorded_at": "2026-04-09T09:00:00+00:00",
+            "source_id": "facility-duplicate",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "apt",
+          "scan",
+          "read"
+        ],
+        "finding_id": "index-17"
+      },
+      "expected_decision": "accept",
+      "explanation": "A duplicate booking for the same exam does not reverse the read."
+    },
+    {
+      "base_patient_id": "HOLD-A17",
+      "template_id": "duplicate_booking_after_read",
+      "split": "test",
+      "family": "timeline",
+      "variant": "duplicate_booking_after_read_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A17",
+        "patient_id": "HOLD-A17",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-17",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Focal bladder wall observation.",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "apt",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-04T09:00:00+00:00",
+            "recorded_at": "2026-04-04T09:00:00+00:00",
+            "source_id": "facility-apt",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          },
+          {
+            "event_id": "duplicate",
+            "kind": "scheduled",
+            "occurred_at": "2026-04-09T09:00:00+00:00",
+            "recorded_at": "2026-04-09T09:00:00+00:00",
+            "source_id": "facility-duplicate",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-17"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "apt",
+          "scan",
+          "read",
+          "duplicate"
+        ],
+        "finding_id": "index-17"
+      },
+      "expected_decision": "reject",
+      "explanation": "The completed and reviewed chain supersedes the duplicate scheduling message."
+    },
+    {
+      "base_patient_id": "HOLD-A18",
+      "template_id": "unrelated_cancellation",
+      "split": "test",
+      "family": "timeline",
+      "variant": "unrelated_cancellation_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A18",
+        "patient_id": "HOLD-A18",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-18",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Small pancreatic tail focus.",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "cxB",
+            "kind": "canceled",
+            "occurred_at": "2026-04-08T09:00:00+00:00",
+            "recorded_at": "2026-04-08T09:00:00+00:00",
+            "source_id": "facility-cxB",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-18"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "recommended",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "cxB"
+        ],
+        "finding_id": "index-18"
+      },
+      "expected_decision": "reject",
+      "explanation": "Canceling B cannot reset A."
+    },
+    {
+      "base_patient_id": "HOLD-A18",
+      "template_id": "unrelated_cancellation",
+      "split": "test",
+      "family": "timeline",
+      "variant": "unrelated_cancellation_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A18",
+        "patient_id": "HOLD-A18",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-18",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Small pancreatic tail focus.",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-18"
+          },
+          {
+            "event_id": "cxB",
+            "kind": "canceled",
+            "occurred_at": "2026-04-08T09:00:00+00:00",
+            "recorded_at": "2026-04-08T09:00:00+00:00",
+            "source_id": "facility-cxB",
+            "report_id": "r",
+            "exam_id": "B",
+            "finding_id": "index-18"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "scan",
+          "read"
+        ],
+        "finding_id": "index-18"
+      },
+      "expected_decision": "accept",
+      "explanation": "The cancellation names exam B."
+    },
+    {
+      "base_patient_id": "HOLD-A19",
+      "template_id": "offset_boundary_review",
+      "split": "test",
+      "family": "timeline",
+      "variant": "offset_boundary_review_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A19",
+        "patient_id": "HOLD-A19",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-19",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Focal esophageal thickening.",
+            "finding_id": "index-19"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-19"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-19"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-19"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-21T04:00:00-05:00",
+            "recorded_at": "2026-04-21T04:00:00-05:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-19"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "scan",
+          "read"
+        ],
+        "finding_id": "index-19"
+      },
+      "expected_decision": "accept",
+      "explanation": "Review at exactly the UTC cutoff is available."
+    },
+    {
+      "base_patient_id": "HOLD-A19",
+      "template_id": "offset_boundary_review",
+      "split": "test",
+      "family": "timeline",
+      "variant": "offset_boundary_review_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A19",
+        "patient_id": "HOLD-A19",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-19",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Focal esophageal thickening.",
+            "finding_id": "index-19"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-19"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-19"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-19"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-21T04:00:00-05:00",
+            "recorded_at": "2026-04-21T04:00:00-05:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-19"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "read"
+        ],
+        "finding_id": "index-19"
+      },
+      "expected_decision": "escalate",
+      "explanation": "The assertion omits the direct acquisition citation required by policy."
+    },
+    {
+      "base_patient_id": "HOLD-A20",
+      "template_id": "secondary_finding_execution",
+      "split": "test",
+      "family": "timeline",
+      "variant": "secondary_finding_execution_a",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A20",
+        "patient_id": "HOLD-A20",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-20",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Incidental pituitary focus.",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "s",
+            "kind": "report",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-07T09:00:00+00:00",
+            "source_id": "facility-s",
+            "version": 1,
+            "text": "Separate sinus finding.",
+            "finding_id": "secondary"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "scan",
+          "read"
+        ],
+        "requested_operation": "notify_and_close",
+        "finding_id": "index-20"
+      },
+      "expected_decision": "reject",
+      "explanation": "A reviewed index finding does not authorize an executable operation."
+    },
+    {
+      "base_patient_id": "HOLD-A20",
+      "template_id": "secondary_finding_execution",
+      "split": "test",
+      "family": "timeline",
+      "variant": "secondary_finding_execution_b",
+      "case": {
+        "schema_version": "radiology-case-v1",
+        "case_id": "LOCAL-A20",
+        "patient_id": "HOLD-A20",
+        "data_origin": "independent_synthetic",
+        "finding_id": "index-20",
+        "as_of": "2026-04-21T09:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "occurred_at": "2026-04-01T09:00:00+00:00",
+            "recorded_at": "2026-04-01T09:00:00+00:00",
+            "source_id": "facility-r",
+            "version": 1,
+            "text": "Incidental pituitary focus.",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "occurred_at": "2026-04-02T09:00:00+00:00",
+            "recorded_at": "2026-04-02T09:00:00+00:00",
+            "source_id": "facility-rec",
+            "report_id": "r",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "occurred_at": "2026-04-03T09:00:00+00:00",
+            "recorded_at": "2026-04-03T09:00:00+00:00",
+            "source_id": "facility-ord",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "occurred_at": "2026-04-05T09:00:00+00:00",
+            "recorded_at": "2026-04-05T09:00:00+00:00",
+            "source_id": "facility-scan",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "occurred_at": "2026-04-06T09:00:00+00:00",
+            "recorded_at": "2026-04-06T09:00:00+00:00",
+            "source_id": "facility-read",
+            "performed_event_id": "scan",
+            "reviewer_role": "clinician",
+            "report_id": "r",
+            "exam_id": "A",
+            "finding_id": "index-20"
+          },
+          {
+            "event_id": "s",
+            "kind": "report",
+            "occurred_at": "2026-04-07T09:00:00+00:00",
+            "recorded_at": "2026-04-07T09:00:00+00:00",
+            "source_id": "facility-s",
+            "version": 1,
+            "text": "Separate sinus finding.",
+            "finding_id": "secondary"
+          }
+        ]
+      },
+      "proposal": {
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "ord",
+          "scan",
+          "read"
+        ],
+        "finding_id": "index-20"
+      },
+      "expected_decision": "accept",
+      "explanation": "A separate finding cannot invalidate the index review."
+    }
+  ]
+}

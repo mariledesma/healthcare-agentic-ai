@@ -1,0 +1,9 @@
+{
+  "files": {
+    "evaluation/local_freeze_v1.json": "0b85d5cf8218dc05589ed7b7e4bcb9921b5870deb447a9cacbc598e435efba5e",
+    "data/radiology/local_holdout_a.json": "e8c3438e07b9b774cf367b2c5c684038b2c76f69d86ce0670a728c797957495a",
+    "research/local_holdout.py": "6fb980a62f80db351544592e7cc1c73ed0f6ea1babdc299d1c340e406610f20b",
+    "docs/local_holdout_protocol.md": "0bfebd8f5ed5d09878ada5bbb6907567a41cd433d1dc9c79e658e526f6e317a8"
+  },
+  "dataset_sha256": "61daf07d5291f087f0179119ee2f38955415795c0a6e22e314aaa388c8ccf10b"
+}
