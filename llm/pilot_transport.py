@@ -23,7 +23,7 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def send(provider, payload, *, count=False):
+def _http(provider, payload, *, count=False):
     if provider == "anthropic":
         headers = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}
     else:
@@ -60,6 +60,7 @@ class PilotClient(CommercialProvider):
                          rates_per_million=(model["input_per_million"], model["output_per_million"]))
         self.quota = Counter(digest(self.request(*args)) for _, args in tasks)
         self.allowed = frozenset(self.quota)
+        self.task_ids = {digest(self.request(*args)):task for task,args in tasks}
 
     def request(self, prompt, data, name, schema):
         request = super().request(prompt, data, name, schema)
@@ -90,7 +91,20 @@ class PilotClient(CommercialProvider):
                     self.stopped = "Input count exceeds the approved envelope"
                     raise BudgetStop(self.stopped)
                 self.last_call["counted_input_tokens"] = count
-            reply = self.sender(self.provider, request)
+            if self.sender is _http:
+                from llm.sonnet_budget import submit, Stop
+                try:
+                    reply = submit(request, self.task_ids[key], count, _http)
+                except Stop as exc:
+                    self.stopped = str(exc)
+                    raise BudgetStop(self.stopped) from None
+                except (HTTPError, TimeoutError, ConnectionError):
+                    raise
+                except Exception:
+                    self.stopped = "Unexpected transport or persistent ledger error"
+                    raise BudgetStop(self.stopped) from None
+            else:
+                reply = self.sender(self.provider, request)
         except HTTPError as exc:
             self.last_call["http_status"] = exc.code
             self.retryable = exc.code in (408, 429, 500, 502, 503, 504, 529)
@@ -99,6 +113,12 @@ class PilotClient(CommercialProvider):
             raise
         except (TimeoutError, ConnectionError):
             self.retryable = True
+            raise
+        except BudgetStop:
+            raise
+        except Exception:
+            if self.sender is _http:
+                self.stopped = "Request preflight or transport failed"
             raise
         usage = reply.get("usage", {})
         self.last_call["returned_model"] = reply.get("model")
@@ -129,6 +149,8 @@ class PilotClient(CommercialProvider):
                 raise BudgetStop(self.stopped) from None
             raise
         finally:
+            if self.sender is _http and self.task_ids.get(self.last_call["request_sha256"]) == "PC01-B2":
+                self.retryable = False
             self.last_call.update(retryable=self.retryable, options=self.settings,
                                   max_output_tokens=self.token_limit)
 
@@ -136,7 +158,7 @@ class PilotClient(CommercialProvider):
 def paid_client(cfg, name, tasks, approval):
     if name != "claude" or not cfg["providers"][name].get("enabled", True):
         raise BudgetStop("This study has no approved live configuration for that provider")
-    if approval != 5 or os.environ.get("PILOT_C_APPROVAL") != "pilot-c-v1:claude:USD5":
+    if approval != 2 or os.environ.get("PILOT_C_APPROVAL") != "pilot-c-v1:claude:USD2":
         raise BudgetStop("Explicit pilot and budget approval required")
     if hashlib.sha256(LOCK.read_bytes()).hexdigest() != LOCK_SHA or cfg != read(CONFIG):
         raise BudgetStop("Unexpected comparison protocol")
@@ -147,7 +169,13 @@ def paid_client(cfg, name, tasks, approval):
         raise BudgetStop("Unapproved inputs or missing credential")
     if preview(cfg, name, tasks)["retry_inclusive_reserve_usd"] > min(approval, cfg["max_usd"]):
         raise BudgetStop("Budget exceeded")
-    return PilotClient(cfg, name, tasks, Path("results/radiology/pilot_c/claude_ledger"), send)
+    from llm.sonnet_budget import ROOT, BOOK
+    if ROOT.resolve() != Path("results/radiology/pilot_c").resolve():
+        raise BudgetStop("Run from the locked checkout root")
+    if not BOOK.exists() and ((ROOT/"sonnet_responses").exists() or any((ROOT/"claude_ledger").glob("*.usage.json"))):
+        raise BudgetStop("Missing persistent spending record")
+    client = PilotClient(cfg, name, tasks, ROOT/"claude_ledger", _http)
+    return client
 
 
 def reconcile(ledger, records):

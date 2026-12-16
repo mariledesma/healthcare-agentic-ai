@@ -14,12 +14,13 @@ from research.verify_claude_canary import verify
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--approve-usd", type=int, choices=[5], required=True)
+    parser.add_argument("--approve-usd", type=int, choices=[2], required=True)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--canary", action="store_true")
     mode.add_argument("--continue-verified", action="store_true")
+    mode.add_argument("--five", action="store_true")
     opts = parser.parse_args()
-    if sys.platform != "darwin" or os.environ.get("PILOT_C_APPROVAL") != "pilot-c-v1:claude:USD5":
+    if sys.platform != "darwin" or os.environ.get("PILOT_C_APPROVAL") != "pilot-c-v1:claude:USD2":
         raise SystemExit("Requires macOS and explicit pilot approval.")
     verify_analysis()
     preflight()
@@ -27,8 +28,11 @@ def main():
     if opts.canary:
         if folder.exists() or (OUTPUT / "claude_ledger").exists():
             raise SystemExit("Prior collection or reservations found. Inspect before resuming.")
-    else:
+    elif opts.five:
         verify(folder)
+    else:
+        from research.sonnet_stages import verify_five
+        verify_five(folder)
     # A Python.org installation may have no default CA file. Use the system trust
     # bundle for this process only. Keep hostname and certificate verification on.
     if not Path("/etc/ssl/cert.pem").is_file():
@@ -45,10 +49,14 @@ def main():
     os.environ["ANTHROPIC_API_KEY"] = key.decode("ascii")
     del key, secret
     try:
-        sys.argv = ["pilot", "--provider", "claude", "--run", "--approve-usd", "5"]
+        sys.argv = ["pilot", "--provider", "claude", "--run", "--approve-usd", "2"]
         if opts.canary:
             sys.argv.append("--canary")
-        run()
+        if opts.canary:
+            run()
+        else:
+            from research.sonnet_stages import collect_stage
+            collect_stage(folder, opts.five)
     except BudgetStop as error:
         raise SystemExit(str(error)) from None
     finally:

@@ -58,10 +58,10 @@ class SecureLauncherTest(unittest.TestCase):
         import sys
         from types import SimpleNamespace
         from research import claude_keychain as launcher
-        with patch.dict(os.environ, {"PILOT_C_APPROVAL":"pilot-c-v1:claude:USD5"}, clear=True), \
-                patch.object(sys,"platform","darwin"), patch.object(sys,"argv",["test","--approve-usd","5","--continue-verified"]), \
+        with patch.dict(os.environ, {"PILOT_C_APPROVAL":"pilot-c-v1:claude:USD2"}, clear=True), \
+                patch.object(sys,"platform","darwin"), patch.object(sys,"argv",["test","--approve-usd","2","--five"]), \
                 patch.object(launcher,"verify") as audit, patch.object(launcher.subprocess,"run") as lookup, \
-                patch.object(launcher,"run") as runner, patch.object(Path,"is_file",return_value=True):
+                patch("research.sonnet_stages.collect_stage") as runner, patch.object(Path,"is_file",return_value=True):
             audit.side_effect = ValueError("mismatch")
             with self.assertRaises(ValueError):
                 launcher.main()
