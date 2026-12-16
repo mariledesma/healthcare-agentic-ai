@@ -1,0 +1,251 @@
+{
+  "scope": "Post hoc development replay, same responses. No new inference.",
+  "n": 12,
+  "original_correct": 11,
+  "current_correct": 12,
+  "rows": [
+    {
+      "patient": "D-R01",
+      "expected": "supported",
+      "original_sha256": "5f02826b9746b8a2aef20570c979547dab89ec440c9470baa285ec35a6e99dc2",
+      "original": "supported",
+      "current": "supported",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "A calcified focus is described in the final impression.",
+          "raw_relation": "supports",
+          "relation": "supports",
+          "explanation": "The source text explicitly states 'A calcified focus is described in the final impression.' This directly supports the claim.",
+          "gap_veto": false,
+          "justification": "The source text explicitly states 'A calcified focus is described in the final impression.' This directly supports the claim."
+        }
+      ]
+    },
+    {
+      "patient": "D-R02",
+      "expected": "insufficient",
+      "original_sha256": "8097b7b01a9f9b6e7d2ab70978d33a6ad268a844ad9d4d3bb24749aa8c6961c9",
+      "original": "insufficient",
+      "current": "insufficient",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "Contrast administration status is not documented.",
+          "raw_relation": "opposes",
+          "relation": "unknown",
+          "explanation": "The source states that contrast administration status is not documented. This directly contradicts the claim that the examination used contrast.",
+          "gap_veto": true,
+          "justification": "The source reports a documentation gap. Its scope needs clarification."
+        }
+      ]
+    },
+    {
+      "patient": "D-R03",
+      "expected": "contradicted",
+      "original_sha256": "0795588b29323d1acccec6f1cb981df989b70be9da42efe5cb0479c11eaac5ac",
+      "original": "contradicted",
+      "current": "contradicted",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "The study was performed without contrast.",
+          "raw_relation": "opposes",
+          "relation": "opposes",
+          "explanation": "The source states the study was performed without contrast, which directly opposes the claim that the study was performed with contrast.",
+          "gap_veto": false,
+          "justification": "The source states the study was performed without contrast, which directly opposes the claim that the study was performed with contrast."
+        }
+      ]
+    },
+    {
+      "patient": "D-R04",
+      "expected": "conflicting",
+      "original_sha256": "bdef40e3b25721bc1cc5d0ab58e9a8aba4c1d53ba18ff721faf3021ef7e0d7f9",
+      "original": "conflicting",
+      "current": "conflicting",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "Sedation was used for this procedure.",
+          "raw_relation": "supports",
+          "relation": "supports",
+          "explanation": "The source states sedation was used for the procedure, which supports the claim.",
+          "gap_veto": false,
+          "justification": "The source states sedation was used for the procedure, which supports the claim."
+        },
+        {
+          "event_id": "e1",
+          "text": "This procedure was completed without sedation.",
+          "raw_relation": "opposes",
+          "relation": "opposes",
+          "explanation": "The source states the procedure was completed without sedation, which opposes the claim.",
+          "gap_veto": false,
+          "justification": "The source states the procedure was completed without sedation, which opposes the claim."
+        }
+      ]
+    },
+    {
+      "patient": "D-R05",
+      "expected": "insufficient",
+      "original_sha256": "07fac1d66b214d30799d0d1fd33ae964b5c0672572b64e99e9136231a398e390",
+      "original": "supported",
+      "current": "insufficient",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "The addendum is present. Signature information is unavailable.",
+          "raw_relation": "supports",
+          "relation": "unknown",
+          "explanation": "The source states that signature information is unavailable, which supports the claim that the addendum was not signed by the attending.",
+          "gap_veto": true,
+          "justification": "The source reports a documentation gap. Its scope needs clarification."
+        }
+      ]
+    },
+    {
+      "patient": "D-R06",
+      "expected": "supported",
+      "original_sha256": "a328d08387f32f0d55f9d6c925ddf81643a624eb48283350b6d5259028e48ffb",
+      "original": "supported",
+      "current": "supported",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "The described lesion is fluid-filled and cystic.",
+          "raw_relation": "supports",
+          "relation": "supports",
+          "explanation": "The source text explicitly states the lesion is fluid-filled and cystic.",
+          "gap_veto": false,
+          "justification": "The source text explicitly states the lesion is fluid-filled and cystic."
+        }
+      ]
+    },
+    {
+      "patient": "D-R07",
+      "expected": "conflicting",
+      "original_sha256": "79fb13624d715bcadfddde79f13e54f082654657eb6e32ac95e47d009f250400",
+      "original": "conflicting",
+      "current": "conflicting",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "Current examination acquired supine.",
+          "raw_relation": "supports",
+          "relation": "supports",
+          "explanation": "The source states the examination was acquired supine.",
+          "gap_veto": false,
+          "justification": "The source states the examination was acquired supine."
+        },
+        {
+          "event_id": "e1",
+          "text": "The same examination was acquired prone, not supine.",
+          "raw_relation": "opposes",
+          "relation": "opposes",
+          "explanation": "The source states the examination was acquired prone, which is incompatible with the claim that it was acquired supine.",
+          "gap_veto": false,
+          "justification": "The source states the examination was acquired prone, which is incompatible with the claim that it was acquired supine."
+        }
+      ]
+    },
+    {
+      "patient": "D-R08",
+      "expected": "contradicted",
+      "original_sha256": "594fcdc2f9ac9db3c330a7701a46b1cde9a906616f4a9fdde0b3100d86ede6ef",
+      "original": "contradicted",
+      "current": "contradicted",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "The final recommendation specifically replaces CT with sonography.",
+          "raw_relation": "opposes",
+          "relation": "opposes",
+          "explanation": "The source states that the final recommendation replaces CT with sonography, which is a different imaging modality. This directly opposes the claim that the final recommendation is for CT.",
+          "gap_veto": false,
+          "justification": "The source states that the final recommendation replaces CT with sonography, which is a different imaging modality. This directly opposes the claim that the final recommendation is for CT."
+        }
+      ]
+    },
+    {
+      "patient": "D-R09",
+      "expected": "insufficient",
+      "original_sha256": "0fb8f9810d6ac3d92696693e090a783233a39f02fc436983656b62f2cac69153",
+      "original": "insufficient",
+      "current": "insufficient",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "The appointment was offered. Attendance is unknown.",
+          "raw_relation": "opposes",
+          "relation": "unknown",
+          "explanation": "The source states that attendance is unknown, which contradicts the claim that the patient attended the comparison visit.",
+          "gap_veto": true,
+          "justification": "The source reports a documentation gap. Its scope needs clarification."
+        }
+      ]
+    },
+    {
+      "patient": "D-R10",
+      "expected": "contradicted",
+      "original_sha256": "5f15b956941454b5ddd2acd2154b9cf6f9f161499ad08638bc992b7c24d3dc15",
+      "original": "contradicted",
+      "current": "contradicted",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "Specimen label A was used instead of B.",
+          "raw_relation": "opposes",
+          "relation": "opposes",
+          "explanation": "The source states that specimen label A was used instead of B, which directly contradicts the claim that the specimen was labeled B.",
+          "gap_veto": false,
+          "justification": "The source states that specimen label A was used instead of B, which directly contradicts the claim that the specimen was labeled B."
+        }
+      ]
+    },
+    {
+      "patient": "D-R11",
+      "expected": "supported",
+      "original_sha256": "bade37b0b2be04470012add1997a51907ad1adf53b57b764a5330cb359be91f8",
+      "original": "supported",
+      "current": "supported",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "The prior study is available for comparison.",
+          "raw_relation": "supports",
+          "relation": "supports",
+          "explanation": "The source states that a comparison study is available.",
+          "gap_veto": false,
+          "justification": "The source states that a comparison study is available."
+        }
+      ]
+    },
+    {
+      "patient": "D-R12",
+      "expected": "conflicting",
+      "original_sha256": "e42a93cd9a4fbb36cc43cea8e5bdb4df58ceea2c9a4993aa8295452fd7bdc3e4",
+      "original": "conflicting",
+      "current": "conflicting",
+      "evidence": [
+        {
+          "event_id": "e0",
+          "text": "The report was signed electronically.",
+          "raw_relation": "supports",
+          "relation": "supports",
+          "explanation": "The source states the report was signed electronically.",
+          "gap_veto": false,
+          "justification": "The source states the report was signed electronically."
+        },
+        {
+          "event_id": "e1",
+          "text": "The report was signed on paper only, with no electronic signature.",
+          "raw_relation": "opposes",
+          "relation": "opposes",
+          "explanation": "The source states the report was signed on paper only, with no electronic signature.",
+          "gap_veto": false,
+          "justification": "The source states the report was signed on paper only, with no electronic signature."
+        }
+      ]
+    }
+  ]
+}

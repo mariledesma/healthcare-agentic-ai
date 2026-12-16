@@ -1,0 +1,7 @@
+{
+  "file": "data/radiology/reserve_b.json",
+  "sha256": "def36963be755389e87d3e2636e3f4832d46c9dd871c7c945726b2fe2304b4a6",
+  "histories": 8,
+  "proposals": 16,
+  "use": "Do not run for debugging or prompt selection."
+}

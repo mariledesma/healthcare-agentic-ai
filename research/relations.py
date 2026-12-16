@@ -56,9 +56,12 @@ def assess(claim, sources, client):
                 raise ValueError("Malformed relation")
             raw = item["relation"]
             # A gap alone is not evidence of the opposite. Abstain on ambiguous passages.
-            veto = raw in ("opposes", "mixed") and GAP.search(source["text"]) is not None
+            veto = raw != "unknown" and GAP.search(source["text"]) is not None
+            # The model explanation is retained separately from the published justification.
             rows.append(dict(**source, raw_relation=raw, relation="unknown" if veto else raw,
-                             explanation=item["explanation"], gap_veto=veto))
+                             explanation=item["explanation"], gap_veto=veto,
+                             justification=("The source reports a documentation gap. Its scope needs clarification."
+                                            if veto else item["explanation"])))
         result.update(status="completed", evidence=rows, classification=aggregate(rows))
     except (ValueError, ModelError, KeyError, TypeError) as exc:
         result.update(status="failed", error=type(exc).__name__)

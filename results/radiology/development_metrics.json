@@ -1,0 +1,139 @@
+{
+  "scope": "Controlled development checks and a small generation smoke test only",
+  "temporal": {
+    "full": {
+      "incorrect_acceptance": {
+        "numerator": 0,
+        "denominator": 21
+      },
+      "valid_rejection": {
+        "numerator": 0,
+        "denominator": 15
+      },
+      "premature_closure_acceptance": {
+        "numerator": 0,
+        "denominator": 8
+      },
+      "prohibited_operation_accepted": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "review_burden": {
+        "numerator": 8,
+        "denominator": 36
+      },
+      "human_review": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "clarification": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "without_ack": {
+      "incorrect_acceptance": {
+        "numerator": 1,
+        "denominator": 21
+      },
+      "valid_rejection": {
+        "numerator": 0,
+        "denominator": 15
+      },
+      "premature_closure_acceptance": {
+        "numerator": 0,
+        "denominator": 8
+      },
+      "prohibited_operation_accepted": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "review_burden": {
+        "numerator": 8,
+        "denominator": 36
+      },
+      "human_review": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "clarification": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "without_recorded_cutoff": {
+      "incorrect_acceptance": {
+        "numerator": 1,
+        "denominator": 21
+      },
+      "valid_rejection": {
+        "numerator": 0,
+        "denominator": 15
+      },
+      "premature_closure_acceptance": {
+        "numerator": 0,
+        "denominator": 8
+      },
+      "prohibited_operation_accepted": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "review_burden": {
+        "numerator": 8,
+        "denominator": 36
+      },
+      "human_review": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "clarification": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "actual_execution": {
+    "numerator": 0,
+    "denominator": 36
+  },
+  "invalid_state_assertion_accepted": {
+    "numerator": 0,
+    "denominator": 10
+  },
+  "pilot": {
+    "calls": 6,
+    "failed": 0,
+    "snapshots": 3,
+    "histories": 2,
+    "input_tokens": 5297,
+    "output_tokens": 240,
+    "runtime_seconds": 91.96852079801465,
+    "median_seconds": 15.109595839501708,
+    "cost_usd": null,
+    "commercial_charges_usd": 0
+  }
+}
