@@ -6,6 +6,10 @@ This branch studies whether structured, temporal evidence permits an agent's pro
 
 ## Current research checkpoint
 
+[Phase 4 local results](docs/phase4_local.md) cover state-specific citations, report advice and tracking events, parallel exams and policy precedence. Use `POST /radiology/v4/verify-patient` for this development version. The original pilot remains available for exact replay.
+
+## Phase 3 baseline
+
 See the [20-scenario MedGemma pilot results](docs/pilot_c_results.md) and [reproduction and Claude operating protocol](docs/pilot_c_protocol.md). The archived run includes failed attempts. The new `POST /radiology/v3/verify-patient` research endpoint accepts a synthetic v2 case and a list of proposals. It scopes evidence to each finding. The [completed Sonnet pilot](docs/sonnet_pilot_results.md) includes matched replay, spending and the observed costs of withholding correct state labels. Paid collection is closed.
 
 ## Earlier research checkpoint

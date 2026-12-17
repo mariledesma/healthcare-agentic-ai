@@ -1,0 +1,37 @@
+{
+  "key": "advice_registered",
+  "task": "165d191cbdb31c0d6b3a4429f072c9bc2d22c199a3adfec46efeec169bab6711",
+  "output": {
+    "state": "recommended",
+    "citations": [
+      "rad",
+      "plan"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The candidate is supported because the report mentions an incidental splenic focus and advises a follow-up MRI. This aligns with the recommended state. The plan event confirms the recommendation. The evidence is supported as the report provides the basis for the recommendation."
+  },
+  "status": "valid",
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "phase4_decision",
+    "system_prompt_sha256": "ad6be0eabcc6d82a32822b5ccc28463d9ff2d0b33485439c54a478e1d09bf5e8",
+    "input_sha256": "7a0ef3f92f86aef4136c59a6c3bea2b88faa5358c234c3e2c9b0293841a5a7f8",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"recommended\", \"citations\": [\"rad\", \"plan\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The candidate is supported because the report mentions an incidental splenic focus and advises a follow-up MRI. This aligns with the recommended state. The plan event confirms the recommendation. The evidence is supported as the report provides the basis for the recommendation.\"}",
+    "input_tokens": 691,
+    "output_tokens": 84,
+    "done_reason": "stop",
+    "server_duration_ns": 17454932423,
+    "runtime_seconds": 17.462566931004403
+  }
+}

@@ -1,6 +1,6 @@
 # Radiology research phases
 
-Phase 3 pilot collection is complete. The [local pilot report](pilot_c_results.md) documents completed engineering checks, model failures and remaining conditions. See the [Sonnet comparison](sonnet_pilot_results.md) for the $0.190162 pilot estimate, timing and scope of Phase 4.
+Phase 4 is in local development. See the [Phase 4 implementation and local checks](phase4_local.md). Phase 3 pilot collection is complete. The [local pilot report](pilot_c_results.md) documents completed engineering checks, model failures and remaining conditions. See the [Sonnet comparison](sonnet_pilot_results.md) for the $0.190162 pilot estimate, timing and scope of Phase 4.
 
 | Phase | Models | Work and decision point | Planned API spend |
 |---|---|---|---:|

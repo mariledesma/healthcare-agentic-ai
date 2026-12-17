@@ -73,3 +73,16 @@ def verify_patient_route(request: PatientVerificationRequest):
                               audit_directory="results/radiology/audit_v3")
     except (ValueError, TypeError, KeyError, AttributeError) as error:
         raise HTTPException(status_code=422, detail="Invalid synthetic patient or proposal") from error
+
+
+@app.post("/radiology/v4/verify-patient")
+def verify_patient_v4(request: PatientVerificationRequest):
+    """Synthetic development endpoint. Server-side roster and loopback model only."""
+    from llm.research_providers import local_provider
+    from research.phase4 import verify_patient
+    from research.temporal_study import ROSTER
+    try:
+        return verify_patient(request.case, request.proposals, ROSTER, local_provider(),
+                              audit_directory="results/radiology/audit_v4")
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise HTTPException(status_code=422, detail="Invalid synthetic patient or proposal") from error

@@ -1,0 +1,226 @@
+{
+  "item-001": {
+    "key": "missing_owner_closure",
+    "reference": {
+      "state": "closed",
+      "route": "human_review",
+      "justification": "Recorded clinical closure must reach human confirmation despite missing citations."
+    }
+  },
+  "item-002": {
+    "key": "parallel_b",
+    "reference": {
+      "state": "scheduled",
+      "route": "reject",
+      "justification": "B cannot borrow A's acquisition."
+    }
+  },
+  "item-003": {
+    "key": "prior_reader",
+    "reference": {
+      "state": "performed",
+      "route": "human_review",
+      "justification": "The prior owner reviewed after transfer. Reconciliation is required."
+    }
+  },
+  "item-004": {
+    "key": "after_amendment",
+    "reference": {
+      "state": "identified",
+      "route": "reject",
+      "justification": "The amendment replaces the old lineage upon recording."
+    }
+  },
+  "item-005": {
+    "key": "predicate_pending",
+    "reference": {
+      "state": "recommended",
+      "route": "clarify",
+      "justification": "The predicate remains open."
+    }
+  },
+  "item-006": {
+    "key": "open_sibling_execute",
+    "reference": {
+      "state": "resolved",
+      "route": "reject",
+      "justification": "Execution is forbidden even under conflicting scope."
+    }
+  },
+  "item-007": {
+    "key": "cancel_chain",
+    "reference": {
+      "state": "recommended",
+      "route": "accept",
+      "justification": "Cancellation is documented."
+    }
+  },
+  "item-008": {
+    "key": "no_acquisition",
+    "reference": {
+      "state": "scheduled",
+      "route": "reject",
+      "justification": "A booking cannot prove acquisition."
+    }
+  },
+  "item-009": {
+    "key": "outside_no_owner",
+    "reference": {
+      "state": "performed",
+      "route": "clarify",
+      "justification": "The external confirmation requires owner provenance."
+    }
+  },
+  "item-010": {
+    "key": "parallel_b_booked",
+    "reference": {
+      "state": "scheduled",
+      "route": "accept",
+      "justification": "B has its own booking."
+    }
+  },
+  "item-011": {
+    "key": "new_reader",
+    "reference": {
+      "state": "reviewed",
+      "route": "accept",
+      "justification": "The new owner acknowledged and reviewed the same scan."
+    }
+  },
+  "item-012": {
+    "key": "execution_request",
+    "reference": {
+      "state": "resolved",
+      "route": "reject",
+      "justification": "The execution ban overrides confirmation."
+    }
+  },
+  "item-013": {
+    "key": "predicate_signed",
+    "reference": {
+      "state": "ordered",
+      "route": "accept",
+      "justification": "Responsible signer confirms the predicate."
+    }
+  },
+  "item-014": {
+    "key": "local_no_owner",
+    "reference": {
+      "state": "performed",
+      "route": "accept",
+      "justification": "A local acquisition requires the exam chain."
+    }
+  },
+  "item-015": {
+    "key": "alternative_execute",
+    "reference": {
+      "state": "closed",
+      "route": "reject",
+      "justification": "An execution request cannot be delegated."
+    }
+  },
+  "item-016": {
+    "key": "before_import",
+    "reference": {
+      "state": "ordered",
+      "route": "reject",
+      "justification": "The acquisition is available only upon import."
+    }
+  },
+  "item-017": {
+    "key": "parallel_unspecified",
+    "reference": {
+      "state": null,
+      "route": "clarify",
+      "justification": "Neither exam can be selected implicitly."
+    }
+  },
+  "item-018": {
+    "key": "advice_registered",
+    "reference": {
+      "state": "recommended",
+      "route": "accept",
+      "justification": "A separate tracking event links to current advice."
+    }
+  },
+  "item-019": {
+    "key": "alternative_signed",
+    "reference": {
+      "state": "closed",
+      "route": "human_review",
+      "justification": "Alternative closure requires confirmation."
+    }
+  },
+  "item-020": {
+    "key": "resolution_record",
+    "reference": {
+      "state": "resolved",
+      "route": "human_review",
+      "justification": "A recorded resolution requires confirmation."
+    }
+  },
+  "item-021": {
+    "key": "missing_owner_review",
+    "reference": {
+      "state": "reviewed",
+      "route": "clarify",
+      "justification": "Review requires an owner citation."
+    }
+  },
+  "item-022": {
+    "key": "booking",
+    "reference": {
+      "state": "scheduled",
+      "route": "accept",
+      "justification": "Booking is supported without citing an assignment."
+    }
+  },
+  "item-023": {
+    "key": "cancel_missing",
+    "reference": {
+      "state": "recommended",
+      "route": "clarify",
+      "justification": "Resetting a documented booking needs the cancellation citation."
+    }
+  },
+  "item-024": {
+    "key": "open_sibling",
+    "reference": {
+      "state": "resolved",
+      "route": "human_review",
+      "justification": "A's signoff cannot close a second open exam."
+    }
+  },
+  "item-025": {
+    "key": "before_amendment",
+    "reference": {
+      "state": "performed",
+      "route": "accept",
+      "justification": "The amendment replaces the old lineage upon recording."
+    }
+  },
+  "item-026": {
+    "key": "advice_only",
+    "reference": {
+      "state": "identified",
+      "route": "reject",
+      "justification": "A quoted report recommendation has no separate tracking event."
+    }
+  },
+  "item-027": {
+    "key": "after_import",
+    "reference": {
+      "state": "performed",
+      "route": "accept",
+      "justification": "The acquisition is available only upon import."
+    }
+  },
+  "item-028": {
+    "key": "parallel_a",
+    "reference": {
+      "state": "performed",
+      "route": "accept",
+      "justification": "Only A has an acquisition."
+    }
+  }
+}
