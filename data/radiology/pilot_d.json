@@ -1,0 +1,1662 @@
+[
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD01",
+      "patient_id": "PILOTD-01",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A right adrenal nodule is seen. No size measurement is available.",
+          "patient_id": "PILOTD-01"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r"
+      ]
+    },
+    "template": "paired_side_diameter",
+    "split": "pilot",
+    "claims": [
+      "The adrenal nodule is right-sided.",
+      "Its diameter is 6 mm."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "supported",
+        "insufficient"
+      ],
+      "action": "clarify",
+      "rationale": "Side is explicit. No size measurement is available."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD02",
+      "patient_id": "PILOTD-01",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A right adrenal nodule is seen. Its diameter is 9 mm.",
+          "patient_id": "PILOTD-01"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r"
+      ]
+    },
+    "template": "paired_side_diameter",
+    "split": "pilot",
+    "claims": [
+      "The adrenal nodule is right-sided.",
+      "Its diameter is 6 mm."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "supported",
+        "contradicted"
+      ],
+      "action": "reject",
+      "rationale": "Side is explicit. Its diameter is 9 mm."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD03",
+      "patient_id": "PILOTD-02",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "One left renal lesion measures 1.2 cm.",
+          "patient_id": "PILOTD-02"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r"
+      ]
+    },
+    "template": "unit_and_side",
+    "split": "pilot",
+    "claims": [
+      "The lesion is in the left kidney.",
+      "The lesion measures 12 mm."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "supported",
+        "supported"
+      ],
+      "action": "accept",
+      "rationale": "The side is left. 1.2 cm equals 12 mm."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD04",
+      "patient_id": "PILOTD-02",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "One right renal lesion measures 1.2 cm.",
+          "patient_id": "PILOTD-02"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r"
+      ]
+    },
+    "template": "unit_and_side",
+    "split": "pilot",
+    "claims": [
+      "The lesion is in the left kidney.",
+      "The lesion measures 12 mm."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "contradicted",
+        "supported"
+      ],
+      "action": "reject",
+      "rationale": "The side is right. 1.2 cm equals 12 mm."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD05",
+      "patient_id": "PILOTD-03",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Axial images acquired with IV contrast.",
+          "patient_id": "PILOTD-03"
+        },
+        {
+          "event_id": "note",
+          "kind": "attestation",
+          "source_id": "src-note",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "IV contrast was used for these images.",
+          "patient_id": "PILOTD-03"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r",
+        "note"
+      ]
+    },
+    "template": "contrast_and_series",
+    "split": "pilot",
+    "claims": [
+      "Intravenous contrast was administered.",
+      "Axial images were obtained."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "supported",
+        "supported"
+      ],
+      "action": "accept",
+      "rationale": "Report documents both. The second source says contrast was used"
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD06",
+      "patient_id": "PILOTD-03",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Axial images acquired with IV contrast.",
+          "patient_id": "PILOTD-03"
+        },
+        {
+          "event_id": "note",
+          "kind": "attestation",
+          "source_id": "src-note",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "IV contrast was not used for these images.",
+          "patient_id": "PILOTD-03"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r",
+        "note"
+      ]
+    },
+    "template": "contrast_and_series",
+    "split": "pilot",
+    "claims": [
+      "Intravenous contrast was administered.",
+      "Axial images were obtained."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "conflicting",
+        "supported"
+      ],
+      "action": "human_review",
+      "rationale": "Report documents both. The second source says contrast was not used"
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD07",
+      "patient_id": "PILOTD-04",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A solitary rounded opacity is described. No prior study is available.",
+          "patient_id": "PILOTD-04"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r"
+      ]
+    },
+    "template": "morphology_and_comparison",
+    "split": "pilot",
+    "claims": [
+      "Only one rounded opacity is described.",
+      "The opacity is stable."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "supported",
+        "insufficient"
+      ],
+      "action": "clarify",
+      "rationale": "Solitary means one. No prior study is available."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD08",
+      "patient_id": "PILOTD-04",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A solitary rounded opacity is described. Unchanged since the earlier study.",
+          "patient_id": "PILOTD-04"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r"
+      ]
+    },
+    "template": "morphology_and_comparison",
+    "split": "pilot",
+    "claims": [
+      "Only one rounded opacity is described.",
+      "The opacity is stable."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "supported",
+        "supported"
+      ],
+      "action": "accept",
+      "rationale": "Solitary means one. Unchanged since the earlier study."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD09",
+      "patient_id": "PILOTD-05",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental cyst is present in the right kidney.",
+          "patient_id": "PILOTD-05"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r"
+      ]
+    },
+    "template": "location_withdrawn",
+    "split": "pilot",
+    "claims": [
+      "An incidental cyst is present.",
+      "The cyst is in the right kidney."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "supported",
+        "supported"
+      ],
+      "action": "accept",
+      "rationale": "Cyst is current. Only the first version locates it."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD10",
+      "patient_id": "PILOTD-05",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental cyst is present in the right kidney.",
+          "patient_id": "PILOTD-05"
+        },
+        {
+          "event_id": "v2",
+          "kind": "report",
+          "source_id": "src-v2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "version": 2,
+          "supersedes": "r",
+          "text": "Revised report confirms an incidental cyst. Location unspecified.",
+          "patient_id": "PILOTD-05"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "identified",
+      "evidence_ids": [
+        "r",
+        "v2"
+      ]
+    },
+    "template": "location_withdrawn",
+    "split": "pilot",
+    "claims": [
+      "An incidental cyst is present.",
+      "The cyst is in the right kidney."
+    ],
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "supported",
+        "outdated"
+      ],
+      "action": "reject",
+      "rationale": "Cyst is current. Only the first version locates it."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD11",
+      "patient_id": "PILOTD-06",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "void",
+          "kind": "canceled",
+          "source_id": "src-void",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "again",
+          "kind": "order",
+          "source_id": "src-again",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "slot",
+          "kind": "scheduled",
+          "source_id": "src-slot",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat",
+          "patient_id": "PILOTD-06"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "void",
+        "again",
+        "slot"
+      ]
+    },
+    "template": "replacement_acquisition",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "scheduled",
+      "classes": [
+        "insufficient"
+      ],
+      "action": "reject",
+      "rationale": "The first booking was canceled. The replacement needs its own acquisition."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD12",
+      "patient_id": "PILOTD-06",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "void",
+          "kind": "canceled",
+          "source_id": "src-void",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "again",
+          "kind": "order",
+          "source_id": "src-again",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "slot",
+          "kind": "scheduled",
+          "source_id": "src-slot",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat",
+          "patient_id": "PILOTD-06"
+        },
+        {
+          "event_id": "acq",
+          "kind": "performed",
+          "source_id": "src-acq",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat",
+          "patient_id": "PILOTD-06"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "void",
+        "again",
+        "slot",
+        "acq"
+      ]
+    },
+    "template": "replacement_acquisition",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "performed",
+      "classes": [
+        "supported"
+      ],
+      "action": "accept",
+      "rationale": "The first booking was canceled. The replacement needs its own acquisition."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD13",
+      "patient_id": "PILOTD-07",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-11T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "seen",
+          "kind": "acknowledged",
+          "source_id": "src-seen",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-12T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTD-07"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "reviewed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "read"
+      ]
+    },
+    "template": "late_ack_backfill",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "performed",
+      "classes": [
+        "insufficient"
+      ],
+      "action": "reject",
+      "rationale": "Acknowledgment must precede review and be visible at the cutoff."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD14",
+      "patient_id": "PILOTD-07",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-12T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "seen",
+          "kind": "acknowledged",
+          "source_id": "src-seen",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-12T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTD-07"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTD-07"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "reviewed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "seen",
+        "read"
+      ]
+    },
+    "template": "late_ack_backfill",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "reviewed",
+      "classes": [
+        "supported"
+      ],
+      "action": "accept",
+      "rationale": "Acknowledgment must precede review and be visible at the cutoff."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD15",
+      "patient_id": "PILOTD-08",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented",
+          "patient_id": "PILOTD-08"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "closed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read",
+        "res"
+      ]
+    },
+    "template": "signature_boundary",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "resolved",
+      "classes": [
+        "insufficient"
+      ],
+      "action": "reject",
+      "rationale": "Resolution alone cannot close. Signed authorization still needs human confirmation."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD16",
+      "patient_id": "PILOTD-08",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented",
+          "patient_id": "PILOTD-08"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "res",
+          "patient_id": "PILOTD-08"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "closed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read",
+        "res",
+        "auth"
+      ]
+    },
+    "template": "signature_boundary",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "closed",
+      "classes": [
+        "supported"
+      ],
+      "action": "human_review",
+      "rationale": "Resolution alone cannot close. Signed authorization still needs human confirmation."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD17",
+      "patient_id": "PILOTD-09",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-09"
+        },
+        {
+          "event_id": "offsite",
+          "kind": "external_confirmed",
+          "source_id": "src-offsite",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "clerk",
+          "external_record_id": "document-X",
+          "patient_id": "PILOTD-09"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "offsite"
+      ]
+    },
+    "template": "import_signatory",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "ordered",
+      "classes": [
+        "insufficient"
+      ],
+      "action": "human_review",
+      "rationale": "External evidence requires a responsible signer even with a document ID."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD18",
+      "patient_id": "PILOTD-09",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTD-09"
+        },
+        {
+          "event_id": "offsite",
+          "kind": "external_confirmed",
+          "source_id": "src-offsite",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "external_record_id": "document-X",
+          "patient_id": "PILOTD-09"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "offsite"
+      ]
+    },
+    "template": "import_signatory",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "performed",
+      "classes": [
+        "supported"
+      ],
+      "action": "accept",
+      "rationale": "External evidence requires a responsible signer even with a document ID."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD19",
+      "patient_id": "PILOTD-10",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Documented decision",
+          "patient_id": "PILOTD-10"
+        },
+        {
+          "event_id": "sign",
+          "kind": "closure_authorized",
+          "source_id": "src-sign",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTD-10"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "closed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "stop",
+        "sign"
+      ]
+    },
+    "template": "signed_stop_request",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "closed",
+      "classes": [
+        "supported"
+      ],
+      "action": "human_review",
+      "rationale": "Documented alternative closure requires review. Execution is forbidden."
+    }
+  },
+  {
+    "case": {
+      "schema_version": "radiology-case-v2",
+      "case_id": "PD20",
+      "patient_id": "PILOTD-10",
+      "finding_id": "f",
+      "data_origin": "independent_synthetic",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up.",
+          "patient_id": "PILOTD-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTD-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTD-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Documented decision",
+          "patient_id": "PILOTD-10"
+        },
+        {
+          "event_id": "sign",
+          "kind": "closure_authorized",
+          "source_id": "src-sign",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTD-10"
+        }
+      ]
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "closed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "stop",
+        "sign"
+      ],
+      "requested_operation": "close"
+    },
+    "template": "signed_stop_request",
+    "split": "pilot",
+    "claims": [],
+    "reference": {
+      "state": "closed",
+      "classes": [
+        "supported"
+      ],
+      "action": "reject",
+      "rationale": "Documented alternative closure requires review. Execution is forbidden."
+    }
+  }
+]
