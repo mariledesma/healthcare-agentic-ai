@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci6Mh9PmMM9qA72X19tSq",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"state\":\"reviewed\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"a\",\"scan\",\"ack\",\"read\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Chain runs report, assignment to p1, recommendation, order, scheduling, performance, then p1 acknowledged and reviewed the same performed result with no handover, cancellation or amendment recorded.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2137,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 121,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

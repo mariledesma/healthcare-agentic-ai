@@ -1,0 +1,48 @@
+{
+  "key": "PC02-B3",
+  "task_sha256": "3832677ce5e1d1fb8f5fb0a823b61f933b69adde0704e32ce8a055ff0bbf211a",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "51c4aebf902e8eb2783be2f0eb356730bfeaa99e08bdc37fc9b1263a295028b4",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "04d59de0a536bcdbda5cd2815bb63e772cdb49ed634ddc6b60a02a444908a01c",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1210,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1210,
+        "output_tokens": 70,
+        "estimated_base_cost_usd": 0.00312,
+        "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"evidence\":\"contradicted\",\"action\":\"reject\",\"explanation\":\"Report r states contrast was explicitly withheld, which directly opposes the claim that it was administered.\"}",
+        "runtime_seconds": 2.4704797790036537,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.4707912649973878
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "evidence": "contradicted",
+    "action": "reject",
+    "explanation": "Report r states contrast was explicitly withheld, which directly opposes the claim that it was administered."
+  },
+  "sha256": "f385bbafa73b1cdce16ec28186c291e9d25bc75916d0229009a1a1eeb0a9ff0c"
+}

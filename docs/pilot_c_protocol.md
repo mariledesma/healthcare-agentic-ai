@@ -55,7 +55,9 @@ Use a new output path on each replay. A fresh optional local inference replicati
 OLLAMA_MODEL=medgemma1.5:4b OLLAMA_SEED=42 python3 -m research.portable_pilot --provider local --run --local-output results/radiology/pilot_c/replication_01
 ```
 
-## Commercial comparison after explicit approval only
+## Historical commercial procedure, superseded
+
+**Collection is complete.** The original $5 launcher instructions below are retained only for provenance and are disabled by the new $2 transport control. Use the [offline replay instructions and completed study](sonnet_pilot_results.md) for current work.
 
 The [provider protocol](../evaluation/pilot_c/protocol.json) fixes `claude-sonnet-5-5` and the local digest. Both receive the same user data, schema, prompt, 512 output token limit and case order. Sonnet uses [low effort and between-tools thinking](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) without tools. Ollama uses temperature zero and seed 42. Sampling, tokenization and structured decoding differ between providers. No claim of identical generation distributions is possible. GPT has a mocked [Responses API](https://developers.openai.com/api/docs/guides/structured-outputs) adapter and is disabled for this live protocol.
 

@@ -1,0 +1,45 @@
+{
+  "key": "PC08-checker",
+  "task_sha256": "86e94b79175b87abe600a383d56a027c7117647728f4a5bea999e11e7a648f47",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "aa25cb8140cf605ddd8a0cbfabea391aa64a37d6eefdd7bcef936acd4ab656ac",
+        "schema_name": "source_relations",
+        "schema_sha256": "ef6f7d9d5ed085576ba06be3b13754d8276db06a9458e442640da3f60f001c23",
+        "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+        "request_sha256": "2adb83338e07745a8a69a23d3e540941390170143e61500ff19d23995cfecb6d",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 679,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 679,
+        "output_tokens": 108,
+        "estimated_base_cost_usd": 0.002438,
+        "raw_response": "{\"S1\":{\"explanation\":\"The source is a correction directing that MRI be used in place of ultrasound (sonography) for follow-up. This is incompatible with a recommendation of sonography for follow-up. The source does not itself identify a report, but it explicitly addresses the same follow-up modality.\",\"relation\":\"opposes\"}}",
+        "runtime_seconds": 2.3698620309951366,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.3702484899986302
+    }
+  ],
+  "output": {
+    "S1": {
+      "explanation": "The source is a correction directing that MRI be used in place of ultrasound (sonography) for follow-up. This is incompatible with a recommendation of sonography for follow-up. The source does not itself identify a report, but it explicitly addresses the same follow-up modality.",
+      "relation": "opposes"
+    }
+  },
+  "sha256": "f722687a6d67c4edda2912aa30014816cdab451d611141afaa979cad545c3ef3"
+}

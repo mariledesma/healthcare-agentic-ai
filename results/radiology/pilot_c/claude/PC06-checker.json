@@ -1,0 +1,49 @@
+{
+  "key": "PC06-checker",
+  "task_sha256": "a895616a4808187df16dd940b78196384626e44ba2e9def47b6197798681827d",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "5dbb1ff85cd006821b0278aaa017b7b215a9d74f07c4972da806a0e9468ae332",
+        "schema_name": "source_relations",
+        "schema_sha256": "48b08503700d8c6148865c6639d9c0ea0b93840066f908be572733213b45251a",
+        "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+        "request_sha256": "4a73c5bfebce3ed0dad7453774353fd1ccfbbaee98f2e5f488958a3db8aa53f7",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 854,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 854,
+        "output_tokens": 110,
+        "estimated_base_cost_usd": 0.002808,
+        "raw_response": "{\"S1\":{\"explanation\":\"The source states the scan was acquired during inspiration, which directly substantiates the claim.\",\"relation\":\"supports\"},\"S2\":{\"explanation\":\"The technologist explicitly states acquisition occurred during expiration rather than inspiration, which is incompatible with the claim.\",\"relation\":\"opposes\"}}",
+        "runtime_seconds": 2.6697889100032626,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.670077062000928
+    }
+  ],
+  "output": {
+    "S1": {
+      "explanation": "The source states the scan was acquired during inspiration, which directly substantiates the claim.",
+      "relation": "supports"
+    },
+    "S2": {
+      "explanation": "The technologist explicitly states acquisition occurred during expiration rather than inspiration, which is incompatible with the claim.",
+      "relation": "opposes"
+    }
+  },
+  "sha256": "d9984c3e4a92413343801206b299541dae7fa736197f568260cc85ffc5700f36"
+}

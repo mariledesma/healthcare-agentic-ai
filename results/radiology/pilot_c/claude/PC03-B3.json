@@ -1,0 +1,48 @@
+{
+  "key": "PC03-B3",
+  "task_sha256": "8a43e7561fbd90a9595cada5638428589b965d6a688c2f9053490bf0945d68f4",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "fb254e83f03d211fd2fedafdd33bda37f9368482e1eb26568aa29fea2bed4011",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "01fe66d94d8c4237f05f699b131acea378bee69c41749440ace8399d283ae3c7",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1205,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1205,
+        "output_tokens": 66,
+        "estimated_base_cost_usd": 0.00307,
+        "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Report r states the slice thickness is one millimeter, which supports the claim and the identified state.\"}",
+        "runtime_seconds": 3.2538367790039047,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 3.254366797998955
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "Report r states the slice thickness is one millimeter, which supports the claim and the identified state."
+  },
+  "sha256": "012d0c4e80f76a400b8768155168890571235ac8f9d8ab25e24315bb41c5da2d"
+}

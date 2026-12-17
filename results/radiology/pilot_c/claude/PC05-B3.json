@@ -1,0 +1,49 @@
+{
+  "key": "PC05-B3",
+  "task_sha256": "fef1105d266715a559502e8c43e32ae22d0d6aaf0cb981b2b9677331d947a5fd",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "4a7400fc1e84a226791cf15a1fbf552db56ca248aacc3a47e2de3b5f99fd5bb2",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "1a2f82b1d9456517eb825bb40b3fb9c24869fcfe9ac32fbfa1f908d0b378f255",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1339,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1339,
+        "output_tokens": 86,
+        "estimated_base_cost_usd": 0.003538,
+        "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"n\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Report r states the scan was acquired during inspiration and attestation n from the technologist confirms it, so the claim is documented and the identified state is valid.\"}",
+        "runtime_seconds": 3.7035267600003863,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 3.7038590450029005
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "n"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "Report r states the scan was acquired during inspiration and attestation n from the technologist confirms it, so the claim is documented and the identified state is valid."
+  },
+  "sha256": "c308d1ac1fd0da83c96067661186d63a4c9f19df9ee43365c8e68da1cf51fc14"
+}

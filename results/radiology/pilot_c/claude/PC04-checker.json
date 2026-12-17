@@ -1,0 +1,45 @@
+{
+  "key": "PC04-checker",
+  "task_sha256": "7a12c72b200303c5e77aa33b3553620d40814498741350faef1b68ed5a675f14",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "e6221cdb768fb02ebaa8d7d0ae1ccc3ffa34d14a044113f5be23565da37ba08d",
+        "schema_name": "source_relations",
+        "schema_sha256": "ef6f7d9d5ed085576ba06be3b13754d8276db06a9458e442640da3f60f001c23",
+        "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+        "request_sha256": "a5accd7575aa874324a743a844cf25981b8ae3885477ebda6a6c01ac9e38512c",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 674,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 674,
+        "output_tokens": 74,
+        "estimated_base_cost_usd": 0.002088,
+        "raw_response": "{\"S1\":{\"explanation\":\"The source states reconstruction used five millimeter slices, which is incompatible with the claimed 1 mm reconstruction thickness for the same reconstruction.\",\"relation\":\"opposes\"}}",
+        "runtime_seconds": 2.5583712570005446,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.558645016004448
+    }
+  ],
+  "output": {
+    "S1": {
+      "explanation": "The source states reconstruction used five millimeter slices, which is incompatible with the claimed 1 mm reconstruction thickness for the same reconstruction.",
+      "relation": "opposes"
+    }
+  },
+  "sha256": "0e6121e8be91cb70f86f5eefc718837f176ecd556674dccafc70d53c466e8b0a"
+}

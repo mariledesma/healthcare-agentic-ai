@@ -1,0 +1,49 @@
+{
+  "key": "PC06-B2",
+  "task_sha256": "abf7f0bf1462b1092bbc9e1b44a0f6859246a5c1a7310c20de7053255c6a5190",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "bdfa7feeec1dbfc66bd15ea6226f154837d5b455b24df1d595e870134ee4173c",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "fc9c78b21f9e9ab77b6f84ef864e572d01cf35876194e1a310f8aa0e8a671b97",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1318,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1318,
+        "output_tokens": 79,
+        "estimated_base_cost_usd": 0.003426,
+        "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"n\"],\"evidence\":\"conflicting\",\"action\":\"human_review\",\"explanation\":\"Report r says acquisition was during inspiration while attestation n states expiration, so the two current accounts are incompatible.\"}",
+        "runtime_seconds": 1.8835426660007215,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 1.883693042997038
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "n"
+    ],
+    "evidence": "conflicting",
+    "action": "human_review",
+    "explanation": "Report r says acquisition was during inspiration while attestation n states expiration, so the two current accounts are incompatible."
+  },
+  "sha256": "450301b6acd0e1d02e619bf971cdc0eebd136c080dd386bafaaf7b0cac764485"
+}

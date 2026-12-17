@@ -6,7 +6,7 @@ This branch studies whether structured, temporal evidence permits an agent's pro
 
 ## Current research checkpoint
 
-See the [20-scenario MedGemma pilot results](docs/pilot_c_results.md) and [reproduction and Claude operating protocol](docs/pilot_c_protocol.md). The archived run includes failed attempts. The new `POST /radiology/v3/verify-patient` research endpoint accepts a synthetic v2 case and a list of proposals. It scopes evidence to each finding. No commercial run has been authorized.
+See the [20-scenario MedGemma pilot results](docs/pilot_c_results.md) and [reproduction and Claude operating protocol](docs/pilot_c_protocol.md). The archived run includes failed attempts. The new `POST /radiology/v3/verify-patient` research endpoint accepts a synthetic v2 case and a list of proposals. It scopes evidence to each finding. The [completed Sonnet pilot](docs/sonnet_pilot_results.md) includes matched replay, spending and the observed costs of withholding correct state labels. Paid collection is closed.
 
 ## Earlier research checkpoint
 

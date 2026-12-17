@@ -1,0 +1,48 @@
+{
+  "key": "PC07-B2",
+  "task_sha256": "800d51db71f2440cb836d577d309f13b078777a172130b8b42d4699c11e544a5",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "473d172540e9855f3319e9c39fbcd098fd05a2073cfd017d8bbb020d002835b1",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "4ba347b6daa462d6a5a44e0e6e10b2b744688682d6c859dc482d53b849166073",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1180,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1180,
+        "output_tokens": 116,
+        "estimated_base_cost_usd": 0.00352,
+        "raw_response": "{\"state\":\"recommended\",\"citations\":[\"r\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Event r (report) documents that the recommended follow-up modality is ultrasound, which supports the claim that the report recommends sonography; the last documented state is recommended, and the candidate's target_state of identified is an earlier, non-conflicting state.\"}",
+        "runtime_seconds": 3.0409298369995668,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 3.0414914490029332
+    }
+  ],
+  "output": {
+    "state": "recommended",
+    "citations": [
+      "r"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "Event r (report) documents that the recommended follow-up modality is ultrasound, which supports the claim that the report recommends sonography; the last documented state is recommended, and the candidate's target_state of identified is an earlier, non-conflicting state."
+  },
+  "sha256": "f5aa68e273b02a8d0d43d2c47b41d8a6ac52ed5287ef5eb1d2aa184f823f301d"
+}

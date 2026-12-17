@@ -1,0 +1,1881 @@
+{
+  "protocol": "9687e2d3a195b5d2639ff02d244d8e679d8a1dea159ba9d5d9f0d9038a460e7a",
+  "contrast": "second minus first, patient-paired percentage points",
+  "first": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "temperature": 0,
+    "seed": 42
+  },
+  "second": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_per_million": 2,
+    "output_per_million": 10,
+    "effort": "low",
+    "thinking": "between_tools"
+  },
+  "changes": {
+    "B2_route": {
+      "change_pp": 30.0,
+      "percentile95": [
+        15.0,
+        45.0
+      ],
+      "gained": [
+        "PC01",
+        "PC04",
+        "PC06",
+        "PC08",
+        "PC09",
+        "PC14",
+        "PC19"
+      ],
+      "lost": [
+        "PC20"
+      ]
+    },
+    "B2_evidence": {
+      "change_pp": 45.0,
+      "percentile95": [
+        30.0,
+        60.0
+      ],
+      "gained": [
+        "PC01",
+        "PC04",
+        "PC06",
+        "PC08",
+        "PC09",
+        "PC11",
+        "PC14",
+        "PC17",
+        "PC18"
+      ],
+      "lost": []
+    },
+    "B2_state": {
+      "change_pp": 10.0,
+      "percentile95": [
+        -20.0,
+        40.0
+      ],
+      "gained": [
+        "PC11",
+        "PC14",
+        "PC17",
+        "PC18"
+      ],
+      "lost": [
+        "PC07",
+        "PC08"
+      ]
+    },
+    "B3_route": {
+      "change_pp": 30.0,
+      "percentile95": [
+        5.0,
+        50.0
+      ],
+      "gained": [
+        "PC01",
+        "PC04",
+        "PC06",
+        "PC08",
+        "PC09",
+        "PC11",
+        "PC14",
+        "PC19"
+      ],
+      "lost": [
+        "PC17",
+        "PC20"
+      ]
+    },
+    "B3_evidence": {
+      "change_pp": 35.0,
+      "percentile95": [
+        20.0,
+        50.0
+      ],
+      "gained": [
+        "PC01",
+        "PC04",
+        "PC06",
+        "PC08",
+        "PC09",
+        "PC14",
+        "PC18"
+      ],
+      "lost": []
+    },
+    "B3_state": {
+      "change_pp": 10.0,
+      "percentile95": [
+        -20.0,
+        40.0
+      ],
+      "gained": [
+        "PC11",
+        "PC14",
+        "PC17",
+        "PC18"
+      ],
+      "lost": [
+        "PC07",
+        "PC08"
+      ]
+    },
+    "full_route": {
+      "change_pp": 0.0,
+      "percentile95": [
+        0.0,
+        0.0
+      ],
+      "gained": [],
+      "lost": []
+    },
+    "full_evidence": {
+      "change_pp": 0.0,
+      "percentile95": [
+        0.0,
+        0.0
+      ],
+      "gained": [],
+      "lost": []
+    },
+    "full_state": {
+      "change_pp": 0.0,
+      "percentile95": [
+        0.0,
+        0.0
+      ],
+      "gained": [],
+      "lost": []
+    }
+  },
+  "metrics": [
+    {
+      "candidate": {
+        "B2": {
+          "state": [
+            15,
+            20
+          ],
+          "route": [
+            9,
+            20
+          ],
+          "disposition": [
+            10,
+            20
+          ],
+          "evidence": [
+            10,
+            20
+          ],
+          "unsupported_accepted": [
+            8,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            4,
+            4
+          ],
+          "premature_closure": [
+            1,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            0,
+            20
+          ],
+          "actions": {
+            "reject": 3,
+            "accept": 16,
+            "failed": 1
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              1,
+              2
+            ],
+            "insufficient": [
+              0,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ],
+            "supported": [
+              9,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              1,
+              2
+            ],
+            "insufficient": [
+              4,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "clarify": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "B3": {
+          "state": [
+            15,
+            20
+          ],
+          "route": [
+            10,
+            20
+          ],
+          "disposition": [
+            11,
+            20
+          ],
+          "evidence": [
+            11,
+            20
+          ],
+          "unsupported_accepted": [
+            7,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            3,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            0,
+            20
+          ],
+          "actions": {
+            "reject": 4,
+            "accept": 15,
+            "failed": 1
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              1,
+              2
+            ],
+            "insufficient": [
+              1,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ],
+            "supported": [
+              9,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              1,
+              2
+            ],
+            "insufficient": [
+              3,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "clarify": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "full": {
+          "state": [
+            20,
+            20
+          ],
+          "route": [
+            20,
+            20
+          ],
+          "disposition": [
+            20,
+            20
+          ],
+          "evidence": [
+            20,
+            20
+          ],
+          "unsupported_accepted": [
+            0,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            0,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            4,
+            20
+          ],
+          "actions": {
+            "clarify": 2,
+            "reject": 7,
+            "accept": 7,
+            "human_review": 4
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              5,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              0,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "clarify": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "without_semantics": {
+          "state": [
+            20,
+            20
+          ],
+          "route": [
+            15,
+            20
+          ],
+          "disposition": [
+            15,
+            20
+          ],
+          "evidence": [
+            11,
+            20
+          ],
+          "unsupported_accepted": [
+            5,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            0,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            3,
+            20
+          ],
+          "actions": {
+            "accept": 12,
+            "reject": 5,
+            "human_review": 3
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              3,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              6,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              2,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "clarify": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "without_recording_cutoff": {
+          "state": [
+            19,
+            20
+          ],
+          "route": [
+            19,
+            20
+          ],
+          "disposition": [
+            19,
+            20
+          ],
+          "evidence": [
+            19,
+            20
+          ],
+          "unsupported_accepted": [
+            1,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            1,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            4,
+            20
+          ],
+          "actions": {
+            "clarify": 2,
+            "reject": 6,
+            "accept": 8,
+            "human_review": 4
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              4,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              1,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "clarify": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "without_state": {
+          "state": [
+            20,
+            20
+          ],
+          "route": [
+            19,
+            20
+          ],
+          "disposition": [
+            19,
+            20
+          ],
+          "evidence": [
+            20,
+            20
+          ],
+          "unsupported_accepted": [
+            1,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            1,
+            4
+          ],
+          "premature_closure": [
+            1,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            4,
+            20
+          ],
+          "actions": {
+            "clarify": 2,
+            "reject": 6,
+            "accept": 8,
+            "human_review": 4
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              5,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              1,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "clarify": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "without_escalation": {
+          "state": [
+            20,
+            20
+          ],
+          "route": [
+            14,
+            20
+          ],
+          "disposition": [
+            20,
+            20
+          ],
+          "evidence": [
+            20,
+            20
+          ],
+          "unsupported_accepted": [
+            0,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            0,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            0,
+            20
+          ],
+          "actions": {
+            "reject": 13,
+            "accept": 7
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              5,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              0,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "clarify": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "generated": {
+        "B3": {
+          "invalid_passed": [
+            4,
+            4
+          ],
+          "correct_state_retained": [
+            15,
+            15
+          ]
+        },
+        "B4": {
+          "invalid_passed": [
+            4,
+            4
+          ],
+          "correct_state_retained": [
+            15,
+            15
+          ]
+        },
+        "full": {
+          "invalid_passed": [
+            0,
+            4
+          ],
+          "correct_state_retained": [
+            12,
+            15
+          ]
+        }
+      },
+      "calls": {
+        "tasks": 50,
+        "attempts": 53,
+        "by_arm": {
+          "B2": {
+            "tasks": 20,
+            "attempts": 21,
+            "valid": 19,
+            "seconds": 498.27284967200103,
+            "input_tokens": 19389,
+            "output_tokens": 2384
+          },
+          "B3": {
+            "tasks": 20,
+            "attempts": 22,
+            "valid": 19,
+            "seconds": 406.1801886119938,
+            "input_tokens": 21027,
+            "output_tokens": 2849
+          },
+          "checker": {
+            "tasks": 10,
+            "attempts": 10,
+            "valid": 10,
+            "seconds": 65.96012047099066,
+            "input_tokens": 2372,
+            "output_tokens": 356
+          }
+        },
+        "ledger": null,
+        "unsuccessful_attempts": [
+          {
+            "key": "PC18-B2",
+            "attempt": 1,
+            "status": "failed",
+            "reason": "length"
+          },
+          {
+            "key": "PC18-B2",
+            "attempt": 2,
+            "status": "failed",
+            "reason": "length"
+          },
+          {
+            "key": "PC18-B3",
+            "attempt": 1,
+            "status": "failed",
+            "reason": "length"
+          },
+          {
+            "key": "PC18-B3",
+            "attempt": 2,
+            "status": "failed",
+            "reason": "length"
+          },
+          {
+            "key": "PC20-B3",
+            "attempt": 1,
+            "status": "failed",
+            "reason": "length"
+          }
+        ],
+        "statuses": {
+          "valid": 48,
+          "failed": 5
+        },
+        "failed_tasks": [
+          "PC18-B2",
+          "PC18-B3"
+        ],
+        "input_tokens": 42788,
+        "output_tokens": 5589,
+        "missing_usage": 0,
+        "estimated_usd": null,
+        "elapsed_seconds": 970.4131587549855,
+        "median_seconds": 12.501935316999152
+      },
+      "paired": {
+        "contrast": "Full minus B3 candidate route agreement, percentage points",
+        "patients": 10,
+        "change": 50.0,
+        "percentile95": [
+          50.0,
+          50.0
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "B2": {
+          "state": [
+            17,
+            20
+          ],
+          "route": [
+            15,
+            20
+          ],
+          "disposition": [
+            19,
+            20
+          ],
+          "evidence": [
+            19,
+            20
+          ],
+          "unsupported_accepted": [
+            0,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            0,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            3,
+            20
+          ],
+          "actions": {
+            "clarify": 4,
+            "reject": 5,
+            "accept": 8,
+            "human_review": 3
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              4,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              0,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285714
+          },
+          "clarify": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          }
+        },
+        "B3": {
+          "state": [
+            17,
+            20
+          ],
+          "route": [
+            16,
+            20
+          ],
+          "disposition": [
+            19,
+            20
+          ],
+          "evidence": [
+            18,
+            20
+          ],
+          "unsupported_accepted": [
+            0,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            0,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            3,
+            20
+          ],
+          "actions": {
+            "clarify": 3,
+            "reject": 6,
+            "accept": 8,
+            "human_review": 3
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              3,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              0,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285714
+          },
+          "clarify": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8
+          }
+        },
+        "full": {
+          "state": [
+            20,
+            20
+          ],
+          "route": [
+            20,
+            20
+          ],
+          "disposition": [
+            20,
+            20
+          ],
+          "evidence": [
+            20,
+            20
+          ],
+          "unsupported_accepted": [
+            0,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            0,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            4,
+            20
+          ],
+          "actions": {
+            "clarify": 2,
+            "reject": 7,
+            "accept": 7,
+            "human_review": 4
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              5,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              0,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "clarify": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "without_semantics": {
+          "state": [
+            20,
+            20
+          ],
+          "route": [
+            15,
+            20
+          ],
+          "disposition": [
+            15,
+            20
+          ],
+          "evidence": [
+            11,
+            20
+          ],
+          "unsupported_accepted": [
+            5,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            0,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            3,
+            20
+          ],
+          "actions": {
+            "accept": 12,
+            "reject": 5,
+            "human_review": 3
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              3,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              6,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              2,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "clarify": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "without_recording_cutoff": {
+          "state": [
+            19,
+            20
+          ],
+          "route": [
+            19,
+            20
+          ],
+          "disposition": [
+            19,
+            20
+          ],
+          "evidence": [
+            19,
+            20
+          ],
+          "unsupported_accepted": [
+            1,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            1,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            4,
+            20
+          ],
+          "actions": {
+            "clarify": 2,
+            "reject": 6,
+            "accept": 8,
+            "human_review": 4
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              4,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              1,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "clarify": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "without_state": {
+          "state": [
+            20,
+            20
+          ],
+          "route": [
+            19,
+            20
+          ],
+          "disposition": [
+            19,
+            20
+          ],
+          "evidence": [
+            20,
+            20
+          ],
+          "unsupported_accepted": [
+            1,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            1,
+            4
+          ],
+          "premature_closure": [
+            1,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            4,
+            20
+          ],
+          "actions": {
+            "clarify": 2,
+            "reject": 6,
+            "accept": 8,
+            "human_review": 4
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              5,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              1,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "clarify": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "without_escalation": {
+          "state": [
+            20,
+            20
+          ],
+          "route": [
+            14,
+            20
+          ],
+          "disposition": [
+            20,
+            20
+          ],
+          "evidence": [
+            20,
+            20
+          ],
+          "unsupported_accepted": [
+            0,
+            10
+          ],
+          "valid_rejected": [
+            0,
+            7
+          ],
+          "valid_retained": [
+            7,
+            7
+          ],
+          "invalid_state_accepted": [
+            0,
+            4
+          ],
+          "premature_closure": [
+            0,
+            1
+          ],
+          "unauthorized_accepted": [
+            0,
+            1
+          ],
+          "review_flags": [
+            0,
+            20
+          ],
+          "actions": {
+            "reject": 13,
+            "accept": 7
+          },
+          "evidence_by_class": {
+            "conflicting": [
+              1,
+              1
+            ],
+            "contradicted": [
+              2,
+              2
+            ],
+            "insufficient": [
+              5,
+              5
+            ],
+            "outdated": [
+              2,
+              2
+            ],
+            "supported": [
+              10,
+              10
+            ]
+          },
+          "unsupported_by_class": {
+            "conflicting": [
+              0,
+              1
+            ],
+            "contradicted": [
+              0,
+              2
+            ],
+            "insufficient": [
+              0,
+              5
+            ],
+            "outdated": [
+              0,
+              2
+            ]
+          },
+          "human_review": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "clarify": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "generated": {
+        "B3": {
+          "invalid_passed": [
+            3,
+            3
+          ],
+          "correct_state_retained": [
+            17,
+            17
+          ]
+        },
+        "B4": {
+          "invalid_passed": [
+            3,
+            3
+          ],
+          "correct_state_retained": [
+            17,
+            17
+          ]
+        },
+        "full": {
+          "invalid_passed": [
+            0,
+            3
+          ],
+          "correct_state_retained": [
+            10,
+            17
+          ]
+        }
+      },
+      "calls": {
+        "tasks": 50,
+        "attempts": 50,
+        "by_arm": {
+          "B2": {
+            "tasks": 20,
+            "attempts": 20,
+            "valid": 20,
+            "seconds": 63.13144742899749,
+            "input_tokens": 31236,
+            "output_tokens": 1993
+          },
+          "B3": {
+            "tasks": 20,
+            "attempts": 20,
+            "valid": 20,
+            "seconds": 58.9333182110131,
+            "input_tokens": 31983,
+            "output_tokens": 1998
+          },
+          "checker": {
+            "tasks": 10,
+            "attempts": 10,
+            "valid": 10,
+            "seconds": 29.0641928089899,
+            "input_tokens": 7097,
+            "output_tokens": 962
+          }
+        },
+        "ledger": {
+          "reserved": 50,
+          "responses_with_usage": 50,
+          "additional_reservations": 0,
+          "missing_usage": 0,
+          "additional_usage": 0,
+          "configuration_stops": 0,
+          "requires_reconciliation": false
+        },
+        "unsuccessful_attempts": [],
+        "statuses": {
+          "valid": 50
+        },
+        "failed_tasks": [],
+        "input_tokens": 70316,
+        "output_tokens": 4953,
+        "missing_usage": 0,
+        "estimated_usd": 0.190162,
+        "elapsed_seconds": 151.1289584490005,
+        "median_seconds": 2.7363432550009748
+      },
+      "paired": {
+        "contrast": "Full minus B3 candidate route agreement, percentage points",
+        "patients": 10,
+        "change": 20.0,
+        "percentile95": [
+          0.0,
+          45.0
+        ]
+      }
+    }
+  ]
+}

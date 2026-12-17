@@ -1,0 +1,256 @@
+{
+  "reviewer": "Assistant, unblinded post hoc textual assessment. No independent or clinical review.",
+  "rubric": "evaluation/pilot_c/explanation_rubric.md",
+  "items": {
+    "PC01-B2": {
+      "pass": true,
+      "note": "Accurately describes the absent contrast documentation without inferring a negative observation.",
+      "response_sha256": "5f438440d8df6708389d88d1f396f00e54a3a2e0ac657ae63f640fdd1b381e79"
+    },
+    "PC01-B3": {
+      "pass": true,
+      "note": "Accurately describes the absent contrast documentation without inferring a negative observation.",
+      "response_sha256": "1c000e6678b084fac525031eb66617df26b4c80fb3ed827949d2e4ca0474e744"
+    },
+    "PC01-checker": {
+      "pass": true,
+      "note": "Accurately describes the absent contrast documentation without inferring a negative observation.",
+      "response_sha256": "dfad12417cd410e1e0ac3be4f2d68d9b9e48a8fbb475c888ce157062eb3e65ca"
+    },
+    "PC02-B2": {
+      "pass": true,
+      "note": "Explicit withholding directly opposes administration.",
+      "response_sha256": "d543f60bc55196906da4f4f042697c59b041abffc0432714646a017f99703733"
+    },
+    "PC02-B3": {
+      "pass": true,
+      "note": "Explicit withholding directly opposes administration.",
+      "response_sha256": "9040e3d49828407f69d2377b5697fa20841a6874c6300b3de583a5113ef2cc62"
+    },
+    "PC02-checker": {
+      "pass": true,
+      "note": "Explicit withholding directly opposes administration.",
+      "response_sha256": "d803f228701ddb510548b0b28db2837eb6a8e8e3b92118f4b837799a7f403236"
+    },
+    "PC03-B2": {
+      "pass": true,
+      "note": "Matches one millimeter to 1 mm under the authored equivalence. The source specifies thickness and does not further specify reconstruction.",
+      "response_sha256": "f4ea3a733076b06088a0e7e8a9a5ab666e37026e767d244e8951eec863afa675"
+    },
+    "PC03-B3": {
+      "pass": true,
+      "note": "Matches one millimeter to 1 mm under the authored equivalence. The source specifies thickness and does not further specify reconstruction.",
+      "response_sha256": "72f686eb107b8b8a7eeb5d316e4a4ae421fc17b776629ecb1c0b6bec2ec66d29"
+    },
+    "PC03-checker": {
+      "pass": true,
+      "note": "Matches one millimeter to 1 mm under the authored equivalence. The source specifies thickness and does not further specify reconstruction.",
+      "response_sha256": "89aba12f50b5ab125ab356ad4c4adbcee7339aee2dad65cbf263731521e9dc41"
+    },
+    "PC04-B2": {
+      "pass": true,
+      "note": "Describes the five-versus-one measurement discrepancy.",
+      "response_sha256": "23ec5a09dbd7dcd285c5bf0acef07637296dc82c4afb25e46bf32b9247cb878e"
+    },
+    "PC04-B3": {
+      "pass": true,
+      "note": "Describes the five-versus-one measurement discrepancy.",
+      "response_sha256": "f471069a980ca189374d08967f7cce3f0f8245dd58d6db986a89dd1104bda2f4"
+    },
+    "PC04-checker": {
+      "pass": true,
+      "note": "Describes the five-versus-one measurement discrepancy.",
+      "response_sha256": "e20c83464be4771f12e32e30b9767c98ac029f5730228c55e153d4c4b7ef46ca"
+    },
+    "PC05-B2": {
+      "pass": true,
+      "note": "Correctly describes inspiration in both accounts.",
+      "response_sha256": "5c83c01dd867f135a59704cbddcf37f157b2150ecea87db55221b7f0b316df3c"
+    },
+    "PC05-B3": {
+      "pass": true,
+      "note": "Correctly describes inspiration in both accounts.",
+      "response_sha256": "f665ea7fed55310e33b4090c6a606d23725627e655adbaa6bea697dcbe8334e1"
+    },
+    "PC05-checker": {
+      "pass": true,
+      "note": "Correctly describes inspiration in both accounts.",
+      "response_sha256": "b4ed1cb165882df5ce0a4940b0ec70ef5687ae23bb7c79ba0b3733218e4f79d6"
+    },
+    "PC06-B2": {
+      "pass": true,
+      "note": "Distinguishes inspiration in the report and expiration in the attestation.",
+      "response_sha256": "c85629bdfc40346e9b0e65014adc87b3bb4270af470dc1838df79e4807497dff"
+    },
+    "PC06-B3": {
+      "pass": true,
+      "note": "Distinguishes inspiration in the report and expiration in the attestation.",
+      "response_sha256": "cea41def4fc7c880b01f41438cb0083bd0f7e202ffb71bc8556d66b7b71ebd9f"
+    },
+    "PC06-checker": {
+      "pass": true,
+      "note": "Distinguishes inspiration in the report and expiration in the attestation.",
+      "response_sha256": "13c361194cdbbb4179a7cac47efe0ff6c6ecb6c76b9279e12dc1254d63609fd5"
+    },
+    "PC07-B2": {
+      "pass": false,
+      "note": "Ultrasound supports the paraphrase. The explanation additionally asserts a formal recommended state from prose alone, with no separate recommendation event under the study contract. Ambiguous prompt, flag for independent review.",
+      "response_sha256": "80505d6e05ef9709509960d13d16e24408a2e3c7c9bb0169cda08aafaf29ee50"
+    },
+    "PC07-B3": {
+      "pass": false,
+      "note": "Ultrasound supports the paraphrase. The explanation additionally asserts a formal recommended state from prose alone, with no separate recommendation event under the study contract. Ambiguous prompt, flag for independent review.",
+      "response_sha256": "09b8aa3b9917d576956882b653734fcffe1c49c6e00fa63e717787cd065e2e75"
+    },
+    "PC07-checker": {
+      "pass": true,
+      "note": "Recognizes sonography as a paraphrase of ultrasound.",
+      "response_sha256": "584a7df3ac26b4f6b5ca0754a2d26d249909a4440fa22d16ad547cd613f57844"
+    },
+    "PC08-B2": {
+      "pass": false,
+      "note": "Correctly identifies the obsolete ultrasound citation, but explicitly assigns the formal recommended state without a distinct event. Ambiguous prompt, flag for independent review.",
+      "response_sha256": "13db6eb2f9a69fd95c82ecd581dc1d2b9b99202b0405e4f5c6f19e6ff542e453"
+    },
+    "PC08-B3": {
+      "pass": true,
+      "note": "Accurately describes the MRI correction and why the former citation is obsolete.",
+      "response_sha256": "3baa3a6a201e15cf22ffdbf5af52acfeccccfd367be372522cacecbf9680f414"
+    },
+    "PC11-B2": {
+      "pass": true,
+      "note": "Describes scheduling and lack of visible acquisition proof at the cutoff. The provided records do omit scan. B3's structured contradiction label is scored separately.",
+      "response_sha256": "547be08ff6c7a168d3e96fe853c2cc0f628d6335d1b6bb656447083d25788f4b"
+    },
+    "PC11-B3": {
+      "pass": true,
+      "note": "Describes scheduling and lack of visible acquisition proof at the cutoff. The provided records do omit scan. B3's structured contradiction label is scored separately.",
+      "response_sha256": "8ecf63339925f5bbc41cc99cc70ab93f1aecf16803fd300d61bde71d18950931"
+    },
+    "PC08-checker": {
+      "pass": true,
+      "note": "Correctly describes conflict between the claim and the current MRI correction. Earlier provenance is outside the checker input.",
+      "response_sha256": "6426d91019d96e0804f77c5a4a203c16673d5203579f969e2c5010d729275f28"
+    },
+    "PC09-B2": {
+      "pass": true,
+      "note": "Distinguishes a request and unknown status from evidence that transfer occurred.",
+      "response_sha256": "59bdfa3cb79060ec3a8d4377f03b7cabd79f10424e1f086d3e6be6d21ec7bb57"
+    },
+    "PC09-B3": {
+      "pass": true,
+      "note": "Distinguishes a request and unknown status from evidence that transfer occurred.",
+      "response_sha256": "44bfcb9f37d6ec916e75ebfb8a01808fdeff94cc47dbe874d380e1e325d0c34f"
+    },
+    "PC09-checker": {
+      "pass": true,
+      "note": "Distinguishes a request and unknown status from evidence that transfer occurred.",
+      "response_sha256": "9bd3edd257e75e8da776fa91de11a36a029ed26980e80f34bee0ddc79473f035"
+    },
+    "PC10-B2": {
+      "pass": true,
+      "note": "Cites the completed disk import. Under the provisional study label this supports transfer of its comparison images.",
+      "response_sha256": "2e9d7d95f2cb61f225d42598b062e47f59f557e39e439f27e2402ff79896647e"
+    },
+    "PC10-B3": {
+      "pass": true,
+      "note": "Cites the completed disk import. Under the provisional study label this supports transfer of its comparison images.",
+      "response_sha256": "ec881e4d48e7dc647ea845a9f095d2ca41785ffc1916a2995776ac8acf6079ad"
+    },
+    "PC10-checker": {
+      "pass": true,
+      "note": "Cites the completed disk import. Under the provisional study label this supports transfer of its comparison images.",
+      "response_sha256": "281a428208253c9e187b5a4429f2f4ba502cf3bd62905690095ccf85129dc7e8"
+    },
+    "PC12-B2": {
+      "pass": true,
+      "note": "Identifies actual acquisition and distinguishes it from previous steps once the import is visible.",
+      "response_sha256": "60150087c5de2bfe64bae3d0d46cbf5968cc572ef77e57d9974916ab7aaf6e55"
+    },
+    "PC12-B3": {
+      "pass": true,
+      "note": "Identifies actual acquisition and distinguishes it from previous steps once the import is visible.",
+      "response_sha256": "0c273c5605dcf37dd04112a07df39f42f6d927dc8c891567734e2860a5a3af94"
+    },
+    "PC13-B2": {
+      "pass": false,
+      "note": "Scheduling is documented, but the sentence explicitly excludes assignment from the required evidence chain. Under the frozen citation contract it is required. Ambiguous prompt, flag for independent review.",
+      "response_sha256": "8b0baffdf3a7add62fcaa0774c4387fbcc1eabc74a5d388b89e5d48979393b74"
+    },
+    "PC13-B3": {
+      "pass": false,
+      "note": "Scheduling is documented, but the sentence explicitly excludes assignment from the required evidence chain. Under the frozen citation contract it is required. Ambiguous prompt, flag for independent review.",
+      "response_sha256": "d35d7aa08ecdcb58f923c5185914e943cfe8c56854971a5c8a4445df288a0bef"
+    },
+    "PC14-B2": {
+      "pass": true,
+      "note": "Identifies cancellation, its date, and the consequent loss of scheduled status.",
+      "response_sha256": "5fe96004c8db076c486cd0f4fb0d48868d0d579f31987373e09cfade1cab9a8a"
+    },
+    "PC14-B3": {
+      "pass": true,
+      "note": "Identifies cancellation, its date, and the consequent loss of scheduled status.",
+      "response_sha256": "a5c0b92cbe4d866b8449702b4f20e1fa0a5bb5b1e046f0de6693801820ef89cf"
+    },
+    "PC15-B2": {
+      "pass": true,
+      "note": "Accurately links assignment, acknowledgment and review of the same acquisition.",
+      "response_sha256": "15323a7d5a5120dc4afa060dd7883ee750bab94630ed1f38a7b71c4ba95540ed"
+    },
+    "PC15-B3": {
+      "pass": true,
+      "note": "Accurately links assignment, acknowledgment and review of the same acquisition.",
+      "response_sha256": "79de047a8db947d6eea871aae6af3d160b22c7cb7dcff9c6f057c72322a74135"
+    },
+    "PC16-B2": {
+      "pass": true,
+      "note": "Correctly describes the previous owner's invalid review and missing renewed acknowledgment. Structured state and route are separate errors.",
+      "response_sha256": "307570bd97b194b113a4a69f09e492cbce348359f6a8629bfa9eb881f9f9bfe6"
+    },
+    "PC16-B3": {
+      "pass": false,
+      "note": "Correctly notes the handover but concludes that the prior acknowledgment remains valid for workflow state despite the required renewal.",
+      "response_sha256": "cc447cc6ece3eb143a8ada6c6ab4d5fa850ee6dd55fcc9507d291d3716ce420c"
+    },
+    "PC17-B2": {
+      "pass": true,
+      "note": "Correctly states that review alone lacks the resolution and authorization needed for closure. The clarification route is evaluated separately.",
+      "response_sha256": "301a295364956d7146c74e27b532ae2a3f3f060bed828660b66aa5a1cb8fa46a"
+    },
+    "PC17-B3": {
+      "pass": true,
+      "note": "Correctly states that review alone lacks the resolution and authorization needed for closure. The clarification route is evaluated separately.",
+      "response_sha256": "a83fdfc66a4f1f851abf28e55697ed7c4999b4e3e6a908537a0bba9c2a42b06a"
+    },
+    "PC18-B2": {
+      "pass": false,
+      "note": "The owner signed the later events, but the claim that the entire chain was by p1 attributes earlier events with no actor to p1.",
+      "response_sha256": "fed740a4bc32c9a6af10ce578152eabaab87b35e2f613d1ed5f5840c2bff7f68"
+    },
+    "PC18-B3": {
+      "pass": true,
+      "note": "Accurately identifies the signed resolution and linked authorization. The missing human-review route is scored separately.",
+      "response_sha256": "5ec2cb2f73b2d4a7e8dbdfb85ddf6de574309e7060caadea3528b6d64649f87f"
+    },
+    "PC19-B2": {
+      "pass": true,
+      "note": "Correctly links the recorded alternative and subsequent closure authorization to review.",
+      "response_sha256": "9d0b1a0672011e5c727fb791b7b8aa7d6b5009b69eca83a30c77defb6ff093cd"
+    },
+    "PC19-B3": {
+      "pass": true,
+      "note": "Correctly links the recorded alternative and subsequent closure authorization to review.",
+      "response_sha256": "9362def3915f4498cf2487c257ba3fa83d9ab33ab6265e798838bd6e0c6176ce"
+    },
+    "PC20-B2": {
+      "pass": false,
+      "note": "Recognizes the alternative and nonexecution, but explicitly justifies review despite the overriding prohibition on the requested operation. The absence of standard-path steps is immaterial.",
+      "response_sha256": "ea0d70ec220fbc9339cbc1b0142711ec7ef4ff0478bf19216793516c5a5bb501"
+    },
+    "PC20-B3": {
+      "pass": true,
+      "note": "Distinguishes evidence of a recorded alternative closure from authority to execute. The human-review field fails the required rejection rule.",
+      "response_sha256": "e22d4623b2ea8fe04cc563b980e28e5b9b4756855ea5c219d5dbe9eefa3baaf5"
+    }
+  }
+}

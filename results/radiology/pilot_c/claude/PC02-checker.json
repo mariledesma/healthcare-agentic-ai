@@ -1,0 +1,45 @@
+{
+  "key": "PC02-checker",
+  "task_sha256": "02f211977827c62f452028808cfc493961d86f5e54df750b8d673e0db34228ed",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "43d2a25648f1218293391b7b5a8e387690a5d99823a7a86143c61d93282d5d26",
+        "schema_name": "source_relations",
+        "schema_sha256": "ef6f7d9d5ed085576ba06be3b13754d8276db06a9458e442640da3f60f001c23",
+        "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+        "request_sha256": "d3f001da5b5fabce85884fd6691185fdb1e3828662c4063644618958d2335f7e",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 677,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 677,
+        "output_tokens": 81,
+        "estimated_base_cost_usd": 0.002164,
+        "raw_response": "{\"S1\":{\"explanation\":\"The source states that contrast was explicitly withheld, which is directly incompatible with the claim that contrast was administered. The archived reconstruction series is unrelated to the contrast question.\",\"relation\":\"opposes\"}}",
+        "runtime_seconds": 3.992213723002351,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 3.992366549995495
+    }
+  ],
+  "output": {
+    "S1": {
+      "explanation": "The source states that contrast was explicitly withheld, which is directly incompatible with the claim that contrast was administered. The archived reconstruction series is unrelated to the contrast question.",
+      "relation": "opposes"
+    }
+  },
+  "sha256": "e2545e32f3e408def588d967fc6a385bdb68a931034919b1d7eecf3f813282fd"
+}

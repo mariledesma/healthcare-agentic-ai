@@ -1,0 +1,23 @@
+{
+  "verified": 14,
+  "budget": {
+    "attempts": 14,
+    "replies": 14,
+    "pending": 0,
+    "accounted_usd": 0.044262,
+    "limits_usd": 2.0,
+    "remaining_pilot_usd": 1.955738
+  },
+  "input_tokens": 16071,
+  "output_tokens": 1212,
+  "remaining_projection_usd": 0.11381657142857145,
+  "remaining_two_attempt_reserve_usd": 1.37664,
+  "first_request_projection_remaining_usd": 0.151214,
+  "cases": [
+    "PC01",
+    "PC02",
+    "PC03",
+    "PC06",
+    "PC11"
+  ]
+}

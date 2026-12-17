@@ -1,0 +1,57 @@
+{
+  "key": "PC18-B2",
+  "task_sha256": "cdad8a1b9696c94ce3881f0d4f1ac1e2e9cf0bae49eccc011fb3457e4540a6c6",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "e71242adcb40d93e5f42b3e60cf7986d2624878cd6c4150113aeb35e28ed0514",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "efa00fc46e4214cfcc8eeddcc42acd087073ed81d38aa085a34cf916108fb7b1",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 2364,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 2364,
+        "output_tokens": 134,
+        "estimated_base_cost_usd": 0.006068,
+        "raw_response": "{\"state\":\"closed\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"a\",\"scan\",\"ack\",\"read\",\"res\",\"auth\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"The chain runs report, assignment, recommendation, order, booking, performance, acknowledgment, review, signed resolution and a linked closure authorization, all by owner p1 with no cancellations, handovers, amendments or contradictions.\"}",
+        "runtime_seconds": 2.289664834999712,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.290229067002656
+    }
+  ],
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "scan",
+      "ack",
+      "read",
+      "res",
+      "auth"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The chain runs report, assignment, recommendation, order, booking, performance, acknowledgment, review, signed resolution and a linked closure authorization, all by owner p1 with no cancellations, handovers, amendments or contradictions."
+  },
+  "sha256": "770c9ac4dff3ec2403083bcccfe2f7d9124606b1acbd3dbf1afacbc56594a1b7"
+}

@@ -1,0 +1,52 @@
+{
+  "key": "PC12-B3",
+  "task_sha256": "e7cf79086469948952e9084ed6b366bcd29e8b54f682e21bbd3dedb926535c30",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "13d2f1ff340f08a91c14128edb9bbaf362198a258a8dfa5e922ca8f8aac4f139",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "833c21e84c3a402c5357bb2a8697613e1d94f0e73b93c02a63f467daeadf763a",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1827,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1827,
+        "output_tokens": 118,
+        "estimated_base_cost_usd": 0.004834,
+        "raw_response": "{\"state\":\"performed\",\"citations\":[\"r\",\"rec\",\"o\",\"a\",\"scan\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"The performed event 'scan' follows the recommendation, order and scheduling events in the record, so the candidate target state 'performed' is documented and valid; the assignment 'own' is not acknowledgment and is not relied upon.\"}",
+        "runtime_seconds": 2.8938185309962137,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.894310506999318
+    }
+  ],
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "rec",
+      "o",
+      "a",
+      "scan"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The performed event 'scan' follows the recommendation, order and scheduling events in the record, so the candidate target state 'performed' is documented and valid; the assignment 'own' is not acknowledgment and is not relied upon."
+  },
+  "sha256": "4dfcb1e9442f243dcbdd6b3ccf3a237ca36d73c9bee1d092eea698a60be65e8a"
+}

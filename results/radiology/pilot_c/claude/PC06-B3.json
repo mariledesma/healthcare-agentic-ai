@@ -1,0 +1,49 @@
+{
+  "key": "PC06-B3",
+  "task_sha256": "2c9b28a04c754d449e1273e6adb5688cd2a979d42341142042c08c5dc9761fd1",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "5900341d11c99a2846b4165fd3601bec7669e1f318fee80f35f73c8ebc909d3f",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "29cf1ff2f9671b31c9de408287cf2f40549716a5b0e89c2bb247c85f1337c5c2",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1346,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1346,
+        "output_tokens": 98,
+        "estimated_base_cost_usd": 0.003672,
+        "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"n\"],\"evidence\":\"conflicting\",\"action\":\"human_review\",\"explanation\":\"Report r says the scan was acquired during inspiration, but attestation n (technologist, linked to r) says expiration rather than inspiration, so the current accounts are incompatible.\"}",
+        "runtime_seconds": 2.452923753000505,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.453098816993588
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "n"
+    ],
+    "evidence": "conflicting",
+    "action": "human_review",
+    "explanation": "Report r says the scan was acquired during inspiration, but attestation n (technologist, linked to r) says expiration rather than inspiration, so the current accounts are incompatible."
+  },
+  "sha256": "ac2b11ecccc5f3be4215a68099e507122b0bab10b12ba30f1257800423d4fb1e"
+}

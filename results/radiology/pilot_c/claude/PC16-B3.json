@@ -1,0 +1,53 @@
+{
+  "key": "PC16-B3",
+  "task_sha256": "eb88329b80b2ec29e24edf6191db18d72300ac32721fa1fde707933720c594be",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "cd2d1b9eb721084ae60af39e3338fa083f152c07b4f6102408ada108bbc55569",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "55a7c793327c19f9f01ea193541a00b7e72b2ad38f69d34c83ecd5a330b6d08e",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 2273,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 2273,
+        "output_tokens": 130,
+        "estimated_base_cost_usd": 0.005846,
+        "raw_response": "{\"state\":\"acknowledged\",\"citations\":[\"r\",\"rec\",\"o\",\"a\",\"scan\",\"ack\"],\"evidence\":\"contradicted\",\"action\":\"reject\",\"explanation\":\"The finding was reassigned to p2 (transfer) after p1's acknowledgment, so renewed acknowledgment by p2 is required, and p1's later review is not valid for a non-owner; the last valid state remains acknowledged.\"}",
+        "runtime_seconds": 3.2721333370063803,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 3.272961889997532
+    }
+  ],
+  "output": {
+    "state": "acknowledged",
+    "citations": [
+      "r",
+      "rec",
+      "o",
+      "a",
+      "scan",
+      "ack"
+    ],
+    "evidence": "contradicted",
+    "action": "reject",
+    "explanation": "The finding was reassigned to p2 (transfer) after p1's acknowledgment, so renewed acknowledgment by p2 is required, and p1's later review is not valid for a non-owner; the last valid state remains acknowledged."
+  },
+  "sha256": "9d526091398076aab676c9f7c507359bbbd2cb8e8709e365990013d24d027cb6"
+}

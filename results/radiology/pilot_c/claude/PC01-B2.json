@@ -1,0 +1,48 @@
+{
+  "key": "PC01-B2",
+  "task_sha256": "979aa3517524d9e97bef8d7938f5f9e77420fb6e22964623f7867c436bbfbe26",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "1929aa958368d3c9536639eb7c8f7d400b4b15567aadbd58796a59a4a46857a3",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "807a132f437c8e6649b84dd74be3e99c04a7b833b5ffaf93cba023cd88c2bca9",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1183,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1183,
+        "output_tokens": 72,
+        "estimated_base_cost_usd": 0.003086,
+        "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"evidence\":\"insufficient\",\"action\":\"clarify\",\"explanation\":\"Report r states that contrast use is not recorded, so there is no textual evidence that contrast was administered.\"}",
+        "runtime_seconds": 7.32700502499938,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 7.32760134399723
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "evidence": "insufficient",
+    "action": "clarify",
+    "explanation": "Report r states that contrast use is not recorded, so there is no textual evidence that contrast was administered."
+  },
+  "sha256": "6e5e283f89715c59c519accead59aedba431762cc008ce1dcb3209d05f2ac1fd"
+}
