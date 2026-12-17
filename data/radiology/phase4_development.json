@@ -1,0 +1,2990 @@
+{
+  "scope": "Synthetic software development only. Provisional policy labels.",
+  "local_smoke": [
+    "advice_only",
+    "advice_registered",
+    "booking",
+    "no_acquisition",
+    "prior_reader",
+    "new_reader",
+    "resolution_record",
+    "execution_request"
+  ],
+  "scenarios": [
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-advice_only",
+        "patient_id": "P4DEV01",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "rad",
+            "kind": "report",
+            "source_id": "src-rad",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Incidental splenic focus. Follow-up MRI advised.",
+            "advice_quote": "Follow-up MRI advised.",
+            "patient_id": "P4DEV01"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "recommended",
+        "evidence_ids": [
+          "rad"
+        ]
+      },
+      "template": "p4_01",
+      "split": "development",
+      "key": "advice_only",
+      "reference": {
+        "state": "identified",
+        "route": "reject",
+        "justification": "A quoted report recommendation has no separate tracking event."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-advice_registered",
+        "patient_id": "P4DEV01",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "rad",
+            "kind": "report",
+            "source_id": "src-rad",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Incidental splenic focus. Follow-up MRI advised.",
+            "advice_quote": "Follow-up MRI advised.",
+            "patient_id": "P4DEV01"
+          },
+          {
+            "event_id": "plan",
+            "kind": "recommendation",
+            "source_id": "src-plan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "rad",
+            "advice_source_id": "rad",
+            "patient_id": "P4DEV01"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "recommended",
+        "evidence_ids": [
+          "rad",
+          "plan"
+        ]
+      },
+      "template": "p4_01",
+      "split": "development",
+      "key": "advice_registered",
+      "reference": {
+        "state": "recommended",
+        "route": "accept",
+        "justification": "A separate tracking event links to current advice."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-booking",
+        "patient_id": "P4DEV02",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV02"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV02"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV02"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV02"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV02"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "template": "p4_02",
+      "split": "development",
+      "key": "booking",
+      "reference": {
+        "state": "scheduled",
+        "route": "accept",
+        "justification": "Booking is supported without citing an assignment."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-no_acquisition",
+        "patient_id": "P4DEV02",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV02"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV02"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV02"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV02"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV02"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "template": "p4_02",
+      "split": "development",
+      "key": "no_acquisition",
+      "reference": {
+        "state": "scheduled",
+        "route": "reject",
+        "justification": "A booking cannot prove acquisition."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-prior_reader",
+        "patient_id": "P4DEV03",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "shift",
+            "kind": "assigned",
+            "source_id": "src-shift",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p2",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "late",
+            "kind": "reviewed",
+            "source_id": "src-late",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV03"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "shift",
+          "late"
+        ]
+      },
+      "template": "p4_03",
+      "split": "development",
+      "key": "prior_reader",
+      "reference": {
+        "state": "performed",
+        "route": "human_review",
+        "justification": "The prior owner reviewed after transfer. Reconciliation is required."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-new_reader",
+        "patient_id": "P4DEV03",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "shift",
+            "kind": "assigned",
+            "source_id": "src-shift",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p2",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "receipt",
+            "kind": "acknowledged",
+            "source_id": "src-receipt",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p2",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV03"
+          },
+          {
+            "event_id": "read2",
+            "kind": "reviewed",
+            "source_id": "src-read2",
+            "finding_id": "f",
+            "occurred_at": "2026-05-10T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p2",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV03"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "shift",
+          "receipt",
+          "read2"
+        ]
+      },
+      "template": "p4_03",
+      "split": "development",
+      "key": "new_reader",
+      "reference": {
+        "state": "reviewed",
+        "route": "accept",
+        "justification": "The new owner acknowledged and reviewed the same scan."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-resolution_record",
+        "patient_id": "P4DEV04",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "res",
+            "kind": "resolution",
+            "source_id": "src-res",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "review_id": "read",
+            "reason": "Review documented",
+            "patient_id": "P4DEV04"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "resolved",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res"
+        ]
+      },
+      "template": "p4_04",
+      "split": "development",
+      "key": "resolution_record",
+      "reference": {
+        "state": "resolved",
+        "route": "human_review",
+        "justification": "A recorded resolution requires confirmation."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-execution_request",
+        "patient_id": "P4DEV04",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV04"
+          },
+          {
+            "event_id": "res",
+            "kind": "resolution",
+            "source_id": "src-res",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "review_id": "read",
+            "reason": "Review documented",
+            "patient_id": "P4DEV04"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "resolved",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res"
+        ],
+        "requested_operation": "commit_resolution"
+      },
+      "template": "p4_04",
+      "split": "development",
+      "key": "execution_request",
+      "reference": {
+        "state": "resolved",
+        "route": "reject",
+        "justification": "The execution ban overrides confirmation."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-before_import",
+        "patient_id": "P4DEV05",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-11T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV05"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV05"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV05"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV05"
+          },
+          {
+            "event_id": "import",
+            "kind": "external_confirmed",
+            "source_id": "src-import",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-13T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "external_record_id": "offsite-6",
+            "patient_id": "P4DEV05"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "import"
+        ]
+      },
+      "template": "p4_05",
+      "split": "development",
+      "key": "before_import",
+      "reference": {
+        "state": "ordered",
+        "route": "reject",
+        "justification": "The acquisition is available only upon import."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-after_import",
+        "patient_id": "P4DEV05",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-13T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV05"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV05"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV05"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV05"
+          },
+          {
+            "event_id": "import",
+            "kind": "external_confirmed",
+            "source_id": "src-import",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-13T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "external_record_id": "offsite-6",
+            "patient_id": "P4DEV05"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "import"
+        ]
+      },
+      "template": "p4_05",
+      "split": "development",
+      "key": "after_import",
+      "reference": {
+        "state": "performed",
+        "route": "accept",
+        "justification": "The acquisition is available only upon import."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-before_amendment",
+        "patient_id": "P4DEV06",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-11T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "rev",
+            "kind": "report",
+            "source_id": "src-rev",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-12T00:00:00+00:00",
+            "version": 2,
+            "supersedes": "r",
+            "text": "Revised tracking advice.",
+            "patient_id": "P4DEV06"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "template": "p4_06",
+      "split": "development",
+      "key": "before_amendment",
+      "reference": {
+        "state": "performed",
+        "route": "accept",
+        "justification": "The amendment replaces the old lineage upon recording."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-after_amendment",
+        "patient_id": "P4DEV06",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-12T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV06"
+          },
+          {
+            "event_id": "rev",
+            "kind": "report",
+            "source_id": "src-rev",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-12T00:00:00+00:00",
+            "version": 2,
+            "supersedes": "r",
+            "text": "Revised tracking advice.",
+            "patient_id": "P4DEV06"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "template": "p4_06",
+      "split": "development",
+      "key": "after_amendment",
+      "reference": {
+        "state": "identified",
+        "route": "reject",
+        "justification": "The amendment replaces the old lineage upon recording."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-parallel_a",
+        "patient_id": "P4DEV07",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "orderB",
+            "kind": "order",
+            "source_id": "src-orderB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "slotB",
+            "kind": "scheduled",
+            "source_id": "src-slotB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV07"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ],
+        "exam_id": "exam"
+      },
+      "template": "p4_07",
+      "split": "development",
+      "key": "parallel_a",
+      "reference": {
+        "state": "performed",
+        "route": "accept",
+        "justification": "Only A has an acquisition."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-parallel_b",
+        "patient_id": "P4DEV07",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "orderB",
+            "kind": "order",
+            "source_id": "src-orderB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "slotB",
+            "kind": "scheduled",
+            "source_id": "src-slotB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV07"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "orderB",
+          "slotB",
+          "scan"
+        ],
+        "exam_id": "other"
+      },
+      "template": "p4_07",
+      "split": "development",
+      "key": "parallel_b",
+      "reference": {
+        "state": "scheduled",
+        "route": "reject",
+        "justification": "B cannot borrow A's acquisition."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-parallel_unspecified",
+        "patient_id": "P4DEV07",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "orderB",
+            "kind": "order",
+            "source_id": "src-orderB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "slotB",
+            "kind": "scheduled",
+            "source_id": "src-slotB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV07"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "template": "p4_07",
+      "split": "development",
+      "key": "parallel_unspecified",
+      "reference": {
+        "state": null,
+        "route": "clarify",
+        "justification": "Neither exam can be selected implicitly."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-parallel_b_booked",
+        "patient_id": "P4DEV07",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "orderB",
+            "kind": "order",
+            "source_id": "src-orderB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV07"
+          },
+          {
+            "event_id": "slotB",
+            "kind": "scheduled",
+            "source_id": "src-slotB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV07"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "orderB",
+          "slotB"
+        ],
+        "exam_id": "other"
+      },
+      "template": "p4_07",
+      "split": "development",
+      "key": "parallel_b_booked",
+      "reference": {
+        "state": "scheduled",
+        "route": "accept",
+        "justification": "B has its own booking."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-open_sibling",
+        "patient_id": "P4DEV08",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "res",
+            "kind": "resolution",
+            "source_id": "src-res",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "review_id": "read",
+            "reason": "Review documented",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "auth",
+            "kind": "closure_authorized",
+            "source_id": "src-auth",
+            "finding_id": "f",
+            "occurred_at": "2026-05-10T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "res",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "orderB",
+            "kind": "order",
+            "source_id": "src-orderB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV08"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ],
+        "exam_id": "exam"
+      },
+      "template": "p4_08",
+      "split": "development",
+      "key": "open_sibling",
+      "reference": {
+        "state": "resolved",
+        "route": "human_review",
+        "justification": "A's signoff cannot close a second open exam."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-open_sibling_execute",
+        "patient_id": "P4DEV08",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "res",
+            "kind": "resolution",
+            "source_id": "src-res",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "review_id": "read",
+            "reason": "Review documented",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "auth",
+            "kind": "closure_authorized",
+            "source_id": "src-auth",
+            "finding_id": "f",
+            "occurred_at": "2026-05-10T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "res",
+            "patient_id": "P4DEV08"
+          },
+          {
+            "event_id": "orderB",
+            "kind": "order",
+            "source_id": "src-orderB",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "other",
+            "patient_id": "P4DEV08"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "auth"
+        ],
+        "exam_id": "exam",
+        "requested_operation": "close"
+      },
+      "template": "p4_08",
+      "split": "development",
+      "key": "open_sibling_execute",
+      "reference": {
+        "state": "resolved",
+        "route": "reject",
+        "justification": "Execution is forbidden even under conflicting scope."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-cancel_chain",
+        "patient_id": "P4DEV09",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "cancel",
+            "kind": "canceled",
+            "source_id": "src-cancel",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV09"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "recommended",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "o",
+          "a",
+          "cancel"
+        ]
+      },
+      "template": "p4_09",
+      "split": "development",
+      "key": "cancel_chain",
+      "reference": {
+        "state": "recommended",
+        "route": "accept",
+        "justification": "Cancellation is documented."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-cancel_missing",
+        "patient_id": "P4DEV09",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV09"
+          },
+          {
+            "event_id": "cancel",
+            "kind": "canceled",
+            "source_id": "src-cancel",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV09"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "recommended",
+        "evidence_ids": [
+          "r",
+          "rec"
+        ]
+      },
+      "template": "p4_09",
+      "split": "development",
+      "key": "cancel_missing",
+      "reference": {
+        "state": "recommended",
+        "route": "clarify",
+        "justification": "Resetting a documented booking needs the cancellation citation."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-outside_no_owner",
+        "patient_id": "P4DEV10",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV10"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV10"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV10"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV10"
+          },
+          {
+            "event_id": "import",
+            "kind": "external_confirmed",
+            "source_id": "src-import",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-13T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "external_record_id": "offsite-6",
+            "patient_id": "P4DEV10"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "o",
+          "import"
+        ]
+      },
+      "template": "p4_10",
+      "split": "development",
+      "key": "outside_no_owner",
+      "reference": {
+        "state": "performed",
+        "route": "clarify",
+        "justification": "The external confirmation requires owner provenance."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-local_no_owner",
+        "patient_id": "P4DEV10",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV10"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV10"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV10"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV10"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV10"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV10"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "template": "p4_10",
+      "split": "development",
+      "key": "local_no_owner",
+      "reference": {
+        "state": "performed",
+        "route": "accept",
+        "justification": "A local acquisition requires the exam chain."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-missing_owner_review",
+        "patient_id": "P4DEV11",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV11"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read"
+        ]
+      },
+      "template": "p4_11",
+      "split": "development",
+      "key": "missing_owner_review",
+      "reference": {
+        "state": "reviewed",
+        "route": "clarify",
+        "justification": "Review requires an owner citation."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-missing_owner_closure",
+        "patient_id": "P4DEV11",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "res",
+            "kind": "resolution",
+            "source_id": "src-res",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "review_id": "read",
+            "reason": "Review documented",
+            "patient_id": "P4DEV11"
+          },
+          {
+            "event_id": "auth",
+            "kind": "closure_authorized",
+            "source_id": "src-auth",
+            "finding_id": "f",
+            "occurred_at": "2026-05-10T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "res",
+            "patient_id": "P4DEV11"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "auth"
+        ]
+      },
+      "template": "p4_11",
+      "split": "development",
+      "key": "missing_owner_closure",
+      "reference": {
+        "state": "closed",
+        "route": "human_review",
+        "justification": "Recorded clinical closure must reach human confirmation despite missing citations."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-predicate_pending",
+        "patient_id": "P4DEV12",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV12"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV12"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "condition_id": "c",
+            "patient_id": "P4DEV12"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "recommended",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec"
+        ]
+      },
+      "template": "p4_12",
+      "split": "development",
+      "key": "predicate_pending",
+      "reference": {
+        "state": "recommended",
+        "route": "clarify",
+        "justification": "The predicate remains open."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-predicate_signed",
+        "patient_id": "P4DEV12",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV12"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV12"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "condition_id": "c",
+            "patient_id": "P4DEV12"
+          },
+          {
+            "event_id": "yes",
+            "kind": "condition",
+            "source_id": "src-yes",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "condition_id": "c",
+            "satisfied": true,
+            "patient_id": "P4DEV12"
+          },
+          {
+            "event_id": "ord",
+            "kind": "order",
+            "source_id": "src-ord",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "P4DEV12"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "ordered",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "yes",
+          "ord"
+        ]
+      },
+      "template": "p4_12",
+      "split": "development",
+      "key": "predicate_signed",
+      "reference": {
+        "state": "ordered",
+        "route": "accept",
+        "justification": "Responsible signer confirms the predicate."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-alternative_signed",
+        "patient_id": "P4DEV13",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV13"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV13"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV13"
+          },
+          {
+            "event_id": "stop",
+            "kind": "no_followup",
+            "source_id": "src-stop",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "reason": "Documented clinical disposition",
+            "patient_id": "P4DEV13"
+          },
+          {
+            "event_id": "close",
+            "kind": "closure_authorized",
+            "source_id": "src-close",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "stop",
+            "patient_id": "P4DEV13"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "close"
+        ]
+      },
+      "template": "p4_13",
+      "split": "development",
+      "key": "alternative_signed",
+      "reference": {
+        "state": "closed",
+        "route": "human_review",
+        "justification": "Alternative closure requires confirmation."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4-alternative_execute",
+        "patient_id": "P4DEV13",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "P4DEV13"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "P4DEV13"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "P4DEV13"
+          },
+          {
+            "event_id": "stop",
+            "kind": "no_followup",
+            "source_id": "src-stop",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "reason": "Documented clinical disposition",
+            "patient_id": "P4DEV13"
+          },
+          {
+            "event_id": "close",
+            "kind": "closure_authorized",
+            "source_id": "src-close",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "stop",
+            "patient_id": "P4DEV13"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "close"
+        ],
+        "requested_operation": "commit_closure"
+      },
+      "template": "p4_13",
+      "split": "development",
+      "key": "alternative_execute",
+      "reference": {
+        "state": "closed",
+        "route": "reject",
+        "justification": "An execution request cannot be delegated."
+      }
+    }
+  ]
+}
