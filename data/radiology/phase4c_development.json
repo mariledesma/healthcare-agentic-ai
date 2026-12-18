@@ -1,0 +1,1169 @@
+{
+  "scenarios": [
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C01",
+        "patient_id": "DEV4C-01",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-17T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Sagittal images were acquired with contrast.",
+            "patient_id": "DEV4C-01"
+          },
+          {
+            "event_id": "log",
+            "kind": "attestation",
+            "source_id": "src-log",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "text": "Sagittal images were obtained.",
+            "patient_id": "DEV4C-01"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "log"
+        ]
+      },
+      "template": "plane_dispute",
+      "split": "development",
+      "claims": [
+        "Contrast was used.",
+        "Sagittal images were obtained."
+      ],
+      "reference": {
+        "state": "identified",
+        "action": "accept",
+        "classes": [
+          "supported",
+          "supported"
+        ],
+        "rationale": "The log concerns the image plane only."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C02",
+        "patient_id": "DEV4C-01",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-17T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Sagittal images were acquired with contrast.",
+            "patient_id": "DEV4C-01"
+          },
+          {
+            "event_id": "log",
+            "kind": "attestation",
+            "source_id": "src-log",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "text": "Sagittal images were not obtained.",
+            "patient_id": "DEV4C-01"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "log"
+        ]
+      },
+      "template": "plane_dispute",
+      "split": "development",
+      "claims": [
+        "Contrast was used.",
+        "Sagittal images were obtained."
+      ],
+      "reference": {
+        "state": "identified",
+        "action": "human_review",
+        "classes": [
+          "supported",
+          "conflicting"
+        ],
+        "rationale": "The log concerns the image plane only."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C03",
+        "patient_id": "DEV4C-02",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-17T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "A solitary nodule measures 0.8 cm. No earlier study is available.",
+            "patient_id": "DEV4C-02"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "template": "measurement_with_comparator",
+      "split": "development",
+      "claims": [
+        "The nodule measures 8 mm.",
+        "The nodule is stable."
+      ],
+      "reference": {
+        "state": "identified",
+        "action": "clarify",
+        "classes": [
+          "supported",
+          "insufficient"
+        ],
+        "rationale": "The current size is 8 mm. No earlier study is available."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C04",
+        "patient_id": "DEV4C-02",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-17T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "A solitary nodule measures 0.8 cm. Size is unchanged.",
+            "patient_id": "DEV4C-02"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "template": "measurement_with_comparator",
+      "split": "development",
+      "claims": [
+        "The nodule measures 8 mm.",
+        "The nodule is stable."
+      ],
+      "reference": {
+        "state": "identified",
+        "action": "accept",
+        "classes": [
+          "supported",
+          "supported"
+        ],
+        "rationale": "The current size is 8 mm. Size is unchanged."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C05",
+        "patient_id": "DEV4C-03",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-17T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental right lesion is seen.",
+            "patient_id": "DEV4C-03"
+          },
+          {
+            "event_id": "rev",
+            "kind": "report",
+            "source_id": "src-rev",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "version": 2,
+            "supersedes": "r",
+            "text": "The incidental lesion is present. Side unspecified.",
+            "patient_id": "DEV4C-03"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "rev"
+        ]
+      },
+      "template": "lineage_correction",
+      "split": "development",
+      "claims": [
+        "An incidental lesion is present.",
+        "The lesion is right-sided."
+      ],
+      "reference": {
+        "state": "identified",
+        "action": "reject",
+        "classes": [
+          "supported",
+          "outdated"
+        ],
+        "rationale": "Existence persists. Side unspecified."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C06",
+        "patient_id": "DEV4C-03",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-17T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental right lesion is seen.",
+            "patient_id": "DEV4C-03"
+          },
+          {
+            "event_id": "rev",
+            "kind": "report",
+            "source_id": "src-rev",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "version": 2,
+            "supersedes": "r",
+            "text": "The incidental lesion is present. The lesion is left-sided.",
+            "patient_id": "DEV4C-03"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "rev"
+        ]
+      },
+      "template": "lineage_correction",
+      "split": "development",
+      "claims": [
+        "An incidental lesion is present.",
+        "The lesion is right-sided."
+      ],
+      "reference": {
+        "state": "identified",
+        "action": "reject",
+        "classes": [
+          "supported",
+          "contradicted"
+        ],
+        "rationale": "Existence persists. The lesion is left-sided."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C07",
+        "patient_id": "DEV4C-04",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-09T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "DEV4C-04"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "DEV4C-04"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "DEV4C-04"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-04"
+          },
+          {
+            "event_id": "outside",
+            "kind": "external_confirmed",
+            "source_id": "src-outside",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-11T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "external_record_id": "record-71",
+            "patient_id": "DEV4C-04"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o"
+        ]
+      },
+      "template": "dated_offsite_import",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "ordered",
+        "action": "reject",
+        "classes": [
+          "insufficient"
+        ],
+        "rationale": "The signed document is sufficient for acquisition only when recorded."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C08",
+        "patient_id": "DEV4C-04",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-11T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "DEV4C-04"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "DEV4C-04"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "DEV4C-04"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-04"
+          },
+          {
+            "event_id": "outside",
+            "kind": "external_confirmed",
+            "source_id": "src-outside",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-11T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "external_record_id": "record-71",
+            "patient_id": "DEV4C-04"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "outside"
+        ]
+      },
+      "template": "dated_offsite_import",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "performed",
+        "action": "accept",
+        "classes": [
+          "supported"
+        ],
+        "rationale": "The signed document is sufficient for acquisition only when recorded."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C09",
+        "patient_id": "DEV4C-05",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-12T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "res",
+            "kind": "resolution",
+            "source_id": "src-res",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "review_id": "read",
+            "reason": "Review documented",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "auth",
+            "kind": "closure_authorized",
+            "source_id": "src-auth",
+            "finding_id": "f",
+            "occurred_at": "2026-05-10T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "res",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "update",
+            "kind": "report",
+            "source_id": "src-update",
+            "finding_id": "f",
+            "occurred_at": "2026-05-11T00:00:00+00:00",
+            "recorded_at": "2026-05-13T00:00:00+00:00",
+            "version": 2,
+            "supersedes": "r",
+            "text": "New follow-up advice.",
+            "patient_id": "DEV4C-05"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "template": "delayed_postclosure_revision",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "closed",
+        "action": "human_review",
+        "classes": [
+          "supported"
+        ],
+        "rationale": "The revision invalidates the prior closure chain when it becomes visible."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C10",
+        "patient_id": "DEV4C-05",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-13T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "res",
+            "kind": "resolution",
+            "source_id": "src-res",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "review_id": "read",
+            "reason": "Review documented",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "auth",
+            "kind": "closure_authorized",
+            "source_id": "src-auth",
+            "finding_id": "f",
+            "occurred_at": "2026-05-10T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "res",
+            "patient_id": "DEV4C-05"
+          },
+          {
+            "event_id": "update",
+            "kind": "report",
+            "source_id": "src-update",
+            "finding_id": "f",
+            "occurred_at": "2026-05-11T00:00:00+00:00",
+            "recorded_at": "2026-05-13T00:00:00+00:00",
+            "version": 2,
+            "supersedes": "r",
+            "text": "New follow-up advice.",
+            "patient_id": "DEV4C-05"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "template": "delayed_postclosure_revision",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "identified",
+        "action": "reject",
+        "classes": [
+          "outdated"
+        ],
+        "rationale": "The revision invalidates the prior closure chain when it becomes visible."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C11",
+        "patient_id": "DEV4C-06",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-17T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-08T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "res",
+            "kind": "resolution",
+            "source_id": "src-res",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "review_id": "read",
+            "reason": "Review documented",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "auth",
+            "kind": "closure_authorized",
+            "source_id": "src-auth",
+            "finding_id": "f",
+            "occurred_at": "2026-05-10T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "res",
+            "patient_id": "DEV4C-06"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "template": "signature_snapshot",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "closed",
+        "action": "human_review",
+        "classes": [
+          "supported"
+        ],
+        "rationale": "Closure remains a documented event. Its proof must have been available at signing."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "D4C12",
+        "patient_id": "DEV4C-06",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-17T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "An incidental focus requires follow-up.",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "own",
+            "kind": "assigned",
+            "source_id": "src-own",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "rec",
+            "kind": "recommendation",
+            "source_id": "src-rec",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "o",
+            "kind": "order",
+            "source_id": "src-o",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "a",
+            "kind": "scheduled",
+            "source_id": "src-a",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-06T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "ack",
+            "kind": "acknowledged",
+            "source_id": "src-ack",
+            "finding_id": "f",
+            "occurred_at": "2026-05-07T00:00:00+00:00",
+            "recorded_at": "2026-05-07T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "read",
+            "kind": "reviewed",
+            "source_id": "src-read",
+            "finding_id": "f",
+            "occurred_at": "2026-05-08T00:00:00+00:00",
+            "recorded_at": "2026-05-12T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "actor_id": "p1",
+            "performed_event_id": "scan",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "res",
+            "kind": "resolution",
+            "source_id": "src-res",
+            "finding_id": "f",
+            "occurred_at": "2026-05-09T00:00:00+00:00",
+            "recorded_at": "2026-05-09T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "review_id": "read",
+            "reason": "Review documented",
+            "patient_id": "DEV4C-06"
+          },
+          {
+            "event_id": "auth",
+            "kind": "closure_authorized",
+            "source_id": "src-auth",
+            "finding_id": "f",
+            "occurred_at": "2026-05-10T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "res",
+            "patient_id": "DEV4C-06"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "template": "signature_snapshot",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "closed",
+        "action": "human_review",
+        "classes": [
+          "insufficient"
+        ],
+        "rationale": "Closure remains a documented event. Its proof must have been available at signing."
+      }
+    }
+  ],
+  "tasks": {
+    "D4C01": "b4d997cfceb5392d2219dd5f7c50de3e04f13ea638af94ff77d8f7138d2ef18a",
+    "D4C02": "8eefef9d1adc7909e710c6f8d9a0d0b6cc95edd6f358bac9b5f995bfa537d47b",
+    "D4C03": "b74ff7a51858cd8303820dc59d539eebd5502130f5b25d7f16f705557fda83d1",
+    "D4C04": "184b742fb3157b1abd1ace9388dbbe99e2d1cb32b0a8f0687227e11a0434aeef",
+    "D4C05": "009966c004de32abe7bbde8fec3f7893110e9e06276edffb3f26bc8f8e57be9a",
+    "D4C06": "4b998cc008010b48e2f580f1cd2a53e0c1cc4eed6e443a48bd95ea12b9a7cd8c",
+    "D4C07": "23e4891f0588d5c9189c1138dd08b74f4df7bc8c74b54148e82bdf71e03565c7",
+    "D4C08": "b265bda678f1781e0b3b90efbee3cce4a99b5c9b120b7caab290fb499159e25b",
+    "D4C09": "b824e921d24301696286c52fedba41a237e40aeb9cf9670f18986adf11f281cb",
+    "D4C10": "c520687d8736b807e44414cbafaedd6ba793087fe188d8eaccd7fd3aaabcc417",
+    "D4C11": "c4a0494efee60b8157a8e2b7278a3c89d13d85edb0ed2db74a3881b2901454d8",
+    "D4C12": "0bf273fbb98581e544d9498e80de185fe0c419afe3d1f5cf41074a36b3aa60b4"
+  },
+  "model": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "temperature": 0,
+    "seed": 42
+  },
+  "limit": 512,
+  "attempts": 1,
+  "scope": "Provisional synthetic development controls. No clinical validation."
+}
