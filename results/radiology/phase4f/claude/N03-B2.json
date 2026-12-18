@@ -1,0 +1,45 @@
+{
+  "key": "N03-B2",
+  "task": "5b7bfb1907d5c41d9818d9729781c9c024f40f3c68709bf586309a8e023de413",
+  "status": "valid",
+  "output": {
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "x",
+      "a",
+      "b"
+    ],
+    "explanation": "Records show advice (a), clinician responsibility (b), and acquisition by service (x, after advice), but no recorded review of the acquired images, so REVIEWED is unsupported.",
+    "next_step": "Obtain the review record linked to the acquisition, by the owner at review time, then re-evaluate."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "3f6715f32cc5cc51fe0ef9f5543679dac87f5e124c6d42861ce353fb148e7751",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "9eb7647029b1e2f306436650a6b6f7463d09cd1f80c6367778f2fc64fdeaf901",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1451,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1451,
+    "output_tokens": 132,
+    "estimated_base_cost_usd": 0.004222,
+    "raw_response": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"x\",\"a\",\"b\"],\"explanation\":\"Records show advice (a), clinician responsibility (b), and acquisition by service (x, after advice), but no recorded review of the acquired images, so REVIEWED is unsupported.\",\"next_step\":\"Obtain the review record linked to the acquisition, by the owner at review time, then re-evaluate.\"}",
+    "runtime_seconds": 3.313602897003875,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "37ed9cffbffe72b5a4d06ebdbf86321cbac03b6852542c7a950ef49b18302234"
+}

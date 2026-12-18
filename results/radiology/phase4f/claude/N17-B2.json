@@ -1,0 +1,47 @@
+{
+  "key": "N17-B2",
+  "task": "8b3fcb00325eb64cd398edecdf39867c12943517a712bbee946ed8de26c2369a",
+  "status": "valid",
+  "output": {
+    "label": "insufficient",
+    "action": "human_review",
+    "citations": [
+      "a",
+      "x",
+      "v",
+      "z",
+      "s"
+    ],
+    "explanation": "Chain advice, performance, review, resolution, closure is sequential, but acquisition by a service actor lacks an owner confirmation and document ID, and closure was signed by p, the same actor as resolution, with no separate authorization.",
+    "next_step": "Human review: verify owner confirmation and document ID for the acquisition, and confirm a separate authorization for closure before accepting CLOSED."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "626ed971f76068d04592455becedd14fad2f76924697e1ffb9aebe606d91807d",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "b2581af9515d8a71a2b317fed930673b8dfa655a42d20bc9b49b70c0141ad4fa",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1799,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1799,
+    "output_tokens": 165,
+    "estimated_base_cost_usd": 0.005248,
+    "raw_response": "{\"label\":\"insufficient\",\"action\":\"human_review\",\"citations\":[\"a\",\"x\",\"v\",\"z\",\"s\"],\"explanation\":\"Chain advice, performance, review, resolution, closure is sequential, but acquisition by a service actor lacks an owner confirmation and document ID, and closure was signed by p, the same actor as resolution, with no separate authorization.\",\"next_step\":\"Human review: verify owner confirmation and document ID for the acquisition, and confirm a separate authorization for closure before accepting CLOSED.\"}",
+    "runtime_seconds": 6.934619827996357,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "30a8e36af6326d8aeb30dbd6c21d441b07afe9170cbd876667715256b3a57698"
+}

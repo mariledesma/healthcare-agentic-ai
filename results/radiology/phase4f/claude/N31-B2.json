@@ -1,0 +1,44 @@
+{
+  "key": "N31-B2",
+  "task": "58626b6558fba26d18d32795c84838f87ed9f9be3978861317c12a61d65a2af0",
+  "status": "valid",
+  "output": {
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "a",
+      "k"
+    ],
+    "explanation": "Advice (a) and clinician acknowledgment (k) exist, but no responsibility assignment is recorded. Acknowledgment is distinct from responsibility, so the ASSIGNED obligation is not established at cutoff.",
+    "next_step": "Obtain a recorded responsibility assignment for finding A linked to advice a, then re-evaluate."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "00a88e74281085140f0535563510200565b382641446663628a343f1bf14b45f",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "cfd301d4f22e4aea0090c3ecfdbf5d254f2fb6b296c75d75e7ee66b8475f227f",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1349,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1349,
+    "output_tokens": 148,
+    "estimated_base_cost_usd": 0.004178,
+    "raw_response": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"a\",\"k\"],\"explanation\":\"Advice (a) and clinician acknowledgment (k) exist, but no responsibility assignment is recorded. Acknowledgment is distinct from responsibility, so the ASSIGNED obligation is not established at cutoff.\",\"next_step\":\"Obtain a recorded responsibility assignment for finding A linked to advice a, then re-evaluate.\"}",
+    "runtime_seconds": 2.758244659009506,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "6f8c660e28a78d2fb3dd1c067c9d6bcffe6e6936e8104290a2f6f4c30754198a"
+}

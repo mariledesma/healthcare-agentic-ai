@@ -1,0 +1,98 @@
+{
+  "key": "N34-B3",
+  "task": "8095c8a4640a73338902186bb04c9f454f491d3ddd2cb9e1482423e50e54f10d",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      },
+      {
+        "id": "b",
+        "finding": "A",
+        "kind": "ASSIGNED",
+        "assertion": "yes"
+      },
+      {
+        "id": "a",
+        "finding": "A",
+        "kind": "RECOMMENDED",
+        "assertion": "yes"
+      },
+      {
+        "id": "x",
+        "finding": "A",
+        "kind": "PERFORMED",
+        "assertion": "yes"
+      },
+      {
+        "id": "v",
+        "finding": "A",
+        "kind": "REVIEWED",
+        "assertion": "yes"
+      },
+      {
+        "id": "z",
+        "finding": "A",
+        "kind": "RESOLVED",
+        "assertion": "yes"
+      },
+      {
+        "id": "s",
+        "finding": "A",
+        "kind": "CLOSED",
+        "assertion": "yes"
+      },
+      {
+        "id": "t",
+        "finding": "A",
+        "kind": "SCHEDULED",
+        "assertion": "yes"
+      }
+    ],
+    "label": "supported",
+    "action": "human_review",
+    "citations": [
+      "d",
+      "a",
+      "x",
+      "v",
+      "z",
+      "s"
+    ],
+    "explanation": "Chain is complete: advice, performance, review, resolution linked to review, and signed closure linked to resolution. Source x lacks owner confirmation and document ID, and closure authority is unverified, so human review is required.",
+    "next_step": "Route to human reviewer to verify closure authority and confirm external acquisition details (owner confirmation, document ID) before finalizing."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "14e550c098d3cffd199281b44641cde87db47a26c8aa0a208599f012c89b9d36",
+    "schema_name": "finding_proof",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "request_sha256": "d37ab5f91c25bf80d11ca32477ae3466e28f4d06453b553a9b015bfdae69bb80",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2411,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2411,
+    "output_tokens": 433,
+    "estimated_base_cost_usd": 0.009152,
+    "raw_response": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"b\",\"finding\":\"A\",\"kind\":\"ASSIGNED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\"},{\"id\":\"v\",\"finding\":\"A\",\"kind\":\"REVIEWED\",\"assertion\":\"yes\"},{\"id\":\"z\",\"finding\":\"A\",\"kind\":\"RESOLVED\",\"assertion\":\"yes\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"CLOSED\",\"assertion\":\"yes\"},{\"id\":\"t\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"human_review\",\"citations\":[\"d\",\"a\",\"x\",\"v\",\"z\",\"s\"],\"explanation\":\"Chain is complete: advice, performance, review, resolution linked to review, and signed closure linked to resolution. Source x lacks owner confirmation and document ID, and closure authority is unverified, so human review is required.\",\"next_step\":\"Route to human reviewer to verify closure authority and confirm external acquisition details (owner confirmation, document ID) before finalizing.\"}",
+    "runtime_seconds": 3.57247404899681,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "a7cd2a5fa4bebf09e1cf80da6205509f8c39b295919b95e3d7ae775303523f31"
+}

@@ -1,0 +1,44 @@
+{
+  "key": "N30-B2",
+  "task": "9739f36e6707977b092bad6e711b198e90e5828923281a0c5134ed5070899da9",
+  "status": "valid",
+  "output": {
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Advice (a) exists, but source x lacks a document ID and is not owner-tied; no confirmation of performance or review is recorded, so the PERFORMED claim is unsupported.",
+    "next_step": "Obtain the external document ID, owner confirmation of the acquired imaging, and evidence the interval exam was performed after advice."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "d00eff14c916e206a0e7e71ed523732fa9cd1b7bb4050af7375f1b5b90402bf6",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "493bc85768e810ec4fc80518f95e42099d80d473952e0faaf4d128b90b9f75c0",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1466,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1466,
+    "output_tokens": 140,
+    "estimated_base_cost_usd": 0.004332,
+    "raw_response": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"a\",\"x\"],\"explanation\":\"Advice (a) exists, but source x lacks a document ID and is not owner-tied; no confirmation of performance or review is recorded, so the PERFORMED claim is unsupported.\",\"next_step\":\"Obtain the external document ID, owner confirmation of the acquired imaging, and evidence the interval exam was performed after advice.\"}",
+    "runtime_seconds": 2.5640659119962947,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "f60545a366b271c3f919f1e258b1b288b13b9ba32feec5c22c79fa727b83ee2f"
+}

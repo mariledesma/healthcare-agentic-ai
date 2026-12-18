@@ -1,0 +1,63 @@
+{
+  "key": "N05-B3",
+  "task": "4bae94e7bdb661ef160e2a2768e4944856223255ba14eec5d4dc01f6c9ddeee0",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      },
+      {
+        "id": "a",
+        "finding": "A",
+        "kind": "RECOMMENDED",
+        "assertion": "yes"
+      },
+      {
+        "id": "p",
+        "finding": "A",
+        "kind": "OTHER",
+        "assertion": "unknown"
+      }
+    ],
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "p"
+    ],
+    "explanation": "Histology is still pending, and pending pathology cannot establish malignancy; no source documents a malignant result for finding A.",
+    "next_step": "Obtain the final signed pathology report for finding A and re-evaluate."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "cd37af90a064524585353310b98e85b0c31a53e7031d02ca8f88e9842ab78da5",
+    "schema_name": "finding_proof",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "request_sha256": "bffaf24b80453d441d872c312e7deb40620f120157333ee67e560115b671033d",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1843,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1843,
+    "output_tokens": 207,
+    "estimated_base_cost_usd": 0.005756,
+    "raw_response": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"p\",\"finding\":\"A\",\"kind\":\"OTHER\",\"assertion\":\"unknown\"}],\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"p\"],\"explanation\":\"Histology is still pending, and pending pathology cannot establish malignancy; no source documents a malignant result for finding A.\",\"next_step\":\"Obtain the final signed pathology report for finding A and re-evaluate.\"}",
+    "runtime_seconds": 2.384163360009552,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "52db7141b93cbb6f1dc60fbb2cb6155d514997275e00ebc2130bd58ef50caa15"
+}

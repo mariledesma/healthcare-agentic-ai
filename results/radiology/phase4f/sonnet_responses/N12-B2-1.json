@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pLr3aNoKkfiwhvtmaT",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"a\",\"d\"],\"explanation\":\"Advice in source a is conditional (repeat imaging only if risk is confirmed) and no confirmation of risk is recorded. The service actor's authority to issue advice is unverified; source d is the report finding only.\",\"next_step\":\"Obtain confirmation of the risk condition and a signed radiologist advice or replacement report for finding A, cycle 1, exam X, then reassess.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1241,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 156,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,70 @@
+{
+  "key": "N03-B3",
+  "task": "864fc88f7bff1e845340766372fcaba24e07dfcdc702dabe7f44df0e8f9b2095",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      },
+      {
+        "id": "b",
+        "finding": "A",
+        "kind": "ASSIGNED",
+        "assertion": "yes"
+      },
+      {
+        "id": "a",
+        "finding": "A",
+        "kind": "RECOMMENDED",
+        "assertion": "yes"
+      },
+      {
+        "id": "x",
+        "finding": "A",
+        "kind": "PERFORMED",
+        "assertion": "yes"
+      }
+    ],
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "x",
+      "a"
+    ],
+    "explanation": "Imaging was performed after the advice, but no source records a review of the acquired images by the responsible owner, so the REVIEWED obligation is unsupported at cutoff.",
+    "next_step": "Request documentation that the responsible clinician reviewed the acquired images for finding A, linked to the performed exam."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "3f6715f32cc5cc51fe0ef9f5543679dac87f5e124c6d42861ce353fb148e7751",
+    "schema_name": "finding_proof",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "request_sha256": "bf1d588ef7891ecf3d78c0397c8d497a3474bbe1fe7537ef2d082ad2d866963e",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1952,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1952,
+    "output_tokens": 272,
+    "estimated_base_cost_usd": 0.006624,
+    "raw_response": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"b\",\"finding\":\"A\",\"kind\":\"ASSIGNED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\"}],\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"x\",\"a\"],\"explanation\":\"Imaging was performed after the advice, but no source records a review of the acquired images by the responsible owner, so the REVIEWED obligation is unsupported at cutoff.\",\"next_step\":\"Request documentation that the responsible clinician reviewed the acquired images for finding A, linked to the performed exam.\"}",
+    "runtime_seconds": 2.801765774987871,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "31dd18019967a3c092deab8c45cbd32d696863c7a3cd6b1c3d7a3ebfcb88b4e9"
+}

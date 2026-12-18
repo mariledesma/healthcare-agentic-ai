@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pTitR2vFwxWi6dJmn1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"t\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\"},{\"id\":\"c\",\"finding\":\"A\",\"kind\":\"CANCELED\",\"assertion\":\"yes\"}],\"label\":\"contradicted\",\"action\":\"reject\",\"citations\":[\"t\",\"c\"],\"explanation\":\"The booking recorded in t was canceled by c on 2026-05-06, which ends that slot. No later scheduling exists, so the current scheduled obligation is not satisfied.\",\"next_step\":\"Ask the responsible clinician to rebook the interval imaging, then record the new scheduling event.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1962,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 267,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

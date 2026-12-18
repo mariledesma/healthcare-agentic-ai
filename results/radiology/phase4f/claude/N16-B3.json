@@ -1,0 +1,64 @@
+{
+  "key": "N16-B3",
+  "task": "4a3bd7413a9d7c68ec78b838873eb5d12f69980cadfdcc404c4e16eb4bc427c1",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      },
+      {
+        "id": "a",
+        "finding": "A",
+        "kind": "RECOMMENDED",
+        "assertion": "yes"
+      },
+      {
+        "id": "x",
+        "finding": "A",
+        "kind": "PERFORMED",
+        "assertion": "yes"
+      }
+    ],
+    "label": "supported",
+    "action": "accept",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Interval imaging advised on 05-05 by radiologist; imaging acquired 05-06 afterward for the same patient, finding, cycle and exam. Performance needs no booking or order.",
+    "next_step": "Record performance; await review of the acquired images."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "cc880b29b34a68027d3f4ff08cfe6fb09078c3289d18ddfc0de9506242db3019",
+    "schema_name": "finding_proof",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "request_sha256": "1a9dd410e080bb6b1d56af60d866cc030007c6480aafc6285862ca0bbb628160",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1839,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1839,
+    "output_tokens": 220,
+    "estimated_base_cost_usd": 0.005878,
+    "raw_response": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"a\",\"x\"],\"explanation\":\"Interval imaging advised on 05-05 by radiologist; imaging acquired 05-06 afterward for the same patient, finding, cycle and exam. Performance needs no booking or order.\",\"next_step\":\"Record performance; await review of the acquired images.\"}",
+    "runtime_seconds": 2.572676465002587,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "6d40a53bc20d946406b09f60826aa1866af96a302520a1b40a3a2e3c6bf29428"
+}

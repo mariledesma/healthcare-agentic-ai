@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pV5ZeXHUnsiUG1GY8e",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"a\",\"o\",\"x\"],\"explanation\":\"Advice for finding A (a) and an order (o) exist for cycle 1, but the only acquisition record (x) is cycle 2, so it cannot establish performance for cycle 1. No matching performance record.\",\"next_step\":\"Locate or request a cycle 1 acquisition record for exam X, finding A, patient NAR-014, dated after advice (2026-05-03), or confirm whether x was mislabeled.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1449,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 169,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

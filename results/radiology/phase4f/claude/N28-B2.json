@@ -1,0 +1,45 @@
+{
+  "key": "N28-B2",
+  "task": "f189a6fc171181890abf0688958d57fcacd30b06cfff474c72fef2236b888cf0",
+  "status": "valid",
+  "output": {
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "a",
+      "o",
+      "x"
+    ],
+    "explanation": "Advice for finding A (a) and an order (o) exist for cycle 1, but the only acquisition record (x) is cycle 2, so it cannot establish performance for cycle 1. No matching performance record.",
+    "next_step": "Locate or request a cycle 1 acquisition record for exam X, finding A, patient NAR-014, dated after advice (2026-05-03), or confirm whether x was mislabeled."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "242625dca3a0acf256d5423f4849d910c09138a3408f6addc0e6e1e0d45a227d",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "2645d1bd880d8af44a1252fa2b1cd69d76f783e50cdd5860306833dbe5e7a3fa",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1449,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1449,
+    "output_tokens": 169,
+    "estimated_base_cost_usd": 0.004588,
+    "raw_response": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"a\",\"o\",\"x\"],\"explanation\":\"Advice for finding A (a) and an order (o) exist for cycle 1, but the only acquisition record (x) is cycle 2, so it cannot establish performance for cycle 1. No matching performance record.\",\"next_step\":\"Locate or request a cycle 1 acquisition record for exam X, finding A, patient NAR-014, dated after advice (2026-05-03), or confirm whether x was mislabeled.\"}",
+    "runtime_seconds": 2.862706927990075,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "c8ae975c6c5944b8a45f43a8baf27e72a84dc3e4ccc939d3ed109be9d45c30a0"
+}

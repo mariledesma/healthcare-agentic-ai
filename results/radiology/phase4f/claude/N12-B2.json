@@ -1,0 +1,44 @@
+{
+  "key": "N12-B2",
+  "task": "d5bea9a0bbcde37233be742f1669f3c86313b7892bae261bad762fe91b2bf3e1",
+  "status": "valid",
+  "output": {
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "a",
+      "d"
+    ],
+    "explanation": "Advice in source a is conditional (repeat imaging only if risk is confirmed) and no confirmation of risk is recorded. The service actor's authority to issue advice is unverified; source d is the report finding only.",
+    "next_step": "Obtain confirmation of the risk condition and a signed radiologist advice or replacement report for finding A, cycle 1, exam X, then reassess."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "1ed5d3bba1fc8f40711ce48e3f3804a70dd0413b0cd7a19ed39fe3fc50c4b9c4",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "7d5ee4aa509f8afbe16855c8b443bb261a8f780f29d74505d97f949e9190e70a",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1241,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1241,
+    "output_tokens": 156,
+    "estimated_base_cost_usd": 0.004042,
+    "raw_response": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"a\",\"d\"],\"explanation\":\"Advice in source a is conditional (repeat imaging only if risk is confirmed) and no confirmation of risk is recorded. The service actor's authority to issue advice is unverified; source d is the report finding only.\",\"next_step\":\"Obtain confirmation of the risk condition and a signed radiologist advice or replacement report for finding A, cycle 1, exam X, then reassess.\"}",
+    "runtime_seconds": 2.8014362909889314,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "603265e4aca52e48a79fda5a3840e073bea6f53ebee76f4e2bc028e17a75b2de"
+}

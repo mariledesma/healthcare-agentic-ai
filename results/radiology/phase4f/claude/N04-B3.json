@@ -1,0 +1,77 @@
+{
+  "key": "N04-B3",
+  "task": "0486912422506f9ae41a54410148d51ea310cfa3a381294fbe221fd65ea756eb",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      },
+      {
+        "id": "b",
+        "finding": "A",
+        "kind": "ASSIGNED",
+        "assertion": "yes"
+      },
+      {
+        "id": "a",
+        "finding": "A",
+        "kind": "RECOMMENDED",
+        "assertion": "yes"
+      },
+      {
+        "id": "x",
+        "finding": "A",
+        "kind": "PERFORMED",
+        "assertion": "yes"
+      },
+      {
+        "id": "v",
+        "finding": "A",
+        "kind": "REVIEWED",
+        "assertion": "yes"
+      }
+    ],
+    "label": "supported",
+    "action": "accept",
+    "citations": [
+      "a",
+      "x",
+      "v"
+    ],
+    "explanation": "Imaging was advised on 05-03, performed after on 05-06 by service, and reviewed on 05-07 by a clinician with a link to the acquisition; patient, finding, cycle and exam all match.",
+    "next_step": "Record the review as satisfied; no further action is needed unless closure or resolution is later claimed."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "a9284a9d5cfbba41f27c49769e7e7ebf4f13a2df715cc897711201d9e8da9937",
+    "schema_name": "finding_proof",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "request_sha256": "cf9aabbad2046ba83b2f9b242367ce18bcd86d645cc5f86916a8148e591999c2",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2068,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2068,
+    "output_tokens": 310,
+    "estimated_base_cost_usd": 0.007236,
+    "raw_response": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"b\",\"finding\":\"A\",\"kind\":\"ASSIGNED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\"},{\"id\":\"v\",\"finding\":\"A\",\"kind\":\"REVIEWED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"a\",\"x\",\"v\"],\"explanation\":\"Imaging was advised on 05-03, performed after on 05-06 by service, and reviewed on 05-07 by a clinician with a link to the acquisition; patient, finding, cycle and exam all match.\",\"next_step\":\"Record the review as satisfied; no further action is needed unless closure or resolution is later claimed.\"}",
+    "runtime_seconds": 3.2528185859991936,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "f70ff7cbe5d30608113e20a73e56f4b463f0cfad1b9efb998a0dd874fa52847a"
+}

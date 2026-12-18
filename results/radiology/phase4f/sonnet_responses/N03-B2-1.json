@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pGu8kgMoBuQHqEviKt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"x\",\"a\",\"b\"],\"explanation\":\"Records show advice (a), clinician responsibility (b), and acquisition by service (x, after advice), but no recorded review of the acquired images, so REVIEWED is unsupported.\",\"next_step\":\"Obtain the review record linked to the acquisition, by the owner at review time, then re-evaluate.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1451,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 132,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

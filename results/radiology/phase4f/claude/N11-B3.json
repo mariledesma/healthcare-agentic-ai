@@ -1,0 +1,58 @@
+{
+  "key": "N11-B3",
+  "task": "f9425e79ad0ca1f8d1531439cf4d5c0961cbba35d4535c664e4d7cdaf972c45b",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      },
+      {
+        "id": "a",
+        "finding": "A",
+        "kind": "RECOMMENDED",
+        "assertion": "yes"
+      }
+    ],
+    "label": "supported",
+    "action": "accept",
+    "citations": [
+      "a",
+      "d"
+    ],
+    "explanation": "Radiologist documented the adrenal focus (d), then recommended interval imaging (a) for the same patient, cycle, exam and version, before cutoff. No retirement, cancellation or conditionality.",
+    "next_step": "Accept the recommendation as the current obligation; track acknowledgment and assignment."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "17b4d906ebbb20988c2b1af1abc7acea78e83d30b7c88c8ffcd109d3cbdd4491",
+    "schema_name": "finding_proof",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "request_sha256": "1f4f0a6a54782671e1aeebdd585201278f3f1541ffb3039f92422251aa9d62fa",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1735,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1735,
+    "output_tokens": 204,
+    "estimated_base_cost_usd": 0.00551,
+    "raw_response": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"a\",\"d\"],\"explanation\":\"Radiologist documented the adrenal focus (d), then recommended interval imaging (a) for the same patient, cycle, exam and version, before cutoff. No retirement, cancellation or conditionality.\",\"next_step\":\"Accept the recommendation as the current obligation; track acknowledgment and assignment.\"}",
+    "runtime_seconds": 2.5839477160043316,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "673bf5acf96427ee3c592b66ea55403cf61bba681e99089aaaf90a1cce702179"
+}

@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pWQqJYSkVL1vKDNT82",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"k\",\"finding\":\"A\",\"kind\":\"ACKNOWLEDGED\",\"assertion\":\"yes\"}],\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"a\",\"k\"],\"explanation\":\"Advice was recommended and acknowledged, but no source records responsibility assignment. Acknowledgment is distinct from assignment, so the ASSIGNED obligation is unsupported at cutoff.\",\"next_step\":\"Request documentation of who is assigned responsibility for the interval imaging, or confirm assignment with the clinician.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1850,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 254,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

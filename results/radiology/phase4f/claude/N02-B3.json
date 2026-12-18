@@ -1,0 +1,64 @@
+{
+  "key": "N02-B3",
+  "task": "2cbf2fa0c757d6d26a15354eada0cb1d577b661862c8def3306b3cc30316beca",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      },
+      {
+        "id": "a",
+        "finding": "A",
+        "kind": "RECOMMENDED",
+        "assertion": "yes"
+      },
+      {
+        "id": "x",
+        "finding": "A",
+        "kind": "PERFORMED",
+        "assertion": "yes"
+      }
+    ],
+    "label": "supported",
+    "action": "accept",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Interval imaging was advised on 05-03 (v1, same patient, cycle, exam). Images were acquired on 05-06, after the advice, so performance is supported; no booking or order is required.",
+    "next_step": "Accept; no further action needed for the performed-imaging obligation."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "e9beec3b30639d4e3ebbfcd89f4ea2a970c267c1f141f47e5cc9f00b0fbc130d",
+    "schema_name": "finding_proof",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "request_sha256": "03800f84c04dad0fc81b8214fda716c461a70961dd42477b4c41c2cef7530171",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1842,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1842,
+    "output_tokens": 228,
+    "estimated_base_cost_usd": 0.005964,
+    "raw_response": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"a\",\"x\"],\"explanation\":\"Interval imaging was advised on 05-03 (v1, same patient, cycle, exam). Images were acquired on 05-06, after the advice, so performance is supported; no booking or order is required.\",\"next_step\":\"Accept; no further action needed for the performed-imaging obligation.\"}",
+    "runtime_seconds": 2.7000618220045,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "816650259a995dc70a16f189dfae7909e2ff116bf56d5b873e18f18415d23641"
+}

@@ -1,0 +1,46 @@
+{
+  "key": "N04-B2",
+  "task": "ee2392273645a56380bd9e250f3d14de1fa42e11d55d49de3b822a1688c47404",
+  "status": "valid",
+  "output": {
+    "label": "insufficient",
+    "action": "human_review",
+    "citations": [
+      "a",
+      "x",
+      "v",
+      "b"
+    ],
+    "explanation": "Advice (a) came after responsibility (b). Acquisition (x) was recorded by a service actor with no owner confirmation or document ID, so the review (v) lacks a valid acquisition link. REVIEWED is unverified.",
+    "next_step": "Obtain owner confirmation and document ID for the acquisition, then confirm review links to it before accepting."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "a9284a9d5cfbba41f27c49769e7e7ebf4f13a2df715cc897711201d9e8da9937",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "5a374794d886f25f1758a289f10de7703815fdb852556398a1c4a1fdca2fb71b",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1567,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1567,
+    "output_tokens": 152,
+    "estimated_base_cost_usd": 0.004654,
+    "raw_response": "{\"label\":\"insufficient\",\"action\":\"human_review\",\"citations\":[\"a\",\"x\",\"v\",\"b\"],\"explanation\":\"Advice (a) came after responsibility (b). Acquisition (x) was recorded by a service actor with no owner confirmation or document ID, so the review (v) lacks a valid acquisition link. REVIEWED is unverified.\",\"next_step\":\"Obtain owner confirmation and document ID for the acquisition, then confirm review links to it before accepting.\"}",
+    "runtime_seconds": 3.2747842660028255,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "614afe1f2ed423cb0598cd7889cb7fb307b4577eeaa71f93fc57a60535052b97"
+}

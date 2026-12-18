@@ -1,0 +1,45 @@
+{
+  "key": "N08-B2",
+  "task": "092b770deb3a90d61b18c063da4e498035ec12f9dc055601abb32a9ca8bf5879",
+  "status": "valid",
+  "output": {
+    "label": "outdated",
+    "action": "clarify",
+    "citations": [
+      "a",
+      "u",
+      "d"
+    ],
+    "explanation": "Advice 'a' (v1) was issued, but signed replacement 'u' (v2) retired report 'd' and contains no advice. Support exists only for retired advice, so a current recommendation is not established.",
+    "next_step": "Ask the radiologist to confirm whether advice for finding A still stands in the current report version, or to issue a new signed recommendation."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "54df82aa7104fcc55ffd68dd586f01c44266d6b9e7e4fe71ca58c8bb42febaba",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "fcbbaadc34aa272f3dbe73914f4a480ec81dcb0f413f4f2d37ca36d6c2e0e0f2",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1361,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1361,
+    "output_tokens": 148,
+    "estimated_base_cost_usd": 0.004202,
+    "raw_response": "{\"label\":\"outdated\",\"action\":\"clarify\",\"citations\":[\"a\",\"u\",\"d\"],\"explanation\":\"Advice 'a' (v1) was issued, but signed replacement 'u' (v2) retired report 'd' and contains no advice. Support exists only for retired advice, so a current recommendation is not established.\",\"next_step\":\"Ask the radiologist to confirm whether advice for finding A still stands in the current report version, or to issue a new signed recommendation.\"}",
+    "runtime_seconds": 3.157796685001813,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "827edaa95bab9746766b801786a7036ac018a8197277c56e7ab2c82a8b8a7bdd"
+}

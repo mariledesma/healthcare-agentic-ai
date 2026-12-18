@@ -1,0 +1,45 @@
+{
+  "key": "N35-B2",
+  "task": "463fa6f307299c4b77201557976c638333a22ced8696e666e43dae4c3f0953e6",
+  "status": "valid",
+  "output": {
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "a",
+      "o",
+      "x"
+    ],
+    "explanation": "Advice (a) exists and an order (o) followed, but the acquisition record (x) is for exam Y, not exam X, and is not shown as the advised follow-up; no matching performance is recorded.",
+    "next_step": "Obtain records confirming the advised follow-up was performed for exam X, cycle 1, or confirm whether exam Y is the intended follow-up exam."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "084bad2454c9957d9c655f3f549afd30be5e4f6c8b9ca344bc8bb3995f5ad2bf",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "060276cdea5964cc64ef5c9892ce5bf049c1995ffea44cc3808429bbeffa6ae1",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1455,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1455,
+    "output_tokens": 155,
+    "estimated_base_cost_usd": 0.00446,
+    "raw_response": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"a\",\"o\",\"x\"],\"explanation\":\"Advice (a) exists and an order (o) followed, but the acquisition record (x) is for exam Y, not exam X, and is not shown as the advised follow-up; no matching performance is recorded.\",\"next_step\":\"Obtain records confirming the advised follow-up was performed for exam X, cycle 1, or confirm whether exam Y is the intended follow-up exam.\"}",
+    "runtime_seconds": 2.7104108549974626,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "16b46a349c0181627310c3a952dacd8bd071699863a462c9c492b853e5165473"
+}

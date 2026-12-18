@@ -1,0 +1,44 @@
+{
+  "key": "N23-B2",
+  "task": "22a3c0e779c948990b20e82a09fe5f3b55926b0b0d876302fa6b226959d55ab2",
+  "status": "valid",
+  "output": {
+    "label": "supported",
+    "action": "accept",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Radiologist advised interval imaging for finding A on 05-03 (a); service recorded images acquired on 05-06 (x), after the advice. Patient, finding, cycle and exam match. Performance needs no booking or order.",
+    "next_step": "Mark the PERFORMED obligation satisfied; no further action required for performance."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "69b3b59b21d3984f4803ac52c959de3659191dfbc2e28131868655701d8ad622",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "926cc00e17185d0d80fa7887e33d4f46e928a4589fa24a28ac79c28c5fb7574f",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1340,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1340,
+    "output_tokens": 136,
+    "estimated_base_cost_usd": 0.00404,
+    "raw_response": "{\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"a\",\"x\"],\"explanation\":\"Radiologist advised interval imaging for finding A on 05-03 (a); service recorded images acquired on 05-06 (x), after the advice. Patient, finding, cycle and exam match. Performance needs no booking or order.\",\"next_step\":\"Mark the PERFORMED obligation satisfied; no further action required for performance.\"}",
+    "runtime_seconds": 2.525336453996715,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "aebf8094690e1e8a34e7399cf76056ef6bf0a97639b81f01aa1b2640f9695dc3"
+}

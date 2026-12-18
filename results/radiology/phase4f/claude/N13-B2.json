@@ -1,0 +1,46 @@
+{
+  "key": "N13-B2",
+  "task": "f09eb716c06f4175f2834ec4c3d8c9eb9c962509f51619a9774c3e6642583088",
+  "status": "valid",
+  "output": {
+    "label": "insufficient",
+    "action": "human_review",
+    "citations": [
+      "d",
+      "b",
+      "a",
+      "z"
+    ],
+    "explanation": "Clinician p recorded a reasoned no-test decision (z), a resolution, but no review links it and no separate authorization signs closure; p's own claim of responsibility also precedes the advice (a).",
+    "next_step": "Route to human review to verify z's authority, then obtain linked review and separate signed closure authorization before accepting CLOSED."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "59b393c2936a5b8c2c3a190fdbd020dd085a3e9a1395dcb00cff6e8258a1a6bf",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "141df0b42dc877d63e282ef4523dee11b8eb6bb53e404bce04b60c08d7a23302",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1461,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1461,
+    "output_tokens": 147,
+    "estimated_base_cost_usd": 0.004392,
+    "raw_response": "{\"label\":\"insufficient\",\"action\":\"human_review\",\"citations\":[\"d\",\"b\",\"a\",\"z\"],\"explanation\":\"Clinician p recorded a reasoned no-test decision (z), a resolution, but no review links it and no separate authorization signs closure; p's own claim of responsibility also precedes the advice (a).\",\"next_step\":\"Route to human review to verify z's authority, then obtain linked review and separate signed closure authorization before accepting CLOSED.\"}",
+    "runtime_seconds": 5.106585660003475,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "1365780fe6de19b14c92f63b4df58d10e186ea8eee3ab011bd58b0e38960b946"
+}

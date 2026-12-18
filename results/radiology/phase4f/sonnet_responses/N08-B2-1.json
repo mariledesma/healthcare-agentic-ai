@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pK2c27Ut3ASBe4VoDZ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"outdated\",\"action\":\"clarify\",\"citations\":[\"a\",\"u\",\"d\"],\"explanation\":\"Advice 'a' (v1) was issued, but signed replacement 'u' (v2) retired report 'd' and contains no advice. Support exists only for retired advice, so a current recommendation is not established.\",\"next_step\":\"Ask the radiologist to confirm whether advice for finding A still stands in the current report version, or to issue a new signed recommendation.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1361,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 148,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

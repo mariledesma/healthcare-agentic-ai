@@ -1,0 +1,70 @@
+{
+  "key": "N28-B3",
+  "task": "77aded898e6d8e23fb7966a2307d44f658c6577ad8c2a352254bcfc3cf3c8d01",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      },
+      {
+        "id": "a",
+        "finding": "A",
+        "kind": "RECOMMENDED",
+        "assertion": "yes"
+      },
+      {
+        "id": "o",
+        "finding": "A",
+        "kind": "ORDERED",
+        "assertion": "yes"
+      },
+      {
+        "id": "x",
+        "finding": "A",
+        "kind": "PERFORMED",
+        "assertion": "yes"
+      }
+    ],
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "x",
+      "a"
+    ],
+    "explanation": "The only performance record (x) is cycle 2, not current cycle 1, so it cannot satisfy the cycle 1 advice (a). No matching cycle 1 performance is documented.",
+    "next_step": "Request confirmation of a cycle 1 exam X performance after the advice, or a corrected cycle assignment for source x, before accepting."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "242625dca3a0acf256d5423f4849d910c09138a3408f6addc0e6e1e0d45a227d",
+    "schema_name": "finding_proof",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "request_sha256": "3a48c07f4b3cbc588557aab4f7d437232bb763a9c51e7f2445a291167da8546d",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1950,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1950,
+    "output_tokens": 283,
+    "estimated_base_cost_usd": 0.00673,
+    "raw_response": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"o\",\"finding\":\"A\",\"kind\":\"ORDERED\",\"assertion\":\"yes\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\"}],\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"x\",\"a\"],\"explanation\":\"The only performance record (x) is cycle 2, not current cycle 1, so it cannot satisfy the cycle 1 advice (a). No matching cycle 1 performance is documented.\",\"next_step\":\"Request confirmation of a cycle 1 exam X performance after the advice, or a corrected cycle assignment for source x, before accepting.\"}",
+    "runtime_seconds": 3.064599298988469,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "54777280412949f69cdb2117f34a03fb06d104d712e82185ec1983388936a741"
+}

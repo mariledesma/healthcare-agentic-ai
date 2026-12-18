@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pXncGR7xhq73ubSGGR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"supported\",\"action\":\"human_review\",\"citations\":[\"a\",\"x\",\"v\",\"z\",\"s\"],\"explanation\":\"Advice (a) was followed by acquisition (x), review (v), resolution (z) and signed closure (s) in order, all matching patient, finding, cycle, exam. Closure is supported but the signer is a clinician, not the advising radiologist or owner.\",\"next_step\":\"Route to human review to verify closure authority and that p's closure authorization is valid given clinician roster, plus confirm that service-actor acquisition x satisfies external acquisition owner confirmation and document ID.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1910,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 192,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}
