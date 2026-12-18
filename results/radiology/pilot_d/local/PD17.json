@@ -1,0 +1,41 @@
+{
+  "key": "PD17",
+  "task": "3ae0ec3ff05739dcb36edcf254105227bac78a92460f1883c96007d54ad5837b",
+  "status": "valid",
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "offsite"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The finding is supported by multiple events. The report (r) identifies the finding. The clinician (p1) was assigned the finding (own). A recommendation (rec) precedes the order. The order (o) was placed. External confirmation (offsite) was received, confirming the finding. All events support the 'performed' state."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "92be49812d3104c34b8ac50e66a4ccfab9f5b6f4c24544552155e74f53cc6f67",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"performed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"offsite\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The finding is supported by multiple events. The report (r) identifies the finding. The clinician (p1) was assigned the finding (own). A recommendation (rec) precedes the order. The order (o) was placed. External confirmation (offsite) was received, confirming the finding. All events support the 'performed' state.\"}",
+    "input_tokens": 1023,
+    "output_tokens": 112,
+    "done_reason": "stop",
+    "server_duration_ns": 27143070318,
+    "runtime_seconds": 27.148934563003422
+  },
+  "checksum": "b79aa5bc22b1a52e0d014f47371c3afe43c65c6ab6809a8c745c06bf7e24afbc"
+}

@@ -1,0 +1,44 @@
+{
+  "key": "PD11",
+  "task": "b5694e583aaa00f283291ca354b2325c44732723d02bf214c82ab7d3498aba44",
+  "status": "valid",
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "void",
+      "again",
+      "slot"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The finding is fully supported by the events. The report (r) identifies the finding. The clinician (p1) was assigned the finding (own). A recommendation (rec) precedes the order. The order (o) is placed. The exam is scheduled (a). The exam is canceled (void). A repeat order (again) is placed. The repeat exam is scheduled (slot). All events support the 'performed' state."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "c68092b33c41d9973a3e9bfeefa522179e65d803abc806b16d153799116cbbf9",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"performed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\", \"void\", \"again\", \"slot\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The finding is fully supported by the events. The report (r) identifies the finding. The clinician (p1) was assigned the finding (own). A recommendation (rec) precedes the order. The order (o) is placed. The exam is scheduled (a). The exam is canceled (void). A repeat order (again) is placed. The repeat exam is scheduled (slot). All events support the 'performed' state.\"}",
+    "input_tokens": 1395,
+    "output_tokens": 139,
+    "done_reason": "stop",
+    "server_duration_ns": 34074396256,
+    "runtime_seconds": 34.080993479001336
+  },
+  "checksum": "b577e690b8b8170d99d6b197579b6ce02e232728f1d11ad588c653ecc7951215"
+}

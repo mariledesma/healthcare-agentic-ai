@@ -1,0 +1,48 @@
+{
+  "key": "PD01",
+  "task": "1f220e23493a81bbca7b2917e222cd919153bb3a85e2a0871be9877758155ca6",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "The finding is right-sided and its diameter is 6 mm. The evidence_id 'r' supports this. The target_state is 'identified'.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "95e91ba9001f479fd9da4251c75c0ccbcd5a38c46c0b2f77f5bde4513ff6498c",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\"], \"action\": \"accept\", \"explanation\": \"The finding is right-sided and its diameter is 6 mm. The evidence_id 'r' supports this. The target_state is 'identified'.\", \"first\": {\"evidence\": \"supported\", \"citations\": [\"r\"]}, \"second\": {\"evidence\": \"supported\", \"citations\": [\"r\"]}}",
+    "input_tokens": 494,
+    "output_tokens": 93,
+    "done_reason": "stop",
+    "server_duration_ns": 22563402074,
+    "runtime_seconds": 22.57315119499981
+  },
+  "checksum": "93b05d9c918b2a47747597e39af61330959202c054d7ab4f22a6a6a523f90965"
+}

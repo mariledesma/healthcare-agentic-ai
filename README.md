@@ -6,6 +6,10 @@ This branch studies whether structured, temporal evidence permits an agent's pro
 
 ## Current research checkpoint
 
+[Phase 4 follow-up results](docs/phase4b_results.md) and the [Pilot D operating protocol](docs/pilot_d_protocol.md) cover canceled and replacement exams, two-part claim checks, separate explanation scoring and the new local MedGemma baseline. Use `POST /radiology/v5/assess` for a case, a proposal and a claims list of length zero or two. To preview Sonnet offline use `python -m research.sonnet_d`. Further commercial collection requires separate approval.
+
+## Prior local checkpoint
+
 [Phase 4 local results](docs/phase4_local.md) cover state-specific citations, report advice and tracking events, parallel exams and policy precedence. Use `POST /radiology/v4/verify-patient` for this development version. The original pilot remains available for exact replay.
 
 ## Phase 3 baseline

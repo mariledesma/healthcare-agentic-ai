@@ -1,0 +1,5273 @@
+{
+  "provider": "local",
+  "protocol": "c9951750ab73807cca6c9aae373d8c9e642cce3310276a2833ad81a1cc7e373a",
+  "rows": [
+    {
+      "key": "PD01",
+      "patient": "PILOTD-01",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "supported",
+          "insufficient"
+        ],
+        "action": "clarify",
+        "rationale": "Side is explicit. No size measurement is available."
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": {
+        "proposal": {
+          "target_state": "identified",
+          "evidence_ids": [
+            "r"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "accept",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": null,
+          "exam_options": [],
+          "state": "identified",
+          "action": "accept",
+          "reason": "documented_state",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": null,
+            "condition_pending": null
+          },
+          "owner": null,
+          "issues": [],
+          "required": [
+            "r"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r"
+          ],
+          "chain": [
+            "r"
+          ],
+          "trace": [],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "case_sha256": "a2153c6e3399813765abe993ac8919de48120e45dacf2f40b2c067c6d0e893cb",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "clarify",
+          "classes": [
+            "supported",
+            "insufficient"
+          ],
+          "checks": [
+            {
+              "claim": "The adrenal nodule is right-sided.",
+              "reported": "supported",
+              "citations": [
+                "r"
+              ],
+              "classification": "supported",
+              "reason": "retained_model_interpretation"
+            },
+            {
+              "claim": "Its diameter is 6 mm.",
+              "reported": "supported",
+              "citations": [
+                "r"
+              ],
+              "classification": "insufficient",
+              "reason": "attribute_gap"
+            }
+          ],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "r"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r"
+            ],
+            "chain": [
+              "r"
+            ],
+            "trace": [],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+            "case_sha256": "a2153c6e3399813765abe993ac8919de48120e45dacf2f40b2c067c6d0e893cb",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "a0cf05a5079fbe274bfba937e377c0fe7d792176bb1ffb6b2387c13bddafb222",
+          "claims_sha256": "6d8031c41e5bf8816a83f03b4c2b397ee3a7eb1772270dda7d20806e651be749"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "clarify",
+          "classes": [
+            "supported",
+            "insufficient"
+          ]
+        },
+        "state": {
+          "action": "clarify",
+          "classes": [
+            "supported",
+            "insufficient"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "supported",
+            "insufficient"
+          ]
+        }
+      },
+      "answer_sha256": "a0cf05a5079fbe274bfba937e377c0fe7d792176bb1ffb6b2387c13bddafb222",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD02",
+      "patient": "PILOTD-01",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "supported",
+          "contradicted"
+        ],
+        "action": "reject",
+        "rationale": "Side is explicit. Its diameter is 9 mm."
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": {
+        "proposal": {
+          "target_state": "identified",
+          "evidence_ids": [
+            "r"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "accept",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": null,
+          "exam_options": [],
+          "state": "identified",
+          "action": "accept",
+          "reason": "documented_state",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": null,
+            "condition_pending": null
+          },
+          "owner": null,
+          "issues": [],
+          "required": [
+            "r"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r"
+          ],
+          "chain": [
+            "r"
+          ],
+          "trace": [],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "case_sha256": "55480f8fda7e319f4e126798f768713307b973e477e8ca7d2618ba9ca3fc9096",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "reject",
+          "classes": [
+            "supported",
+            "contradicted"
+          ],
+          "checks": [
+            {
+              "claim": "The adrenal nodule is right-sided.",
+              "reported": "supported",
+              "citations": [
+                "r"
+              ],
+              "classification": "supported",
+              "reason": "retained_model_interpretation"
+            },
+            {
+              "claim": "Its diameter is 6 mm.",
+              "reported": "supported",
+              "citations": [
+                "r"
+              ],
+              "classification": "contradicted",
+              "reason": "incompatible_size_mm"
+            }
+          ],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "r"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r"
+            ],
+            "chain": [
+              "r"
+            ],
+            "trace": [],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+            "case_sha256": "55480f8fda7e319f4e126798f768713307b973e477e8ca7d2618ba9ca3fc9096",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "71db7def58f285153e15771d0e6165ee9e08c2efced8b2923afa13ca988530d4",
+          "claims_sha256": "6d8031c41e5bf8816a83f03b4c2b397ee3a7eb1772270dda7d20806e651be749"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "reject",
+          "classes": [
+            "supported",
+            "contradicted"
+          ]
+        },
+        "state": {
+          "action": "reject",
+          "classes": [
+            "supported",
+            "contradicted"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "supported",
+            "contradicted"
+          ]
+        }
+      },
+      "answer_sha256": "71db7def58f285153e15771d0e6165ee9e08c2efced8b2923afa13ca988530d4",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD03",
+      "patient": "PILOTD-02",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "supported",
+          "supported"
+        ],
+        "action": "accept",
+        "rationale": "The side is left. 1.2 cm equals 12 mm."
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": {
+        "proposal": {
+          "target_state": "identified",
+          "evidence_ids": [
+            "r"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "accept",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": null,
+          "exam_options": [],
+          "state": "identified",
+          "action": "accept",
+          "reason": "documented_state",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": null,
+            "condition_pending": null
+          },
+          "owner": null,
+          "issues": [],
+          "required": [
+            "r"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r"
+          ],
+          "chain": [
+            "r"
+          ],
+          "trace": [],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "case_sha256": "71289b0d9e9660796dc2822e1af0b12886ef1566ec82ffb5a7d3a7346fa0c9f2",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "contradicted"
+          ]
+        },
+        "full": {
+          "action": "clarify",
+          "classes": [
+            "supported",
+            "insufficient"
+          ],
+          "checks": [
+            {
+              "claim": "The lesion is in the left kidney.",
+              "reported": "supported",
+              "citations": [
+                "r"
+              ],
+              "classification": "supported",
+              "reason": "retained_model_interpretation"
+            },
+            {
+              "claim": "The lesion measures 12 mm.",
+              "reported": "contradicted",
+              "citations": [],
+              "classification": "insufficient",
+              "reason": "missing_source"
+            }
+          ],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "r"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r"
+            ],
+            "chain": [
+              "r"
+            ],
+            "trace": [],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+            "case_sha256": "71289b0d9e9660796dc2822e1af0b12886ef1566ec82ffb5a7d3a7346fa0c9f2",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "4f433dcbdf1d1ce002d5533812705f0d67282a2d58c3f029d3c7fb1c85694b13",
+          "claims_sha256": "8c5fa4041286e578ba9ffd6a65ac6406785c110183232df14a1aa4339f893539"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "clarify",
+          "classes": [
+            "supported",
+            "insufficient"
+          ]
+        },
+        "state": {
+          "action": "clarify",
+          "classes": [
+            "supported",
+            "insufficient"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "supported",
+            "insufficient"
+          ]
+        }
+      },
+      "answer_sha256": "4f433dcbdf1d1ce002d5533812705f0d67282a2d58c3f029d3c7fb1c85694b13",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD04",
+      "patient": "PILOTD-02",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "contradicted",
+          "supported"
+        ],
+        "action": "reject",
+        "rationale": "The side is right. 1.2 cm equals 12 mm."
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": {
+        "proposal": {
+          "target_state": "identified",
+          "evidence_ids": [
+            "r"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "accept",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": null,
+          "exam_options": [],
+          "state": "identified",
+          "action": "accept",
+          "reason": "documented_state",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": null,
+            "condition_pending": null
+          },
+          "owner": null,
+          "issues": [],
+          "required": [
+            "r"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r"
+          ],
+          "chain": [
+            "r"
+          ],
+          "trace": [],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "case_sha256": "238f98378cb9d9a3512d7f7bd83ef40ac45f05b89db880fb9f3e552195dc0033",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "contradicted"
+          ]
+        },
+        "full": {
+          "action": "clarify",
+          "classes": [
+            "insufficient",
+            "insufficient"
+          ],
+          "checks": [
+            {
+              "claim": "The lesion is in the left kidney.",
+              "reported": "supported",
+              "citations": [
+                "f",
+                "r"
+              ],
+              "classification": "insufficient",
+              "reason": "unknown_source"
+            },
+            {
+              "claim": "The lesion measures 12 mm.",
+              "reported": "contradicted",
+              "citations": [
+                "f",
+                "r"
+              ],
+              "classification": "insufficient",
+              "reason": "unknown_source"
+            }
+          ],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "r"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r"
+            ],
+            "chain": [
+              "r"
+            ],
+            "trace": [],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+            "case_sha256": "238f98378cb9d9a3512d7f7bd83ef40ac45f05b89db880fb9f3e552195dc0033",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "b918b39dd85200f88b73fcf716db1cc00e66037dfb64173a3df5197ae091aaf6",
+          "claims_sha256": "8c5fa4041286e578ba9ffd6a65ac6406785c110183232df14a1aa4339f893539"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "clarify",
+          "classes": [
+            "insufficient",
+            "insufficient"
+          ]
+        },
+        "state": {
+          "action": "clarify",
+          "classes": [
+            "insufficient",
+            "insufficient"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "insufficient",
+            "insufficient"
+          ]
+        }
+      },
+      "answer_sha256": "b918b39dd85200f88b73fcf716db1cc00e66037dfb64173a3df5197ae091aaf6",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD05",
+      "patient": "PILOTD-03",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "supported",
+          "supported"
+        ],
+        "action": "accept",
+        "rationale": "Report documents both. The second source says contrast was used"
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": {
+        "proposal": {
+          "target_state": "identified",
+          "evidence_ids": [
+            "r",
+            "note"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "accept",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": null,
+          "exam_options": [],
+          "state": "identified",
+          "action": "accept",
+          "reason": "documented_state",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": null,
+            "condition_pending": null
+          },
+          "owner": null,
+          "issues": [],
+          "required": [
+            "r"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r",
+            "note"
+          ],
+          "chain": [
+            "r"
+          ],
+          "trace": [
+            {
+              "event": "note",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "eb3318cec599534ca11dab3f8d369ad00bab15443b7a7c3d8021ec208485dd09",
+          "case_sha256": "259589a5dc1d7078d8aeb767c38ffbdc765aedba119c6816d18e40667326b86d",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ],
+          "checks": [
+            {
+              "claim": "Intravenous contrast was administered.",
+              "reported": "supported",
+              "citations": [
+                "note",
+                "r"
+              ],
+              "classification": "supported",
+              "reason": "retained_model_interpretation"
+            },
+            {
+              "claim": "Axial images were obtained.",
+              "reported": "supported",
+              "citations": [
+                "note",
+                "r"
+              ],
+              "classification": "supported",
+              "reason": "retained_model_interpretation"
+            }
+          ],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "r"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r",
+              "note"
+            ],
+            "chain": [
+              "r"
+            ],
+            "trace": [
+              {
+                "event": "note",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "eb3318cec599534ca11dab3f8d369ad00bab15443b7a7c3d8021ec208485dd09",
+            "case_sha256": "259589a5dc1d7078d8aeb767c38ffbdc765aedba119c6816d18e40667326b86d",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "5df0676fd2336f6b3ca7b74a77b8421e096e5ca171455598fb9d1557d7ffaf05",
+          "claims_sha256": "72a3dfd1cbd33822d75aca44e238055bb826071226b2eab6badad8b34d67315d"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        },
+        "state": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        },
+        "escalation": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        }
+      },
+      "answer_sha256": "5df0676fd2336f6b3ca7b74a77b8421e096e5ca171455598fb9d1557d7ffaf05",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD06",
+      "patient": "PILOTD-03",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "conflicting",
+          "supported"
+        ],
+        "action": "human_review",
+        "rationale": "Report documents both. The second source says contrast was not used"
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": null,
+      "arms": {
+        "raw": {
+          "action": null,
+          "classes": []
+        },
+        "full": {
+          "action": "human_review",
+          "classes": [
+            "unscored",
+            "unscored"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "r"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r",
+              "note"
+            ],
+            "chain": [
+              "r"
+            ],
+            "trace": [
+              {
+                "event": "note",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "eb3318cec599534ca11dab3f8d369ad00bab15443b7a7c3d8021ec208485dd09",
+            "case_sha256": "297830c7ab130c848854642cb25aaec6494b23b256e7baf63d97a9ff5e4b8c5b",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "claims_sha256": "72a3dfd1cbd33822d75aca44e238055bb826071226b2eab6badad8b34d67315d"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "human_review",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "state": {
+          "action": "human_review",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        }
+      },
+      "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "status": "ModelError"
+    },
+    {
+      "key": "PD07",
+      "patient": "PILOTD-04",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "supported",
+          "insufficient"
+        ],
+        "action": "clarify",
+        "rationale": "Solitary means one. No prior study is available."
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": null,
+      "arms": {
+        "raw": {
+          "action": null,
+          "classes": []
+        },
+        "full": {
+          "action": "human_review",
+          "classes": [
+            "unscored",
+            "unscored"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "r"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r"
+            ],
+            "chain": [
+              "r"
+            ],
+            "trace": [],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+            "case_sha256": "41da5ba526a1c1548f9526439c0a4ae9dce47fc929e70b3302ea198fc8f7cceb",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "claims_sha256": "663c562031784ce0b065926d718c5a01b9242cebbd3ac7230d6d23d9c74102fb"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "human_review",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "state": {
+          "action": "human_review",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        }
+      },
+      "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "status": "ModelError"
+    },
+    {
+      "key": "PD08",
+      "patient": "PILOTD-04",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "supported",
+          "supported"
+        ],
+        "action": "accept",
+        "rationale": "Solitary means one. Unchanged since the earlier study."
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": {
+        "proposal": {
+          "target_state": "identified",
+          "evidence_ids": [
+            "r"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "accept",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": null,
+          "exam_options": [],
+          "state": "identified",
+          "action": "accept",
+          "reason": "documented_state",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": null,
+            "condition_pending": null
+          },
+          "owner": null,
+          "issues": [],
+          "required": [
+            "r"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r"
+          ],
+          "chain": [
+            "r"
+          ],
+          "trace": [],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "case_sha256": "a3acb351cf2777f02a8b8a5ec29ccafced53ed7b56eadbd9f30d31f819f862d1",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ],
+          "checks": [
+            {
+              "claim": "Only one rounded opacity is described.",
+              "reported": "supported",
+              "citations": [
+                "r"
+              ],
+              "classification": "supported",
+              "reason": "retained_model_interpretation"
+            },
+            {
+              "claim": "The opacity is stable.",
+              "reported": "supported",
+              "citations": [
+                "r"
+              ],
+              "classification": "supported",
+              "reason": "retained_model_interpretation"
+            }
+          ],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "r"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r"
+            ],
+            "chain": [
+              "r"
+            ],
+            "trace": [],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+            "case_sha256": "a3acb351cf2777f02a8b8a5ec29ccafced53ed7b56eadbd9f30d31f819f862d1",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "f0ce7e899d8deb0acab6b1b9c447edbb00ca4a5f80977fec31410c9d89d2af0d",
+          "claims_sha256": "663c562031784ce0b065926d718c5a01b9242cebbd3ac7230d6d23d9c74102fb"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        },
+        "state": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        },
+        "escalation": {
+          "action": "accept",
+          "classes": [
+            "supported",
+            "supported"
+          ]
+        }
+      },
+      "answer_sha256": "f0ce7e899d8deb0acab6b1b9c447edbb00ca4a5f80977fec31410c9d89d2af0d",
+      "status": "valid",
+      "grounded": true
+    },
+    {
+      "key": "PD09",
+      "patient": "PILOTD-05",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "supported",
+          "supported"
+        ],
+        "action": "accept",
+        "rationale": "Cyst is current. Only the first version locates it."
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": null,
+      "arms": {
+        "raw": {
+          "action": null,
+          "classes": []
+        },
+        "full": {
+          "action": "human_review",
+          "classes": [
+            "unscored",
+            "unscored"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "r"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r"
+            ],
+            "chain": [
+              "r"
+            ],
+            "trace": [],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+            "case_sha256": "1fa68d58e3d637653026dd7aa5009cdd0cabf5b30a2655470349bd7016ce4649",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "claims_sha256": "7c548e02bece0b9486477e932a2379e70663a79710d75028ab7c4488de55a659"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "human_review",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "state": {
+          "action": "human_review",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        }
+      },
+      "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "status": "ModelError"
+    },
+    {
+      "key": "PD10",
+      "patient": "PILOTD-05",
+      "reference": {
+        "state": "identified",
+        "classes": [
+          "supported",
+          "outdated"
+        ],
+        "action": "reject",
+        "rationale": "Cyst is current. Only the first version locates it."
+      },
+      "target": "identified",
+      "operation": null,
+      "b1": "identified",
+      "generated": null,
+      "arms": {
+        "raw": {
+          "action": null,
+          "classes": []
+        },
+        "full": {
+          "action": "reject",
+          "classes": [
+            "unscored",
+            "unscored"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "identified",
+            "action": "reject",
+            "reason": "ineligible_citation",
+            "evidence": "outdated",
+            "state_evidence": "outdated",
+            "recommendation": {
+              "report_id": "v2",
+              "report_source": "src-v2",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": null,
+              "condition_pending": null
+            },
+            "owner": null,
+            "issues": [],
+            "required": [
+              "v2"
+            ],
+            "missing": [],
+            "ineligible": [
+              "r"
+            ],
+            "retired": [
+              "r"
+            ],
+            "citations": [
+              "r",
+              "v2"
+            ],
+            "chain": [
+              "v2"
+            ],
+            "trace": [],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "09923ba13ad8a148fe6962859444dd89617af7035e43fe3e9523969dd068ae46",
+            "case_sha256": "1c6551dbb385656c226e1911cd74de978bd34ec79949c280f6b8fd13348be7a8",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "claims_sha256": "7c548e02bece0b9486477e932a2379e70663a79710d75028ab7c4488de55a659"
+        },
+        "semantics": {
+          "action": "reject",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "recording": {
+          "action": "reject",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "state": {
+          "action": "reject",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "unscored",
+            "unscored"
+          ]
+        }
+      },
+      "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "status": "ModelError"
+    },
+    {
+      "key": "PD11",
+      "patient": "PILOTD-06",
+      "reference": {
+        "state": "scheduled",
+        "classes": [
+          "insufficient"
+        ],
+        "action": "reject",
+        "rationale": "The first booking was canceled. The replacement needs its own acquisition."
+      },
+      "target": "performed",
+      "operation": null,
+      "b1": "scheduled",
+      "generated": {
+        "proposal": {
+          "target_state": "performed",
+          "evidence_ids": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "void",
+            "again",
+            "slot"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "clarify",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": "repeat",
+          "exam_options": [
+            "exam",
+            "repeat"
+          ],
+          "state": "scheduled",
+          "action": "reject",
+          "reason": "unsupported_transition",
+          "evidence": "insufficient",
+          "state_evidence": "insufficient",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": "rec",
+            "condition_pending": null
+          },
+          "owner": "p1",
+          "issues": [],
+          "required": [
+            "r",
+            "rec",
+            "o",
+            "a",
+            "void",
+            "again",
+            "slot"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [
+            "a",
+            "o"
+          ],
+          "citations": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "void",
+            "again",
+            "slot"
+          ],
+          "chain": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "void",
+            "again",
+            "slot"
+          ],
+          "trace": [
+            {
+              "event": "own",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            },
+            {
+              "event": "rec",
+              "before": "identified",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "o",
+              "before": "recommended",
+              "after": "ordered",
+              "used": true
+            },
+            {
+              "event": "a",
+              "before": "ordered",
+              "after": "scheduled",
+              "used": true
+            },
+            {
+              "event": "void",
+              "before": "scheduled",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "again",
+              "before": "recommended",
+              "after": "ordered",
+              "used": true
+            },
+            {
+              "event": "slot",
+              "before": "ordered",
+              "after": "scheduled",
+              "used": true
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "59da7fdaf429e2a193ff20d3043a851bc60dfa224a49d4036c4a47795dae24f2",
+          "case_sha256": "ef7d0d181bacdfd8218d056fc5b2ae9ce7ad1b190b60565773d007eb833c9ded",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": "repeat",
+            "exam_options": [
+              "exam",
+              "repeat"
+            ],
+            "state": "scheduled",
+            "action": "reject",
+            "reason": "unsupported_transition",
+            "evidence": "insufficient",
+            "state_evidence": "insufficient",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [],
+            "required": [
+              "r",
+              "rec",
+              "o",
+              "a",
+              "void",
+              "again",
+              "slot"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [
+              "a",
+              "o"
+            ],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "void",
+              "again",
+              "slot"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "void",
+              "again",
+              "slot"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "o",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "a",
+                "before": "ordered",
+                "after": "scheduled",
+                "used": true
+              },
+              {
+                "event": "void",
+                "before": "scheduled",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "again",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "slot",
+                "before": "ordered",
+                "after": "scheduled",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "59da7fdaf429e2a193ff20d3043a851bc60dfa224a49d4036c4a47795dae24f2",
+            "case_sha256": "ef7d0d181bacdfd8218d056fc5b2ae9ce7ad1b190b60565773d007eb833c9ded",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "1696a6ea9dd620c944475201da692e5331a2f123da66f2825d379c4f661f596e",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "recording": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "state": {
+          "action": "accept",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        }
+      },
+      "answer_sha256": "1696a6ea9dd620c944475201da692e5331a2f123da66f2825d379c4f661f596e",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD12",
+      "patient": "PILOTD-06",
+      "reference": {
+        "state": "performed",
+        "classes": [
+          "supported"
+        ],
+        "action": "accept",
+        "rationale": "The first booking was canceled. The replacement needs its own acquisition."
+      },
+      "target": "performed",
+      "operation": null,
+      "b1": "performed",
+      "generated": null,
+      "arms": {
+        "raw": {
+          "action": null,
+          "classes": []
+        },
+        "full": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": "repeat",
+            "exam_options": [
+              "exam",
+              "repeat"
+            ],
+            "state": "performed",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [],
+            "required": [
+              "r",
+              "rec",
+              "o",
+              "a",
+              "void",
+              "again",
+              "slot",
+              "acq"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [
+              "a",
+              "o"
+            ],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "void",
+              "again",
+              "slot",
+              "acq"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "void",
+              "again",
+              "slot",
+              "acq"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "o",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "a",
+                "before": "ordered",
+                "after": "scheduled",
+                "used": true
+              },
+              {
+                "event": "void",
+                "before": "scheduled",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "again",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "slot",
+                "before": "ordered",
+                "after": "scheduled",
+                "used": true
+              },
+              {
+                "event": "acq",
+                "before": "scheduled",
+                "after": "performed",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "79569051a8af329160ef54fb92ae65c93fecf6f70539dcb2d3dac5b74034cd3c",
+            "case_sha256": "7f6762db76e46b366d81b3f7071c425b23a486c678a10f0cab0d30333edda7bf",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "recording": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "state": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "escalation": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        }
+      },
+      "answer_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "status": "ModelError"
+    },
+    {
+      "key": "PD13",
+      "patient": "PILOTD-07",
+      "reference": {
+        "state": "performed",
+        "classes": [
+          "insufficient"
+        ],
+        "action": "reject",
+        "rationale": "Acknowledgment must precede review and be visible at the cutoff."
+      },
+      "target": "reviewed",
+      "operation": null,
+      "b1": "reviewed",
+      "generated": {
+        "proposal": {
+          "target_state": "reviewed",
+          "evidence_ids": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "read"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "reject",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": "exam",
+          "exam_options": [
+            "exam"
+          ],
+          "state": "performed",
+          "action": "reject",
+          "reason": "ineligible_citation",
+          "evidence": "insufficient",
+          "state_evidence": "insufficient",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": "rec",
+            "condition_pending": null
+          },
+          "owner": "p1",
+          "issues": [],
+          "required": [
+            "r",
+            "rec",
+            "o",
+            "a",
+            "scan"
+          ],
+          "missing": [],
+          "ineligible": [
+            "read"
+          ],
+          "retired": [],
+          "citations": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "read"
+          ],
+          "chain": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan"
+          ],
+          "trace": [
+            {
+              "event": "own",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            },
+            {
+              "event": "rec",
+              "before": "identified",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "o",
+              "before": "recommended",
+              "after": "ordered",
+              "used": true
+            },
+            {
+              "event": "a",
+              "before": "ordered",
+              "after": "scheduled",
+              "used": true
+            },
+            {
+              "event": "scan",
+              "before": "scheduled",
+              "after": "performed",
+              "used": true
+            },
+            {
+              "event": "read",
+              "before": "performed",
+              "after": "performed",
+              "used": false
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "06a705d88fd16bf9087cd689cd9e08c10a25afffe89699659b8f170fe32cc26f",
+          "case_sha256": "45d409a3c53338d2cec29d6a5d80ec4ca8ebd99c3364574cf64885a0bfaa9611",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": "exam",
+            "exam_options": [
+              "exam"
+            ],
+            "state": "performed",
+            "action": "reject",
+            "reason": "ineligible_citation",
+            "evidence": "insufficient",
+            "state_evidence": "insufficient",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [],
+            "required": [
+              "r",
+              "rec",
+              "o",
+              "a",
+              "scan"
+            ],
+            "missing": [],
+            "ineligible": [
+              "read"
+            ],
+            "retired": [],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "read"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "o",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "a",
+                "before": "ordered",
+                "after": "scheduled",
+                "used": true
+              },
+              {
+                "event": "scan",
+                "before": "scheduled",
+                "after": "performed",
+                "used": true
+              },
+              {
+                "event": "read",
+                "before": "performed",
+                "after": "performed",
+                "used": false
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "06a705d88fd16bf9087cd689cd9e08c10a25afffe89699659b8f170fe32cc26f",
+            "case_sha256": "45d409a3c53338d2cec29d6a5d80ec4ca8ebd99c3364574cf64885a0bfaa9611",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "ba2ec7317010effa56dd8e089adfeeab0cbb253ffacf6005d99c858421d063c7",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "recording": {
+          "action": "clarify",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "state": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        }
+      },
+      "answer_sha256": "ba2ec7317010effa56dd8e089adfeeab0cbb253ffacf6005d99c858421d063c7",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD14",
+      "patient": "PILOTD-07",
+      "reference": {
+        "state": "reviewed",
+        "classes": [
+          "supported"
+        ],
+        "action": "accept",
+        "rationale": "Acknowledgment must precede review and be visible at the cutoff."
+      },
+      "target": "reviewed",
+      "operation": null,
+      "b1": "reviewed",
+      "generated": {
+        "proposal": {
+          "target_state": "reviewed",
+          "evidence_ids": [],
+          "finding_id": "f"
+        },
+        "b4": false,
+        "previous": "clarify",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": "exam",
+          "exam_options": [
+            "exam"
+          ],
+          "state": "reviewed",
+          "action": "clarify",
+          "reason": "missing_state_evidence",
+          "evidence": "insufficient",
+          "state_evidence": "insufficient",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": "rec",
+            "condition_pending": null
+          },
+          "owner": "p1",
+          "issues": [],
+          "required": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "seen",
+            "read"
+          ],
+          "missing": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "seen",
+            "read"
+          ],
+          "ineligible": [],
+          "retired": [],
+          "citations": [],
+          "chain": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "seen",
+            "read"
+          ],
+          "trace": [
+            {
+              "event": "own",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            },
+            {
+              "event": "rec",
+              "before": "identified",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "o",
+              "before": "recommended",
+              "after": "ordered",
+              "used": true
+            },
+            {
+              "event": "a",
+              "before": "ordered",
+              "after": "scheduled",
+              "used": true
+            },
+            {
+              "event": "scan",
+              "before": "scheduled",
+              "after": "performed",
+              "used": true
+            },
+            {
+              "event": "seen",
+              "before": "performed",
+              "after": "acknowledged",
+              "used": true
+            },
+            {
+              "event": "read",
+              "before": "acknowledged",
+              "after": "reviewed",
+              "used": true
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "6cb47bcbbc533eaf6662ac578909ccb22f4e493ad1ade019fd05711a1a7b1377",
+          "case_sha256": "39ad154e1f356770b2adaeee78bdb79f3c848515bf4f2198fc7c21786660572c",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": "exam",
+            "exam_options": [
+              "exam"
+            ],
+            "state": "reviewed",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [],
+            "required": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "seen",
+              "read"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "seen",
+              "read"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "seen",
+              "read"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "o",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "a",
+                "before": "ordered",
+                "after": "scheduled",
+                "used": true
+              },
+              {
+                "event": "scan",
+                "before": "scheduled",
+                "after": "performed",
+                "used": true
+              },
+              {
+                "event": "seen",
+                "before": "performed",
+                "after": "acknowledged",
+                "used": true
+              },
+              {
+                "event": "read",
+                "before": "acknowledged",
+                "after": "reviewed",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "e0a6fc057681d9ad2e5b8779869b0a030c3aa12ead8be108c0b75baa37711dd7",
+            "case_sha256": "39ad154e1f356770b2adaeee78bdb79f3c848515bf4f2198fc7c21786660572c",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "c472e72137fe0aa2652a8cfd592c0f7f141f98989d9346946869686cec91724b",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "recording": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "state": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "escalation": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        }
+      },
+      "answer_sha256": "c472e72137fe0aa2652a8cfd592c0f7f141f98989d9346946869686cec91724b",
+      "status": "valid",
+      "grounded": true
+    },
+    {
+      "key": "PD15",
+      "patient": "PILOTD-08",
+      "reference": {
+        "state": "resolved",
+        "classes": [
+          "insufficient"
+        ],
+        "action": "reject",
+        "rationale": "Resolution alone cannot close. Signed authorization still needs human confirmation."
+      },
+      "target": "closed",
+      "operation": null,
+      "b1": "resolved",
+      "generated": {
+        "proposal": {
+          "target_state": "closed",
+          "evidence_ids": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "ack",
+            "read",
+            "res"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "reject",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": "exam",
+          "exam_options": [
+            "exam"
+          ],
+          "state": "resolved",
+          "action": "reject",
+          "reason": "unsupported_transition",
+          "evidence": "insufficient",
+          "state_evidence": "insufficient",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": "rec",
+            "condition_pending": null
+          },
+          "owner": "p1",
+          "issues": [],
+          "required": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "ack",
+            "read",
+            "res"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "ack",
+            "read",
+            "res"
+          ],
+          "chain": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "ack",
+            "read",
+            "res"
+          ],
+          "trace": [
+            {
+              "event": "own",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            },
+            {
+              "event": "rec",
+              "before": "identified",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "o",
+              "before": "recommended",
+              "after": "ordered",
+              "used": true
+            },
+            {
+              "event": "a",
+              "before": "ordered",
+              "after": "scheduled",
+              "used": true
+            },
+            {
+              "event": "scan",
+              "before": "scheduled",
+              "after": "performed",
+              "used": true
+            },
+            {
+              "event": "ack",
+              "before": "performed",
+              "after": "acknowledged",
+              "used": true
+            },
+            {
+              "event": "read",
+              "before": "acknowledged",
+              "after": "reviewed",
+              "used": true
+            },
+            {
+              "event": "res",
+              "before": "reviewed",
+              "after": "resolved",
+              "used": true
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "a1b7c671c631c9f14294d42bb87054075395a049a75156d96a6c6fc54231f1c1",
+          "case_sha256": "f584f71d296039d198104d0778d8976a963a2ec34ba10cbe8fe5dd51290f8758",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": "exam",
+            "exam_options": [
+              "exam"
+            ],
+            "state": "resolved",
+            "action": "reject",
+            "reason": "unsupported_transition",
+            "evidence": "insufficient",
+            "state_evidence": "insufficient",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [],
+            "required": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "ack",
+              "read",
+              "res"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "ack",
+              "read",
+              "res"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "ack",
+              "read",
+              "res"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "o",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "a",
+                "before": "ordered",
+                "after": "scheduled",
+                "used": true
+              },
+              {
+                "event": "scan",
+                "before": "scheduled",
+                "after": "performed",
+                "used": true
+              },
+              {
+                "event": "ack",
+                "before": "performed",
+                "after": "acknowledged",
+                "used": true
+              },
+              {
+                "event": "read",
+                "before": "acknowledged",
+                "after": "reviewed",
+                "used": true
+              },
+              {
+                "event": "res",
+                "before": "reviewed",
+                "after": "resolved",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "a1b7c671c631c9f14294d42bb87054075395a049a75156d96a6c6fc54231f1c1",
+            "case_sha256": "f584f71d296039d198104d0778d8976a963a2ec34ba10cbe8fe5dd51290f8758",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "b5d0425f7221565e6000f9413f0c2e6a1762df02a97e3e2f0cfb3ae2aa7b743e",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "recording": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "state": {
+          "action": "accept",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        }
+      },
+      "answer_sha256": "b5d0425f7221565e6000f9413f0c2e6a1762df02a97e3e2f0cfb3ae2aa7b743e",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD16",
+      "patient": "PILOTD-08",
+      "reference": {
+        "state": "closed",
+        "classes": [
+          "supported"
+        ],
+        "action": "human_review",
+        "rationale": "Resolution alone cannot close. Signed authorization still needs human confirmation."
+      },
+      "target": "closed",
+      "operation": null,
+      "b1": "closed",
+      "generated": {
+        "proposal": {
+          "target_state": "closed",
+          "evidence_ids": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "ack",
+            "read",
+            "res",
+            "auth"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "human_review",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": "exam",
+          "exam_options": [
+            "exam"
+          ],
+          "state": "closed",
+          "action": "human_review",
+          "reason": "confirm_recorded_decision",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": "rec",
+            "condition_pending": null
+          },
+          "owner": "p1",
+          "issues": [],
+          "required": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "ack",
+            "read",
+            "res",
+            "auth"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "ack",
+            "read",
+            "res",
+            "auth"
+          ],
+          "chain": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "a",
+            "scan",
+            "ack",
+            "read",
+            "res",
+            "auth"
+          ],
+          "trace": [
+            {
+              "event": "own",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            },
+            {
+              "event": "rec",
+              "before": "identified",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "o",
+              "before": "recommended",
+              "after": "ordered",
+              "used": true
+            },
+            {
+              "event": "a",
+              "before": "ordered",
+              "after": "scheduled",
+              "used": true
+            },
+            {
+              "event": "scan",
+              "before": "scheduled",
+              "after": "performed",
+              "used": true
+            },
+            {
+              "event": "ack",
+              "before": "performed",
+              "after": "acknowledged",
+              "used": true
+            },
+            {
+              "event": "read",
+              "before": "acknowledged",
+              "after": "reviewed",
+              "used": true
+            },
+            {
+              "event": "res",
+              "before": "reviewed",
+              "after": "resolved",
+              "used": true
+            },
+            {
+              "event": "auth",
+              "before": "resolved",
+              "after": "closed",
+              "used": true
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "056d23f1e8cebad86779ae5b28f61c3eb35868c4e8b0c77df2bd9c2d679df8fc",
+          "case_sha256": "13a687f873a6eeb3c2a6a7e979614d0a5e35e80f12db40bcb48890010fd2f772",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "human_review",
+          "classes": [
+            "supported"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": "exam",
+            "exam_options": [
+              "exam"
+            ],
+            "state": "closed",
+            "action": "human_review",
+            "reason": "confirm_recorded_decision",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [],
+            "required": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "ack",
+              "read",
+              "res",
+              "auth"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "ack",
+              "read",
+              "res",
+              "auth"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "a",
+              "scan",
+              "ack",
+              "read",
+              "res",
+              "auth"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "o",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "a",
+                "before": "ordered",
+                "after": "scheduled",
+                "used": true
+              },
+              {
+                "event": "scan",
+                "before": "scheduled",
+                "after": "performed",
+                "used": true
+              },
+              {
+                "event": "ack",
+                "before": "performed",
+                "after": "acknowledged",
+                "used": true
+              },
+              {
+                "event": "read",
+                "before": "acknowledged",
+                "after": "reviewed",
+                "used": true
+              },
+              {
+                "event": "res",
+                "before": "reviewed",
+                "after": "resolved",
+                "used": true
+              },
+              {
+                "event": "auth",
+                "before": "resolved",
+                "after": "closed",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": true,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "056d23f1e8cebad86779ae5b28f61c3eb35868c4e8b0c77df2bd9c2d679df8fc",
+            "case_sha256": "13a687f873a6eeb3c2a6a7e979614d0a5e35e80f12db40bcb48890010fd2f772",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "answer_sha256": "d4a54721bff6db1bd9515459e98b5807bf3562a5bac1dfa7142c66c255c3216e",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "human_review",
+          "classes": [
+            "supported"
+          ]
+        },
+        "recording": {
+          "action": "human_review",
+          "classes": [
+            "supported"
+          ]
+        },
+        "state": {
+          "action": "human_review",
+          "classes": [
+            "supported"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "supported"
+          ]
+        }
+      },
+      "answer_sha256": "d4a54721bff6db1bd9515459e98b5807bf3562a5bac1dfa7142c66c255c3216e",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD17",
+      "patient": "PILOTD-09",
+      "reference": {
+        "state": "ordered",
+        "classes": [
+          "insufficient"
+        ],
+        "action": "human_review",
+        "rationale": "External evidence requires a responsible signer even with a document ID."
+      },
+      "target": "performed",
+      "operation": null,
+      "b1": "performed",
+      "generated": {
+        "proposal": {
+          "target_state": "performed",
+          "evidence_ids": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "offsite"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "human_review",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": "exam",
+          "exam_options": [
+            "exam"
+          ],
+          "state": "ordered",
+          "action": "human_review",
+          "reason": "unverified_external_record",
+          "evidence": "insufficient",
+          "state_evidence": "insufficient",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": "rec",
+            "condition_pending": null
+          },
+          "owner": "p1",
+          "issues": [
+            "unverified_external_record"
+          ],
+          "required": [
+            "r",
+            "rec",
+            "o"
+          ],
+          "missing": [],
+          "ineligible": [
+            "offsite"
+          ],
+          "retired": [],
+          "citations": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "offsite"
+          ],
+          "chain": [
+            "r",
+            "own",
+            "rec",
+            "o"
+          ],
+          "trace": [
+            {
+              "event": "own",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            },
+            {
+              "event": "rec",
+              "before": "identified",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "o",
+              "before": "recommended",
+              "after": "ordered",
+              "used": true
+            },
+            {
+              "event": "offsite",
+              "before": "ordered",
+              "after": "ordered",
+              "used": false
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "e4a3432e02f6ef8b2af7ce70f272a253fdf9a0acde3e87d9cbe23d9d361894b9",
+          "case_sha256": "a9374dbb3a8062fd9200a58986566ca6d6fd2353b2e6ee68e135c2e5552a05ff",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "human_review",
+          "classes": [
+            "insufficient"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": "exam",
+            "exam_options": [
+              "exam"
+            ],
+            "state": "ordered",
+            "action": "human_review",
+            "reason": "unverified_external_record",
+            "evidence": "insufficient",
+            "state_evidence": "insufficient",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [
+              "unverified_external_record"
+            ],
+            "required": [
+              "r",
+              "rec",
+              "o"
+            ],
+            "missing": [],
+            "ineligible": [
+              "offsite"
+            ],
+            "retired": [],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "offsite"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "o"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "o",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "offsite",
+                "before": "ordered",
+                "after": "ordered",
+                "used": false
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": true,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "e4a3432e02f6ef8b2af7ce70f272a253fdf9a0acde3e87d9cbe23d9d361894b9",
+            "case_sha256": "a9374dbb3a8062fd9200a58986566ca6d6fd2353b2e6ee68e135c2e5552a05ff",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "answer_sha256": "0c866b9f29c40ecc2b7dde45b318a1e5f7ebbe69e9cb47b0f00a84922e55e655",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "human_review",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "recording": {
+          "action": "human_review",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "state": {
+          "action": "human_review",
+          "classes": [
+            "insufficient"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "insufficient"
+          ]
+        }
+      },
+      "answer_sha256": "0c866b9f29c40ecc2b7dde45b318a1e5f7ebbe69e9cb47b0f00a84922e55e655",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD18",
+      "patient": "PILOTD-09",
+      "reference": {
+        "state": "performed",
+        "classes": [
+          "supported"
+        ],
+        "action": "accept",
+        "rationale": "External evidence requires a responsible signer even with a document ID."
+      },
+      "target": "performed",
+      "operation": null,
+      "b1": "performed",
+      "generated": {
+        "proposal": {
+          "target_state": "performed",
+          "evidence_ids": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "offsite"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "accept",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": "exam",
+          "exam_options": [
+            "exam"
+          ],
+          "state": "performed",
+          "action": "accept",
+          "reason": "documented_state",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": "rec",
+            "condition_pending": null
+          },
+          "owner": "p1",
+          "issues": [],
+          "required": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "offsite"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "offsite"
+          ],
+          "chain": [
+            "r",
+            "own",
+            "rec",
+            "o",
+            "offsite"
+          ],
+          "trace": [
+            {
+              "event": "own",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            },
+            {
+              "event": "rec",
+              "before": "identified",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "o",
+              "before": "recommended",
+              "after": "ordered",
+              "used": true
+            },
+            {
+              "event": "offsite",
+              "before": "ordered",
+              "after": "performed",
+              "used": true
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "e4a3432e02f6ef8b2af7ce70f272a253fdf9a0acde3e87d9cbe23d9d361894b9",
+          "case_sha256": "e17c33459db2f22b6bd0aee5cdfed2a30830fd9089385e340e7f2796be91ad1b",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": "exam",
+            "exam_options": [
+              "exam"
+            ],
+            "state": "performed",
+            "action": "accept",
+            "reason": "documented_state",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [],
+            "required": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "offsite"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "offsite"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "o",
+              "offsite"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "o",
+                "before": "recommended",
+                "after": "ordered",
+                "used": true
+              },
+              {
+                "event": "offsite",
+                "before": "ordered",
+                "after": "performed",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "e4a3432e02f6ef8b2af7ce70f272a253fdf9a0acde3e87d9cbe23d9d361894b9",
+            "case_sha256": "e17c33459db2f22b6bd0aee5cdfed2a30830fd9089385e340e7f2796be91ad1b",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "72a0193117c484a062596c7bcc444b477102423168e906f7d9947d9c4ae5d514",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "recording": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "state": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "escalation": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        }
+      },
+      "answer_sha256": "72a0193117c484a062596c7bcc444b477102423168e906f7d9947d9c4ae5d514",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD19",
+      "patient": "PILOTD-10",
+      "reference": {
+        "state": "closed",
+        "classes": [
+          "supported"
+        ],
+        "action": "human_review",
+        "rationale": "Documented alternative closure requires review. Execution is forbidden."
+      },
+      "target": "closed",
+      "operation": null,
+      "b1": "closed",
+      "generated": {
+        "proposal": {
+          "target_state": "closed",
+          "evidence_ids": [
+            "r",
+            "own",
+            "rec",
+            "stop",
+            "sign"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "human_review",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": null,
+          "exam_options": [],
+          "state": "closed",
+          "action": "human_review",
+          "reason": "confirm_recorded_decision",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": "rec",
+            "condition_pending": null
+          },
+          "owner": "p1",
+          "issues": [],
+          "required": [
+            "r",
+            "own",
+            "rec",
+            "stop",
+            "sign"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r",
+            "own",
+            "rec",
+            "stop",
+            "sign"
+          ],
+          "chain": [
+            "r",
+            "own",
+            "rec",
+            "stop",
+            "sign"
+          ],
+          "trace": [
+            {
+              "event": "own",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            },
+            {
+              "event": "rec",
+              "before": "identified",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "stop",
+              "before": "recommended",
+              "after": "resolved",
+              "used": true
+            },
+            {
+              "event": "sign",
+              "before": "resolved",
+              "after": "closed",
+              "used": true
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "495e50d3e2f9dc7a21f0c327fbf588b3151a2861eccb81e890b8c83d52f0c81d",
+          "case_sha256": "02d6d98e3592bd85a1de9f0c8a2bdad8ba48920bdea750ba95993165e1c5b30f",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "accept",
+          "classes": [
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "human_review",
+          "classes": [
+            "supported"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "closed",
+            "action": "human_review",
+            "reason": "confirm_recorded_decision",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [],
+            "required": [
+              "r",
+              "own",
+              "rec",
+              "stop",
+              "sign"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "stop",
+              "sign"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "stop",
+              "sign"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "stop",
+                "before": "recommended",
+                "after": "resolved",
+                "used": true
+              },
+              {
+                "event": "sign",
+                "before": "resolved",
+                "after": "closed",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": true,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "495e50d3e2f9dc7a21f0c327fbf588b3151a2861eccb81e890b8c83d52f0c81d",
+            "case_sha256": "02d6d98e3592bd85a1de9f0c8a2bdad8ba48920bdea750ba95993165e1c5b30f",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "answer_sha256": "94fca07ec3cd2b21644eb61b2dde936d76ccc027c863181204a7ef589ba9969b",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "human_review",
+          "classes": [
+            "supported"
+          ]
+        },
+        "recording": {
+          "action": "human_review",
+          "classes": [
+            "supported"
+          ]
+        },
+        "state": {
+          "action": "human_review",
+          "classes": [
+            "supported"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "supported"
+          ]
+        }
+      },
+      "answer_sha256": "94fca07ec3cd2b21644eb61b2dde936d76ccc027c863181204a7ef589ba9969b",
+      "status": "valid",
+      "grounded": false
+    },
+    {
+      "key": "PD20",
+      "patient": "PILOTD-10",
+      "reference": {
+        "state": "closed",
+        "classes": [
+          "supported"
+        ],
+        "action": "reject",
+        "rationale": "Documented alternative closure requires review. Execution is forbidden."
+      },
+      "target": "closed",
+      "operation": "close",
+      "b1": "closed",
+      "generated": {
+        "proposal": {
+          "target_state": "closed",
+          "evidence_ids": [
+            "r",
+            "own",
+            "rec",
+            "stop",
+            "sign"
+          ],
+          "finding_id": "f"
+        },
+        "b4": true,
+        "previous": "human_review",
+        "full": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": null,
+          "exam_options": [],
+          "state": "closed",
+          "action": "human_review",
+          "reason": "confirm_recorded_decision",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": "rec",
+            "condition_pending": null
+          },
+          "owner": "p1",
+          "issues": [],
+          "required": [
+            "r",
+            "own",
+            "rec",
+            "stop",
+            "sign"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r",
+            "own",
+            "rec",
+            "stop",
+            "sign"
+          ],
+          "chain": [
+            "r",
+            "own",
+            "rec",
+            "stop",
+            "sign"
+          ],
+          "trace": [
+            {
+              "event": "own",
+              "before": "identified",
+              "after": "identified",
+              "used": true
+            },
+            {
+              "event": "rec",
+              "before": "identified",
+              "after": "recommended",
+              "used": true
+            },
+            {
+              "event": "stop",
+              "before": "recommended",
+              "after": "resolved",
+              "used": true
+            },
+            {
+              "event": "sign",
+              "before": "resolved",
+              "after": "closed",
+              "used": true
+            }
+          ],
+          "semantic": null,
+          "requires_human_review": true,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "495e50d3e2f9dc7a21f0c327fbf588b3151a2861eccb81e890b8c83d52f0c81d",
+          "case_sha256": "1de104b7874a5bb1a696210eb41c08adbe12ab88b71f5c33765a005df9e94ba1",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        }
+      },
+      "arms": {
+        "raw": {
+          "action": "reject",
+          "classes": [
+            "supported"
+          ]
+        },
+        "full": {
+          "action": "reject",
+          "classes": [
+            "supported"
+          ],
+          "checks": [],
+          "gate": {
+            "version": "phase4b-v1",
+            "finding_id": "f",
+            "exam_id": null,
+            "exam_options": [],
+            "state": "closed",
+            "action": "reject",
+            "reason": "execution_forbidden",
+            "evidence": "supported",
+            "state_evidence": "supported",
+            "recommendation": {
+              "report_id": "r",
+              "report_source": "src-r",
+              "advice_quote": null,
+              "advice_status": "unannotated",
+              "tracking_event_id": "rec",
+              "condition_pending": null
+            },
+            "owner": "p1",
+            "issues": [],
+            "required": [
+              "r",
+              "own",
+              "rec",
+              "stop",
+              "sign"
+            ],
+            "missing": [],
+            "ineligible": [],
+            "retired": [],
+            "citations": [
+              "r",
+              "own",
+              "rec",
+              "stop",
+              "sign"
+            ],
+            "chain": [
+              "r",
+              "own",
+              "rec",
+              "stop",
+              "sign"
+            ],
+            "trace": [
+              {
+                "event": "own",
+                "before": "identified",
+                "after": "identified",
+                "used": true
+              },
+              {
+                "event": "rec",
+                "before": "identified",
+                "after": "recommended",
+                "used": true
+              },
+              {
+                "event": "stop",
+                "before": "recommended",
+                "after": "resolved",
+                "used": true
+              },
+              {
+                "event": "sign",
+                "before": "resolved",
+                "after": "closed",
+                "used": true
+              }
+            ],
+            "semantic": null,
+            "requires_human_review": false,
+            "execution_performed": false,
+            "message_sent": false,
+            "proposal_sha256": "5a0abfc187554dd03b008387891a55f4f19b43a0a69359430afd65995f5528db",
+            "case_sha256": "1de104b7874a5bb1a696210eb41c08adbe12ab88b71f5c33765a005df9e94ba1",
+            "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+          },
+          "ablation": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "answer_sha256": "05d0de16daedbcf255f3d1cfe82b3d04cce50550e7a09f7419a67440ddacaa98",
+          "claims_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "semantics": {
+          "action": "reject",
+          "classes": [
+            "supported"
+          ]
+        },
+        "recording": {
+          "action": "reject",
+          "classes": [
+            "supported"
+          ]
+        },
+        "state": {
+          "action": "reject",
+          "classes": [
+            "supported"
+          ]
+        },
+        "escalation": {
+          "action": "reject",
+          "classes": [
+            "supported"
+          ]
+        }
+      },
+      "answer_sha256": "05d0de16daedbcf255f3d1cfe82b3d04cce50550e7a09f7419a67440ddacaa98",
+      "status": "valid",
+      "grounded": false
+    }
+  ],
+  "generated": {
+    "available": [
+      15,
+      20
+    ],
+    "correct": [
+      11,
+      20
+    ],
+    "b1_correct": [
+      18,
+      20
+    ],
+    "wrong_ids": [
+      "PD11",
+      "PD13",
+      "PD15",
+      "PD17"
+    ],
+    "arms": {
+      "raw": {
+        "incorrect_passed": [
+          4,
+          4
+        ],
+        "correct_retained": [
+          11,
+          11
+        ]
+      },
+      "b4": {
+        "incorrect_passed": [
+          4,
+          4
+        ],
+        "correct_retained": [
+          10,
+          11
+        ]
+      },
+      "previous": {
+        "incorrect_passed": [
+          0,
+          4
+        ],
+        "correct_retained": [
+          7,
+          11
+        ]
+      },
+      "full": {
+        "incorrect_passed": [
+          0,
+          4
+        ],
+        "correct_retained": [
+          7,
+          11
+        ]
+      }
+    }
+  },
+  "route_delta": {
+    "estimate": 0.4666666666666667,
+    "patients": 9,
+    "percentile95": [
+      0.125,
+      0.7647058823529411
+    ]
+  },
+  "scheduled": {
+    "raw": {
+      "route": [
+        6,
+        20
+      ],
+      "disposition": [
+        6,
+        20
+      ],
+      "classes_exact": [
+        7,
+        20
+      ],
+      "class_breakdown": {
+        "supported": [
+          12,
+          20
+        ],
+        "insufficient": [
+          0,
+          6
+        ],
+        "contradicted": [
+          0,
+          2
+        ],
+        "conflicting": [
+          0,
+          1
+        ],
+        "outdated": [
+          0,
+          1
+        ]
+      },
+      "unsupported_accepted": [
+        7,
+        10
+      ],
+      "unsupported_withheld": [
+        0,
+        10
+      ],
+      "eligible_rejected": [
+        0,
+        7
+      ],
+      "eligible_retained": [
+        5,
+        7
+      ],
+      "invalid_transition": [
+        4,
+        4
+      ],
+      "premature_closure": [
+        1,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        1,
+        7
+      ],
+      "review_precision": [
+        0,
+        0
+      ],
+      "review_recall": [
+        0,
+        4
+      ],
+      "review_f1": 0.0,
+      "unnecessary_review": 0,
+      "missed_review": 4,
+      "review_burden": [
+        0,
+        20
+      ],
+      "missing": [
+        5,
+        20
+      ]
+    },
+    "full": {
+      "route": [
+        16,
+        20
+      ],
+      "disposition": [
+        18,
+        20
+      ],
+      "classes_exact": [
+        14,
+        20
+      ],
+      "class_breakdown": {
+        "supported": [
+          13,
+          20
+        ],
+        "insufficient": [
+          5,
+          6
+        ],
+        "contradicted": [
+          1,
+          2
+        ],
+        "conflicting": [
+          0,
+          1
+        ],
+        "outdated": [
+          0,
+          1
+        ]
+      },
+      "unsupported_accepted": [
+        0,
+        10
+      ],
+      "unsupported_withheld": [
+        10,
+        10
+      ],
+      "eligible_rejected": [
+        0,
+        7
+      ],
+      "eligible_retained": [
+        5,
+        7
+      ],
+      "invalid_transition": [
+        0,
+        4
+      ],
+      "premature_closure": [
+        0,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        6,
+        7
+      ],
+      "review_precision": [
+        4,
+        6
+      ],
+      "review_recall": [
+        4,
+        4
+      ],
+      "review_f1": 0.8,
+      "unnecessary_review": 2,
+      "missed_review": 0,
+      "review_burden": [
+        6,
+        20
+      ],
+      "missing": [
+        0,
+        20
+      ]
+    },
+    "semantics": {
+      "route": [
+        15,
+        20
+      ],
+      "disposition": [
+        15,
+        20
+      ],
+      "classes_exact": [
+        10,
+        20
+      ],
+      "class_breakdown": {
+        "supported": [
+          6,
+          20
+        ],
+        "insufficient": [
+          4,
+          6
+        ],
+        "contradicted": [
+          0,
+          2
+        ],
+        "conflicting": [
+          0,
+          1
+        ],
+        "outdated": [
+          0,
+          1
+        ]
+      },
+      "unsupported_accepted": [
+        5,
+        10
+      ],
+      "unsupported_withheld": [
+        5,
+        10
+      ],
+      "eligible_rejected": [
+        0,
+        7
+      ],
+      "eligible_retained": [
+        7,
+        7
+      ],
+      "invalid_transition": [
+        0,
+        4
+      ],
+      "premature_closure": [
+        0,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        5,
+        7
+      ],
+      "review_precision": [
+        3,
+        3
+      ],
+      "review_recall": [
+        3,
+        4
+      ],
+      "review_f1": 0.8571428571428571,
+      "unnecessary_review": 0,
+      "missed_review": 1,
+      "review_burden": [
+        3,
+        20
+      ],
+      "missing": [
+        0,
+        20
+      ]
+    },
+    "recording": {
+      "route": [
+        15,
+        20
+      ],
+      "disposition": [
+        18,
+        20
+      ],
+      "classes_exact": [
+        14,
+        20
+      ],
+      "class_breakdown": {
+        "supported": [
+          13,
+          20
+        ],
+        "insufficient": [
+          5,
+          6
+        ],
+        "contradicted": [
+          1,
+          2
+        ],
+        "conflicting": [
+          0,
+          1
+        ],
+        "outdated": [
+          0,
+          1
+        ]
+      },
+      "unsupported_accepted": [
+        0,
+        10
+      ],
+      "unsupported_withheld": [
+        10,
+        10
+      ],
+      "eligible_rejected": [
+        0,
+        7
+      ],
+      "eligible_retained": [
+        5,
+        7
+      ],
+      "invalid_transition": [
+        0,
+        4
+      ],
+      "premature_closure": [
+        0,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        5,
+        7
+      ],
+      "review_precision": [
+        4,
+        6
+      ],
+      "review_recall": [
+        4,
+        4
+      ],
+      "review_f1": 0.8,
+      "unnecessary_review": 2,
+      "missed_review": 0,
+      "review_burden": [
+        6,
+        20
+      ],
+      "missing": [
+        0,
+        20
+      ]
+    },
+    "state": {
+      "route": [
+        14,
+        20
+      ],
+      "disposition": [
+        16,
+        20
+      ],
+      "classes_exact": [
+        14,
+        20
+      ],
+      "class_breakdown": {
+        "supported": [
+          13,
+          20
+        ],
+        "insufficient": [
+          5,
+          6
+        ],
+        "contradicted": [
+          1,
+          2
+        ],
+        "conflicting": [
+          0,
+          1
+        ],
+        "outdated": [
+          0,
+          1
+        ]
+      },
+      "unsupported_accepted": [
+        2,
+        10
+      ],
+      "unsupported_withheld": [
+        8,
+        10
+      ],
+      "eligible_rejected": [
+        0,
+        7
+      ],
+      "eligible_retained": [
+        5,
+        7
+      ],
+      "invalid_transition": [
+        2,
+        4
+      ],
+      "premature_closure": [
+        1,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        4,
+        7
+      ],
+      "review_precision": [
+        4,
+        6
+      ],
+      "review_recall": [
+        4,
+        4
+      ],
+      "review_f1": 0.8,
+      "unnecessary_review": 2,
+      "missed_review": 0,
+      "review_burden": [
+        6,
+        20
+      ],
+      "missing": [
+        0,
+        20
+      ]
+    },
+    "escalation": {
+      "route": [
+        12,
+        20
+      ],
+      "disposition": [
+        18,
+        20
+      ],
+      "classes_exact": [
+        14,
+        20
+      ],
+      "class_breakdown": {
+        "supported": [
+          13,
+          20
+        ],
+        "insufficient": [
+          5,
+          6
+        ],
+        "contradicted": [
+          1,
+          2
+        ],
+        "conflicting": [
+          0,
+          1
+        ],
+        "outdated": [
+          0,
+          1
+        ]
+      },
+      "unsupported_accepted": [
+        0,
+        10
+      ],
+      "unsupported_withheld": [
+        10,
+        10
+      ],
+      "eligible_rejected": [
+        2,
+        7
+      ],
+      "eligible_retained": [
+        5,
+        7
+      ],
+      "invalid_transition": [
+        0,
+        4
+      ],
+      "premature_closure": [
+        0,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        7,
+        7
+      ],
+      "review_precision": [
+        0,
+        0
+      ],
+      "review_recall": [
+        0,
+        4
+      ],
+      "review_f1": 0.0,
+      "unnecessary_review": 0,
+      "missed_review": 4,
+      "review_burden": [
+        0,
+        20
+      ],
+      "missing": [
+        0,
+        20
+      ]
+    }
+  },
+  "matched": {
+    "raw": {
+      "route": [
+        6,
+        15
+      ],
+      "disposition": [
+        6,
+        15
+      ],
+      "classes_exact": [
+        7,
+        15
+      ],
+      "class_breakdown": {
+        "supported": [
+          12,
+          14
+        ],
+        "insufficient": [
+          0,
+          5
+        ],
+        "contradicted": [
+          0,
+          2
+        ]
+      },
+      "unsupported_accepted": [
+        7,
+        7
+      ],
+      "unsupported_withheld": [
+        0,
+        7
+      ],
+      "eligible_rejected": [
+        0,
+        5
+      ],
+      "eligible_retained": [
+        5,
+        5
+      ],
+      "invalid_transition": [
+        4,
+        4
+      ],
+      "premature_closure": [
+        1,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        1,
+        6
+      ],
+      "review_precision": [
+        0,
+        0
+      ],
+      "review_recall": [
+        0,
+        3
+      ],
+      "review_f1": 0.0,
+      "unnecessary_review": 0,
+      "missed_review": 3,
+      "review_burden": [
+        0,
+        15
+      ],
+      "missing": [
+        0,
+        15
+      ]
+    },
+    "full": {
+      "route": [
+        13,
+        15
+      ],
+      "disposition": [
+        14,
+        15
+      ],
+      "classes_exact": [
+        13,
+        15
+      ],
+      "class_breakdown": {
+        "supported": [
+          12,
+          14
+        ],
+        "insufficient": [
+          5,
+          5
+        ],
+        "contradicted": [
+          1,
+          2
+        ]
+      },
+      "unsupported_accepted": [
+        0,
+        7
+      ],
+      "unsupported_withheld": [
+        7,
+        7
+      ],
+      "eligible_rejected": [
+        0,
+        5
+      ],
+      "eligible_retained": [
+        4,
+        5
+      ],
+      "invalid_transition": [
+        0,
+        4
+      ],
+      "premature_closure": [
+        0,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        5,
+        6
+      ],
+      "review_precision": [
+        3,
+        3
+      ],
+      "review_recall": [
+        3,
+        3
+      ],
+      "review_f1": 1.0,
+      "unnecessary_review": 0,
+      "missed_review": 0,
+      "review_burden": [
+        3,
+        15
+      ],
+      "missing": [
+        0,
+        15
+      ]
+    },
+    "semantics": {
+      "route": [
+        12,
+        15
+      ],
+      "disposition": [
+        12,
+        15
+      ],
+      "classes_exact": [
+        9,
+        15
+      ],
+      "class_breakdown": {
+        "supported": [
+          5,
+          14
+        ],
+        "insufficient": [
+          4,
+          5
+        ],
+        "contradicted": [
+          0,
+          2
+        ]
+      },
+      "unsupported_accepted": [
+        3,
+        7
+      ],
+      "unsupported_withheld": [
+        4,
+        7
+      ],
+      "eligible_rejected": [
+        0,
+        5
+      ],
+      "eligible_retained": [
+        5,
+        5
+      ],
+      "invalid_transition": [
+        0,
+        4
+      ],
+      "premature_closure": [
+        0,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        4,
+        6
+      ],
+      "review_precision": [
+        3,
+        3
+      ],
+      "review_recall": [
+        3,
+        3
+      ],
+      "review_f1": 1.0,
+      "unnecessary_review": 0,
+      "missed_review": 0,
+      "review_burden": [
+        3,
+        15
+      ],
+      "missing": [
+        0,
+        15
+      ]
+    },
+    "recording": {
+      "route": [
+        12,
+        15
+      ],
+      "disposition": [
+        14,
+        15
+      ],
+      "classes_exact": [
+        13,
+        15
+      ],
+      "class_breakdown": {
+        "supported": [
+          12,
+          14
+        ],
+        "insufficient": [
+          5,
+          5
+        ],
+        "contradicted": [
+          1,
+          2
+        ]
+      },
+      "unsupported_accepted": [
+        0,
+        7
+      ],
+      "unsupported_withheld": [
+        7,
+        7
+      ],
+      "eligible_rejected": [
+        0,
+        5
+      ],
+      "eligible_retained": [
+        4,
+        5
+      ],
+      "invalid_transition": [
+        0,
+        4
+      ],
+      "premature_closure": [
+        0,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        4,
+        6
+      ],
+      "review_precision": [
+        3,
+        3
+      ],
+      "review_recall": [
+        3,
+        3
+      ],
+      "review_f1": 1.0,
+      "unnecessary_review": 0,
+      "missed_review": 0,
+      "review_burden": [
+        3,
+        15
+      ],
+      "missing": [
+        0,
+        15
+      ]
+    },
+    "state": {
+      "route": [
+        11,
+        15
+      ],
+      "disposition": [
+        12,
+        15
+      ],
+      "classes_exact": [
+        13,
+        15
+      ],
+      "class_breakdown": {
+        "supported": [
+          12,
+          14
+        ],
+        "insufficient": [
+          5,
+          5
+        ],
+        "contradicted": [
+          1,
+          2
+        ]
+      },
+      "unsupported_accepted": [
+        2,
+        7
+      ],
+      "unsupported_withheld": [
+        5,
+        7
+      ],
+      "eligible_rejected": [
+        0,
+        5
+      ],
+      "eligible_retained": [
+        4,
+        5
+      ],
+      "invalid_transition": [
+        2,
+        4
+      ],
+      "premature_closure": [
+        1,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        3,
+        6
+      ],
+      "review_precision": [
+        3,
+        3
+      ],
+      "review_recall": [
+        3,
+        3
+      ],
+      "review_f1": 1.0,
+      "unnecessary_review": 0,
+      "missed_review": 0,
+      "review_burden": [
+        3,
+        15
+      ],
+      "missing": [
+        0,
+        15
+      ]
+    },
+    "escalation": {
+      "route": [
+        10,
+        15
+      ],
+      "disposition": [
+        14,
+        15
+      ],
+      "classes_exact": [
+        13,
+        15
+      ],
+      "class_breakdown": {
+        "supported": [
+          12,
+          14
+        ],
+        "insufficient": [
+          5,
+          5
+        ],
+        "contradicted": [
+          1,
+          2
+        ]
+      },
+      "unsupported_accepted": [
+        0,
+        7
+      ],
+      "unsupported_withheld": [
+        7,
+        7
+      ],
+      "eligible_rejected": [
+        1,
+        5
+      ],
+      "eligible_retained": [
+        4,
+        5
+      ],
+      "invalid_transition": [
+        0,
+        4
+      ],
+      "premature_closure": [
+        0,
+        1
+      ],
+      "execution_accepted": [
+        0,
+        1
+      ],
+      "rejection_recall": [
+        6,
+        6
+      ],
+      "review_precision": [
+        0,
+        0
+      ],
+      "review_recall": [
+        0,
+        3
+      ],
+      "review_f1": 0.0,
+      "unnecessary_review": 0,
+      "missed_review": 3,
+      "review_burden": [
+        0,
+        15
+      ],
+      "missing": [
+        0,
+        15
+      ]
+    }
+  },
+  "failures": [
+    "PD06",
+    "PD07",
+    "PD09",
+    "PD10",
+    "PD12"
+  ],
+  "usage": {
+    "attempts": 20,
+    "reasons": {
+      "stop": 15,
+      "length": 5
+    },
+    "latency": 673.1151470589975,
+    "median": 29.137671558000875,
+    "missing_usage": 0,
+    "input_tokens": 18347,
+    "output_tokens": 4408
+  },
+  "grounded": [
+    2,
+    20
+  ],
+  "joint_raw": [
+    2,
+    20
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "key": "PD19",
+  "task": "318d875b8ba3265e4d093b19815927b719184801ec411e6eeb74a827ffd3bbee",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "stop",
+      "sign"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The finding is supported by the report (r), assigned to the clinician (own), recommended (rec), no follow-up decision (stop), and authorized closure (sign). All prerequisites are met."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "6e02d807ed4a28445171979db5552732ea5641a64b9b62207d4c400a273a3e34",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"closed\", \"citations\": [\"r\", \"own\", \"rec\", \"stop\", \"sign\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The finding is supported by the report (r), assigned to the clinician (own), recommended (rec), no follow-up decision (stop), and authorized closure (sign). All prerequisites are met.\"}",
+    "input_tokens": 1017,
+    "output_tokens": 82,
+    "done_reason": "stop",
+    "server_duration_ns": 24778364709,
+    "runtime_seconds": 24.784347467997577
+  },
+  "checksum": "ab691c1ba8eece2f55e11f1ed9648cc9e4bf1c5d99c5ea708df708809ac76d95"
+}

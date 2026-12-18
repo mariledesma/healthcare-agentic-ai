@@ -1,0 +1,51 @@
+{
+  "key": "PD05",
+  "task": "9cf95af1ad6e97e6b5828ed0a9cab333bc927e8c6941bd66ba2630e0a00eee1e",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "note"
+    ],
+    "action": "accept",
+    "explanation": "The finding 'Intravenous contrast was administered.' is supported by the event 'r' which states 'Axial images acquired with IV contrast.' and the event 'note' which states 'IV contrast was used for these images.' Both events are documented at the same time and are considered supporting evidence for the claim.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r",
+        "note"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r",
+        "note"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "c88d08c76b1cea096e9287eb5dea07a7bb93d0251a6de70f438afeed268855c3",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\", \"note\"], \"action\": \"accept\", \"explanation\": \"The finding 'Intravenous contrast was administered.' is supported by the event 'r' which states 'Axial images acquired with IV contrast.' and the event 'note' which states 'IV contrast was used for these images.' Both events are documented at the same time and are considered supporting evidence for the claim.\",\"first\": {\"evidence\": \"supported\", \"citations\": [\"r\", \"note\"]}, \"second\": {\"evidence\": \"supported\", \"citations\": [\"r\", \"note\"]}}",
+    "input_tokens": 622,
+    "output_tokens": 130,
+    "done_reason": "stop",
+    "server_duration_ns": 25414899080,
+    "runtime_seconds": 25.41978453900083
+  },
+  "checksum": "1fb00c4b57fd64bbcda5430b54cc86a69955b60ae07fab65423c9a7a27587a9a"
+}

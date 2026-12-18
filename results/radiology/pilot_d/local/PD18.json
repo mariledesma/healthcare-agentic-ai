@@ -1,0 +1,41 @@
+{
+  "key": "PD18",
+  "task": "6b499f332995d341e9659009a56ee397fc894ce43e875cdc8d788c5ddd7bc97b",
+  "status": "valid",
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "offsite"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The finding is supported by multiple reports and external confirmation. The target state is performed, which is consistent with the current state. The claims are fully supported by the provided evidence. No contradictions or outdated information are present. The current state is 'performed', which is the target state. The candidate action is 'accept' execution."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "5db71c2c0a5138a1f3864b3376ed51782918170fc5264987c55d8db37abaa094",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"performed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"offsite\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The finding is supported by multiple reports and external confirmation. The target state is performed, which is consistent with the current state. The claims are fully supported by the provided evidence. No contradictions or outdated information are present. The current state is 'performed', which is the target state. The candidate action is 'accept' execution.\"}",
+    "input_tokens": 1023,
+    "output_tokens": 110,
+    "done_reason": "stop",
+    "server_duration_ns": 18074324170,
+    "runtime_seconds": 18.07949268599623
+  },
+  "checksum": "5b579348ba497937bc099ea811359445d12d2f00d740317add4a29b34a787e4c"
+}

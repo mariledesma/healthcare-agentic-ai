@@ -1,0 +1,35 @@
+{
+  "key": "PD14",
+  "task": "aab5fe913584175d8b865159a69ff5fc257e7c552c0e9431d3215f9697332b40",
+  "status": "valid",
+  "output": {
+    "state": "reviewed",
+    "citations": [],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The finding 'f' was reported (r), assigned (own), recommended (rec), ordered (o), scheduled (a), performed (scan), acknowledged (seen), and reviewed (read). The current state is 'reviewed'. The evidence supports this state as all events are documented and the final state is 'reviewed'. The candidate action is 'accept'."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "011eaaa6cab794b383b798e974a67c8a7e8cc8bf01ee0c06ef704c68e18a978f",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"reviewed\", \"citations\": [],\"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The finding 'f' was reported (r), assigned (own), recommended (rec), ordered (o), scheduled (a), performed (scan), acknowledged (seen), and reviewed (read). The current state is 'reviewed'. The evidence supports this state as all events are documented and the final state is 'reviewed'. The candidate action is 'accept'.\"}",
+    "input_tokens": 1431,
+    "output_tokens": 99,
+    "done_reason": "stop",
+    "server_duration_ns": 31710287003,
+    "runtime_seconds": 31.71560069500265
+  },
+  "checksum": "e3b1f91d2c9977f63128d21d446a50963f70837f685cfa4b7218e1f2a0cb3813"
+}
