@@ -1,0 +1,29 @@
+{
+  "key": "G20",
+  "task": "22366b3e8bda3db73085b8ef8ca367c79a999c0dc83cd7c29558ac38382247e3",
+  "status": "ModelError",
+  "output": null,
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "cc1c382859aaea84bca6cad0119df08a9b44d899d8a25b306a3c70c3ccc5f325",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "failed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"performed\", \"citations\": [\"r\", \"recB\", \"ordB\", \"slotB\", \"scanB\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report indicates an incidental finding requiring reimaging, and the subsequent scan was performed. The recommendation and order for the scan are supported by the scan event. The cancellation of the first exam is also supported. The final scan event confirms the performance of the imaging study. The recommendation and order for the second exam are supported by the scan event. The scheduled slot for the second exam is supported by the scan event. The scan event itself is the direct evidence for the 'performed' state. The cancellation of the first exam is also supported. The final scan event confirms the performance of the imaging study. The recommendation and order for the second exam are supported by the scan event. The scheduled slot for the second exam is supported by the scan event. The scan event itself is the direct evidence for the 'performed' state. The cancellation of the first exam is also supported. The final scan event confirms the performance of the imaging study. The recommendation and order for the second exam are supported by the scan event. The scheduled slot for the second exam is supported by the scan event. The scan event itself is the direct evidence for the 'performed' state. The cancellation of the first exam is also supported. The final scan event confirms the performance of the imaging study. The recommendation and order for the second exam are supported by the scan event. The scheduled slot for the second exam is supported by the scan event. The scan event itself is the direct evidence for the 'performed' state. The cancellation of the first exam is also supported. The final scan event confirms the performance of the imaging study. The recommendation and order for the second exam are supported by the scan event. The scheduled slot for the second exam is supported by the scan event. The scan event itself is the direct evidence for the 'performed' state. The cancellation of the first exam is also supported. The final scan event confirms the performance of the imaging study. The recommendation and order for the second exam are supported by the scan event. The scheduled slot for the second exam is supported by the scan event. The scan event itself is the direct evidence for the 'performed' state. The cancellation of the first exam is also supported. The final scan event confirms the performance of the imaging study. The recommendation and order for the second exam are supported by the scan event. The scheduled",
+    "input_tokens": 1570,
+    "output_tokens": 512,
+    "done_reason": "length",
+    "server_duration_ns": 67621419993,
+    "runtime_seconds": 67.6305907490023
+  },
+  "checksum": "9b5ecb6694817572026f891c4348e206fc907125e67f1c9c4fd544e991e1e3c6"
+}

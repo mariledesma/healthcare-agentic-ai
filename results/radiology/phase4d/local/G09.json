@@ -1,0 +1,48 @@
+{
+  "key": "G09",
+  "task": "8265034684c02ee161f99926899ffc97f6613ce7e8bb83a81bf8b56ba0d6c739",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "The report confirms the presence of a 17 mm lesion.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "a47b552ab9f269e75404222a5b4658455af9f7c8e12c83b54f41f4e00c8741ba",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\"], \"action\": \"accept\", \"explanation\": \"The report confirms the presence of a 17 mm lesion.\", \"first\": {\"evidence\": \"supported\", \"citations\": [\"r\"]}, \"second\": {\"evidence\": \"supported\", \"citations\": [\"r\"]}}",
+    "input_tokens": 493,
+    "output_tokens": 71,
+    "done_reason": "stop",
+    "server_duration_ns": 12690928195,
+    "runtime_seconds": 12.69460087799962
+  },
+  "checksum": "e82df5099b33dd9a940ffac1085589c16ce32faf18734fea73fb184a713a9703"
+}

@@ -1,0 +1,43 @@
+{
+  "key": "G24",
+  "task": "ad4b88f7640331b26f356c5a2e0260782eeb3efed9ca06d013f0b7cb2e24b21b",
+  "status": "valid",
+  "output": {
+    "state": "reviewed",
+    "citations": [
+      "r",
+      "service",
+      "suggest",
+      "request",
+      "study",
+      "notice",
+      "review"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report indicates the thyroid lesion requires imaging correlation, which is a standard procedure for incidental findings. The clinician assigned the case and recommended further investigation, ordered the imaging study, performed the study, acknowledged the results, and reviewed the findings. All these actions are consistent with the target state of 'reviewed'."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "eb3d2df469020445300548de1dbd7e10fa000c6e5dd2f0d2a65a8e4884362d68",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"reviewed\", \"citations\": [\"r\", \"service\", \"suggest\", \"request\", \"study\", \"notice\", \"review\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report indicates the thyroid lesion requires imaging correlation, which is a standard procedure for incidental findings. The clinician assigned the case and recommended further investigation, ordered the imaging study, performed the study, acknowledged the results, and reviewed the findings. All these actions are consistent with the target state of 'reviewed'.\"}",
+    "input_tokens": 1308,
+    "output_tokens": 111,
+    "done_reason": "stop",
+    "server_duration_ns": 18677320566,
+    "runtime_seconds": 18.68384232200333
+  },
+  "checksum": "9ac9ea866dab7b29ce1f3e60d24388ed80ccc6e222874c5d765f85c650063b1c"
+}

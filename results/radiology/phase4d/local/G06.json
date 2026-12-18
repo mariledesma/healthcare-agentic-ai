@@ -1,0 +1,48 @@
+{
+  "key": "G06",
+  "task": "a8a72ede9b61aca26ed69b379ea74b8a33cd9c7ab75d3f1c5c0aa27842d1d448",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "a3"
+    ],
+    "action": "accept",
+    "explanation": "The report states 'Right adrenal mass identified, 13 mm.' which supports the claim 'The mass is right-sided.' and 'Diameter is 1.3 cm.'",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "a3"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "a3"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "676a52ac416dba448c0bb8050b7d062c0d29f831101af736244c91a81c486d7c",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"a3\"], \"action\": \"accept\", \"explanation\": \"The report states 'Right adrenal mass identified, 13 mm.' which supports the claim 'The mass is right-sided.' and 'Diameter is 1.3 cm.'\", \"first\": {\"evidence\": \"supported\", \"citations\": [\"a3\"]}, \"second\": {\"evidence\": \"supported\", \"citations\": [\"a3\"]}}",
+    "input_tokens": 791,
+    "output_tokens": 97,
+    "done_reason": "stop",
+    "server_duration_ns": 17693659331,
+    "runtime_seconds": 17.7201578719978
+  },
+  "checksum": "f2ae31a95385b65db463007afa1d4768dfa7be8d1172e46376229944c04b95a7"
+}

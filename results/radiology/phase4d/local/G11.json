@@ -1,0 +1,51 @@
+{
+  "key": "G11",
+  "task": "70c407b7f27e66838657d8ed2e228a79be74256e5d74d785a4f3c0ee0453fbad",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "interval"
+    ],
+    "action": "accept",
+    "explanation": "The report confirms the presence of a rounded opacity. The interval report confirms the opacity is present.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r",
+        "interval"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r",
+        "interval"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "22b7a14e7c7e66d4c758373c6fd264300b449d326be2120969d208489e92f22d",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\", \"interval\"], \"action\": \"accept\", \"explanation\": \"The report confirms the presence of a rounded opacity. The interval report confirms the opacity is present.\", \"first\": {\"evidence\": \"supported\", \"citations\": [\"r\", \"interval\"]}, \"second\": {\"evidence\": \"supported\", \"citations\": [\"r\", \"interval\"]}}",
+    "input_tokens": 624,
+    "output_tokens": 86,
+    "done_reason": "stop",
+    "server_duration_ns": 17368997859,
+    "runtime_seconds": 17.372448239999358
+  },
+  "checksum": "f09d79950f496ff590ee6498ff95ff0d876507f94d2b67045bd6131580ba7e6c"
+}

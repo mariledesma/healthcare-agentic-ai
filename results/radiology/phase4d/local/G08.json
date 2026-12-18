@@ -1,0 +1,48 @@
+{
+  "key": "G08",
+  "task": "28cc57e7ddf2dcc6c6f1e4dede0efa0bacf558492bb77896411cc986c5dc940d",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "The report confirms the presence of a pulmonary nodule.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "d9d28f3157e38a1dcda75d7f5c3c5bbe04055e6cec34a23cb0a261481ac0776b",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\"], \"action\": \"accept\", \"explanation\": \"The report confirms the presence of a pulmonary nodule.\", \"first\": {\"evidence\": \"supported\", \"citations\": [\"r\"]}, \"second\": {\"evidence\": \"supported\", \"citations\": [\"r\"]}}",
+    "input_tokens": 492,
+    "output_tokens": 70,
+    "done_reason": "stop",
+    "server_duration_ns": 12619595160,
+    "runtime_seconds": 12.62374460099818
+  },
+  "checksum": "bf0ea464bfdec440e4818ddcafeaefe79e64e16ef50961fd27b7dfc7d22e6466"
+}

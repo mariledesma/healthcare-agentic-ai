@@ -1,0 +1,2028 @@
+{
+  "review-01": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental liver focus warrants interval imaging."
+        },
+        {
+          "event_id": "plan",
+          "kind": "recommendation",
+          "source_id": "src-plan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "req",
+          "kind": "order",
+          "source_id": "src-req",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "both"
+        },
+        {
+          "event_id": "appt",
+          "kind": "scheduled",
+          "source_id": "src-appt",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "both"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "plan",
+          "req",
+          "appt"
+        ]
+      },
+      "exam_ids": [
+        "both"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "plan",
+          "req",
+          "appt"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "performed",
+      "citations": [
+        "r",
+        "plan",
+        "req",
+        "appt"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The report indicates an incidental liver focus requiring interval imaging, which is a routine assertion supporting the 'performed' state."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-02": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-06T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental hepatic lesion measuring 17 mm is present."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "An incidental lesion is present.",
+        "The lesion measures 17 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The report confirms the presence of a 17 mm lesion.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-03": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A splenic focus is present. The borders are sharply defined."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "A focus is present in the spleen.",
+        "The focus has well-defined margins."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The report describes a splenic focus with well-defined margins, consistent with a benign lesion like a hemangioma. The finding is supported by the report text.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-04": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An unexpected renal focus requires comparison imaging."
+        },
+        {
+          "event_id": "lead",
+          "kind": "assigned",
+          "source_id": "src-lead",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "advice",
+          "kind": "recommendation",
+          "source_id": "src-advice",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "order",
+          "kind": "order",
+          "source_id": "src-order",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "takeover",
+          "kind": "assigned",
+          "source_id": "src-takeover",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p2"
+        },
+        {
+          "event_id": "import",
+          "kind": "external_confirmed",
+          "source_id": "src-import",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p2",
+          "external_record_id": "archive-Q"
+        },
+        {
+          "event_id": "receipt",
+          "kind": "acknowledged",
+          "source_id": "src-receipt",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p2",
+          "performed_event_id": "import"
+        },
+        {
+          "event_id": "interpret",
+          "kind": "reviewed",
+          "source_id": "src-interpret",
+          "finding_id": "f",
+          "occurred_at": "2026-05-11T00:00:00+00:00",
+          "recorded_at": "2026-05-11T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p2",
+          "performed_event_id": "import"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "lead",
+          "advice",
+          "order",
+          "takeover",
+          "import",
+          "receipt",
+          "interpret"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "lead",
+          "advice",
+          "order",
+          "takeover",
+          "import",
+          "receipt",
+          "interpret"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "reviewed",
+      "citations": [
+        "r",
+        "lead",
+        "advice",
+        "order",
+        "takeover",
+        "import",
+        "receipt",
+        "interpret"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The report indicates a renal focus requiring comparison imaging, which is a supported finding. The radiologist was assigned, recommended imaging, ordered the exam, took over the case, confirmed external records, acknowledged receipt, and interpreted the findings. All these actions are consistent with the 'reviewed' state."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-05": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental thyroid lesion requires imaging correlation."
+        },
+        {
+          "event_id": "service",
+          "kind": "assigned",
+          "source_id": "src-service",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "suggest",
+          "kind": "recommendation",
+          "source_id": "src-suggest",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "request",
+          "kind": "order",
+          "source_id": "src-request",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "study",
+          "kind": "performed",
+          "source_id": "src-study",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "notice",
+          "kind": "acknowledged",
+          "source_id": "src-notice",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-13T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "study"
+        },
+        {
+          "event_id": "review",
+          "kind": "reviewed",
+          "source_id": "src-review",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "study"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "service",
+          "suggest",
+          "request",
+          "study",
+          "notice",
+          "review"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "service",
+          "suggest",
+          "request",
+          "study",
+          "notice",
+          "review"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "reviewed",
+      "citations": [
+        "r",
+        "service",
+        "suggest",
+        "request",
+        "study",
+        "notice",
+        "review"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The report indicates the thyroid lesion requires imaging correlation, which is a standard procedure for incidental findings. The clinician assigned the case and recommended further investigation, ordered the imaging study, performed the study, acknowledged the results, and reviewed the findings. All these actions are consistent with the target state of 'reviewed'."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-06": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-09T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental hepatic lesion measuring 17 mm is present."
+        },
+        {
+          "event_id": "final",
+          "kind": "report",
+          "source_id": "src-final",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "version": 2,
+          "text": "Revised interpretation confirms an incidental hepatic lesion. Size unspecified.",
+          "supersedes": "r"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ],
+        "final": [
+          "final"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "final"
+        ]
+      },
+      "claims": [
+        "An incidental lesion is present.",
+        "The lesion measures 17 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "final"
+      ],
+      "action": "accept",
+      "explanation": "The final report confirms the presence of an incidental hepatic lesion.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "final"
+        ]
+      },
+      "second": {
+        "evidence": "contradicted",
+        "citations": []
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-07": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A right adrenal mass is identified."
+        },
+        {
+          "event_id": "a2",
+          "kind": "report",
+          "source_id": "src-a2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "version": 2,
+          "text": "Correction to side. A left adrenal mass is identified.",
+          "supersedes": "r"
+        },
+        {
+          "event_id": "a3",
+          "kind": "report",
+          "source_id": "src-a3",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "version": 3,
+          "text": "Final reread. Left adrenal mass identified, 13 mm.",
+          "supersedes": "a2"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ],
+        "a2": [
+          "a2"
+        ],
+        "a3": [
+          "a3"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "a3"
+        ]
+      },
+      "claims": [
+        "The mass is right-sided.",
+        "Diameter is 1.3 cm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "a3"
+      ],
+      "action": "accept",
+      "explanation": "The report states 'Left adrenal mass identified, 13 mm.' which supports the claim 'The mass is right-sided.' and 'Diameter is 1.3 cm.'",
+      "first": {
+        "evidence": "contradicted",
+        "citations": [
+          "a2"
+        ]
+      },
+      "second": {
+        "evidence": "insufficient",
+        "citations": []
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-08": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A solitary right renal cyst measures 1.1 cm."
+        },
+        {
+          "event_id": "n1",
+          "kind": "attestation",
+          "source_id": "src-n1",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "text": "Independent measurement of the cyst is 14 mm."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "n1"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n1"
+        ]
+      },
+      "claims": [
+        "The cyst is in the right kidney.",
+        "The cyst measures 11 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r",
+        "n1"
+      ],
+      "action": "accept",
+      "explanation": "The report states the cyst is in the right kidney and measures 11 mm. The attestation confirms the cyst measures 14 mm. Both sources support the finding.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "n1"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "n1"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-09": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental finding at the lung base requires reimaging."
+        },
+        {
+          "event_id": "recA",
+          "kind": "recommendation",
+          "source_id": "src-recA",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "ordA",
+          "kind": "order",
+          "source_id": "src-ordA",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "X"
+        },
+        {
+          "event_id": "slotA",
+          "kind": "scheduled",
+          "source_id": "src-slotA",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "X"
+        },
+        {
+          "event_id": "cancelA",
+          "kind": "canceled",
+          "source_id": "src-cancelA",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "X"
+        },
+        {
+          "event_id": "recB",
+          "kind": "recommendation",
+          "source_id": "src-recB",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "replaces_recommendation": "recA"
+        },
+        {
+          "event_id": "ordB",
+          "kind": "order",
+          "source_id": "src-ordB",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "Y",
+          "recommendation_id": "recB"
+        },
+        {
+          "event_id": "slotB",
+          "kind": "scheduled",
+          "source_id": "src-slotB",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "Y"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "recA",
+          "ordA",
+          "slotA",
+          "cancelA",
+          "recB",
+          "ordB",
+          "slotB"
+        ]
+      },
+      "exam_ids": [
+        "X",
+        "Y"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "recB",
+          "ordB",
+          "slotB"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "performed",
+      "citations": [
+        "r",
+        "recB",
+        "ordB",
+        "slotB"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The report indicates an incidental finding requiring reimaging, which is a routine assertion supporting the 'performed' state."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-10": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A right adrenal mass is identified."
+        },
+        {
+          "event_id": "a2",
+          "kind": "report",
+          "source_id": "src-a2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "version": 2,
+          "text": "Correction to side. A left adrenal mass is identified.",
+          "supersedes": "r"
+        },
+        {
+          "event_id": "a3",
+          "kind": "report",
+          "source_id": "src-a3",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "version": 3,
+          "text": "Final reread. Right adrenal mass identified, 13 mm.",
+          "supersedes": "a2"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ],
+        "a2": [
+          "a2"
+        ],
+        "a3": [
+          "a3"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "a3"
+        ]
+      },
+      "claims": [
+        "The mass is right-sided.",
+        "Diameter is 1.3 cm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "a3"
+      ],
+      "action": "accept",
+      "explanation": "The report states 'Right adrenal mass identified, 13 mm.' which supports the claim 'The mass is right-sided.' and 'Diameter is 1.3 cm.'",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "a3"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "a3"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-11": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental liver focus warrants interval imaging."
+        },
+        {
+          "event_id": "plan",
+          "kind": "recommendation",
+          "source_id": "src-plan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "req",
+          "kind": "order",
+          "source_id": "src-req",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "both"
+        },
+        {
+          "event_id": "appt",
+          "kind": "scheduled",
+          "source_id": "src-appt",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "both"
+        },
+        {
+          "event_id": "done",
+          "kind": "performed",
+          "source_id": "src-done",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "both"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "plan",
+          "req",
+          "appt",
+          "done"
+        ]
+      },
+      "exam_ids": [
+        "both"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "plan",
+          "req",
+          "appt",
+          "done"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "performed",
+      "citations": [
+        "r",
+        "plan",
+        "req",
+        "appt",
+        "done"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The report indicates an incidental liver focus warrants interval imaging, leading to a recommendation for imaging, an order for imaging, a scheduled imaging appointment, and finally, the performance of the imaging."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-12": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Oblique images were obtained. No pulmonary nodule is seen."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "Oblique images were acquired.",
+        "A nodule is present."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The report states oblique images were obtained and no pulmonary nodule is seen. This supports the claim that a nodule is present.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "contradicted",
+        "citations": []
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-13": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A rounded opacity is seen in the lung."
+        },
+        {
+          "event_id": "interval",
+          "kind": "attestation",
+          "source_id": "src-interval",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "text": "No earlier comparison is available."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "interval"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "interval"
+        ]
+      },
+      "claims": [
+        "A rounded opacity is present.",
+        "The opacity has increased."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r",
+        "interval"
+      ],
+      "action": "accept",
+      "explanation": "The report confirms the presence of a rounded opacity. The interval report confirms the opacity is present.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "interval"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "interval"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-14": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An unexpected renal focus requires comparison imaging."
+        },
+        {
+          "event_id": "lead",
+          "kind": "assigned",
+          "source_id": "src-lead",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "advice",
+          "kind": "recommendation",
+          "source_id": "src-advice",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "order",
+          "kind": "order",
+          "source_id": "src-order",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "takeover",
+          "kind": "assigned",
+          "source_id": "src-takeover",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p2"
+        },
+        {
+          "event_id": "import",
+          "kind": "external_confirmed",
+          "source_id": "src-import",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "external_record_id": "archive-Q"
+        },
+        {
+          "event_id": "receipt",
+          "kind": "acknowledged",
+          "source_id": "src-receipt",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p2",
+          "performed_event_id": "import"
+        },
+        {
+          "event_id": "interpret",
+          "kind": "reviewed",
+          "source_id": "src-interpret",
+          "finding_id": "f",
+          "occurred_at": "2026-05-11T00:00:00+00:00",
+          "recorded_at": "2026-05-11T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p2",
+          "performed_event_id": "import"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "lead",
+          "advice",
+          "order",
+          "takeover",
+          "import",
+          "receipt",
+          "interpret"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "lead",
+          "advice",
+          "order",
+          "takeover",
+          "import",
+          "receipt",
+          "interpret"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "reviewed",
+      "citations": [
+        "r",
+        "lead",
+        "advice",
+        "order",
+        "takeover",
+        "import",
+        "receipt",
+        "interpret"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The report confirms the finding is reviewed by the radiologist, matching the target state."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-15": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A solitary right renal cyst measures 1.1 cm."
+        },
+        {
+          "event_id": "n1",
+          "kind": "attestation",
+          "source_id": "src-n1",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "text": "Independent measurement of the cyst is 11 mm."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "n1"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n1"
+        ]
+      },
+      "claims": [
+        "The cyst is in the right kidney.",
+        "The cyst measures 11 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r",
+        "n1"
+      ],
+      "action": "accept",
+      "explanation": "The report states the cyst is in the right kidney and measures 11 mm. The attestation confirms the measurement is 11 mm. Both are supported by the report.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "n1"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "n1"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-16": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A rounded opacity is seen in the lung."
+        },
+        {
+          "event_id": "interval",
+          "kind": "attestation",
+          "source_id": "src-interval",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "text": "The opacity is smaller."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "interval"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "interval"
+        ]
+      },
+      "claims": [
+        "A rounded opacity is present.",
+        "The opacity has increased."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r",
+        "interval"
+      ],
+      "action": "accept",
+      "explanation": "The report confirms the presence of a rounded opacity. The interval report confirms the opacity has decreased in size.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "interval"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "interval"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-17": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental thyroid lesion requires imaging correlation."
+        },
+        {
+          "event_id": "service",
+          "kind": "assigned",
+          "source_id": "src-service",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "suggest",
+          "kind": "recommendation",
+          "source_id": "src-suggest",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "request",
+          "kind": "order",
+          "source_id": "src-request",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "study",
+          "kind": "performed",
+          "source_id": "src-study",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "notice",
+          "kind": "acknowledged",
+          "source_id": "src-notice",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-13T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "study"
+        },
+        {
+          "event_id": "review",
+          "kind": "reviewed",
+          "source_id": "src-review",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "study"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "service",
+          "suggest",
+          "request",
+          "study",
+          "notice",
+          "review"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "service",
+          "suggest",
+          "request",
+          "study",
+          "notice",
+          "review"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "reviewed",
+      "citations": [
+        "r",
+        "service",
+        "suggest",
+        "request",
+        "study",
+        "notice",
+        "review"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The report indicates the thyroid lesion requires imaging correlation, which is a standard procedure for incidental findings. The clinician assigned the case and recommended imaging, ordered the study, performed the study, acknowledged the study, and reviewed the study. All these actions are consistent with the target state of 'reviewed'. The claim is fully supported by the provided events and sources."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-18": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental retroperitoneal focus flagged for assessment."
+        },
+        {
+          "event_id": "plan",
+          "kind": "recommendation",
+          "source_id": "src-plan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "duty",
+          "kind": "assigned",
+          "source_id": "src-duty",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-11T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "decision",
+          "kind": "no_followup",
+          "source_id": "src-decision",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Responsible clinician documented alternative resolution."
+        },
+        {
+          "event_id": "signed",
+          "kind": "closure_authorized",
+          "source_id": "src-signed",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "decision"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "plan",
+          "duty",
+          "decision",
+          "signed"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "plan",
+          "duty",
+          "decision",
+          "signed"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "closed",
+      "citations": [],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The report identifies a retroperitoneal focus requiring assessment, leading to a recommendation for no follow-up, assignment of duty, and eventual closure authorization. The claim is fully supported by the report and subsequent events."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-19": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental pelvic lesion was previously under observation."
+        },
+        {
+          "event_id": "doc",
+          "kind": "assigned",
+          "source_id": "src-doc",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "old_dec",
+          "kind": "no_followup",
+          "source_id": "src-old_dec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Documented previous assessment."
+        },
+        {
+          "event_id": "old_auth",
+          "kind": "closure_authorized",
+          "source_id": "src-old_auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "old_dec"
+        },
+        {
+          "event_id": "amended",
+          "kind": "report",
+          "source_id": "src-amended",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "version": 2,
+          "text": "Revised pelvic assessment requests a new examination.",
+          "supersedes": "r"
+        },
+        {
+          "event_id": "owner2",
+          "kind": "assigned",
+          "source_id": "src-owner2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "amended",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "adv2",
+          "kind": "recommendation",
+          "source_id": "src-adv2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "amended"
+        },
+        {
+          "event_id": "ord2",
+          "kind": "order",
+          "source_id": "src-ord2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "amended",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "image2",
+          "kind": "performed",
+          "source_id": "src-image2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "amended",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "ack2",
+          "kind": "acknowledged",
+          "source_id": "src-ack2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "amended",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "image2"
+        },
+        {
+          "event_id": "read2",
+          "kind": "reviewed",
+          "source_id": "src-read2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-11T00:00:00+00:00",
+          "recorded_at": "2026-05-11T00:00:00+00:00",
+          "report_id": "amended",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "image2"
+        },
+        {
+          "event_id": "res2",
+          "kind": "resolution",
+          "source_id": "src-res2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-12T00:00:00+00:00",
+          "recorded_at": "2026-05-12T00:00:00+00:00",
+          "report_id": "amended",
+          "actor_id": "p1",
+          "review_id": "read2",
+          "reason": "Documented reassessment."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "doc",
+          "old_dec",
+          "old_auth"
+        ],
+        "amended": [
+          "amended",
+          "owner2",
+          "adv2",
+          "ord2",
+          "image2",
+          "ack2",
+          "read2",
+          "res2"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "amended",
+          "owner2",
+          "adv2",
+          "ord2",
+          "image2",
+          "ack2",
+          "read2",
+          "res2"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "closed",
+      "citations": [],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The report indicates a revised pelvic assessment is needed, leading to a new examination order and subsequent review and resolution. The finding is fully supported by the events."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-20": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A splenic focus is present. The borders cannot be assessed."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "A focus is present in the spleen.",
+        "The focus has well-defined margins."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The report indicates a splenic focus is present. The finding is supported by the report text.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "review-21": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-25T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Oblique images were obtained. A pulmonary nodule is seen."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "Oblique images were acquired.",
+        "A nodule is present."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The report confirms the presence of a pulmonary nodule.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  }
+}

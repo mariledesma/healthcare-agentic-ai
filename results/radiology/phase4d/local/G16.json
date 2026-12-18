@@ -1,0 +1,44 @@
+{
+  "key": "G16",
+  "task": "aeebfdd6cd27e2b6c318e503ad0d475cbe318aa9dc110b07e759c2d7d5d238e1",
+  "status": "valid",
+  "output": {
+    "state": "reviewed",
+    "citations": [
+      "r",
+      "lead",
+      "advice",
+      "order",
+      "takeover",
+      "import",
+      "receipt",
+      "interpret"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report indicates a renal focus requiring comparison imaging, which is a supported finding. The radiologist was assigned, recommended imaging, ordered the exam, took over the case, confirmed external records, acknowledged receipt, and interpreted the findings. All these actions are consistent with the 'reviewed' state."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "e97f025def08218c1fd3da6f5b06adb4c2bd287d25c51ab35660acffd43fe853",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"reviewed\", \"citations\": [\"r\", \"lead\", \"advice\", \"order\", \"takeover\", \"import\", \"receipt\", \"interpret\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report indicates a renal focus requiring comparison imaging, which is a supported finding. The radiologist was assigned, recommended imaging, ordered the exam, took over the case, confirmed external records, acknowledged receipt, and interpreted the findings. All these actions are consistent with the 'reviewed' state.\"}",
+    "input_tokens": 1469,
+    "output_tokens": 113,
+    "done_reason": "stop",
+    "server_duration_ns": 36876626996,
+    "runtime_seconds": 36.88178783799958
+  },
+  "checksum": "8290af948e729a22c79741539c0cfd8d68e74cf2d0f8bcd8e97922b9e1ea2537"
+}
