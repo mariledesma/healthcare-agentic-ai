@@ -6,6 +6,10 @@ This branch studies whether structured, temporal evidence permits an agent's pro
 
 ## Current research checkpoint
 
+[Phase 4c results and reproduction](docs/phase4c_results.md) cover claim-level evidence, report amendments and the evidence available at signoff. The local-only development endpoint is `POST /radiology/v6/assess`. Twelve new MedGemma calls and offline replay of both Pilot D archives are preserved.
+
+## Prior model comparison
+
 [Pilot D comparison](docs/pilot_d_comparison.md) records 20 Sonnet generations, 15 matched MedGemma responses, governance tradeoffs and the receipt audit. Paid collection is closed. Use the offline commands in that report for replay.
 
 [Phase 4 local results](docs/phase4b_results.md) and the [original protocol](docs/pilot_d_protocol.md) describe the baseline and the new workflow. Use `POST /radiology/v5/assess` for a synthetic case, proposal and claims list of length zero or two.

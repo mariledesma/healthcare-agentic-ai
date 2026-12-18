@@ -6,12 +6,16 @@ A model's support label is necessary but never sufficient for automatic release.
 import re
 from collections import defaultdict
 from decimal import Decimal
-from research.claim_checks import asserted_steps, attributes
+from research.claim_checks import COUNTS, asserted_steps, attributes
 from research.contradictions import UNCERTAIN
 from research.phase4b import gap
 from research.pilot_design import CLASSES
 
 OBJECTS = re.compile(r"\b(cyst|nodule|lesion|mass|opacity|finding|focus)\b")
+COUNT = re.compile(
+    r"\b(solitary|single|one|two|three|four|five|\d+)\s+"
+    r"(?:(?:rounded|round|incidental|left|right|renal|hepatic|adrenal|pulmonary|splenic)\s+){0,4}"
+    + OBJECTS.pattern)
 PLANES = re.compile(r"\b(axial|sagittal|coronal|oblique)\b")
 ORGANS = {"renal":"kidney", "kidney":"kidney", "adrenal":"adrenal", "hepatic":"liver",
           "liver":"liver", "lung":"lung", "pulmonary":"lung", "splenic":"spleen", "spleen":"spleen"}
@@ -31,7 +35,9 @@ obtained acquired images image views series no not absent
 
 
 def split_spans(text):
-    return [s.strip() for s in re.split(r"(?<!\d)\.|\.(?!\d)|[;!?\n]|\b(?:but|whereas|however)\b",
+    return [s.strip() for s in re.split(r"(?<!\d)\.|\.(?!\d)|[;!?\n]|\b(?:but|whereas|however)\b|"
+                                       r",\s*(?=(?:no|without|prior|comparison|size|side|location|contrast)\b)|"
+                                       r"\band\s+(?=(?:no|prior|comparison|size|side|location)\b)",
                                        text, flags=re.I) if s.strip()]
 
 
@@ -55,6 +61,13 @@ def extract(span, *, claim=False):
             facts[key].add(str(value))
 
     attrs = attributes(text)
+    # Use the same vocabulary for counts and named subjects. In particular,
+    # never interpret the digits of a decimal measurement as a lesion count.
+    for count in COUNT.finditer(text):
+        if count.start() and text[count.start()-1] in ".-":
+            continue
+        word = count.group(1)
+        attrs.setdefault("count",set()).add(COUNTS.get(word,word))
     if claim and re.search(r"\d", text) and not ({"size_mm","count"} & attrs.keys()):
         uncertain.add("unparsed_number")
     if claim and re.search(r"\b(?:one|two|three|four|five|single|solitary)\b",text) and not findings:
@@ -85,7 +98,8 @@ def extract(span, *, claim=False):
     if "contrast" in words:
         neg = re.search(r"\b(?:without|no) (?:iv |intravenous )?contrast|contrast (?:was |is )?not (?:used|administered)", text)
         pos = re.search(r"\bwith (?:iv |intravenous )?contrast|contrast (?:was |is )?(?:used|administered)", text)
-        if (neg and pos and len(re.findall(r"\bcontrast\b", text)) > 1) or (not neg and re.search(r"\b(?:not|no|without|never)\b",text)):
+        dual = neg and pos and len(re.findall(r"\bcontrast\b", text)) > 1
+        if dual or (not neg and re.search(r"\b(?:not|no|without|never)\b",text)):
             uncertain.add("contrast")
         elif neg or pos:
             add("contrast", "absent" if neg else "present")
@@ -121,6 +135,8 @@ def extract(span, *, claim=False):
                 {"side","size_mm","count","trend","organ","shape"} & facts.keys()):
             uncertain.add("unparsed_subject")
     # A noun alone describes the subject, not an additional assertion of presence.
+    if claim and any(w in words for w in ("images","image","views","series")) and not PLANES.search(text):
+        uncertain.add("unbound_image_assertion")
     if claim and len(PLANES.findall(text)) > 1:
         uncertain.add("multiple_planes")
     if claim and words & {"no","not","without","absent"} and "absent" not in {

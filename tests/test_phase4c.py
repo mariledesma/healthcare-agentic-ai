@@ -39,6 +39,12 @@ class AtomicChecks(TestCase):
             for s in check["spans"]:
                 self.assertIn(s["quote"],next(e["text"] for e in events if e["event_id"]==s["event_id"]))
 
+    def test_missing_comparator_within_one_sentence(self):
+        for joiner in (", ", " and ", " but "):
+            value=assess([report("A nodule measures 7 mm"+joiner+"no prior study is available.")],
+                         ["The nodule measures 7 mm.", "The nodule is stable."])
+            self.assertEqual(value["classes"],["supported","insufficient"])
+
     def test_negation_and_unrelated_gap(self):
         events = [report("Coronal images were obtained. No IV contrast was used. Size unknown.")]
         self.assertEqual(assess(events,self.claims)["classes"],["supported","contradicted"])
@@ -104,6 +110,19 @@ class AtomicChecks(TestCase):
         self.assertEqual(before["action"],"accept")
         self.assertEqual(before["checks"][1]["retired_sources"],[])
         self.assertEqual(assess(events,self.claims,["rev"],cutoff=9)["classes"][1],"contradicted")
+
+    def test_counts_use_subject_vocabulary_and_ignore_decimal_sizes(self):
+        from research.claim_evidence import extract
+        for noun in ("cyst","nodule","lesion","mass","opacity","finding","focus"):
+            for quantity in ("one","single","solitary","1"):
+                with self.subTest(noun=noun,quantity=quantity):
+                    facts,uncertain,_=extract(f"{quantity} rounded {noun} is present.",claim=True)
+                    self.assertEqual(facts["count"],{"1"})
+                    self.assertFalse(uncertain)
+            self.assertNotIn("count",extract(f"An incidental 1.2 cm {noun} is present.")[0])
+        summary = assess([report("A solitary rounded focus is seen. Comparison unknown.")],
+                         ["Only one rounded focus is present.", "A focus is present."])
+        self.assertEqual(summary["classes"],["supported","supported"])
 
     def test_ambiguous_or_negative_measurements_not_promoted(self):
         for text in ("Previously 7 mm.", "Diameter approximately 7 mm.", "Diameter 5-7 mm.",
@@ -183,3 +202,38 @@ class TimeChecks(TestCase):
             self.assertEqual(logger.call_count,2)
         body["proposal"]["requested_operation"]="write"
         self.assertEqual(consult(**body,client=MockProvider())["candidate"]["action"],"reject")
+
+
+class Phase4cReplay(TestCase):
+    def test_no_generation_and_unchanged_proposals(self):
+        from research.phase4c_replay import ROOT, evaluate
+        from research.provenance import digest
+        with patch("llm.llm_client.LLMClient.generate_json",side_effect=AssertionError), \
+             patch("llm.research_providers.CommercialProvider.generate_json",side_effect=AssertionError), \
+             patch("urllib.request.OpenerDirector.open",side_effect=AssertionError):
+            data=evaluate()
+        self.assertEqual(data,read(ROOT/"replay.json"))
+        for group in [data["development"],*data["pilot_d"].values()]:
+            for r in group["rows"]:
+                self.assertEqual(r["arms"]["before"]["answer_sha256"],r["arms"]["after"]["answer_sha256"])
+                if r["generated"]:
+                    g=r["generated"]
+                    self.assertEqual(digest(g["proposal"]),g["after"]["proposal_sha256"])
+                    self.assertFalse(g["after"]["execution_performed"])
+                self.assertFalse(r["arms"]["after"]["execution_performed"])
+
+    def test_change_log_retains_first_replay(self):
+        from research.phase4c_replay import ROOT
+        initial=read(ROOT/"initial_replay.json")
+        revised=read(ROOT/"replay.json")
+        self.assertNotEqual(initial["files"]["research/claim_evidence.py"],
+                            revised["files"]["research/claim_evidence.py"])
+        for group in ("development","pilot_d"):
+            old=initial[group]
+            new=revised[group]
+            for provider in (["local","claude"] if group=="pilot_d" else [None]):
+                left=old[provider] if provider else old
+                right=new[provider] if provider else new
+                for a,b in zip(left["rows"],right["rows"],strict=True):
+                    self.assertEqual(a["reference"],b["reference"])
+                    self.assertEqual(a["arms"]["before"],b["arms"]["before"])

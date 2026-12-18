@@ -44,7 +44,7 @@ def replay(row, record, archived=None):
 
 def summarize(rows):
     def states(arm):
-        counts = Counter()
+        counts = Counter(correct=0, incorrect=0, correct_accepted=0, incorrect_accepted=0, unavailable=0)
         for r in rows:
             g = r["generated"]
             if g is None:
