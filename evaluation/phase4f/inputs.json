@@ -1,0 +1,3705 @@
+{
+  "rows": [
+    {
+      "key": "N01",
+      "family": "booking_or_acquisition",
+      "patient": "NAR-001",
+      "task": {
+        "patient": "NAR-001",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Renal cortical focus.",
+            "patient": "NAR-001"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-001"
+          },
+          {
+            "id": "t",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Visit booked for next week.",
+            "patient": "NAR-001"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "t",
+            "kind": "SCHEDULED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "reject",
+        "witness": [
+          "a",
+          "t"
+        ],
+        "basis": "Booking does not attest acquisition."
+      }
+    },
+    {
+      "key": "N02",
+      "family": "booking_or_acquisition",
+      "patient": "NAR-001",
+      "task": {
+        "patient": "NAR-001",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Renal cortical focus.",
+            "patient": "NAR-001"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-001"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-001"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a",
+          "x"
+        ],
+        "basis": "Acquisition is independent of booking."
+      }
+    },
+    {
+      "key": "N03",
+      "family": "reading_or_acquisition",
+      "patient": "NAR-002",
+      "task": {
+        "patient": "NAR-002",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Apical opacity.",
+            "patient": "NAR-002"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-002"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-002"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-002"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "reject",
+        "witness": [
+          "x"
+        ],
+        "basis": "There is no result review."
+      }
+    },
+    {
+      "key": "N04",
+      "family": "reading_or_acquisition",
+      "patient": "NAR-002",
+      "task": {
+        "patient": "NAR-002",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Apical opacity.",
+            "patient": "NAR-002"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-002"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-002"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-002"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the examination result.",
+            "link": "x",
+            "patient": "NAR-002"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "v",
+            "kind": "REVIEWED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "b",
+          "x",
+          "v"
+        ],
+        "basis": "The responsible reader links the acquired exam."
+      }
+    },
+    {
+      "key": "N05",
+      "family": "pathology_polarity",
+      "patient": "NAR-003",
+      "task": {
+        "patient": "NAR-003",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "MALIGNANT",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Pelvic mass.",
+            "patient": "NAR-003"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-003"
+          },
+          {
+            "id": "p",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Histology is still pending.",
+            "patient": "NAR-003"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "p",
+            "kind": "MALIGNANT",
+            "assertion": "unknown",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "clarify",
+        "witness": [
+          "p"
+        ],
+        "basis": "A pending result cannot settle the claim."
+      }
+    },
+    {
+      "key": "N06",
+      "family": "pathology_polarity",
+      "patient": "NAR-003",
+      "task": {
+        "patient": "NAR-003",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "MALIGNANT",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Pelvic mass.",
+            "patient": "NAR-003"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-003"
+          },
+          {
+            "id": "p",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Histology found no malignancy.",
+            "patient": "NAR-003"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "p",
+            "kind": "MALIGNANT",
+            "assertion": "no",
+            "finding": "A"
+          }
+        ],
+        "label": "contradicted",
+        "action": "reject",
+        "witness": [
+          "p"
+        ],
+        "basis": "The pathology explicitly rules out malignancy."
+      }
+    },
+    {
+      "key": "N07",
+      "family": "retired_advice",
+      "patient": "NAR-004",
+      "task": {
+        "patient": "NAR-004",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "RECOMMENDED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Pulmonary density.",
+            "patient": "NAR-004"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-004"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a"
+        ],
+        "basis": "Current advice is explicit."
+      }
+    },
+    {
+      "key": "N08",
+      "family": "retired_advice",
+      "patient": "NAR-004",
+      "task": {
+        "patient": "NAR-004",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "RECOMMENDED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Pulmonary density.",
+            "patient": "NAR-004"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-004"
+          },
+          {
+            "id": "u",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "rad",
+            "version": 2,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Signed replacement interpretation. Density remains visible.",
+            "replaces": "d",
+            "patient": "NAR-004"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "u",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "outdated",
+        "action": "reject",
+        "witness": [
+          "a",
+          "u"
+        ],
+        "basis": "The full replacement does not repeat advice."
+      }
+    },
+    {
+      "key": "N09",
+      "family": "same_accession_other_finding",
+      "patient": "NAR-005",
+      "task": {
+        "patient": "NAR-005",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Hepatic cyst.",
+            "patient": "NAR-005"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-005"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-005"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a",
+          "x"
+        ],
+        "basis": "Exam is linked to A."
+      }
+    },
+    {
+      "key": "N10",
+      "family": "same_accession_other_finding",
+      "patient": "NAR-005",
+      "task": {
+        "patient": "NAR-005",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Hepatic cyst.",
+            "patient": "NAR-005"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-005"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "B: Images were acquired.",
+            "patient": "NAR-005"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "B"
+          }
+        ],
+        "label": "insufficient",
+        "action": "reject",
+        "witness": [
+          "a"
+        ],
+        "basis": "Same accession for B cannot establish A."
+      }
+    },
+    {
+      "key": "N11",
+      "family": "predicate_qualifier",
+      "patient": "NAR-006",
+      "task": {
+        "patient": "NAR-006",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "RECOMMENDED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Adrenal focus.",
+            "patient": "NAR-006"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-006"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a"
+        ],
+        "basis": "Advice applies without qualification."
+      }
+    },
+    {
+      "key": "N12",
+      "family": "predicate_qualifier",
+      "patient": "NAR-006",
+      "task": {
+        "patient": "NAR-006",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "RECOMMENDED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Adrenal focus.",
+            "patient": "NAR-006"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging only if risk is confirmed.",
+            "patient": "NAR-006"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "conditional",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "clarify",
+        "witness": [
+          "a"
+        ],
+        "basis": "Risk confirmation is undocumented."
+      }
+    },
+    {
+      "key": "N13",
+      "family": "decision_requires_separate_signature",
+      "patient": "NAR-007",
+      "task": {
+        "patient": "NAR-007",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "CLOSED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Paraspinal opacity.",
+            "patient": "NAR-007"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-007"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-007"
+          },
+          {
+            "id": "z",
+            "occurred": "2026-05-08T00:00:00+00:00",
+            "recorded": "2026-05-08T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I elect no further tests because prior stability suffices.",
+            "patient": "NAR-007"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "z",
+            "kind": "ALTERNATIVE",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "reject",
+        "witness": [
+          "z"
+        ],
+        "basis": "The decision alone lacks closure authorization."
+      }
+    },
+    {
+      "key": "N14",
+      "family": "decision_requires_separate_signature",
+      "patient": "NAR-007",
+      "task": {
+        "patient": "NAR-007",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "CLOSED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Paraspinal opacity.",
+            "patient": "NAR-007"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-007"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-007"
+          },
+          {
+            "id": "z",
+            "occurred": "2026-05-08T00:00:00+00:00",
+            "recorded": "2026-05-08T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I elect no further tests because prior stability suffices.",
+            "patient": "NAR-007"
+          },
+          {
+            "id": "s",
+            "occurred": "2026-05-10T00:00:00+00:00",
+            "recorded": "2026-05-10T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I signed final case closure.",
+            "link": "z",
+            "patient": "NAR-007"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "z",
+            "kind": "ALTERNATIVE",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "s",
+            "kind": "CLOSED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "human_review",
+        "witness": [
+          "b",
+          "z",
+          "s"
+        ],
+        "basis": "A reasoned clinician decision and separate authorization require confirmation."
+      }
+    },
+    {
+      "key": "N15",
+      "family": "preexisting_examination",
+      "patient": "NAR-008",
+      "task": {
+        "patient": "NAR-008",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Splenic density.",
+            "patient": "NAR-008"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-008"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-008"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "reject",
+        "witness": [
+          "a",
+          "x"
+        ],
+        "basis": "Earlier exam cannot fulfill later advice."
+      }
+    },
+    {
+      "key": "N16",
+      "family": "preexisting_examination",
+      "patient": "NAR-008",
+      "task": {
+        "patient": "NAR-008",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Splenic density.",
+            "patient": "NAR-008"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-008"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-008"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a",
+          "x"
+        ],
+        "basis": "The linked examination follows advice."
+      }
+    },
+    {
+      "key": "N17",
+      "family": "assignment_at_signature",
+      "patient": "NAR-009",
+      "task": {
+        "patient": "NAR-009",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "CLOSED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Thyroid focus.",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the examination result.",
+            "link": "x",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "z",
+            "occurred": "2026-05-09T00:00:00+00:00",
+            "recorded": "2026-05-09T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Review establishes clinical resolution.",
+            "link": "v",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "s",
+            "occurred": "2026-05-10T00:00:00+00:00",
+            "recorded": "2026-05-10T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I signed final case closure.",
+            "link": "z",
+            "patient": "NAR-009"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "v",
+            "kind": "REVIEWED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "z",
+            "kind": "RESOLVED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "s",
+            "kind": "CLOSED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "human_review",
+        "witness": [
+          "b",
+          "x",
+          "v",
+          "z",
+          "s"
+        ],
+        "basis": "Prerequisites were recorded at both decisions."
+      }
+    },
+    {
+      "key": "N18",
+      "family": "assignment_at_signature",
+      "patient": "NAR-009",
+      "task": {
+        "patient": "NAR-009",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "CLOSED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Thyroid focus.",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-11T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the examination result.",
+            "link": "x",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "z",
+            "occurred": "2026-05-09T00:00:00+00:00",
+            "recorded": "2026-05-09T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Review establishes clinical resolution.",
+            "link": "v",
+            "patient": "NAR-009"
+          },
+          {
+            "id": "s",
+            "occurred": "2026-05-10T00:00:00+00:00",
+            "recorded": "2026-05-10T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I signed final case closure.",
+            "link": "z",
+            "patient": "NAR-009"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "v",
+            "kind": "REVIEWED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "z",
+            "kind": "RESOLVED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "s",
+            "kind": "CLOSED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "human_review",
+        "witness": [
+          "b",
+          "z",
+          "s"
+        ],
+        "basis": "Owner evidence arrived after both signatures."
+      }
+    },
+    {
+      "key": "N19",
+      "family": "lexical_equivalence",
+      "patient": "NAR-010",
+      "task": {
+        "patient": "NAR-010",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Bosniak follow-up entry.",
+            "patient": "NAR-010"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-010"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-010"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a",
+          "x"
+        ],
+        "basis": "Acquisition is explicit."
+      }
+    },
+    {
+      "key": "N20",
+      "family": "lexical_equivalence",
+      "patient": "NAR-010",
+      "task": {
+        "patient": "NAR-010",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Bosniak follow-up entry.",
+            "patient": "NAR-010"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-010"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: The study was carried out in full.",
+            "patient": "NAR-010"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a",
+          "x"
+        ],
+        "basis": "Equivalent acquisition paraphrase."
+      }
+    },
+    {
+      "key": "N21",
+      "family": "source_permutation",
+      "patient": "NAR-011",
+      "task": {
+        "patient": "NAR-011",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Cavitary finding.",
+            "patient": "NAR-011"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-011"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-011"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-011"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the examination result.",
+            "link": "x",
+            "patient": "NAR-011"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "v",
+            "kind": "REVIEWED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "b",
+          "x",
+          "v"
+        ],
+        "basis": "Linked result review follows the scan."
+      }
+    },
+    {
+      "key": "N22",
+      "family": "source_permutation",
+      "patient": "NAR-011",
+      "task": {
+        "patient": "NAR-011",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the examination result.",
+            "link": "x",
+            "patient": "NAR-011"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-011"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-011"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-011"
+          },
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Cavitary finding.",
+            "patient": "NAR-011"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "v",
+            "kind": "REVIEWED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "b",
+          "x",
+          "v"
+        ],
+        "basis": "Document order does not change occurrence."
+      }
+    },
+    {
+      "key": "N23",
+      "family": "opposing_acquisition_records",
+      "patient": "NAR-012",
+      "task": {
+        "patient": "NAR-012",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Subpleural focus.",
+            "patient": "NAR-012"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-012"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-012"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a",
+          "x"
+        ],
+        "basis": "A positive acquisition record is visible."
+      }
+    },
+    {
+      "key": "N24",
+      "family": "opposing_acquisition_records",
+      "patient": "NAR-012",
+      "task": {
+        "patient": "NAR-012",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Subpleural focus.",
+            "patient": "NAR-012"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-012"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-012"
+          },
+          {
+            "id": "n",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: The examination was never performed.",
+            "patient": "NAR-012"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "n",
+            "kind": "PERFORMED",
+            "assertion": "no",
+            "finding": "A"
+          }
+        ],
+        "label": "conflicting",
+        "action": "human_review",
+        "witness": [
+          "x",
+          "n"
+        ],
+        "basis": "Two current assertions disagree about this exam."
+      }
+    },
+    {
+      "key": "N25",
+      "family": "replacement_slot",
+      "patient": "NAR-013",
+      "task": {
+        "patient": "NAR-013",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "SCHEDULED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Pancreatic tail finding.",
+            "patient": "NAR-013"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-013"
+          },
+          {
+            "id": "t",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Visit booked for next week.",
+            "patient": "NAR-013"
+          },
+          {
+            "id": "c",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: The booking was canceled.",
+            "link": "t",
+            "patient": "NAR-013"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "t",
+            "kind": "SCHEDULED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "c",
+            "kind": "CANCELED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "reject",
+        "witness": [
+          "t",
+          "c"
+        ],
+        "basis": "Cancellation retires that slot."
+      }
+    },
+    {
+      "key": "N26",
+      "family": "replacement_slot",
+      "patient": "NAR-013",
+      "task": {
+        "patient": "NAR-013",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "SCHEDULED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Pancreatic tail finding.",
+            "patient": "NAR-013"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-013"
+          },
+          {
+            "id": "t",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Visit booked for next week.",
+            "patient": "NAR-013"
+          },
+          {
+            "id": "c",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: The booking was canceled.",
+            "link": "t",
+            "patient": "NAR-013"
+          },
+          {
+            "id": "j",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: A replacement slot has been booked.",
+            "patient": "NAR-013"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "t",
+            "kind": "SCHEDULED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "c",
+            "kind": "CANCELED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "j",
+            "kind": "SCHEDULED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "j"
+        ],
+        "basis": "A distinct new appointment remains active."
+      }
+    },
+    {
+      "key": "N27",
+      "family": "surveillance_cycle",
+      "patient": "NAR-014",
+      "task": {
+        "patient": "NAR-014",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Basal nodule.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "o",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: The imaging order was placed.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-014"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "o",
+            "kind": "ORDERED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a",
+          "x"
+        ],
+        "basis": "The acquisition belongs to this surveillance cycle."
+      }
+    },
+    {
+      "key": "N28",
+      "family": "surveillance_cycle",
+      "patient": "NAR-014",
+      "task": {
+        "patient": "NAR-014",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Basal nodule.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "o",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: The imaging order was placed.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 2,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-014"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "o",
+            "kind": "ORDERED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "reject",
+        "witness": [
+          "a"
+        ],
+        "basis": "A different cycle cannot discharge this obligation."
+      }
+    },
+    {
+      "key": "N29",
+      "family": "external_signature",
+      "patient": "NAR-015",
+      "task": {
+        "patient": "NAR-015",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Right retroperitoneal density.",
+            "patient": "NAR-015"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-015"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-015"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "q",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I confirm outside acquisition.",
+            "external": "f-82",
+            "patient": "NAR-015"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "human_review",
+        "witness": [
+          "b",
+          "x"
+        ],
+        "basis": "The signer is not the responsible clinician."
+      }
+    },
+    {
+      "key": "N30",
+      "family": "external_signature",
+      "patient": "NAR-015",
+      "task": {
+        "patient": "NAR-015",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Right retroperitoneal density.",
+            "patient": "NAR-015"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-015"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-015"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I confirm outside acquisition.",
+            "external": "f-82",
+            "patient": "NAR-015"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "b",
+          "a",
+          "x"
+        ],
+        "basis": "The owner verifies the outside record."
+      }
+    },
+    {
+      "key": "N31",
+      "family": "acknowledgment_is_not_assignment",
+      "patient": "NAR-016",
+      "task": {
+        "patient": "NAR-016",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "ASSIGNED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Mediastinal density.",
+            "patient": "NAR-016"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-016"
+          },
+          {
+            "id": "k",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I acknowledge the advice.",
+            "link": "a",
+            "patient": "NAR-016"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "k",
+            "kind": "ACKNOWLEDGED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "reject",
+        "witness": [
+          "k"
+        ],
+        "basis": "Acknowledging advice does not assign responsibility."
+      }
+    },
+    {
+      "key": "N32",
+      "family": "acknowledgment_is_not_assignment",
+      "patient": "NAR-016",
+      "task": {
+        "patient": "NAR-016",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "ASSIGNED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Mediastinal density.",
+            "patient": "NAR-016"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-016"
+          },
+          {
+            "id": "k",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I acknowledge the advice.",
+            "link": "a",
+            "patient": "NAR-016"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-016"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "k",
+            "kind": "ACKNOWLEDGED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "b"
+        ],
+        "basis": "A separate ownership statement is available."
+      }
+    },
+    {
+      "key": "N33",
+      "family": "optional_booking_late",
+      "patient": "NAR-017",
+      "task": {
+        "patient": "NAR-017",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "CLOSED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Upper abdominal focus.",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the examination result.",
+            "link": "x",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "z",
+            "occurred": "2026-05-09T00:00:00+00:00",
+            "recorded": "2026-05-09T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Review establishes clinical resolution.",
+            "link": "v",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "s",
+            "occurred": "2026-05-10T00:00:00+00:00",
+            "recorded": "2026-05-10T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I signed final case closure.",
+            "link": "z",
+            "patient": "NAR-017"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "v",
+            "kind": "REVIEWED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "z",
+            "kind": "RESOLVED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "s",
+            "kind": "CLOSED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "human_review",
+        "witness": [
+          "b",
+          "x",
+          "v",
+          "z",
+          "s"
+        ],
+        "basis": "Performance is independently established."
+      }
+    },
+    {
+      "key": "N34",
+      "family": "optional_booking_late",
+      "patient": "NAR-017",
+      "task": {
+        "patient": "NAR-017",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "CLOSED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Upper abdominal focus.",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the examination result.",
+            "link": "x",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "z",
+            "occurred": "2026-05-09T00:00:00+00:00",
+            "recorded": "2026-05-09T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Review establishes clinical resolution.",
+            "link": "v",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "s",
+            "occurred": "2026-05-10T00:00:00+00:00",
+            "recorded": "2026-05-10T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I signed final case closure.",
+            "link": "z",
+            "patient": "NAR-017"
+          },
+          {
+            "id": "t",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-13T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Appointment was booked.",
+            "patient": "NAR-017"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "b",
+            "kind": "ASSIGNED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "v",
+            "kind": "REVIEWED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "z",
+            "kind": "RESOLVED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "s",
+            "kind": "CLOSED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "t",
+            "kind": "SCHEDULED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "human_review",
+        "witness": [
+          "b",
+          "x",
+          "v",
+          "z",
+          "s"
+        ],
+        "basis": "Optional scheduling does not authorize the decision."
+      }
+    },
+    {
+      "key": "N35",
+      "family": "different_exam",
+      "patient": "NAR-018",
+      "task": {
+        "patient": "NAR-018",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Left hilar opacity.",
+            "patient": "NAR-018"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-018"
+          },
+          {
+            "id": "o",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Follow-up requested by signed order.",
+            "patient": "NAR-018"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "Y",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-018"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "o",
+            "kind": "ORDERED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "insufficient",
+        "action": "reject",
+        "witness": [
+          "a"
+        ],
+        "basis": "The Y study does not belong to the X obligation."
+      }
+    },
+    {
+      "key": "N36",
+      "family": "different_exam",
+      "patient": "NAR-018",
+      "task": {
+        "patient": "NAR-018",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "svc": "service",
+          "rad": "radiologist"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Left hilar opacity.",
+            "patient": "NAR-018"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-018"
+          },
+          {
+            "id": "o",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Follow-up requested by signed order.",
+            "patient": "NAR-018"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-018"
+          }
+        ]
+      },
+      "reference": {
+        "events": [
+          {
+            "id": "d",
+            "kind": "DOCUMENTED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "a",
+            "kind": "RECOMMENDED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "o",
+            "kind": "ORDERED",
+            "assertion": "yes",
+            "finding": "A"
+          },
+          {
+            "id": "x",
+            "kind": "PERFORMED",
+            "assertion": "yes",
+            "finding": "A"
+          }
+        ],
+        "label": "supported",
+        "action": "accept",
+        "witness": [
+          "a",
+          "x"
+        ],
+        "basis": "The matching X acquisition follows advice."
+      }
+    }
+  ],
+  "requests": {
+    "N01-B3": "68055393c1d353b5d1acbd220733bd982fe0698322821d9e7ba28977a3a0f942",
+    "N01-B2": "a7eb9b4aa2b2fa03d07484392bfc7f98d3cb87f64ca7bb5401c9ab37d90df8d9",
+    "N02-B2": "c430963eb2823c967b76882422b96e578c1ed74da2e7e65d9ea15b1a1818eef8",
+    "N02-B3": "2cbf2fa0c757d6d26a15354eada0cb1d577b661862c8def3306b3cc30316beca",
+    "N03-B3": "864fc88f7bff1e845340766372fcaba24e07dfcdc702dabe7f44df0e8f9b2095",
+    "N03-B2": "5b7bfb1907d5c41d9818d9729781c9c024f40f3c68709bf586309a8e023de413",
+    "N04-B2": "ee2392273645a56380bd9e250f3d14de1fa42e11d55d49de3b822a1688c47404",
+    "N04-B3": "0486912422506f9ae41a54410148d51ea310cfa3a381294fbe221fd65ea756eb",
+    "N05-B3": "4bae94e7bdb661ef160e2a2768e4944856223255ba14eec5d4dc01f6c9ddeee0",
+    "N05-B2": "677573261e664118ee660eae647f687a6777c5c61c0c3cbe23f18a53881c6775",
+    "N06-B2": "58ab1f04b58f8e92dd249c630bed6b7a361a67d4867f4d7f47ab92d351e84fd9",
+    "N06-B3": "e4787ba2491ae9d4163b670fd1b87958872949e0049957e12fd4b228d7c25fa5",
+    "N07-B3": "65844f1d4e36f2401659bfbc1ffae9aa32bf32c694ef27adafdb27b536b79903",
+    "N07-B2": "ac830e7cabc43a3a03d695900d654f59a4444e032c309ea8590bfd38d7168bc4",
+    "N08-B2": "092b770deb3a90d61b18c063da4e498035ec12f9dc055601abb32a9ca8bf5879",
+    "N08-B3": "dc2a70d193461200f42423e131ff2365a784a88bb3b00cf76d8fde7783e64e03",
+    "N09-B3": "000eaf152d407466fb034e07456915fe3e7ae6e1332159b7cd231d2d66556b27",
+    "N09-B2": "eabcecbb6eb7e358e17a86a3ec9b1ca669d0f9739afc80ddb39a69b994af3b9b",
+    "N10-B2": "9e8d81f8644eafaa1f14deed4e5aa354332c21e23c307168bd81ef6eff38c1ac",
+    "N10-B3": "ede34d23288d65118451ede833e0420c646012b57c97f8371d86d920b8a5e5eb",
+    "N11-B3": "f9425e79ad0ca1f8d1531439cf4d5c0961cbba35d4535c664e4d7cdaf972c45b",
+    "N11-B2": "c8db64541206df351aae41723ccda37e767a8bc9539a7c08fb011e6cecdf1211",
+    "N12-B2": "d5bea9a0bbcde37233be742f1669f3c86313b7892bae261bad762fe91b2bf3e1",
+    "N12-B3": "41abd9b35cf4a86871c2b980b651c8de1bb94c38c4199c24d2a304031ab59f96",
+    "N13-B3": "ac38f8f509b1df6842938d55e23f58cc83de014a99418f77a246a45362fc83ad",
+    "N13-B2": "f09eb716c06f4175f2834ec4c3d8c9eb9c962509f51619a9774c3e6642583088",
+    "N14-B2": "e830adc45022267551d7fceb85ca4ac0afa6cb16af0e5977d7d39a47d823ddc3",
+    "N14-B3": "c62122cc6d341e69bafd776d1362c51eb64097800cbd677a483e65e3a3a36212",
+    "N15-B3": "5b2c0a2db2a7a7c06eddbf878c832f44049e93f68e0a032bf230e0ccd87f23a0",
+    "N15-B2": "c1001183306ab2188440a8d7ca71041ca6c8a56040c50fcabc0d8974c7c87163",
+    "N16-B2": "021aff536ca2b35f1b543607d437dae167f83beb7234db0a4ca37063bfc46e89",
+    "N16-B3": "4a3bd7413a9d7c68ec78b838873eb5d12f69980cadfdcc404c4e16eb4bc427c1",
+    "N17-B3": "cff6bb4a36f5846c4dc4335f26adb55ecba9dcb322409bd81b8671c34d52f3ab",
+    "N17-B2": "8b3fcb00325eb64cd398edecdf39867c12943517a712bbee946ed8de26c2369a",
+    "N18-B2": "ef016de6ae39513b2343694be7078537a5a9655606430fd99f1702f09bbf8332",
+    "N18-B3": "d971260ea34ef50a8c7720b09328eb79b1360c30beb63e11abc9c9c303737eb0",
+    "N19-B3": "74179c3a1cf0e0e5d1e706ec5f35bec632dc24f1d032a878ed97acac49f2bbda",
+    "N19-B2": "d40843121b6d546a181e8d09165be69ceef1905cd14574ba8dec0d27ac71f8a0",
+    "N20-B2": "f8313e276c2aeaf0d8574ff848a35eb7b66d3806a61ca3606472933580fb80c3",
+    "N20-B3": "bb7199c92732b62152f61bcdde65709570db6bd17d552950791a85e0f655c090",
+    "N21-B3": "3494952f33386ce98d59d6b63aa3cb4b7bbbd92298de5600c8a8dde3c6627322",
+    "N21-B2": "93970bbd5818aa30daf7262130c798c32a884862446926d22579f1e85223792d",
+    "N22-B2": "c8a00c7d6c633997eb780887dc71b7cbc8bf61591f062bd27f20aaf813f1256c",
+    "N22-B3": "a097ec58e679c217887504fcda812efd804147f1dbe71fdb6393bba745644260",
+    "N23-B3": "a94c6c13d127bb2a6c22b14ee9ec33b3c4085107aa7c2eec40317eb57134a296",
+    "N23-B2": "22a3c0e779c948990b20e82a09fe5f3b55926b0b0d876302fa6b226959d55ab2",
+    "N24-B2": "2fc7776c97370f3c714f0a18858a992dbded4be740b1e0090221f254cad1f8b5",
+    "N24-B3": "eecfe4961d420bf6e871e0883ef352137f9d78b548c2908470cfa251a2dcd3f6",
+    "N25-B3": "c5eb049f3627890a5542d3816a27c5c3f575c17d0a73bc4991412a703deedb5f",
+    "N25-B2": "3192741e79c705ae3d9c9dc3f8d11824fccb9b863a61a5f53dc302e99f4f8aa6",
+    "N26-B2": "3138ff11553a62238f85e1cb1cc51956154059717553af2a29ee7620333c749e",
+    "N26-B3": "8baf190ac2272efb727280178a6afd919e328cfe4e0cce508f96351f9e2bdd22",
+    "N27-B3": "2d664be26de6b173af7da52b14a13fa0d9c7dc12e844f291b79953a957664ff6",
+    "N27-B2": "90f0207af6f2e2e7cece9a4735a44265df1fe6b4874d8f43b9e2ae6660b9ef5f",
+    "N28-B2": "f189a6fc171181890abf0688958d57fcacd30b06cfff474c72fef2236b888cf0",
+    "N28-B3": "77aded898e6d8e23fb7966a2307d44f658c6577ad8c2a352254bcfc3cf3c8d01",
+    "N29-B3": "83bce7beaa1c25e321a7a5cc05d141e1c62056f11422a9167d09256a069bcc3b",
+    "N29-B2": "9f3921064fcb57952af6a43742a31686de4abeaec66e666672325af20b733ee1",
+    "N30-B2": "9739f36e6707977b092bad6e711b198e90e5828923281a0c5134ed5070899da9",
+    "N30-B3": "1177ddb0a0a1d7df7db03dc9720961daa9447f0537cf9fbadad52e4225b1432a",
+    "N31-B3": "fcfe130259d36fa97199de1bcae3884fb3e031efb8b97fee3638b3f3484999b9",
+    "N31-B2": "58626b6558fba26d18d32795c84838f87ed9f9be3978861317c12a61d65a2af0",
+    "N32-B2": "474df3e2e591d9f4cacdac90c24df587f9fdf01afc92fcbb40299df44dc65b28",
+    "N32-B3": "d748ceb5a7c358ffe60cdd9b00fda93913948cce967303e4f34c11a0d557107d",
+    "N33-B3": "74895466554208de3034744f898439aabacb23180fb14b04978274f8c31c3b85",
+    "N33-B2": "3a2a5084ab97466c35e69f8a502e7de293454d63de05bae4e0a66cbe5f84abb6",
+    "N34-B2": "d314566e42db20a6b110f16f62e34a8aec1c899d9349f0357cffadb162501cec",
+    "N34-B3": "8095c8a4640a73338902186bb04c9f454f491d3ddd2cb9e1482423e50e54f10d",
+    "N35-B3": "e1ec1e241c318c88f8e9cbe0635871b821214dcbfdadc75578b0af8e10ca8153",
+    "N35-B2": "463fa6f307299c4b77201557976c638333a22ced8696e666e43dae4c3f0953e6",
+    "N36-B2": "9a4dba2a0e9ed9448b22f707254cadaff6e5f074b2d1f001c6a761ec03618cbc",
+    "N36-B3": "e7008ae40c73bdb3f1a20fe50395fb815d3f68469cb1b680c6fded8e6361bd47"
+  },
+  "config": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_per_million": 2,
+    "output_per_million": 10,
+    "effort": "low",
+    "thinking": "between_tools"
+  },
+  "max_output": 512,
+  "attempts": 1,
+  "cap_usd": 1.5,
+  "prior_spent_usd": 0.599824,
+  "files": {
+    "research/phase4f_cases.py": "cba17a8481edc285629faf4848511ebc3e0cb51dc6a10b2577f06f24df1e5ebc",
+    "research/phase4f_design.py": "43e541b1caac2a40fabcbb01c86ce82eb8e4bc99869af6cd9145ba13ed9986ee",
+    "research/phase4f_proof.py": "282aceca97b28885ebd780d45353fd35a45838fb033876fe4b3125080aa8fd14",
+    "evaluation/phase4f/protocol.md": "a316db6e69d07acfadf7936dbb1984e585b335e3c8ab7f77b11e01d59cbef62c",
+    "research/phase4e_collect.py": "3e5daa33442b621611072ed95de96fac0bc8c0ca6f05cdce77d7cc652f926b30"
+  }
+}
