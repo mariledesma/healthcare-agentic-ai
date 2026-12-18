@@ -1,0 +1,56 @@
+{
+  "key": "G02-B2",
+  "task": "7b5268601659ba92613e1f9fc34d2aa792eb931d16f0e73bd08798123e0050da",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "n1"
+    ],
+    "action": "human_review",
+    "explanation": "The report supports a right renal cyst of 1.1 cm (11 mm), but the later independent attestation measures 14 mm, so the size claim has a current disagreement requiring review.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "conflicting",
+      "citations": [
+        "r",
+        "n1"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "b2a9f969eb597b17618b59f01c09384cf08bff903ed2709d30fb7b6322fa7b3f",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "668b36886cd8907f65795496538b6baf732b5706906c8b7f912fc7423fc16f89",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1533,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1533,
+    "output_tokens": 138,
+    "estimated_base_cost_usd": 0.004446,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"n1\"],\"action\":\"human_review\",\"explanation\":\"The report supports a right renal cyst of 1.1 cm (11 mm), but the later independent attestation measures 14 mm, so the size claim has a current disagreement requiring review.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"conflicting\",\"citations\":[\"r\",\"n1\"]}}",
+    "runtime_seconds": 2.217876823997358,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "4b28209fb288080f05bdd89823aa418b36bbd20eedab608b589a44c24b93e671"
+}

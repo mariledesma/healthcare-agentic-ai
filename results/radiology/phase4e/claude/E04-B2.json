@@ -1,0 +1,47 @@
+{
+  "key": "E04-B2",
+  "task": "071d209bcc6d5ccee81cb4e0d6bcbfd4b6976c72e08699137c1ea28f80daf58b",
+  "status": "valid",
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "plan",
+      "order",
+      "book",
+      "scan"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "Report r identified the finding, followed by recommendation plan, order, booking, and a recorded performed exam (scan) on exam, all linked to r with no opposing sources; no closure is claimed."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "cc95538355bfe6d20ef9d822dc8c406c8c7163828de65bb4f298d06cdb659d07",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "9c882e51ec897429b35959078671827e2bde71942fd8399d91ea757066c0f234",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1587,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1587,
+    "output_tokens": 109,
+    "estimated_base_cost_usd": 0.004264,
+    "raw_response": "{\"state\":\"performed\",\"citations\":[\"r\",\"plan\",\"order\",\"book\",\"scan\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Report r identified the finding, followed by recommendation plan, order, booking, and a recorded performed exam (scan) on exam, all linked to r with no opposing sources; no closure is claimed.\"}",
+    "runtime_seconds": 3.2124010959960287,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "ea2c0997dd3adc4b827e8effaff4144873b4595cf8125b77de35b2403e93cf44"
+}

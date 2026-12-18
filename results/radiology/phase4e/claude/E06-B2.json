@@ -1,0 +1,45 @@
+{
+  "key": "E06-B2",
+  "task": "4245b01b6df9a8af1c159fb4eab2e27fa3cadebc890473488fac5edcaf03a5de",
+  "status": "valid",
+  "output": {
+    "state": "ordered",
+    "citations": [
+      "r",
+      "plan",
+      "req"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "Report r identified the opacity, plan recommended follow-up exam, and req order for exam is linked to r, so the report-recommendation-order chain is complete with no opposing evidence."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "d82339f3ae9a854084a48d006c8bd8ef1c7a108385dfa5487f27c5dad1ade661",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "76e08407903d72bebbf16892313387744b8c6c5d1a3e0bca3a982f85d8bd145f",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1354,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1354,
+    "output_tokens": 101,
+    "estimated_base_cost_usd": 0.003718,
+    "raw_response": "{\"state\":\"ordered\",\"citations\":[\"r\",\"plan\",\"req\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Report r identified the opacity, plan recommended follow-up exam, and req order for exam is linked to r, so the report-recommendation-order chain is complete with no opposing evidence.\"}",
+    "runtime_seconds": 2.8922864880005363,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "7504a4754c211d141cbee490adb4879d16cbd89fcab4076489c5155907e81fa6"
+}

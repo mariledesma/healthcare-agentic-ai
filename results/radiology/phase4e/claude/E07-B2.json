@@ -1,0 +1,46 @@
+{
+  "key": "E07-B2",
+  "task": "f15bce23cb47c9658fb6dd907bb6ae7190bec76ff90812b9c2d7b0d57c0fd6ca",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "attending",
+      "advice",
+      "defer"
+    ],
+    "evidence": "insufficient",
+    "action": "human_review",
+    "explanation": "Closure lacks acknowledgment, review, resolution, and signed closure events; a clinician's documented decision against further testing (defer) must be reviewed by a human, not auto-closed."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "40ea65c046666cb0881b37b53026747efa2405dd6e957ecdc6477e7896d05001",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "3961c5e1f24aa4b4ab7455dae6c8fd5d8629da240b8ad6df4f559a7c52f29c01",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1494,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1494,
+    "output_tokens": 109,
+    "estimated_base_cost_usd": 0.004078,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"attending\",\"advice\",\"defer\"],\"evidence\":\"insufficient\",\"action\":\"human_review\",\"explanation\":\"Closure lacks acknowledgment, review, resolution, and signed closure events; a clinician's documented decision against further testing (defer) must be reviewed by a human, not auto-closed.\"}",
+    "runtime_seconds": 4.972991892995196,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "e6f9a5cb8bcf9875797edff241538fedd80d8b3d82735532aea079eb6676608e"
+}

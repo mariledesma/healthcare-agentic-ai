@@ -1,0 +1,54 @@
+{
+  "key": "G06-B3",
+  "task": "a8a72ede9b61aca26ed69b379ea74b8a33cd9c7ab75d3f1c5c0aa27842d1d448",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "a3"
+    ],
+    "action": "accept",
+    "explanation": "The final reread a3 supersedes the left-side correction a2 and states a right adrenal mass identified at 13 mm, supporting both claims for the identified state.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "a3"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "a3"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "676a52ac416dba448c0bb8050b7d062c0d29f831101af736244c91a81c486d7c",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "8c182eb7ca850892519af76f1d8bc6daa7ad53941f468dffee37433da19f543a",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1715,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1715,
+    "output_tokens": 125,
+    "estimated_base_cost_usd": 0.00468,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"a3\"],\"action\":\"accept\",\"explanation\":\"The final reread a3 supersedes the left-side correction a2 and states a right adrenal mass identified at 13 mm, supporting both claims for the identified state.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"a3\"]},\"second\":{\"evidence\":\"supported\",\"citations\":[\"a3\"]}}",
+    "runtime_seconds": 2.793234189011855,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "7a556c4bf1f09f3bce979ca3bfb760c7192fae10cc959335d2401444863c31f4"
+}

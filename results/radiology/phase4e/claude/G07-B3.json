@@ -1,0 +1,54 @@
+{
+  "key": "G07-B3",
+  "task": "de9dcba02c88697650181e73f81b8e9b6073b584bf496208ad69d49bad1dafb1",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "reject",
+    "explanation": "Report r confirms oblique images were obtained but explicitly states no pulmonary nodule is seen, contradicting the nodule claim and the identified transition.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "contradicted",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "9bd7a9390b11f8832036968a71267f71bbe5abd706e15465558ba2b620eac8bc",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "e2d5b1bc9b799cea94c27d3d4568e7c88216505957c9b77359c221d102034101",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1415,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1415,
+    "output_tokens": 123,
+    "estimated_base_cost_usd": 0.00406,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"action\":\"reject\",\"explanation\":\"Report r confirms oblique images were obtained but explicitly states no pulmonary nodule is seen, contradicting the nodule claim and the identified transition.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"contradicted\",\"citations\":[\"r\"]}}",
+    "runtime_seconds": 2.416023794998182,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "fadc7f505bdbc3a30c1983aeca3c82f6803f881ab2abefa87cedd8dd509d199f"
+}

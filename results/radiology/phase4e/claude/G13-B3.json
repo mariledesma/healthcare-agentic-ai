@@ -1,0 +1,46 @@
+{
+  "key": "G13-B3",
+  "task": "a8f324988ea8e3d5865849c2fe34f271a524e8637c6ddbe4f96ccb6f4be9f518",
+  "status": "valid",
+  "output": {
+    "state": "scheduled",
+    "citations": [
+      "r",
+      "plan",
+      "req",
+      "appt"
+    ],
+    "evidence": "insufficient",
+    "action": "reject",
+    "explanation": "Events r, plan, req and appt support only identification, recommendation, order and scheduling; no event shows the exam was performed, so the performed transition is invalid and rejected."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "7c25851a727baa6af12908c686791b6ca05ee4e9b7b7274aef6467db7ef05919",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "9817a647207e4159e6cc3a3fb2fa19eda72000d435c0aed86daca6d7f6d4cab5",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1507,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1507,
+    "output_tokens": 103,
+    "estimated_base_cost_usd": 0.004044,
+    "raw_response": "{\"state\":\"scheduled\",\"citations\":[\"r\",\"plan\",\"req\",\"appt\"],\"evidence\":\"insufficient\",\"action\":\"reject\",\"explanation\":\"Events r, plan, req and appt support only identification, recommendation, order and scheduling; no event shows the exam was performed, so the performed transition is invalid and rejected.\"}",
+    "runtime_seconds": 2.716216936998535,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "c1e08724ac8feb0d5687d8cc48f2dc903d2a21698f1035b74ecad056c54a1633"
+}

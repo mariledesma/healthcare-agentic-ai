@@ -1,0 +1,49 @@
+{
+  "key": "G24-B3",
+  "task": "ad4b88f7640331b26f356c5a2e0260782eeb3efed9ca06d013f0b7cb2e24b21b",
+  "status": "valid",
+  "output": {
+    "state": "reviewed",
+    "citations": [
+      "r",
+      "service",
+      "suggest",
+      "request",
+      "study",
+      "notice",
+      "review"
+    ],
+    "evidence": "supported",
+    "action": "human_review",
+    "explanation": "Chain report, assignment, recommendation, order, performance, acknowledgment, review is present, but acknowledgment was recorded (05-13) after the review (05-10) despite occurring earlier, a timing discrepancy requiring human review."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "eb3d2df469020445300548de1dbd7e10fa000c6e5dd2f0d2a65a8e4884362d68",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "5cbd25ac5ccb66a0c44415d38ff1868e4b49727a5592ed8d0e08651f2534fa54",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1943,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1943,
+    "output_tokens": 132,
+    "estimated_base_cost_usd": 0.005206,
+    "raw_response": "{\"state\":\"reviewed\",\"citations\":[\"r\",\"service\",\"suggest\",\"request\",\"study\",\"notice\",\"review\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"Chain report, assignment, recommendation, order, performance, acknowledgment, review is present, but acknowledgment was recorded (05-13) after the review (05-10) despite occurring earlier, a timing discrepancy requiring human review.\"}",
+    "runtime_seconds": 2.054168957998627,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "42f9162201730e7a822b2a352b3ee74837bbb5cef0434ef9ee34caed08392eaf"
+}

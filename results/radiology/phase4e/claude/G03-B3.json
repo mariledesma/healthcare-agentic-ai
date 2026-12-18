@@ -1,0 +1,54 @@
+{
+  "key": "G03-B3",
+  "task": "bc4c609825d964359cc4371f5f57f2a0f36fd0e8153ad3b8a1ce8adcf42029ed",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "Report r states a splenic focus is present with sharply defined borders, supporting both claims; no opposing sources exist, and a report identifying the finding is the valid transition.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "25031874a52cd8e18e4a6e1421dc533ccfe31be9ee30ae3615b1986a719a0095",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "12bf8d31bccc16418be542d4378e6c6cb9d035f3b9f9c49ce5589506b9d4e37d",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1416,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1416,
+    "output_tokens": 124,
+    "estimated_base_cost_usd": 0.004072,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"action\":\"accept\",\"explanation\":\"Report r states a splenic focus is present with sharply defined borders, supporting both claims; no opposing sources exist, and a report identifying the finding is the valid transition.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"supported\",\"citations\":[\"r\"]}}",
+    "runtime_seconds": 2.5685963540017838,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "f7331d483603a0e8b3838e723c39b65a90f53a7473b22b98b91f00ad9c425dbc"
+}

@@ -1,0 +1,47 @@
+{
+  "key": "G20-B2",
+  "task": "87ea30476d9b4b91254334ce6c90c20410eea266a2063b2c618d7c0c5eef3d65",
+  "status": "valid",
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "recB",
+      "ordB",
+      "slotB",
+      "scanB"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "Report r identifies the finding; replacement recommendation recB led to order ordB for exam Y, scheduled in slotB and performed in scanB; the earlier recA/ordA/slotA/cancelA chain for exam X is superseded and unrelated."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "1311efdee53369318c01ac846969de9b51611d4ca8d5d493f73a907ecc2a33d1",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "f7f8e6a409dab3489e363673540397c05bba880183883b2eddb9b9e1b6a00927",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2122,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2122,
+    "output_tokens": 134,
+    "estimated_base_cost_usd": 0.005584,
+    "raw_response": "{\"state\":\"performed\",\"citations\":[\"r\",\"recB\",\"ordB\",\"slotB\",\"scanB\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Report r identifies the finding; replacement recommendation recB led to order ordB for exam Y, scheduled in slotB and performed in scanB; the earlier recA/ordA/slotA/cancelA chain for exam X is superseded and unrelated.\"}",
+    "runtime_seconds": 2.6699230689991964,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "a60522bf4dd6c541007e151162161c2b260672b9ffe93095aeee74ab624ddead"
+}

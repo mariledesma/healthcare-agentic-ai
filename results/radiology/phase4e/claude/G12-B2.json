@@ -1,0 +1,55 @@
+{
+  "key": "G12-B2",
+  "task": "a345ac4842a958bd2f389c2567f0ab18c2c98d315740883bbfcd7f79784d644d",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "interval"
+    ],
+    "action": "reject",
+    "explanation": "Report r supports a rounded lung opacity, but later attestation interval says it is smaller, explicitly contradicting the claim that it has increased.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "contradicted",
+      "citations": [
+        "interval"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "f393ea66cf326bb91a76ee00ef68b7f0b52a094fb0a84c4acfd7d8fa48ca5d19",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "bb4541c84b9075488faeb7dbc0d8626c63ec2be3e19f8c13a5d13c902483a5eb",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1513,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1513,
+    "output_tokens": 123,
+    "estimated_base_cost_usd": 0.004256,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"interval\"],\"action\":\"reject\",\"explanation\":\"Report r supports a rounded lung opacity, but later attestation interval says it is smaller, explicitly contradicting the claim that it has increased.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"contradicted\",\"citations\":[\"interval\"]}}",
+    "runtime_seconds": 1.9503562879981473,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "6eb54544df8b50f6543e3dbdd338d02849b39c2307aab58200267595581052dc"
+}

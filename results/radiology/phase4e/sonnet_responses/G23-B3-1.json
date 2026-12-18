@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8o1LqmQxYN6c5uNUWH8",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"state\":\"reviewed\",\"citations\":[\"r\",\"service\",\"suggest\",\"request\",\"study\",\"review\",\"notice\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"Chain report, assignment, recommendation, order, performance and clinician review (occurred 05-08, recorded 05-10) is supported, but acknowledgment occurred 05-09 after review (recorded 05-13), a sequence/timing anomaly needing human review.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1943,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 141,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

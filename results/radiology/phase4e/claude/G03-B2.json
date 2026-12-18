@@ -1,0 +1,54 @@
+{
+  "key": "G03-B2",
+  "task": "650fe83241e8f2b85096f0af58b2318fdfdd85877d46dca39a03788d78f497b7",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "Report r (recorded before cutoff, no opposing sources) states a splenic focus is present with sharply defined borders, supporting both claims and the identified state.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "a73658823017056c4b438669805edea49c7f8f375e2f25e206e5e9032e920f54",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "487c85d669d61fb3411b6206ca14eb253408e094c150930bb17bf5fb746edaba",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1391,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1391,
+    "output_tokens": 121,
+    "estimated_base_cost_usd": 0.003992,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"action\":\"accept\",\"explanation\":\"Report r (recorded before cutoff, no opposing sources) states a splenic focus is present with sharply defined borders, supporting both claims and the identified state.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"supported\",\"citations\":[\"r\"]}}",
+    "runtime_seconds": 2.226930000993889,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "586064536ef6734005c948e5092078a527e9e7fa40f143ef708f2e020164c54c"
+}

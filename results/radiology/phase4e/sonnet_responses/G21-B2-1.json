@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8nzdmis2snrd2MnqQK8",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"state\":\"resolved\",\"citations\":[\"amended\",\"owner2\",\"adv2\",\"ord2\",\"image2\",\"ack2\",\"read2\",\"res2\"],\"evidence\":\"supported\",\"action\":\"reject\",\"explanation\":\"The amended report chain through resolution res2 is supported, but no signed closure authorization exists for the amended report; old_auth applies only to the superseded report, so closed is an invalid transition.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2618,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 123,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

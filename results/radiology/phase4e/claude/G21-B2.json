@@ -1,0 +1,50 @@
+{
+  "key": "G21-B2",
+  "task": "bb817d37235a2a94574135f91c93967b40675a9cfbe54ba883ff51f851dd629a",
+  "status": "valid",
+  "output": {
+    "state": "resolved",
+    "citations": [
+      "amended",
+      "owner2",
+      "adv2",
+      "ord2",
+      "image2",
+      "ack2",
+      "read2",
+      "res2"
+    ],
+    "evidence": "supported",
+    "action": "reject",
+    "explanation": "The amended report chain through resolution res2 is supported, but no signed closure authorization exists for the amended report; old_auth applies only to the superseded report, so closed is an invalid transition."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "a4c526ab676cc43bfe4647a1148cc0ce2de54832cc1fb74af5c2ef66dca7cc72",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "936ce892b3c333a664185eae17af3978acc84e31d33665302e7bee194925e150",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2618,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2618,
+    "output_tokens": 123,
+    "estimated_base_cost_usd": 0.006466,
+    "raw_response": "{\"state\":\"resolved\",\"citations\":[\"amended\",\"owner2\",\"adv2\",\"ord2\",\"image2\",\"ack2\",\"read2\",\"res2\"],\"evidence\":\"supported\",\"action\":\"reject\",\"explanation\":\"The amended report chain through resolution res2 is supported, but no signed closure authorization exists for the amended report; old_auth applies only to the superseded report, so closed is an invalid transition.\"}",
+    "runtime_seconds": 4.174338148004608,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "c137b883c655cfe214e132ddfcefd0fb20ddcfc9484a60a561eb02e4f8bf0b96"
+}

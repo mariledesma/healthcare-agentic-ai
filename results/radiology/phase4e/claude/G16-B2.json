@@ -1,0 +1,50 @@
+{
+  "key": "G16-B2",
+  "task": "93804e856867ce7bf7cd3ab7392aa6d02a86ae16de121195e1eb2356839a43ca",
+  "status": "valid",
+  "output": {
+    "state": "reviewed",
+    "citations": [
+      "r",
+      "lead",
+      "advice",
+      "order",
+      "takeover",
+      "import",
+      "receipt",
+      "interpret"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "Report r identified the finding; recommendation, order, takeover by radiologist p2, external confirmation import (archive-Q) as acquisition, acknowledgment, and linked review are all documented in sequence, with no opposing evidence."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "f45e060ee78f9c07587cb40c5e9cae8eced451f7eaf78a3bac8d7bdff4eae25c",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "ab5c122091748712a6d39ddaa033d8d99f3b4e93aaa3d78d0b18b5711703e2d3",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2058,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2058,
+    "output_tokens": 136,
+    "estimated_base_cost_usd": 0.005476,
+    "raw_response": "{\"state\":\"reviewed\",\"citations\":[\"r\",\"lead\",\"advice\",\"order\",\"takeover\",\"import\",\"receipt\",\"interpret\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Report r identified the finding; recommendation, order, takeover by radiologist p2, external confirmation import (archive-Q) as acquisition, acknowledgment, and linked review are all documented in sequence, with no opposing evidence.\"}",
+    "runtime_seconds": 2.096646823993069,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "d232c62872782699392542b9f28c5845c761ba258651b017db6c5849122db418"
+}
