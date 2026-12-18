@@ -6,6 +6,10 @@ This branch studies whether structured, temporal evidence permits an agent's pro
 
 ## Current research checkpoint
 
+[Phase 4e timing and component experiments](docs/phase4e_results.md) separate proof at signoff from routing. The [official protocol draft](evaluation/phase4e/official_draft.md) keeps the reserve sealed.
+
+[Phase 4d local generalization study](docs/phase4d_generalization.md) preserves the frozen verifier, 12 new paired histories, all 24 local attempts and their provisional explanation audit.
+
 [Phase 4c results and reproduction](docs/phase4c_results.md) cover claim-level evidence, report amendments and the evidence available at signoff. The local-only development endpoint is `POST /radiology/v6/assess`. Twelve new MedGemma calls and offline replay of both Pilot D archives are preserved.
 
 ## Prior model comparison

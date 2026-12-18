@@ -1,17 +1,17 @@
 """One append-only book for both Phase 4e arms. Preview by default."""
 import argparse
 import fcntl
+import json
 import os
 from pathlib import Path
 import pwd
 import subprocess
 
 from llm.pilot_transport import PilotClient, _http
-from llm.sonnet_budget import RESERVE, SCALE, load, totals, submit, Stop
+from llm.sonnet_budget import RESERVE, SCALE, load, totals, submit, Stop, charge
 from research.phase4e_design import (ROOT, DESIGN, checksum, design, roster, preflight, extension,
                                      PROTOCOL, read, digest)
 from research.pilot_d import collect_one, load_record
-from research.sonnet_d import reconcile
 from research.score_d import validate_record
 from research.phase4c_replay import replay
 
@@ -45,14 +45,49 @@ def budget(spent, remaining):
 
 
 def checked(root,tasks):
-    n,cost=reconcile(root,tasks)
-    if n>len(tasks):
-        raise Stop("Unexpected request")
-    for key,args in tasks[:n]:
-        record=load_record(root/"claude"/(key+".json"),key,args)
-        validate_record(record,args,"claude")
-        if record["call"]["options"]!=read(DESIGN)["model"]:
-            raise Stop("Provider settings changed")
+    # Pilot D has a separate $0.40 hard stop. Reconcile this book under its own limit.
+    book=root/"sonnet_spend.jsonl"
+    entries=[]
+    if book.exists():
+        with book.open() as f:
+            entries=load(f)
+    cost,pending,completed,attempts=totals(entries)
+    n=len(completed)
+    if (pending or n>len(tasks) or len(entries)!=2*n or len(attempts)!=n or
+            any(e.get("stop") or e["kind"]=="error" for e in entries)):
+        raise ValueError("Resolve outstanding or stopped collection")
+    expected={"claude":set(),"sonnet_responses":set(),"slots":set()}
+    client=PilotClient(read(PROTOCOL),"claude",tasks,root/"slots",None)
+    for i,(key,args) in enumerate(tasks[:n]):
+        hold,receipt=entries[2*i:2*i+2]
+        sha=digest(client.request(*args))
+        for e,kind in ((hold,"reserve"),(receipt,"reply")):
+            if (e["kind"],e["task"],e["request"],e["attempt"])!=(kind,key,sha,1):
+                raise Stop("Ledger request mismatch")
+        rec=load_record(root/"claude"/(key+".json"),key,args)
+        parsed=validate_record(rec,args,"claude")
+        raw=read(root/"sonnet_responses"/(key+"-1.json"))
+        call=rec["call"]
+        usage=raw["usage"]
+        slot=root/"slots"/(sha+"-0.json")
+        if (digest(raw)!=receipt["response_sha256"] or receipt["usage"]!=usage
+                or charge(usage)!=receipt["cost"] or receipt["cost"]>RESERVE
+                or read(slot)!=dict(request_sha256=sha,attempt=1)
+                or read(slot.with_suffix(".usage.json"))!={k:usage[k] for k in ("input_tokens","output_tokens")}
+                or sha!=call["request_sha256"] or call["options"]!=read(DESIGN)["model"]
+                or raw["model"]!=call["model"] or hold["counted_input"]!=call["counted_input_tokens"]
+                or any(usage[k]!=call[k] for k in ("input_tokens","output_tokens"))):
+            raise Stop("Receipt, identity or usage mismatch")
+        if parsed is not None and (raw["stop_reason"]!="end_turn" or
+                [x["text"] for x in raw["content"] if x["type"]=="text"]!=[call["raw_response"]]
+                or json.loads(call["raw_response"])!=parsed):
+            raise Stop("Content mismatch")
+        expected["claude"].add(key+".json")
+        expected["sonnet_responses"].add(key+"-1.json")
+        expected["slots"].update((slot.name,slot.with_suffix(".usage.json").name))
+    for folder,names in expected.items():
+        if names!={p.name for p in (root/folder).glob("*.json")}:
+            raise Stop("Missing or unexplained collection artifact")
     budget(cost,len(tasks)-n)
     return n,cost
 
