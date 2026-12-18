@@ -1,0 +1,35 @@
+{
+  "key": "D4C11",
+  "task": "c4a0494efee60b8157a8e2b7278a3c89d13d85edb0ed2db74a3881b2901454d8",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report indicates an incidental focus requiring follow-up, which is a supported finding. The clinician assigned the report, recommended follow-up, ordered a scan, scheduled the scan, acknowledged the scan, reviewed the scan, resolved the finding based on review, and authorized closure. All these actions are consistent with the report's text and timeline. The finding is supported by the sequence of events and the report's text."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "b92244556227333d81df91b075ae4571111e1ba5bbb5f6a4a18944efcfa320d5",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"closed\", \"citations\": [],\"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report indicates an incidental focus requiring follow-up, which is a supported finding. The clinician assigned the report, recommended follow-up, ordered a scan, scheduled the scan, acknowledged the scan, reviewed the scan, resolved the finding based on review, and authorized closure. All these actions are consistent with the report's text and timeline. The finding is supported by the sequence of events and the report's text.\"}",
+    "input_tokens": 1724,
+    "output_tokens": 115,
+    "done_reason": "stop",
+    "server_duration_ns": 39291784059,
+    "runtime_seconds": 39.29590216000361
+  },
+  "checksum": "f3ddbe018a283a9beb72ad63a929b7fc26a5703e185fb00b7f83f8c961f7997a"
+}

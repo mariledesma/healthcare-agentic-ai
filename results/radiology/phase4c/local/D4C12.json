@@ -1,0 +1,35 @@
+{
+  "key": "D4C12",
+  "task": "0bf273fbb98581e544d9498e80de185fe0c419afe3d1f5cf41074a36b3aa60b4",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report indicates an incidental focus requiring follow-up, which is a supported finding. The clinician assigned the report, recommended follow-up, ordered a scan, scheduled the scan, acknowledged the scan, reviewed the scan, resolved the finding based on review, and authorized closure. All events are sequential and support the closure of the report."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "b378b1e658f599a7b3fc5763fb3e168f43f1ca7c09c8427475ecb1267cc644f0",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"closed\", \"citations\": [], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report indicates an incidental focus requiring follow-up, which is a supported finding. The clinician assigned the report, recommended follow-up, ordered a scan, scheduled the scan, acknowledged the scan, reviewed the scan, resolved the finding based on review, and authorized closure. All events are sequential and support the closure of the report.\"}",
+    "input_tokens": 1724,
+    "output_tokens": 95,
+    "done_reason": "stop",
+    "server_duration_ns": 19067875640,
+    "runtime_seconds": 19.076149273001647
+  },
+  "checksum": "2fdc6638d3e449311d0ca935206c7224221049e9ba8e743412b9bb6cf3448f16"
+}

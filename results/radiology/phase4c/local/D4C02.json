@@ -1,0 +1,49 @@
+{
+  "key": "D4C02",
+  "task": "8eefef9d1adc7909e710c6f8d9a0d0b6cc95edd6f358bac9b5f995bfa537d47b",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "log"
+    ],
+    "action": "reject",
+    "explanation": "The claim 'Contrast was used.' is contradicted by the log entry 'Sagittal images were not obtained.' which implies contrast was not used for the sagittal images.",
+    "first": {
+      "evidence": "contradicted",
+      "citations": [
+        "log"
+      ]
+    },
+    "second": {
+      "evidence": "insufficient",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "b62d76da5ef7019bcd0fa035f85de8d6a957073af5f31c9220e0d331e1ae2f6a",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\", \"log\"], \"action\": \"reject\", \"explanation\": \"The claim 'Contrast was used.' is contradicted by the log entry 'Sagittal images were not obtained.' which implies contrast was not used for the sagittal images.\", \"first\": {\"evidence\": \"contradicted\", \"citations\": [\"log\"]}, \"second\": {\"evidence\": \"insufficient\", \"citations\": [\"r\"]}}",
+    "input_tokens": 621,
+    "output_tokens": 94,
+    "done_reason": "stop",
+    "server_duration_ns": 18192341546,
+    "runtime_seconds": 18.200894802997936
+  },
+  "checksum": "9b59a8f0ca7980f461765491dcc61a8dd3467b0e74f8d5c530113c57d3b6136a"
+}
