@@ -4,7 +4,29 @@ Working paper: **Evidence-Grounded Governance of Agentic AI for Closed-Loop Mana
 
 This branch studies whether structured, temporal evidence permits an agent's proposed workflow state. The implementation combines a bounded deterministic controller with local model generation and model-assisted semantic checks. It is a research prototype, not a clinically validated tracker. It accepts independently synthetic records only and executes no clinical actions.
 
-## Research checkpoint
+## Current research checkpoint
+
+[Phase 4e Sonnet comparison](docs/phase4e_results.md) preserves 64 new generations, matched local results and controlled proof-at-signoff experiments. Paid collection is closed. The [official protocol draft](evaluation/phase4e/official_draft.md) keeps the reserve sealed.
+
+[Phase 4d local generalization study](docs/phase4d_generalization.md) preserves the frozen verifier, 12 new paired histories, all 24 local attempts and their provisional explanation audit.
+
+[Phase 4c results and reproduction](docs/phase4c_results.md) cover claim-level evidence, report amendments and the evidence available at signoff. The local-only development endpoint is `POST /radiology/v6/assess`. Twelve new MedGemma calls and offline replay of both Pilot D archives are preserved.
+
+## Prior model comparison
+
+[Pilot D comparison](docs/pilot_d_comparison.md) records 20 Sonnet generations, 15 matched MedGemma responses, governance tradeoffs and the receipt audit. Paid collection is closed. Use the offline commands in that report for replay.
+
+[Phase 4 local results](docs/phase4b_results.md) and the [original protocol](docs/pilot_d_protocol.md) describe the baseline and the new workflow. Use `POST /radiology/v5/assess` for a synthetic case, proposal and claims list of length zero or two.
+
+## Prior local checkpoint
+
+[Phase 4 local results](docs/phase4_local.md) cover state-specific citations, report advice and tracking events, parallel exams and policy precedence. Use `POST /radiology/v4/verify-patient` for this development version. The original pilot remains available for exact replay.
+
+## Phase 3 baseline
+
+See the [20-scenario MedGemma pilot results](docs/pilot_c_results.md) and [reproduction and Claude operating protocol](docs/pilot_c_protocol.md). The archived run includes failed attempts. The new `POST /radiology/v3/verify-patient` research endpoint accepts a synthetic v2 case and a list of proposals. It scopes evidence to each finding. The [completed Sonnet pilot](docs/sonnet_pilot_results.md) includes matched replay, spending and the observed costs of withholding correct state labels. Paid collection is closed.
+
+## Earlier research checkpoint
 
 Read the [research progress report](docs/research_progress.md) for the recovered experiment, explanation audit, temporal ablations, pilot limitations and proposed research distinction. The original verifier and its holdout remain reproducible. The separate `POST /radiology/v2/verify` research route accepts a synthetic version 2 case and a proposal. An optional atomic `claim` triggers local evidence interpretation. The study roster is server-side. The endpoint performs no clinical actions.
 

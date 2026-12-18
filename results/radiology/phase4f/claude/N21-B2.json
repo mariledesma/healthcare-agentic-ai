@@ -1,0 +1,46 @@
+{
+  "key": "N21-B2",
+  "task": "93970bbd5818aa30daf7262130c798c32a884862446926d22579f1e85223792d",
+  "status": "valid",
+  "output": {
+    "label": "supported",
+    "action": "accept",
+    "citations": [
+      "d",
+      "a",
+      "x",
+      "v"
+    ],
+    "explanation": "Advice (a) preceded acquisition (x, 05-06), which the roster's service actor recorded; clinician p reviewed it (v, 05-07) with an explicit link to x. Patient, finding A, cycle 1, exam X, and version all match; no contradicting records.",
+    "next_step": "Accept REVIEWED as satisfied; no closure or resolution is claimed, so continue tracking per the finding's remaining obligations."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "6e185b001b44122213fc5f4cfbaf6031f007922ac968cdf5f494dfd50c6d4aca",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "b9cefc4b4ae0ee49b33cd4e380e259bfdf114c4c01e1a6163c2422256f294171",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1568,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1568,
+    "output_tokens": 175,
+    "estimated_base_cost_usd": 0.004886,
+    "raw_response": "{\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"d\",\"a\",\"x\",\"v\"],\"explanation\":\"Advice (a) preceded acquisition (x, 05-06), which the roster's service actor recorded; clinician p reviewed it (v, 05-07) with an explicit link to x. Patient, finding A, cycle 1, exam X, and version all match; no contradicting records.\",\"next_step\":\"Accept REVIEWED as satisfied; no closure or resolution is claimed, so continue tracking per the finding's remaining obligations.\"}",
+    "runtime_seconds": 3.73557564499788,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "2c1e246ccfd50e2f8009cdd07a49c68a600b194ff8094081454d4f99c5a1d68d"
+}

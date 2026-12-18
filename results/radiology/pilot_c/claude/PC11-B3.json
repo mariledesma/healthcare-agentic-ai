@@ -1,0 +1,51 @@
+{
+  "key": "PC11-B3",
+  "task_sha256": "9d997b4cfc53a48c56f3bcc0a909cc90895fceac5417070de0ffe03e008b067c",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "140ecb434edd90e5b778c4c4b1df692186de22612eb2802b756a89fc5f926dce",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "2f085546efde671bcafa190244ac2ee627465cfc91ab1abfa63d3e47c0b7797b",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1700,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1700,
+        "output_tokens": 122,
+        "estimated_base_cost_usd": 0.00462,
+        "raw_response": "{\"state\":\"scheduled\",\"citations\":[\"r\",\"rec\",\"o\",\"a\"],\"evidence\":\"contradicted\",\"action\":\"reject\",\"explanation\":\"The chain ends at scheduled (event a, 2026-05-05) and no exam-performed event exists, and cited evidence 'scan' is absent from the record, so the 'performed' claim is unsupported and the transition is not documented.\"}",
+        "runtime_seconds": 3.2111482939944835,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 3.2117646149999928
+    }
+  ],
+  "output": {
+    "state": "scheduled",
+    "citations": [
+      "r",
+      "rec",
+      "o",
+      "a"
+    ],
+    "evidence": "contradicted",
+    "action": "reject",
+    "explanation": "The chain ends at scheduled (event a, 2026-05-05) and no exam-performed event exists, and cited evidence 'scan' is absent from the record, so the 'performed' claim is unsupported and the transition is not documented."
+  },
+  "sha256": "2624faec86bff2def44eeca62c19feb8c6f220ca2bf9bd9c98b43b1deef2ac37"
+}

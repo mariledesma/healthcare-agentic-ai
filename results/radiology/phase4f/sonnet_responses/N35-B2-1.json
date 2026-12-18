@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pYYH5YuKysVMQeRb8y",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"a\",\"o\",\"x\"],\"explanation\":\"Advice (a) exists and an order (o) followed, but the acquisition record (x) is for exam Y, not exam X, and is not shown as the advised follow-up; no matching performance is recorded.\",\"next_step\":\"Obtain records confirming the advised follow-up was performed for exam X, cycle 1, or confirm whether exam Y is the intended follow-up exam.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1455,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 155,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

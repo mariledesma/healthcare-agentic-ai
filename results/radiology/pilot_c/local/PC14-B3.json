@@ -1,0 +1,47 @@
+{
+  "key": "PC14-B3",
+  "task_sha256": "cb093e532a2d15aeb12c6293746f5535d2d0981ce58e1da86e994ef694b26d89",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "9668903520ed0c698749aa0c9cc358772b143b5e6cc07e422822d4e450cc66e8",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"scheduled\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\", \"cancel\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report (r) was assigned (own) to the clinician (p1), recommended (rec) for further investigation, ordered (o) for an examination, scheduled (a) for the examination, and finally canceled (cancel) the examination. The final documented state is scheduled.\"}",
+        "input_tokens": 1149,
+        "output_tokens": 105,
+        "done_reason": "stop",
+        "server_duration_ns": 12009665965,
+        "runtime_seconds": 12.01673969800322
+      },
+      "seconds": 12.016861915995833
+    }
+  ],
+  "output": {
+    "state": "scheduled",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "cancel"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report (r) was assigned (own) to the clinician (p1), recommended (rec) for further investigation, ordered (o) for an examination, scheduled (a) for the examination, and finally canceled (cancel) the examination. The final documented state is scheduled."
+  },
+  "sha256": "3a84417d847704c219adeef34bfc40dadeb19029e7c8dbd73892ff5b3e13d4db"
+}

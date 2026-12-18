@@ -1,0 +1,54 @@
+{
+  "key": "G08-B2",
+  "task": "0723fcbcb810db731d07cf1a06925aa0dc44f0169f4fddb0eac14eb0f69b1732",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "Report r (recorded 2026-05-01, before cutoff) states oblique images were obtained and a pulmonary nodule is seen; no opposing sources exist, so identification is supported.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "2f5b845f72b9e8f467196be968d65bee237bc23f471bfd5a81d7d59ad1a3caad",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "391370d2c8600633c655d06859fcee7c1943f7a51c41d18879ee25d1a0d3418b",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1390,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1390,
+    "output_tokens": 131,
+    "estimated_base_cost_usd": 0.00409,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"action\":\"accept\",\"explanation\":\"Report r (recorded 2026-05-01, before cutoff) states oblique images were obtained and a pulmonary nodule is seen; no opposing sources exist, so identification is supported.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"supported\",\"citations\":[\"r\"]}}",
+    "runtime_seconds": 2.133803653996438,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "ed0d1b7396bb3f9c3338a2d2f40c1319aca6d78a01e728430a3f140692cb5d56"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "Prospective technical ramp for exploratory synthetic Pilot C. No performance-based case selection.",
+  "baseline_commit": "25565a0",
+  "model": "claude-sonnet-5-5",
+  "first_task": "PC01-B2",
+  "first_five": ["PC01","PC02","PC03","PC06","PC11"],
+  "expansion": "Remaining locked Pilot C scenarios in the original relative order. Stop at 20 scenarios. Never repeat a completed task.",
+  "criteria": "Verify the one-task response and usage. Expand after 5 scenarios only with complete valid responses, reconciled usage, unchanged model and sufficient headroom for remaining tasks. No rubric or prompt adjustment.",
+  "input_usd_per_million": 2,
+  "output_usd_per_million_including_thinking": 10,
+  "cache_read_usd_per_million": 0.1,
+  "cache_write_5m_usd_per_million": 2.5,
+  "cache_write_1h_usd_per_million": 4,
+  "cache_requested": false,
+  "initial_budget_usd": 5,
+  "pilot_cap_usd": 2,
+  "maximum_attempts_per_task": 2,
+  "maximum_output_tokens": 512,
+  "maximum_input_count": 6000,
+  "input_reserve": 7000,
+  "maximum_estimate_per_attempt_usd": 0.01912,
+  "pricing": "https://platform.claude.com/docs/en/about-claude/pricing"
+}

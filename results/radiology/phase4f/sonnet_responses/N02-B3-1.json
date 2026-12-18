@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pGVZAox8gZZ1PC4Lju",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"a\",\"x\"],\"explanation\":\"Interval imaging was advised on 05-03 (v1, same patient, cycle, exam). Images were acquired on 05-06, after the advice, so performance is supported; no booking or order is required.\",\"next_step\":\"Accept; no further action needed for the performed-imaging obligation.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1842,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 228,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

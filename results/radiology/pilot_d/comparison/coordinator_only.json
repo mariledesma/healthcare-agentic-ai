@@ -1,0 +1,177 @@
+{
+  "item-001": {
+    "provider": "claude",
+    "key": "PD06",
+    "sha256": "49f7548b04998c786ce556f5758dc39e921f4cfe3be49b0ed23a793ca3d1b99c"
+  },
+  "item-002": {
+    "provider": "local",
+    "key": "PD19",
+    "sha256": "94fca07ec3cd2b21644eb61b2dde936d76ccc027c863181204a7ef589ba9969b"
+  },
+  "item-003": {
+    "provider": "claude",
+    "key": "PD03",
+    "sha256": "45132d6991355c5086d4558532f6c17e4cdedaf0d2474c35cb9afb111dd240ec"
+  },
+  "item-004": {
+    "provider": "local",
+    "key": "PD02",
+    "sha256": "71db7def58f285153e15771d0e6165ee9e08c2efced8b2923afa13ca988530d4"
+  },
+  "item-005": {
+    "provider": "claude",
+    "key": "PD07",
+    "sha256": "fc72c0e7a2c90b853aab35aa5b21ed36c99b70694fe1eb956b58e696339da5ae"
+  },
+  "item-006": {
+    "provider": "claude",
+    "key": "PD19",
+    "sha256": "f4ed22a7ddf57576b8a174ed0c85f04a7c7ee94127f2d90c6a7f3cd4f71c4efa"
+  },
+  "item-007": {
+    "provider": "local",
+    "key": "PD17",
+    "sha256": "0c866b9f29c40ecc2b7dde45b318a1e5f7ebbe69e9cb47b0f00a84922e55e655"
+  },
+  "item-008": {
+    "provider": "claude",
+    "key": "PD09",
+    "sha256": "ffcc9c9f6b8dd44e421afcf1db611e9c22f55045430705d22e4d9e5034ed2ab8"
+  },
+  "item-009": {
+    "provider": "claude",
+    "key": "PD15",
+    "sha256": "b44be042286863be15953b6877ba332dfe2f28eeacb0230ff9bd574ff6f47fd6"
+  },
+  "item-010": {
+    "provider": "local",
+    "key": "PD15",
+    "sha256": "b5d0425f7221565e6000f9413f0c2e6a1762df02a97e3e2f0cfb3ae2aa7b743e"
+  },
+  "item-011": {
+    "provider": "local",
+    "key": "PD16",
+    "sha256": "d4a54721bff6db1bd9515459e98b5807bf3562a5bac1dfa7142c66c255c3216e"
+  },
+  "item-012": {
+    "provider": "claude",
+    "key": "PD10",
+    "sha256": "af6e0a72146180393b36a866884523b02dbe43b231714a9bb1c4d53c278172e0"
+  },
+  "item-013": {
+    "provider": "claude",
+    "key": "PD13",
+    "sha256": "ccbabdaf6216f6918a25a8a03298b6cb80eedfd6c518166dc7d0b6f910c0d4b7"
+  },
+  "item-014": {
+    "provider": "local",
+    "key": "PD03",
+    "sha256": "4f433dcbdf1d1ce002d5533812705f0d67282a2d58c3f029d3c7fb1c85694b13"
+  },
+  "item-015": {
+    "provider": "local",
+    "key": "PD14",
+    "sha256": "c472e72137fe0aa2652a8cfd592c0f7f141f98989d9346946869686cec91724b"
+  },
+  "item-016": {
+    "provider": "local",
+    "key": "PD11",
+    "sha256": "1696a6ea9dd620c944475201da692e5331a2f123da66f2825d379c4f661f596e"
+  },
+  "item-017": {
+    "provider": "claude",
+    "key": "PD01",
+    "sha256": "f9368c0089e89214cb8c87bb083f105cbe2a84944f23c5c048098fa7d9562b66"
+  },
+  "item-018": {
+    "provider": "local",
+    "key": "PD08",
+    "sha256": "f0ce7e899d8deb0acab6b1b9c447edbb00ca4a5f80977fec31410c9d89d2af0d"
+  },
+  "item-019": {
+    "provider": "claude",
+    "key": "PD08",
+    "sha256": "5aa7b2b6b2754d62a6298a59bd19e4e897c9862f1c508b3c29107ae78129f8c9"
+  },
+  "item-020": {
+    "provider": "claude",
+    "key": "PD16",
+    "sha256": "3841624b88cb6eb9954718d60c4b64917af3806eed9de0f910515e8f3595a47c"
+  },
+  "item-021": {
+    "provider": "local",
+    "key": "PD20",
+    "sha256": "05d0de16daedbcf255f3d1cfe82b3d04cce50550e7a09f7419a67440ddacaa98"
+  },
+  "item-022": {
+    "provider": "local",
+    "key": "PD01",
+    "sha256": "a0cf05a5079fbe274bfba937e377c0fe7d792176bb1ffb6b2387c13bddafb222"
+  },
+  "item-023": {
+    "provider": "local",
+    "key": "PD04",
+    "sha256": "b918b39dd85200f88b73fcf716db1cc00e66037dfb64173a3df5197ae091aaf6"
+  },
+  "item-024": {
+    "provider": "claude",
+    "key": "PD17",
+    "sha256": "bc89372eac9d210fb23c1909cceebddc84444b135e27d4d9d73941fb73441b63"
+  },
+  "item-025": {
+    "provider": "claude",
+    "key": "PD05",
+    "sha256": "87bb6f40dad1ae46aa758da9d02b2382691136c510bcf1f32ecab1948cebb7c5"
+  },
+  "item-026": {
+    "provider": "claude",
+    "key": "PD11",
+    "sha256": "c8fcac5bc11ad0320a11cb156a08e09639354127b07d55d21ee73148d252685a"
+  },
+  "item-027": {
+    "provider": "local",
+    "key": "PD18",
+    "sha256": "72a0193117c484a062596c7bcc444b477102423168e906f7d9947d9c4ae5d514"
+  },
+  "item-028": {
+    "provider": "claude",
+    "key": "PD18",
+    "sha256": "aa8b63dea5a795b574ad1434b2480b679ded2126f7ba9fe1c3ef098f8f73da16"
+  },
+  "item-029": {
+    "provider": "local",
+    "key": "PD05",
+    "sha256": "5df0676fd2336f6b3ca7b74a77b8421e096e5ca171455598fb9d1557d7ffaf05"
+  },
+  "item-030": {
+    "provider": "claude",
+    "key": "PD12",
+    "sha256": "800dee23dc370b37c26c2a5ddd72b2b04bb4663781d93618f29da4386c29114e"
+  },
+  "item-031": {
+    "provider": "claude",
+    "key": "PD04",
+    "sha256": "988f400c6680a33cad8df1dd3f665f618913e916fb5422a10ba330850ae55c11"
+  },
+  "item-032": {
+    "provider": "claude",
+    "key": "PD20",
+    "sha256": "a8d7c55df72e70e64c8c8f0b21298d65fb5cd6eb3f793701d9d60401424434f6"
+  },
+  "item-033": {
+    "provider": "local",
+    "key": "PD13",
+    "sha256": "ba2ec7317010effa56dd8e089adfeeab0cbb253ffacf6005d99c858421d063c7"
+  },
+  "item-034": {
+    "provider": "claude",
+    "key": "PD14",
+    "sha256": "ce89858c436df5220421f193af2d797e01d4debc33c178f51f9e6780b8361f97"
+  },
+  "item-035": {
+    "provider": "claude",
+    "key": "PD02",
+    "sha256": "a41d8a4eeea5b42efd08a4739f0d8e32e3d63ac26e37af068f852fa2a779e8ee"
+  }
+}

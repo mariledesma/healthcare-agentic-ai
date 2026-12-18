@@ -1,0 +1,44 @@
+{
+  "key": "N27-B2",
+  "task": "90f0207af6f2e2e7cece9a4735a44265df1fe6b4874d8f43b9e2ae6660b9ef5f",
+  "status": "valid",
+  "output": {
+    "label": "supported",
+    "action": "accept",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Radiologist advised interval imaging for finding A on 05-03 (a); service recorded images acquired 05-06 (x), after advice. Patient, finding, cycle, exam match. Performance needs no booking or order, so the claim is met.",
+    "next_step": "Accept performance; track review, resolution, and closure separately."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "3dedcc53e3461a559ca3db0a8ce411de11a08499927a853a8ff2c1cd961bade0",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "4de58fba6c1558d0c9943cc23698a1c384573d7820776f74b12eaa37a6b76b4e",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1449,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1449,
+    "output_tokens": 134,
+    "estimated_base_cost_usd": 0.004238,
+    "raw_response": "{\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"a\",\"x\"],\"explanation\":\"Radiologist advised interval imaging for finding A on 05-03 (a); service recorded images acquired 05-06 (x), after advice. Patient, finding, cycle, exam match. Performance needs no booking or order, so the claim is met.\",\"next_step\":\"Accept performance; track review, resolution, and closure separately.\"}",
+    "runtime_seconds": 2.9904742119979346,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "5b7122dd75c47d1130ba53f14a895c21aef1d37343cb3c18ab46fa49120190a0"
+}

@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pURnnsDBom1Qqg2wky",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"t\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\"},{\"id\":\"c\",\"finding\":\"A\",\"kind\":\"CANCELED\",\"assertion\":\"yes\"},{\"id\":\"j\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"a\",\"t\",\"c\",\"j\"],\"explanation\":\"Advice a was followed by booking t, which was canceled by c ending that slot; replacement booking j came later, same patient, finding, cycle and exam, so a current scheduled slot exists.\",\"next_step\":\"Accept the scheduled status; track the replacement slot j through performance.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2074,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 298,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

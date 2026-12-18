@@ -1,0 +1,48 @@
+{
+  "key": "D4C05",
+  "task": "009966c004de32abe7bbde8fec3f7893110e9e06276edffb3f26bc8f8e57be9a",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "rev"
+    ],
+    "action": "accept",
+    "explanation": "The report confirms the presence of a lesion.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "rev"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "rev"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "8c53ae0373b22aa815a9b5861a13477d369a8c4df9920cd08c8c6c7b2e3fbb71",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"rev\"], \"action\": \"accept\", \"explanation\": \"The report confirms the presence of a lesion.\", \"first\": {\"evidence\": \"supported\", \"citations\": [\"rev\"]}, \"second\": {\"evidence\": \"supported\", \"citations\": [\"rev\"]}}",
+    "input_tokens": 628,
+    "output_tokens": 67,
+    "done_reason": "stop",
+    "server_duration_ns": 16509723045,
+    "runtime_seconds": 16.514845299003355
+  },
+  "checksum": "aab084077a76855064cb077483b0615c2f4012ddf17ea23f98fe6c557ab5df27"
+}

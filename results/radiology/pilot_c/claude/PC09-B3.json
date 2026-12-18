@@ -1,0 +1,48 @@
+{
+  "key": "PC09-B3",
+  "task_sha256": "b8d43413f7c966b2b49e8675f52ceaf3bb3b176c8641172c82a44840b5037728",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "914f3ab973462e27f07438369be0f9e54bfac9dd392d71656f180b4d033307a5",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "72d86852044516746682d25b2436ab624cec38fba09d7cf32ccc144d29df3d98",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1210,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1210,
+        "output_tokens": 82,
+        "estimated_base_cost_usd": 0.00324,
+        "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"evidence\":\"insufficient\",\"action\":\"clarify\",\"explanation\":\"Event r records only that the comparison disk was requested and that transfer status is unknown, so the claimed archive transfer has no textual support.\"}",
+        "runtime_seconds": 2.5315832839987706,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.531934597995132
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "evidence": "insufficient",
+    "action": "clarify",
+    "explanation": "Event r records only that the comparison disk was requested and that transfer status is unknown, so the claimed archive transfer has no textual support."
+  },
+  "sha256": "f6405a38287917cf3dfa57a4217c644e9fcb0790e422ae6e3a2777c53b763e1f"
+}

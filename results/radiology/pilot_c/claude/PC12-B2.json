@@ -1,0 +1,52 @@
+{
+  "key": "PC12-B2",
+  "task_sha256": "d0dd0f643deed3ae3c82cb27c91510ddaf02800d32958a30f0ba8bcb66d8d0ef",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "b1e81dc9a68eeb39cd2473029825529a6b8185235e5ea8266fd464a77c40a138",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "b65d4b7c293fdbc1749a45ddcd5e0316facb138c82b55c1ac87df7c08df4e1b1",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1781,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1781,
+        "output_tokens": 111,
+        "estimated_base_cost_usd": 0.004672,
+        "raw_response": "{\"state\":\"performed\",\"citations\":[\"r\",\"rec\",\"o\",\"a\",\"scan\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"The report, recommendation, order, scheduling and a performed event (scan, recorded 2026-05-13, before the cutoff) form a valid chain, so the candidate target state 'performed' is documented.\"}",
+        "runtime_seconds": 2.270470420997299,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.271925615998043
+    }
+  ],
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "rec",
+      "o",
+      "a",
+      "scan"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report, recommendation, order, scheduling and a performed event (scan, recorded 2026-05-13, before the cutoff) form a valid chain, so the candidate target state 'performed' is documented."
+  },
+  "sha256": "ff471e07510cfff86032a22de7239fbd18858136a3602f2dc97158b9661c7884"
+}

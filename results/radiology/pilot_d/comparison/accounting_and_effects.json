@@ -1,0 +1,431 @@
+{
+  "accounting": {
+    "usd": 0.115232,
+    "unspent_usd": 0.284768,
+    "attempts": 20,
+    "pending": 0,
+    "stop_reasons": {
+      "end_turn": 20
+    },
+    "receipts": [
+      {
+        "key": "PD01",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1442,
+        "output_tokens": 226,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 4.393307539001398,
+        "client_seconds": 4.753003976002219,
+        "usd": 0.005144,
+        "cumulative_usd": 0.005144
+      },
+      {
+        "key": "PD02",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1446,
+        "output_tokens": 256,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 3.2066172560007544,
+        "client_seconds": 6.660597200003394,
+        "usd": 0.005452,
+        "cumulative_usd": 0.010596
+      },
+      {
+        "key": "PD03",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1436,
+        "output_tokens": 209,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.394369198998902,
+        "client_seconds": 2.7507390179962385,
+        "usd": 0.004962,
+        "cumulative_usd": 0.015558
+      },
+      {
+        "key": "PD04",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1436,
+        "output_tokens": 190,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.693182862996764,
+        "client_seconds": 2.950010308995843,
+        "usd": 0.004772,
+        "cumulative_usd": 0.02033
+      },
+      {
+        "key": "PD05",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1563,
+        "output_tokens": 230,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 4.447391132998746,
+        "client_seconds": 4.719933920001495,
+        "usd": 0.005426,
+        "cumulative_usd": 0.025756
+      },
+      {
+        "key": "PD06",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1564,
+        "output_tokens": 270,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 3.0282694199995603,
+        "client_seconds": 3.3157251410011668,
+        "usd": 0.005828,
+        "cumulative_usd": 0.031584
+      },
+      {
+        "key": "PD07",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1435,
+        "output_tokens": 208,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.4653301240032306,
+        "client_seconds": 2.736410915000306,
+        "usd": 0.00495,
+        "cumulative_usd": 0.036534
+      },
+      {
+        "key": "PD08",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1440,
+        "output_tokens": 200,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 3.034545384994999,
+        "client_seconds": 3.31973623399972,
+        "usd": 0.00488,
+        "cumulative_usd": 0.041414
+      },
+      {
+        "key": "PD09",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1433,
+        "output_tokens": 237,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.9108540790039115,
+        "client_seconds": 3.2013234949990874,
+        "usd": 0.005236,
+        "cumulative_usd": 0.04665
+      },
+      {
+        "key": "PD10",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1592,
+        "output_tokens": 248,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.4706812250005896,
+        "client_seconds": 2.8071832380010164,
+        "usd": 0.005664,
+        "cumulative_usd": 0.052314
+      },
+      {
+        "key": "PD11",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 2047,
+        "output_tokens": 264,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.873058183999092,
+        "client_seconds": 3.1612046290028957,
+        "usd": 0.006734,
+        "cumulative_usd": 0.059048
+      },
+      {
+        "key": "PD12",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 2179,
+        "output_tokens": 229,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.7909050609960104,
+        "client_seconds": 3.0889453350027907,
+        "usd": 0.006648,
+        "cumulative_usd": 0.065696
+      },
+      {
+        "key": "PD13",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1937,
+        "output_tokens": 255,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.8933251859998563,
+        "client_seconds": 3.2082304619980277,
+        "usd": 0.006424,
+        "cumulative_usd": 0.07212
+      },
+      {
+        "key": "PD14",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 2093,
+        "output_tokens": 263,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 4.284829876000003,
+        "client_seconds": 4.574758390997886,
+        "usd": 0.006816,
+        "cumulative_usd": 0.078936
+      },
+      {
+        "key": "PD15",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 2237,
+        "output_tokens": 235,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.4789663330011535,
+        "client_seconds": 2.764304868003819,
+        "usd": 0.006824,
+        "cumulative_usd": 0.08576
+      },
+      {
+        "key": "PD16",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 2382,
+        "output_tokens": 228,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.313356773003761,
+        "client_seconds": 2.580192187000648,
+        "usd": 0.007044,
+        "cumulative_usd": 0.092804
+      },
+      {
+        "key": "PD17",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1686,
+        "output_tokens": 210,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 3.003679404995637,
+        "client_seconds": 3.271924824999587,
+        "usd": 0.005472,
+        "cumulative_usd": 0.098276
+      },
+      {
+        "key": "PD18",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1685,
+        "output_tokens": 222,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.510237832000712,
+        "client_seconds": 2.7811505559948273,
+        "usd": 0.00559,
+        "cumulative_usd": 0.103866
+      },
+      {
+        "key": "PD19",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1684,
+        "output_tokens": 234,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.858670583998901,
+        "client_seconds": 3.1117220710002584,
+        "usd": 0.005708,
+        "cumulative_usd": 0.109574
+      },
+      {
+        "key": "PD20",
+        "status": "valid",
+        "model": "claude-sonnet-5-5",
+        "stop": "end_turn",
+        "input_tokens": 1694,
+        "output_tokens": 227,
+        "thinking": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "generation_seconds": 2.457578604000446,
+        "client_seconds": 2.73939701999916,
+        "usd": 0.005658,
+        "cumulative_usd": 0.115232
+      }
+    ]
+  },
+  "paired": {
+    "overlap": 15,
+    "models": {
+      "local": {
+        "matched_grounded": 2,
+        "matched_joint": 2,
+        "route_changes": {
+          "corrected": [
+            "PD01",
+            "PD02",
+            "PD11",
+            "PD13",
+            "PD15",
+            "PD16",
+            "PD17",
+            "PD19"
+          ],
+          "introduced": [
+            "PD03"
+          ],
+          "still_wrong": [
+            "PD04"
+          ],
+          "still_correct": [
+            "PD05",
+            "PD08",
+            "PD14",
+            "PD18",
+            "PD20"
+          ]
+        }
+      },
+      "claude": {
+        "matched_grounded": 11,
+        "matched_joint": 9,
+        "route_changes": {
+          "corrected": [
+            "PD13",
+            "PD14",
+            "PD17",
+            "PD18",
+            "PD20"
+          ],
+          "introduced": [
+            "PD05"
+          ],
+          "still_wrong": [],
+          "still_correct": [
+            "PD01",
+            "PD02",
+            "PD03",
+            "PD04",
+            "PD08",
+            "PD11",
+            "PD15",
+            "PD16",
+            "PD19"
+          ]
+        }
+      }
+    },
+    "claude_minus_local": {
+      "raw_route": {
+        "n": 15,
+        "patients": 9,
+        "estimate": 0.26666666666666666,
+        "percentile95": [
+          -0.14285714285714285,
+          0.6875
+        ]
+      },
+      "full_route": {
+        "n": 15,
+        "patients": 9,
+        "estimate": 0.06666666666666667,
+        "percentile95": [
+          -0.21428571428571427,
+          0.35714285714285715
+        ]
+      },
+      "route_gain": {
+        "n": 15,
+        "patients": 9,
+        "estimate": -0.2,
+        "percentile95": [
+          -0.6923076923076923,
+          0.23529411764705882
+        ]
+      },
+      "state": {
+        "n": 15,
+        "patients": 9,
+        "estimate": 0.13333333333333333,
+        "percentile95": [
+          0.0,
+          0.3333333333333333
+        ]
+      },
+      "grounded": {
+        "n": 15,
+        "patients": 9,
+        "estimate": 0.6,
+        "percentile95": [
+          0.21428571428571427,
+          0.9285714285714286
+        ]
+      },
+      "joint": {
+        "n": 15,
+        "patients": 9,
+        "estimate": 0.4666666666666667,
+        "percentile95": [
+          0.06666666666666667,
+          0.8125
+        ]
+      }
+    }
+  }
+}

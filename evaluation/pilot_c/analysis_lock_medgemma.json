@@ -1,0 +1,20 @@
+{
+  "scope": "Exploratory analysis version after local collection. Preserve for paired comparison.",
+  "files": {
+    "llm/pilot_transport.py": "ddeee38a7145eb7ca49e55c7da0176a738779c1a019e296f4314ddc464e2beb0",
+    "research/compare_pilot_c.py": "5d6fbed1f82b69842c6f61bcfc7d55b7c90062547a22b668fe350764c19b52b9",
+    "research/governance_c.py": "4540f414c6d27f755c88acfda926240764eda9d0fdcf8d2eabd7860f2466b6bc",
+    "research/pilot_explanations.py": "d24457aaec82b077d1628f7f04cbe398fd616d2f8466afc810aa2c52f35ee47b",
+    "research/pilot_integrity.py": "c266481d03157161fd00a53db58774525d921e916749829c8215fa4042d25ab2",
+    "research/pilot_splits.py": "e9c5ad8b275092f06faefe705f0a6b3c8a60f15933361cbf8493151b15c91578",
+    "research/portable_pilot.py": "4016277fbb2ef5cb876063eaf406ef5fd08f68a2083fe36d94878e5217869c78",
+    "research/score_pilot_c.py": "fccb3812a49180b7a6dced273940e4da356fe6f5aa1fc5375ba4b80acf14d232",
+    "research/provenance.py": "f46feef1ac91cb252965854f6343c8915ed0715c8e63def56b843e89754f14fb",
+    "research/contradictions.py": "f2de68e549459d4e14d6b49f4f7774aa78722024e591677c76678d280b2a1c58",
+    "research/evidence_audit.py": "61e4e366b4ae542ab45d5377fe19f070cef52422d749fb11f54ef7aa00b98bde",
+    "research/verification_study.py": "54a30d0460ec8ac831fa0b8b620d10d2a39e08e15791db3904052fa22b1b8916",
+    "evaluation/pilot_c/partitions.json": "19ce7efd18d95c7e2b9e3f3fb85e16d77991e9bd0cebd51a07cb33b6ff963ad9",
+    "evaluation/pilot_c/explanation_rubric.md": "a2cce116216d535365e32c10b32a3525a43868bb4a990680e4f5c3de381cd749",
+    "evaluation/pilot_c/lock.json": "879c1b68db65328256f2507807a8ed5a750e1721bda405c34deade05fad63e78"
+  }
+}

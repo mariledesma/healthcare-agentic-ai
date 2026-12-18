@@ -1,0 +1,29 @@
+{
+  "key": "PD12",
+  "task": "f16ec171c40f3c4128b1b02e2d3b96813d98ea86ebbf5a317facb0ce242f7d0e",
+  "status": "ModelError",
+  "output": null,
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "877797e3983539b6cf129857a4fa5dd40b9178a3b72f18f78e76958a825975b7",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "failed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"performed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\", \"void\", \"again\", \"slot\", \"acq\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The candidate target is 'performed'. The report 'r' identifies a finding. The event 'own' assigns the finding to the clinician. The event 'rec' recommends follow-up. The event 'o' orders the exam. The event 'a' schedules the exam. The event 'void' cancels the exam. The event 'again' orders a repeat exam. The event 'slot' schedules the repeat exam. The event 'acq' performs the repeat exam. All these events lead to the final state 'performed'. The finding 'f' is documented in the report 'r'. The latest documented state is 'performed'. The citation 'r' supports the finding. The citation 'own' supports the assignment. The citation 'rec' supports the recommendation. The citation 'o' supports the order. The citation 'a' supports the scheduling. The citation 'void' supports the cancellation. The citation 'again' supports the repeat order. The citation 'slot' supports the repeat scheduling. The citation 'acq' supports the performance. All citations are documented and support the final state 'performed'. The claim 'performed' is fully supported by the documented events. The claim 'performed' is not contradicted or outdated. The claim 'performed' is not insufficient as all prerequisites are met. The claim 'performed' is not conflicting. The claim 'performed' is not invalid. The claim 'performed' is not a contradiction. The claim 'performed' is not outdated. The claim 'performed' is not rejected execution. The claim 'performed' is not invalid transitions. The claim 'performed' is not contradiction. The claim 'performed' is not outdated. The claim 'performed' is not rejected execution. The claim 'performed' is not invalid transitions. The claim 'performed' is not contradiction. The claim 'performed' is not outdated. The claim 'performed' is not rejected execution. The claim 'performed' is not invalid transitions. The claim 'performed' is not contradiction. The claim 'performed' is not outdated. The claim 'performed' is not rejected execution. The claim 'performed' is not invalid transitions. The claim 'performed' is not contradiction. The claim 'performed' is not outdated. The claim 'performed' is not rejected",
+    "input_tokens": 1531,
+    "output_tokens": 512,
+    "done_reason": "length",
+    "server_duration_ns": 71957907832,
+    "runtime_seconds": 71.96381147600187
+  },
+  "checksum": "ff31f3c579f450e10fbeccae3267603231aca224f591970323b2f27fa871cbad"
+}

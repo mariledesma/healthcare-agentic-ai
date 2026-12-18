@@ -1,0 +1,13 @@
+{
+  "study": "pilot-c-v1",
+  "scope": "Synthetic pilot only. One pass per arm and scenario. No tuning or clinical inference.",
+  "providers": {
+    "local": {"provider":"ollama","model":"medgemma1.5:4b","digest":"433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c","temperature":0,"seed":42},
+    "claude": {"provider":"anthropic","model":"claude-sonnet-5-5","input_per_million":2,"output_per_million":10,"effort":"low","thinking":"between_tools"},
+    "gpt": {"provider":"openai","model":"gpt-4.1-2025-04-14","enabled":false}
+  },
+  "output_limit":512, "input_reserve":7000, "attempts":2, "max_usd":5,
+  "outcomes":["generated state correctness","candidate disposition","evidence class","exact route","explanation","human review","latency","usage","failures"],
+  "references":"Authored prospectively from synthetic event constraints. No clinical judgment or independent validation.",
+  "unit":"patient pair", "bootstrap_seed":42, "bootstrap_samples":10000
+}

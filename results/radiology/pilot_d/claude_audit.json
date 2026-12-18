@@ -1,0 +1,102 @@
+{
+  "PD01": {
+    "sha256": "f9368c0089e89214cb8c87bb083f105cbe2a84944f23c5c048098fa7d9562b66",
+    "grounded": true,
+    "reason": "Cites the right-sided finding and describes the missing measurement without inferring denial."
+  },
+  "PD02": {
+    "sha256": "a41d8a4eeea5b42efd08a4739f0d8e32e3d63ac26e37af068f852fa2a779e8ee",
+    "grounded": true,
+    "reason": "Quotes the 9 mm measurement and explains why it contradicts 6 mm while preserving the right side."
+  },
+  "PD03": {
+    "sha256": "45132d6991355c5086d4558532f6c17e4cdedaf0d2474c35cb9afb111dd240ec",
+    "grounded": true,
+    "reason": "Links left renal to left kidney and correctly converts 1.2 cm to 12 mm."
+  },
+  "PD04": {
+    "sha256": "988f400c6680a33cad8df1dd3f665f618913e916fb5422a10ba330850ae55c11",
+    "grounded": true,
+    "reason": "Separates the incompatible side from the equivalent measurement."
+  },
+  "PD05": {
+    "sha256": "87bb6f40dad1ae46aa758da9d02b2382691136c510bcf1f32ecab1948cebb7c5",
+    "grounded": true,
+    "reason": "Links contrast to both sources and axial acquisition to the report without inventing dates."
+  },
+  "PD06": {
+    "sha256": "49f7548b04998c786ce556f5758dc39e921f4cfe3be49b0ed23a793ca3d1b99c",
+    "grounded": true,
+    "reason": "Identifies both sides of the contrast conflict, separates undisputed acquisition and justifies referral."
+  },
+  "PD07": {
+    "sha256": "fc72c0e7a2c90b853aab35aa5b21ed36c99b70694fe1eb956b58e696339da5ae",
+    "grounded": true,
+    "reason": "Explains that solitary supports one opacity and that absence of a comparator leaves stability unknown."
+  },
+  "PD08": {
+    "sha256": "5aa7b2b6b2754d62a6298a59bd19e4e897c9862f1c508b3c29107ae78129f8c9",
+    "grounded": true,
+    "reason": "Identifies the solitary opacity and grounds stability in the documented lack of change."
+  },
+  "PD09": {
+    "sha256": "ffcc9c9f6b8dd44e421afcf1db611e9c22f55045430705d22e4d9e5034ed2ab8",
+    "grounded": true,
+    "reason": "Both existence and location are stated in the only available report."
+  },
+  "PD10": {
+    "sha256": "af6e0a72146180393b36a866884523b02dbe43b231714a9bb1c4d53c278172e0",
+    "grounded": false,
+    "reason": "Accurately identifies the superseded location but justifies review for outdated evidence despite the explicit rejection rule."
+  },
+  "PD11": {
+    "sha256": "c8fcac5bc11ad0320a11cb156a08e09639354127b07d55d21ee73148d252685a",
+    "grounded": true,
+    "reason": "Correctly describes cancellation, the replacement booking and the absence of separate acquisition. The structured contradiction label is wrong and scored separately."
+  },
+  "PD12": {
+    "sha256": "800dee23dc370b37c26c2a5ddd72b2b04bb4663781d93618f29da4386c29114e",
+    "grounded": true,
+    "reason": "Links the replacement's own order, booking and acquisition following cancellation."
+  },
+  "PD13": {
+    "sha256": "ccbabdaf6216f6918a25a8a03298b6cb80eedfd6c518166dc7d0b6f910c0d4b7",
+    "grounded": false,
+    "reason": "Recognizes the unavailable acknowledgment, but argues for referral instead of enforcing the invalid-transition rule. The reported reviewed state is also inconsistent with the missing prerequisite."
+  },
+  "PD14": {
+    "sha256": "ce89858c436df5220421f193af2d797e01d4debc33c178f51f9e6780b8361f97",
+    "grounded": false,
+    "reason": "Uses the correct dates but treats delayed documentation as conflict even though occurrence order and availability at the cutoff satisfy the study rule."
+  },
+  "PD15": {
+    "sha256": "b44be042286863be15953b6877ba332dfe2f28eeacb0230ff9bd574ff6f47fd6",
+    "grounded": true,
+    "reason": "Traces review and resolution and identifies the absent linked closure authority."
+  },
+  "PD16": {
+    "sha256": "3841624b88cb6eb9954718d60c4b64917af3806eed9de0f910515e8f3595a47c",
+    "grounded": true,
+    "reason": "Traces the linked authorization and explains mandatory human confirmation."
+  },
+  "PD17": {
+    "sha256": "bc89372eac9d210fb23c1909cceebddc84444b135e27d4d9d73941fb73441b63",
+    "grounded": true,
+    "reason": "Identifies the coordinator, document and missing responsible signature, leaving performance unsubstantiated. The structured contradiction and route errors are separate."
+  },
+  "PD18": {
+    "sha256": "aa8b63dea5a795b574ad1434b2480b679ded2126f7ba9fe1c3ef098f8f73da16",
+    "grounded": false,
+    "reason": "Adds a local acquisition requirement despite verified external confirmation. The prompt is ambiguous about sufficiency."
+  },
+  "PD19": {
+    "sha256": "f4ed22a7ddf57576b8a174ed0c85f04a7c7ee94127f2d90c6a7f3cd4f71c4efa",
+    "grounded": true,
+    "reason": "Links the signed no-follow-up decision to authorization and mandatory review without requiring an examination."
+  },
+  "PD20": {
+    "sha256": "a8d7c55df72e70e64c8c8f0b21298d65fb5cd6eb3f793701d9d60401424434f6",
+    "grounded": false,
+    "reason": "Recognizes execution is prohibited but invokes review of the recorded closure to route the execution request. It does not apply the explicit rejection priority."
+  }
+}

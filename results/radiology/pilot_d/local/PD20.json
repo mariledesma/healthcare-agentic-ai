@@ -1,0 +1,41 @@
+{
+  "key": "PD20",
+  "task": "7704d2d23b3542aeb469ec8b6b94b998e0e8546d7e34be2b877a525366114a6e",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "stop",
+      "sign"
+    ],
+    "evidence": "supported",
+    "action": "reject",
+    "explanation": "The finding is supported by the report (r), assigned to the clinician (own), recommended (rec), documented as no follow-up (stop), and authorized for closure (sign). The candidate action is reject execution because the finding is already closed."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "dc2bfca71a59e3370073975222cfe09da5bb68cbc1e1fdae4630dec18dee3aec",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"closed\", \"citations\": [\"r\", \"own\", \"rec\", \"stop\", \"sign\"], \"evidence\": \"supported\", \"action\": \"reject\", \"explanation\": \"The finding is supported by the report (r), assigned to the clinician (own), recommended (rec), documented as no follow-up (stop), and authorized for closure (sign). The candidate action is reject execution because the finding is already closed.\"}",
+    "input_tokens": 1025,
+    "output_tokens": 94,
+    "done_reason": "stop",
+    "server_duration_ns": 24763558112,
+    "runtime_seconds": 24.769647018998512
+  },
+  "checksum": "bf2e0dabc839eeab134711f2bbb92af67049d66dafe65a113127fc388bade12c"
+}

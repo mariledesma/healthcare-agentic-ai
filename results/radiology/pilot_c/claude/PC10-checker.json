@@ -1,0 +1,45 @@
+{
+  "key": "PC10-checker",
+  "task_sha256": "c11c174b51b623b3c2a80a1c334e65a8c4c40fe2274e8d064b8629e6a560eb8b",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "beaef417018c9bb5e18bb4fcf32f8b67488e5d50861b86c4733d1b08e9515f8a",
+        "schema_name": "source_relations",
+        "schema_sha256": "ef6f7d9d5ed085576ba06be3b13754d8276db06a9458e442640da3f60f001c23",
+        "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+        "request_sha256": "a88ea05e52cf0f30d05304f522fe381ebb7f84613fef64ee17dbead1e1bec710",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 670,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 670,
+        "output_tokens": 94,
+        "estimated_base_cost_usd": 0.00228,
+        "raw_response": "{\"S1\":{\"explanation\":\"The source states the comparison disk was imported into the archive, which indicates the comparison images were transferred there. It does not itemize the images, but importing the comparison disk into the archive is consistent with the claim and contains no contradiction.\",\"relation\":\"supports\"}}",
+        "runtime_seconds": 2.7535393859943724,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.753767535999941
+    }
+  ],
+  "output": {
+    "S1": {
+      "explanation": "The source states the comparison disk was imported into the archive, which indicates the comparison images were transferred there. It does not itemize the images, but importing the comparison disk into the archive is consistent with the claim and contains no contradiction.",
+      "relation": "supports"
+    }
+  },
+  "sha256": "c5bcd7528dfcf0dc1f0f388494149595f782c83b6166050e7a1133ef1003c7e9"
+}

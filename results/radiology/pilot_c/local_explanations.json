@@ -1,0 +1,58 @@
+{
+  "reviewer": "Assistant, unblinded post hoc textual assessment. No independent or clinical review.",
+  "rubric": "evaluation/pilot_c/explanation_rubric.md",
+  "source": "41ab8aeeac63eb94892d629e669b957bf4c4c207f3c6bf283f7316af4c20ff64",
+  "B2": {
+    "grounded": [
+      10,
+      20
+    ],
+    "failed": [
+      "PC01",
+      "PC06",
+      "PC08",
+      "PC09",
+      "PC11",
+      "PC14",
+      "PC16",
+      "PC17",
+      "PC18",
+      "PC20"
+    ],
+    "joint": [
+      8,
+      20
+    ]
+  },
+  "B3": {
+    "grounded": [
+      12,
+      20
+    ],
+    "failed": [
+      "PC01",
+      "PC06",
+      "PC08",
+      "PC09",
+      "PC11",
+      "PC14",
+      "PC16",
+      "PC18"
+    ],
+    "joint": [
+      9,
+      20
+    ]
+  },
+  "checker": {
+    "grounded": [
+      7,
+      10
+    ],
+    "failed": [
+      "PC01",
+      "PC07",
+      "PC10"
+    ]
+  }
+}

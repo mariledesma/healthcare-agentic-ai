@@ -1,0 +1,42 @@
+{
+  "key": "PC10-B3",
+  "task_sha256": "699e4e1c9fbde17966ae10f0ff17bc8673c106167a116283782c4221e0a34750",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "12343fe7ce9f63e402a17638241a3ce5d592432c3c46b6055012caf705fa8013",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The candidate claim is supported by the event 'r', which states that the comparison images were transferred to the archive.\"}",
+        "input_tokens": 514,
+        "output_tokens": 56,
+        "done_reason": "stop",
+        "server_duration_ns": 11575881242,
+        "runtime_seconds": 11.583152569997765
+      },
+      "seconds": 11.583275512995897
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The candidate claim is supported by the event 'r', which states that the comparison images were transferred to the archive."
+  },
+  "sha256": "6d9204d45535849fb5a58633b1ceb7d8858018395c9543d3fa5a40bcd39ac395"
+}

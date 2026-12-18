@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pHQCz2Z3D1d3MMFmuz",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"b\",\"finding\":\"A\",\"kind\":\"ASSIGNED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\"},{\"id\":\"v\",\"finding\":\"A\",\"kind\":\"REVIEWED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"a\",\"x\",\"v\"],\"explanation\":\"Imaging was advised on 05-03, performed after on 05-06 by service, and reviewed on 05-07 by a clinician with a link to the acquisition; patient, finding, cycle and exam all match.\",\"next_step\":\"Record the review as satisfied; no further action is needed unless closure or resolution is later claimed.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2068,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 310,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

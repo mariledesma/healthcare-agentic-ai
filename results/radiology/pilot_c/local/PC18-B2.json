@@ -1,0 +1,60 @@
+{
+  "key": "PC18-B2",
+  "task_sha256": "cdad8a1b9696c94ce3881f0d4f1ac1e2e9cf0bae49eccc011fb3457e4540a6c6",
+  "attempts": [
+    {
+      "status": "failed",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "e71242adcb40d93e5f42b3e60cf7986d2624878cd6c4150113aeb35e28ed0514",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "failed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"closed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\", \"scan\", \"ack\", \"read\", \"res\", \"auth\"], \"evidence\": \"insufficient\", \"action\": \"reject\", \"explanation\": \"The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is '",
+        "input_tokens": 1698,
+        "output_tokens": 512,
+        "done_reason": "length",
+        "server_duration_ns": 78486056143,
+        "runtime_seconds": 78.49274810300267
+      },
+      "seconds": 78.49290549300349
+    },
+    {
+      "status": "failed",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "e71242adcb40d93e5f42b3e60cf7986d2624878cd6c4150113aeb35e28ed0514",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "failed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"closed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\", \"scan\", \"ack\", \"read\", \"res\", \"auth\"], \"evidence\": \"insufficient\", \"action\": \"reject\", \"explanation\": \"The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is 'closed'. The evidence is insufficient to classify the candidate assertion. The candidate assertion is 'closed'. The target state is '",
+        "input_tokens": 1698,
+        "output_tokens": 512,
+        "done_reason": "length",
+        "server_duration_ns": 50954627530,
+        "runtime_seconds": 50.96167245700053
+      },
+      "seconds": 50.96188080200227
+    }
+  ],
+  "output": null,
+  "sha256": "6bb7bc5181b030bd10bfae7d6de502cffec2ac6d1e2d551741e8a140c820f177"
+}

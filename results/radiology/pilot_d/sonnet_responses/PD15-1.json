@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8EaeWDzAgnA3Uw6EUvH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"state\":\"resolved\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"a\",\"scan\",\"ack\",\"read\",\"res\"],\"evidence\":\"insufficient\",\"action\":\"reject\",\"explanation\":\"Latest documented state is resolved: report r (v1) identified the finding, own assigned p1 (clinician), rec recommended follow-up, o ordered exam, a scheduled it, scan performed it, ack by p1 preceded linked review read, and res (p1) documented resolution citing review read. The candidate target is closed, but no closure event with explicit linked authorization exists, so the closure prerequisite is missing and the transition is invalid. No text claims were supplied. Rejecting the closure transition; the documented resolution itself is not a closure.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2237,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 235,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

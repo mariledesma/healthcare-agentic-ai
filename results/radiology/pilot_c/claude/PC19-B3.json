@@ -1,0 +1,52 @@
+{
+  "key": "PC19-B3",
+  "task_sha256": "c77efb76bef244ba9fbc9b98e29fc274a2ac120527f7a6f3056c2f68c59d526f",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "0c893fe5714c3a47d89ebe93943428550d92166393e6ed17f892493fb8585d83",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "5e9209d509e02c8853a7113e2ad97ce9c825eb46bff571576dc821919e577d5f",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1730,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1730,
+        "output_tokens": 111,
+        "estimated_base_cost_usd": 0.00457,
+        "raw_response": "{\"state\":\"closed\",\"citations\":[\"r\",\"own\",\"rec\",\"stop\",\"auth\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"Closure was authorized (auth) and links to the documented no-follow-up decision (stop) by owner p1, so closed is supported, but a recorded clinical decision against further testing routes to human review.\"}",
+        "runtime_seconds": 2.4185970360049396,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.419036371000402
+    }
+  ],
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "stop",
+      "auth"
+    ],
+    "evidence": "supported",
+    "action": "human_review",
+    "explanation": "Closure was authorized (auth) and links to the documented no-follow-up decision (stop) by owner p1, so closed is supported, but a recorded clinical decision against further testing routes to human review."
+  },
+  "sha256": "0eea03413f2c380ddf915109cb96ec5314483c80e075cb674af2949c329808f2"
+}

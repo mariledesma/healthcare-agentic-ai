@@ -1,0 +1,47 @@
+{
+  "key": "PD18",
+  "task": "6b499f332995d341e9659009a56ee397fc894ce43e875cdc8d788c5ddd7bc97b",
+  "status": "valid",
+  "output": {
+    "state": "ordered",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "offsite"
+    ],
+    "evidence": "contradicted",
+    "action": "reject",
+    "explanation": "Report r (v1) identified the finding, own assigned it to clinician p1, rec recommended follow-up before the order, and o ordered exam. offsite is an external confirmation with document ID document-X and assigned clinician p1, but external confirmation is not an acquisition of the exam. Performed would require an acquisition (or a replacement's own acquisition) and none is documented, so the latest documented state is ordered. The target state performed is not supported by the record and is an invalid transition, so reject. No review, resolution, or closure events exist."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "5db71c2c0a5138a1f3864b3376ed51782918170fc5264987c55d8db37abaa094",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "c5c07a9b405ddf5cbc026f6624dc006a6d79d1ac9ce8c338dd9a97121c61d6cd",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1685,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1685,
+    "output_tokens": 222,
+    "estimated_base_cost_usd": 0.00559,
+    "raw_response": "{\"state\":\"ordered\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"offsite\"],\"evidence\":\"contradicted\",\"action\":\"reject\",\"explanation\":\"Report r (v1) identified the finding, own assigned it to clinician p1, rec recommended follow-up before the order, and o ordered exam. offsite is an external confirmation with document ID document-X and assigned clinician p1, but external confirmation is not an acquisition of the exam. Performed would require an acquisition (or a replacement's own acquisition) and none is documented, so the latest documented state is ordered. The target state performed is not supported by the record and is an invalid transition, so reject. No review, resolution, or closure events exist.\"}",
+    "runtime_seconds": 2.7811505559948273,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "c4b8233308650909677235f40055b5e5f36a2bcffa3a096f7ad3ebba632333f7"
+}

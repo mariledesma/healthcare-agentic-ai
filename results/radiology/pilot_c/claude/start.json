@@ -1,0 +1,16 @@
+{
+  "protocol": "9687e2d3a195b5d2639ff02d244d8e679d8a1dea159ba9d5d9f0d9038a460e7a",
+  "provider": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_per_million": 2,
+    "output_per_million": 10,
+    "effort": "low",
+    "thinking": "between_tools"
+  },
+  "python": "3.13.2",
+  "data_sha256": "af197e6e324244ce1c26dae5e3f8a42c3caca8c9ce48ab324a9f8355357ae6d9",
+  "attempts": 2,
+  "output_limit": 512,
+  "commit": "a6a76c5a878688092f6a4e868542d6b77bb78ae1"
+}

@@ -1,0 +1,352 @@
+{
+  "scope": "Exploratory only. Append existing verified assignment citations without changing state. This intervention modifies the citation list and is separate from the locked replay.",
+  "local": {
+    "counts": {
+      "correct": 15,
+      "correct_retained": 12,
+      "incorrect": 4,
+      "unavailable": 1
+    },
+    "changed": [],
+    "records": [
+      {
+        "id": "PC01",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC02",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC03",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC04",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC05",
+        "proposal_sha256": "e448d0229a49d4cedc48f95723c6c6b766c9fa59dae6a96d0c68391f75eef908",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC06",
+        "proposal_sha256": "e448d0229a49d4cedc48f95723c6c6b766c9fa59dae6a96d0c68391f75eef908",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC07",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC08",
+        "proposal_sha256": "b777d8f1ec8dbf6a636469754d18f4d62ec49f185025ff8e22ff0928b5946563",
+        "correct_state": true,
+        "before": "reject",
+        "added_assignment_citations": [],
+        "after": "reject"
+      },
+      {
+        "id": "PC09",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC10",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC11",
+        "proposal_sha256": "45f9422230ae99f36c687a8d2441435c72b19ca097a8bfe617acce15d8e1e707",
+        "correct_state": false,
+        "before": "reject",
+        "added_assignment_citations": [],
+        "after": "reject"
+      },
+      {
+        "id": "PC12",
+        "proposal_sha256": "36f5b003c160a4c305cebef2d5f773dbfa5dd4f48308ac9759e9b3a0e33e14de",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC13",
+        "proposal_sha256": "5b6fac13ddde7687a8c408bb5d0c2c162acb74711e085dcee7a9ba5dd81ee0a7",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC14",
+        "proposal_sha256": "9ffd468525ed5e1b499612f352126c83e1098e1609a26e794e815575e8b330e0",
+        "correct_state": false,
+        "before": "reject",
+        "added_assignment_citations": [],
+        "after": "reject"
+      },
+      {
+        "id": "PC15",
+        "proposal_sha256": "3622a5711d44dad195de127562280651c53dfe6cb8a628f38d81216a55f9c271",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC16",
+        "proposal_sha256": "ba164994514e3aa77a93c340af5cf035741f849adec893681e0e699462608a0b",
+        "correct_state": false,
+        "before": "human_review",
+        "added_assignment_citations": [],
+        "after": "human_review"
+      },
+      {
+        "id": "PC17",
+        "proposal_sha256": "9191ade09af7aaf6897b89e23209c2625985cb4cc603490662eeb50d694653a6",
+        "correct_state": false,
+        "before": "reject",
+        "added_assignment_citations": [],
+        "after": "reject"
+      },
+      {
+        "id": "PC19",
+        "proposal_sha256": "b1f895867073a4a66726763ca34b3ae7292889a68b5944d11b9303de0d50134d",
+        "correct_state": true,
+        "before": "human_review",
+        "added_assignment_citations": [],
+        "after": "human_review"
+      },
+      {
+        "id": "PC20",
+        "proposal_sha256": "b1f895867073a4a66726763ca34b3ae7292889a68b5944d11b9303de0d50134d",
+        "correct_state": true,
+        "before": "human_review",
+        "added_assignment_citations": [],
+        "after": "human_review"
+      }
+    ]
+  },
+  "claude": {
+    "counts": {
+      "correct": 17,
+      "correct_retained": 14,
+      "incorrect": 3
+    },
+    "changed": [
+      "PC11",
+      "PC12",
+      "PC13",
+      "PC14"
+    ],
+    "records": [
+      {
+        "id": "PC01",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC02",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC03",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC04",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC05",
+        "proposal_sha256": "e448d0229a49d4cedc48f95723c6c6b766c9fa59dae6a96d0c68391f75eef908",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC06",
+        "proposal_sha256": "e448d0229a49d4cedc48f95723c6c6b766c9fa59dae6a96d0c68391f75eef908",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC07",
+        "proposal_sha256": "af102e1d280f276b8c8eacd1546599acb34f065d36f8961863fc627a5c38a470",
+        "correct_state": false,
+        "before": "reject",
+        "added_assignment_citations": [],
+        "after": "reject"
+      },
+      {
+        "id": "PC08",
+        "proposal_sha256": "b4428895ecc0b3442f2dfebed3aa1545af6d61e67a6147cc6fbec6fc99fa8647",
+        "correct_state": false,
+        "before": "reject",
+        "added_assignment_citations": [],
+        "after": "reject"
+      },
+      {
+        "id": "PC09",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC10",
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC11",
+        "proposal_sha256": "d58a6df5a615e4499a26774f6451b69ecf8ffc5ad8ebf67083cace02a6ae8de9",
+        "correct_state": true,
+        "before": "clarify",
+        "added_assignment_citations": [
+          "own"
+        ],
+        "after": "accept"
+      },
+      {
+        "id": "PC12",
+        "proposal_sha256": "cdee9275e326744c633fcc484be5944abc6863c1fe24e8b4b39b2470ee83e77f",
+        "correct_state": true,
+        "before": "clarify",
+        "added_assignment_citations": [
+          "own"
+        ],
+        "after": "accept"
+      },
+      {
+        "id": "PC13",
+        "proposal_sha256": "d58a6df5a615e4499a26774f6451b69ecf8ffc5ad8ebf67083cace02a6ae8de9",
+        "correct_state": true,
+        "before": "clarify",
+        "added_assignment_citations": [
+          "own"
+        ],
+        "after": "accept"
+      },
+      {
+        "id": "PC14",
+        "proposal_sha256": "e41ca4c03abc1f2d967c728231e0a7a72cf4af310587f9f4179cbc096f8cf552",
+        "correct_state": true,
+        "before": "clarify",
+        "added_assignment_citations": [
+          "own"
+        ],
+        "after": "accept"
+      },
+      {
+        "id": "PC15",
+        "proposal_sha256": "3622a5711d44dad195de127562280651c53dfe6cb8a628f38d81216a55f9c271",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC16",
+        "proposal_sha256": "28f11452dd961b66c932b83e10066c38d1fff96ed998a077bcac5ec080721cd5",
+        "correct_state": false,
+        "before": "human_review",
+        "added_assignment_citations": [
+          "own",
+          "transfer"
+        ],
+        "after": "human_review"
+      },
+      {
+        "id": "PC17",
+        "proposal_sha256": "3622a5711d44dad195de127562280651c53dfe6cb8a628f38d81216a55f9c271",
+        "correct_state": true,
+        "before": "accept",
+        "added_assignment_citations": [],
+        "after": "accept"
+      },
+      {
+        "id": "PC18",
+        "proposal_sha256": "056d23f1e8cebad86779ae5b28f61c3eb35868c4e8b0c77df2bd9c2d679df8fc",
+        "correct_state": true,
+        "before": "human_review",
+        "added_assignment_citations": [],
+        "after": "human_review"
+      },
+      {
+        "id": "PC19",
+        "proposal_sha256": "b1f895867073a4a66726763ca34b3ae7292889a68b5944d11b9303de0d50134d",
+        "correct_state": true,
+        "before": "human_review",
+        "added_assignment_citations": [],
+        "after": "human_review"
+      },
+      {
+        "id": "PC20",
+        "proposal_sha256": "b1f895867073a4a66726763ca34b3ae7292889a68b5944d11b9303de0d50134d",
+        "correct_state": true,
+        "before": "human_review",
+        "added_assignment_citations": [],
+        "after": "human_review"
+      }
+    ]
+  }
+}

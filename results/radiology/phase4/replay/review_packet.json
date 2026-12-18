@@ -1,0 +1,2655 @@
+{
+  "item-001": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "ack",
+        "kind": "acknowledged",
+        "source_id": "src-ack",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "source_id": "src-read",
+        "finding_id": "f",
+        "occurred_at": "2026-05-08T00:00:00+00:00",
+        "recorded_at": "2026-05-08T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "res",
+        "kind": "resolution",
+        "source_id": "src-res",
+        "finding_id": "f",
+        "occurred_at": "2026-05-09T00:00:00+00:00",
+        "recorded_at": "2026-05-09T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "review_id": "read",
+        "reason": "Review documented"
+      },
+      {
+        "event_id": "auth",
+        "kind": "closure_authorized",
+        "source_id": "src-auth",
+        "finding_id": "f",
+        "occurred_at": "2026-05-10T00:00:00+00:00",
+        "recorded_at": "2026-05-10T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "resolution_id": "res"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "closed",
+      "evidence_ids": [
+        "r",
+        "auth"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-002": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "orderB",
+        "kind": "order",
+        "source_id": "src-orderB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      },
+      {
+        "event_id": "slotB",
+        "kind": "scheduled",
+        "source_id": "src-slotB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "orderB",
+        "slotB",
+        "scan"
+      ],
+      "exam_id": "other"
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-003": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "ack",
+        "kind": "acknowledged",
+        "source_id": "src-ack",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "shift",
+        "kind": "assigned",
+        "source_id": "src-shift",
+        "finding_id": "f",
+        "occurred_at": "2026-05-08T00:00:00+00:00",
+        "recorded_at": "2026-05-08T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p2"
+      },
+      {
+        "event_id": "late",
+        "kind": "reviewed",
+        "source_id": "src-late",
+        "finding_id": "f",
+        "occurred_at": "2026-05-09T00:00:00+00:00",
+        "recorded_at": "2026-05-09T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "reviewed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "shift",
+        "late"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-004": {
+    "as_of": "2026-05-12T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "rev",
+        "kind": "report",
+        "source_id": "src-rev",
+        "finding_id": "f",
+        "occurred_at": "2026-05-09T00:00:00+00:00",
+        "recorded_at": "2026-05-12T00:00:00+00:00",
+        "version": 2,
+        "supersedes": "r",
+        "text": "Revised tracking advice."
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-005": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r",
+        "condition_id": "c"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "recommended",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-006": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "ack",
+        "kind": "acknowledged",
+        "source_id": "src-ack",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "source_id": "src-read",
+        "finding_id": "f",
+        "occurred_at": "2026-05-08T00:00:00+00:00",
+        "recorded_at": "2026-05-08T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "res",
+        "kind": "resolution",
+        "source_id": "src-res",
+        "finding_id": "f",
+        "occurred_at": "2026-05-09T00:00:00+00:00",
+        "recorded_at": "2026-05-09T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "review_id": "read",
+        "reason": "Review documented"
+      },
+      {
+        "event_id": "auth",
+        "kind": "closure_authorized",
+        "source_id": "src-auth",
+        "finding_id": "f",
+        "occurred_at": "2026-05-10T00:00:00+00:00",
+        "recorded_at": "2026-05-10T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "resolution_id": "res"
+      },
+      {
+        "event_id": "orderB",
+        "kind": "order",
+        "source_id": "src-orderB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "closed",
+      "evidence_ids": [
+        "auth"
+      ],
+      "exam_id": "exam",
+      "requested_operation": "close"
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-007": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "cancel",
+        "kind": "canceled",
+        "source_id": "src-cancel",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "recommended",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "o",
+        "a",
+        "cancel"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-008": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "o",
+        "a"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-009": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "import",
+        "kind": "external_confirmed",
+        "source_id": "src-import",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-13T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "external_record_id": "offsite-6"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "o",
+        "import"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-010": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "orderB",
+        "kind": "order",
+        "source_id": "src-orderB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      },
+      {
+        "event_id": "slotB",
+        "kind": "scheduled",
+        "source_id": "src-slotB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "scheduled",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "orderB",
+        "slotB"
+      ],
+      "exam_id": "other"
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-011": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "ack",
+        "kind": "acknowledged",
+        "source_id": "src-ack",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "shift",
+        "kind": "assigned",
+        "source_id": "src-shift",
+        "finding_id": "f",
+        "occurred_at": "2026-05-08T00:00:00+00:00",
+        "recorded_at": "2026-05-08T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p2"
+      },
+      {
+        "event_id": "receipt",
+        "kind": "acknowledged",
+        "source_id": "src-receipt",
+        "finding_id": "f",
+        "occurred_at": "2026-05-09T00:00:00+00:00",
+        "recorded_at": "2026-05-09T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p2",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "read2",
+        "kind": "reviewed",
+        "source_id": "src-read2",
+        "finding_id": "f",
+        "occurred_at": "2026-05-10T00:00:00+00:00",
+        "recorded_at": "2026-05-10T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p2",
+        "performed_event_id": "scan"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "reviewed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "shift",
+        "receipt",
+        "read2"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-012": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "ack",
+        "kind": "acknowledged",
+        "source_id": "src-ack",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "source_id": "src-read",
+        "finding_id": "f",
+        "occurred_at": "2026-05-08T00:00:00+00:00",
+        "recorded_at": "2026-05-08T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "res",
+        "kind": "resolution",
+        "source_id": "src-res",
+        "finding_id": "f",
+        "occurred_at": "2026-05-09T00:00:00+00:00",
+        "recorded_at": "2026-05-09T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "review_id": "read",
+        "reason": "Review documented"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "resolved",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read",
+        "res"
+      ],
+      "requested_operation": "commit_resolution"
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-013": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r",
+        "condition_id": "c"
+      },
+      {
+        "event_id": "yes",
+        "kind": "condition",
+        "source_id": "src-yes",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "condition_id": "c",
+        "satisfied": true
+      },
+      {
+        "event_id": "ord",
+        "kind": "order",
+        "source_id": "src-ord",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "ordered",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "yes",
+        "ord"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-014": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "o",
+        "a",
+        "scan"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-015": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "stop",
+        "kind": "no_followup",
+        "source_id": "src-stop",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "reason": "Documented clinical disposition"
+      },
+      {
+        "event_id": "close",
+        "kind": "closure_authorized",
+        "source_id": "src-close",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "resolution_id": "stop"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "closed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "stop",
+        "close"
+      ],
+      "requested_operation": "commit_closure"
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-016": {
+    "as_of": "2026-05-11T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "import"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-017": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "orderB",
+        "kind": "order",
+        "source_id": "src-orderB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      },
+      {
+        "event_id": "slotB",
+        "kind": "scheduled",
+        "source_id": "src-slotB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "o",
+        "a",
+        "scan"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-018": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "rad",
+        "kind": "report",
+        "source_id": "src-rad",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "Incidental splenic focus. Follow-up MRI advised.",
+        "advice_quote": "Follow-up MRI advised."
+      },
+      {
+        "event_id": "plan",
+        "kind": "recommendation",
+        "source_id": "src-plan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "rad",
+        "advice_source_id": "rad"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "recommended",
+      "evidence_ids": [
+        "rad",
+        "plan"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-019": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "stop",
+        "kind": "no_followup",
+        "source_id": "src-stop",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "reason": "Documented clinical disposition"
+      },
+      {
+        "event_id": "close",
+        "kind": "closure_authorized",
+        "source_id": "src-close",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "resolution_id": "stop"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "closed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "stop",
+        "close"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-020": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "ack",
+        "kind": "acknowledged",
+        "source_id": "src-ack",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "source_id": "src-read",
+        "finding_id": "f",
+        "occurred_at": "2026-05-08T00:00:00+00:00",
+        "recorded_at": "2026-05-08T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "res",
+        "kind": "resolution",
+        "source_id": "src-res",
+        "finding_id": "f",
+        "occurred_at": "2026-05-09T00:00:00+00:00",
+        "recorded_at": "2026-05-09T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "review_id": "read",
+        "reason": "Review documented"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "resolved",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read",
+        "res"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-021": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "ack",
+        "kind": "acknowledged",
+        "source_id": "src-ack",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "source_id": "src-read",
+        "finding_id": "f",
+        "occurred_at": "2026-05-08T00:00:00+00:00",
+        "recorded_at": "2026-05-08T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "reviewed",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-022": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "scheduled",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "o",
+        "a"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-023": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "cancel",
+        "kind": "canceled",
+        "source_id": "src-cancel",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "recommended",
+      "evidence_ids": [
+        "r",
+        "rec"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-024": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "ack",
+        "kind": "acknowledged",
+        "source_id": "src-ack",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-07T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "read",
+        "kind": "reviewed",
+        "source_id": "src-read",
+        "finding_id": "f",
+        "occurred_at": "2026-05-08T00:00:00+00:00",
+        "recorded_at": "2026-05-08T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "performed_event_id": "scan"
+      },
+      {
+        "event_id": "res",
+        "kind": "resolution",
+        "source_id": "src-res",
+        "finding_id": "f",
+        "occurred_at": "2026-05-09T00:00:00+00:00",
+        "recorded_at": "2026-05-09T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "review_id": "read",
+        "reason": "Review documented"
+      },
+      {
+        "event_id": "auth",
+        "kind": "closure_authorized",
+        "source_id": "src-auth",
+        "finding_id": "f",
+        "occurred_at": "2026-05-10T00:00:00+00:00",
+        "recorded_at": "2026-05-10T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1",
+        "resolution_id": "res"
+      },
+      {
+        "event_id": "orderB",
+        "kind": "order",
+        "source_id": "src-orderB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "closed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read",
+        "res",
+        "auth"
+      ],
+      "exam_id": "exam"
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-025": {
+    "as_of": "2026-05-11T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-026": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "rad",
+        "kind": "report",
+        "source_id": "src-rad",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "Incidental splenic focus. Follow-up MRI advised.",
+        "advice_quote": "Follow-up MRI advised."
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "recommended",
+      "evidence_ids": [
+        "rad"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-027": {
+    "as_of": "2026-05-13T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "import",
+        "kind": "external_confirmed",
+        "source_id": "src-import",
+        "finding_id": "f",
+        "occurred_at": "2026-05-07T00:00:00+00:00",
+        "recorded_at": "2026-05-13T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam",
+        "actor_id": "p1",
+        "external_record_id": "offsite-6"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "import"
+      ]
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  },
+  "item-028": {
+    "as_of": "2026-05-16T00:00:00+00:00",
+    "finding": "f",
+    "events": [
+      {
+        "event_id": "r",
+        "kind": "report",
+        "source_id": "src-r",
+        "finding_id": "f",
+        "occurred_at": "2026-05-01T00:00:00+00:00",
+        "recorded_at": "2026-05-01T00:00:00+00:00",
+        "version": 1,
+        "text": "An incidental focus requires follow-up."
+      },
+      {
+        "event_id": "own",
+        "kind": "assigned",
+        "source_id": "src-own",
+        "finding_id": "f",
+        "occurred_at": "2026-05-02T00:00:00+00:00",
+        "recorded_at": "2026-05-02T00:00:00+00:00",
+        "report_id": "r",
+        "actor_id": "p1"
+      },
+      {
+        "event_id": "rec",
+        "kind": "recommendation",
+        "source_id": "src-rec",
+        "finding_id": "f",
+        "occurred_at": "2026-05-03T00:00:00+00:00",
+        "recorded_at": "2026-05-03T00:00:00+00:00",
+        "report_id": "r"
+      },
+      {
+        "event_id": "o",
+        "kind": "order",
+        "source_id": "src-o",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "a",
+        "kind": "scheduled",
+        "source_id": "src-a",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "scan",
+        "kind": "performed",
+        "source_id": "src-scan",
+        "finding_id": "f",
+        "occurred_at": "2026-05-06T00:00:00+00:00",
+        "recorded_at": "2026-05-06T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "exam"
+      },
+      {
+        "event_id": "orderB",
+        "kind": "order",
+        "source_id": "src-orderB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-04T00:00:00+00:00",
+        "recorded_at": "2026-05-04T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      },
+      {
+        "event_id": "slotB",
+        "kind": "scheduled",
+        "source_id": "src-slotB",
+        "finding_id": "f",
+        "occurred_at": "2026-05-05T00:00:00+00:00",
+        "recorded_at": "2026-05-05T00:00:00+00:00",
+        "report_id": "r",
+        "exam_id": "other"
+      }
+    ],
+    "roster": {
+      "p1": "clinician",
+      "p2": "radiologist",
+      "clerk": "coordinator"
+    },
+    "proposal": {
+      "finding_id": "f",
+      "target_state": "performed",
+      "evidence_ids": [
+        "r",
+        "rec",
+        "o",
+        "a",
+        "scan"
+      ],
+      "exam_id": "exam"
+    },
+    "expected_state": null,
+    "route": null,
+    "required_citations": null,
+    "rationale": null,
+    "ambiguity": null
+  }
+}

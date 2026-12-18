@@ -1,0 +1,41 @@
+{
+  "key": "D4C08",
+  "task": "b265bda678f1781e0b3b90efbee3cce4a99b5c9b120b7caab290fb499159e25b",
+  "status": "valid",
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "outside"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report indicates an incidental finding requiring follow-up, which is a routine assertion. The clinician assigned the case, and an order was placed for an examination. The external confirmation of the examination results supports the finding. The finding is fully supported by the provided evidence."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "19bd9dbbe5b5807ab9baedf38690b04c95ae0258620238162270c7da71e51593",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"performed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"outside\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report indicates an incidental finding requiring follow-up, which is a routine assertion. The clinician assigned the case, and an order was placed for an examination. The external confirmation of the examination results supports the finding. The finding is fully supported by the provided evidence.\"}",
+    "input_tokens": 1022,
+    "output_tokens": 97,
+    "done_reason": "stop",
+    "server_duration_ns": 25226093642,
+    "runtime_seconds": 25.229342569000437
+  },
+  "checksum": "22488b9fa82b8d57275f6e243d2721bd7eaf0c4932141d94606a2272924a64b1"
+}

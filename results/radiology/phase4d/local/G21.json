@@ -1,0 +1,35 @@
+{
+  "key": "G21",
+  "task": "2764b724517a297ba47f9755dd3836919d3b6857e4fd24fb11e656f9767cf286",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report indicates a revised pelvic assessment is needed, leading to a new examination order and subsequent review and resolution. The finding is fully supported by the events."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "9fe92205b8e726126d43d2c28495479c97afbc02be758a8635f56f11dc3c46f5",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"closed\", \"citations\": [], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report indicates a revised pelvic assessment is needed, leading to a new examination order and subsequent review and resolution. The finding is fully supported by the events.\"}",
+    "input_tokens": 2074,
+    "output_tokens": 59,
+    "done_reason": "stop",
+    "server_duration_ns": 36180945163,
+    "runtime_seconds": 36.1866195870025
+  },
+  "checksum": "26de2a5b2d73df5a570b96d778213a29d9220cbf413a6cd1b167c08d85ef39f3"
+}

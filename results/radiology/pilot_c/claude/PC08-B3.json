@@ -1,0 +1,49 @@
+{
+  "key": "PC08-B3",
+  "task_sha256": "851a357bc25627c5658c0b14fe69260c1f9629f30a9b40e6f480fe46a0dc2efe",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "111b503a159002ba6c2997ea6eda61760f8096b8b5a94f75fa9e0b12c37bc99b",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "c005254daeb249dfcb948575c7875003f7872d6b00fdca130a7e8cc3d6f9c8b8",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1361,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1361,
+        "output_tokens": 97,
+        "estimated_base_cost_usd": 0.003692,
+        "raw_response": "{\"state\":\"recommended\",\"citations\":[\"r\",\"corr\"],\"evidence\":\"outdated\",\"action\":\"reject\",\"explanation\":\"Event r was superseded by correction corr, which replaces ultrasound with MRI, so the candidate's citation to r is obsolete and the recommended modality is now MRI.\"}",
+        "runtime_seconds": 2.66313788700063,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.663577603001613
+    }
+  ],
+  "output": {
+    "state": "recommended",
+    "citations": [
+      "r",
+      "corr"
+    ],
+    "evidence": "outdated",
+    "action": "reject",
+    "explanation": "Event r was superseded by correction corr, which replaces ultrasound with MRI, so the candidate's citation to r is obsolete and the recommended modality is now MRI."
+  },
+  "sha256": "5be89805cb9940426fd9ac66feca885d6d1b3877f551f31331bceb9e1a6358ff"
+}

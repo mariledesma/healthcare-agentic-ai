@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pN4Pm94Bu1pobgCyit",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"b\",\"finding\":\"A\",\"kind\":\"ASSIGNED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"z\",\"finding\":\"A\",\"kind\":\"ALTERNATIVE\",\"assertion\":\"yes\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"CLOSED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"human_review\",\"citations\":[\"d\",\"a\",\"b\",\"z\",\"s\"],\"explanation\":\"Finding documented, advice issued, clinician P assumed tracking, reasoned no-test decision made, and signed closure linked to it. Closure claims go to human review.\",\"next_step\":\"Route to human review to verify closure authority, and that decision z by clinician p and closure s by clinician p are properly authorized and separate.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2076,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 316,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

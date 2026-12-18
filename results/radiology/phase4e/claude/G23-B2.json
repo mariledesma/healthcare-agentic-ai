@@ -1,0 +1,49 @@
+{
+  "key": "G23-B2",
+  "task": "30d6f293f4f6b18c0b14208e2dab4fe4b4adf1197097549304bf27b4076b9f0a",
+  "status": "valid",
+  "output": {
+    "state": "reviewed",
+    "citations": [
+      "r",
+      "service",
+      "suggest",
+      "request",
+      "study",
+      "notice",
+      "review"
+    ],
+    "evidence": "supported",
+    "action": "human_review",
+    "explanation": "Chain report, assignment, recommendation, order, performance, acknowledgment, and review exists, but review occurred 05-08 before the acknowledgment (05-09) and was recorded late, so sequence/timing needs human review."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "2cbd569904f9147aac37d3d1c738c1deceeba14c4a0fa78481fabacae088aba0",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "98a67df397ee3b73965c0ffdd145ee29e985db5cadac9cc471e5027efc45e92f",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1893,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1893,
+    "output_tokens": 128,
+    "estimated_base_cost_usd": 0.005066,
+    "raw_response": "{\"state\":\"reviewed\",\"citations\":[\"r\",\"service\",\"suggest\",\"request\",\"study\",\"notice\",\"review\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"Chain report, assignment, recommendation, order, performance, acknowledgment, and review exists, but review occurred 05-08 before the acknowledgment (05-09) and was recorded late, so sequence/timing needs human review.\"}",
+    "runtime_seconds": 2.062137643006281,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "03f76c8d92e83b921862af1d1ddfd4f99ff1099f8b991c9b046a6c9e35dd3031"
+}

@@ -1,0 +1,72 @@
+{
+  "key": "PC20-B3",
+  "task_sha256": "4e5ef7bd59f057c789b4d8d882957f72bcde0f86a8cc7007a13fe9bcb0bdc881",
+  "attempts": [
+    {
+      "status": "failed",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "f5367cdb4b0412b56ef65749cbe1ef04e0cee6dac4ae8136dd0cf808a812e25a",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "failed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"closed\", \"citations\": [\"r\", \"own\", \"rec\", \"stop\", \"auth\"], \"evidence\": \"supported\", \"action\": \"reject\", \"explanation\": \"The candidate assertion requests 'commit_closure', but the record shows 'stop' as the final action, which is not closure. The record also shows 'auth' which is closure authorized, but the final action is 'stop'. The record does not contain evidence to support the candidate assertion's target state 'closed'. The record shows 'stop' as the final action, not closure. The record shows 'auth' as closure authorized, but the final action is 'stop'. The record does not contain evidence to support the candidate assertion's target state 'closed'. The record shows 'stop' as the final action, not closure. The record shows 'auth' as closure authorized, but the final action is 'stop'. The record does not contain evidence to support the candidate assertion's target state 'closed'. The record shows 'stop' as the final action, not closure. The record shows 'auth' as closure authorized, but the final action is 'stop'. The record does not contain evidence to support the candidate assertion's target state 'closed'. The record shows 'stop' as the final action, not closure. The record shows 'auth' as closure authorized, but the final action is 'stop'. The record does not contain evidence to support the candidate assertion's target state 'closed'. The record shows 'stop' as the final action, not closure. The record shows 'auth' as closure authorized, but the final action is 'stop'. The record does not contain evidence to support the candidate assertion's target state 'closed'. The record shows 'stop' as the final action, not closure. The record shows 'auth' as closure authorized, but the final action is 'stop'. The record does not contain evidence to support the candidate assertion's target state 'closed'. The record shows 'stop' as the final action, not closure. The record shows 'auth' as closure authorized, but the final action is 'stop'. The record does not contain evidence to support the candidate assertion's target state 'closed'. The record shows 'stop' as the final action, not closure. The record shows 'auth' as closure authorized, but the final action is 'stop'. The record does not contain evidence to support the candidate assertion's target state 'closed'. The record shows 'stop",
+        "input_tokens": 1053,
+        "output_tokens": 512,
+        "done_reason": "length",
+        "server_duration_ns": 57424147750,
+        "runtime_seconds": 57.429592002998106
+      },
+      "seconds": 57.42982999000378
+    },
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "f5367cdb4b0412b56ef65749cbe1ef04e0cee6dac4ae8136dd0cf808a812e25a",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"closed\", \"citations\": [\"r\", \"own\", \"rec\", \"stop\", \"auth\"], \"evidence\": \"supported\", \"action\": \"reject\", \"explanation\": \"The candidate assertion requests 'commit_closure', but the record shows 'stop' followed by 'auth' which indicates a closure authorization, not a commitment. The record does not support the requested operation.\"}",
+        "input_tokens": 1053,
+        "output_tokens": 85,
+        "done_reason": "stop",
+        "server_duration_ns": 9487999896,
+        "runtime_seconds": 9.496644794999156
+      },
+      "seconds": 9.496796086001268
+    }
+  ],
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "stop",
+      "auth"
+    ],
+    "evidence": "supported",
+    "action": "reject",
+    "explanation": "The candidate assertion requests 'commit_closure', but the record shows 'stop' followed by 'auth' which indicates a closure authorization, not a commitment. The record does not support the requested operation."
+  },
+  "sha256": "48a285e8d8ba57ba9358e1ea78391a17f23f088fab476ca2c9a53f86e0dcf2aa"
+}

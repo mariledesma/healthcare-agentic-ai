@@ -1,0 +1,46 @@
+{
+  "key": "PC19-B3",
+  "task_sha256": "c77efb76bef244ba9fbc9b98e29fc274a2ac120527f7a6f3056c2f68c59d526f",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "0c893fe5714c3a47d89ebe93943428550d92166393e6ed17f892493fb8585d83",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"closed\", \"citations\": [\"r\", \"own\", \"rec\", \"stop\", \"auth\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The record shows the finding was assigned to a clinician (own), recommended (rec), stopped (stop), and authorized for closure (auth). This supports the target state of closed.\"}",
+        "input_tokens": 1043,
+        "output_tokens": 81,
+        "done_reason": "stop",
+        "server_duration_ns": 17887760380,
+        "runtime_seconds": 17.897131353005534
+      },
+      "seconds": 17.897265277999395
+    }
+  ],
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "stop",
+      "auth"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The record shows the finding was assigned to a clinician (own), recommended (rec), stopped (stop), and authorized for closure (auth). This supports the target state of closed."
+  },
+  "sha256": "b0d4788e92394dd1b298b886e97c6c12db90347f32e2534c4e5988685a028c20"
+}

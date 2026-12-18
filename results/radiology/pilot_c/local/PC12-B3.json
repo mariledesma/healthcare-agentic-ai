@@ -1,0 +1,47 @@
+{
+  "key": "PC12-B3",
+  "task_sha256": "e7cf79086469948952e9084ed6b366bcd29e8b54f682e21bbd3dedb926535c30",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "13d2f1ff340f08a91c14128edb9bbaf362198a258a8dfa5e922ca8f8aac4f139",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"performed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\", \"scan\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The event 'scan' indicates the finding was performed.\"}",
+        "input_tokens": 1152,
+        "output_tokens": 59,
+        "done_reason": "stop",
+        "server_duration_ns": 8194483374,
+        "runtime_seconds": 8.198361561000638
+      },
+      "seconds": 8.19849959599378
+    }
+  ],
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "scan"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The event 'scan' indicates the finding was performed."
+  },
+  "sha256": "3f637db77f27ed5502fae181b1a95c6178576a359160c88654f897342a6c0863"
+}

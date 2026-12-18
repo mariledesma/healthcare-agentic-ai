@@ -1,0 +1,48 @@
+{
+  "key": "G03",
+  "task": "bc4c609825d964359cc4371f5f57f2a0f36fd0e8153ad3b8a1ce8adcf42029ed",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "The report describes a splenic focus with well-defined margins, consistent with a benign lesion like a hemangioma. The finding is supported by the report text.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "25031874a52cd8e18e4a6e1421dc533ccfe31be9ee30ae3615b1986a719a0095",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\"], \"action\": \"accept\", \"explanation\": \"The report describes a splenic focus with well-defined margins, consistent with a benign lesion like a hemangioma. The finding is supported by the report text.\", \"first\": {\"evidence\": \"supported\", \"citations\": [\"r\"]}, \"second\": {\"evidence\": \"supported\", \"citations\": [\"r\"]}}",
+    "input_tokens": 495,
+    "output_tokens": 89,
+    "done_reason": "stop",
+    "server_duration_ns": 14760464178,
+    "runtime_seconds": 14.763989355000376
+  },
+  "checksum": "433718b7cf4c5e59b4e053cafff617233a8b013a76213bb4f0b1f4c4a443c4e3"
+}

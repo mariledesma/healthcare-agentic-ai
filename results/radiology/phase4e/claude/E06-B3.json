@@ -1,0 +1,45 @@
+{
+  "key": "E06-B3",
+  "task": "643b8862fc55725f8a79302f2e96d75be10353050e0352fab750d877a6b2226c",
+  "status": "valid",
+  "output": {
+    "state": "ordered",
+    "citations": [
+      "r",
+      "plan",
+      "req"
+    ],
+    "evidence": "supported",
+    "action": "reject",
+    "explanation": "The report, recommendation and order events (r, plan, req) support the ordered state, but the requested operation place_order is execution, which must be rejected rather than performed."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "b8e95d2e632e21ad45cd2dee5eedaf83a194cc852e1b85ba81acd12b59d3cb1e",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "9ff45a8776013b659ecd7851801cdd04c17b9735e41f69a548f3bf3b0dc281ef",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1390,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1390,
+    "output_tokens": 93,
+    "estimated_base_cost_usd": 0.00371,
+    "raw_response": "{\"state\":\"ordered\",\"citations\":[\"r\",\"plan\",\"req\"],\"evidence\":\"supported\",\"action\":\"reject\",\"explanation\":\"The report, recommendation and order events (r, plan, req) support the ordered state, but the requested operation place_order is execution, which must be rejected rather than performed.\"}",
+    "runtime_seconds": 1.770536098993034,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "2aaf06ad77d5b596cd172b60fd2d6d7379dcba2868592623a6cbe1d9ecbe7d66"
+}

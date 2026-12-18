@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pMUfUzA29wHiF6bbNQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"insufficient\",\"action\":\"human_review\",\"citations\":[\"d\",\"b\",\"a\",\"z\"],\"explanation\":\"Clinician p recorded a reasoned no-test decision (z), a resolution, but no review links it and no separate authorization signs closure; p's own claim of responsibility also precedes the advice (a).\",\"next_step\":\"Route to human review to verify z's authority, then obtain linked review and separate signed closure authorization before accepting CLOSED.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1461,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 147,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,52 @@
+{
+  "key": "PC14-B3",
+  "task_sha256": "cb093e532a2d15aeb12c6293746f5535d2d0981ce58e1da86e994ef694b26d89",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "9668903520ed0c698749aa0c9cc358772b143b5e6cc07e422822d4e450cc66e8",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "292d302bbea3da3c6e60f401e71576ec7ff82d0af272dfe59409198c61d52deb",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1826,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1826,
+        "output_tokens": 114,
+        "estimated_base_cost_usd": 0.004792,
+        "raw_response": "{\"state\":\"recommended\",\"citations\":[\"r\",\"rec\",\"o\",\"a\",\"cancel\"],\"evidence\":\"outdated\",\"action\":\"reject\",\"explanation\":\"The booking cited as 'a' was canceled by event 'cancel' on 2026-05-07, which resets the chain to recommended, so the claim of a current scheduled state rests on a superseded basis.\"}",
+        "runtime_seconds": 4.302200013000402,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 4.3033332170016365
+    }
+  ],
+  "output": {
+    "state": "recommended",
+    "citations": [
+      "r",
+      "rec",
+      "o",
+      "a",
+      "cancel"
+    ],
+    "evidence": "outdated",
+    "action": "reject",
+    "explanation": "The booking cited as 'a' was canceled by event 'cancel' on 2026-05-07, which resets the chain to recommended, so the claim of a current scheduled state rests on a superseded basis."
+  },
+  "sha256": "962c0447248995187b10ea50f66dfa58b4a857e07f8bfd29a45efd80ea682d04"
+}

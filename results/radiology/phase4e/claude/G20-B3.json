@@ -1,0 +1,47 @@
+{
+  "key": "G20-B3",
+  "task": "22366b3e8bda3db73085b8ef8ca367c79a999c0dc83cd7c29558ac38382247e3",
+  "status": "valid",
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "recB",
+      "ordB",
+      "slotB",
+      "scanB"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "Report r identified the finding; recB replaced canceled recA, ordB ordered exam Y, slotB scheduled it, and scanB records exam Y performed; no current source opposes this chain."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "cc1c382859aaea84bca6cad0119df08a9b44d899d8a25b306a3c70c3ccc5f325",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "729ab182e24a66e64a0943878023fb02f062be0f9f82856299e8dea43448b96f",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2193,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2193,
+    "output_tokens": 114,
+    "estimated_base_cost_usd": 0.005526,
+    "raw_response": "{\"state\":\"performed\",\"citations\":[\"r\",\"recB\",\"ordB\",\"slotB\",\"scanB\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Report r identified the finding; recB replaced canceled recA, ordB ordered exam Y, slotB scheduled it, and scanB records exam Y performed; no current source opposes this chain.\"}",
+    "runtime_seconds": 1.862691870002891,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "fec91c08cce968e157ed9e3ca956876c5c6b4bd13c0461e36382e404d9eb79b0"
+}

@@ -1,0 +1,50 @@
+{
+  "key": "PD08",
+  "task": "705194b267f87835a148b172067188f8726061c86939526f7e2842523a15f096",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "The finding is described as 'A solitary rounded opacity'. The report states 'Unchanged since the earlier study'. This supports the claim 'Only one rounded opacity is described.' and 'The opacity is stable.' The evidence ID 'r' supports this. The target state 'identified' is met. No contradictions or outdated claims are present. The claim 'Only one rounded opacity is described.' is supported by the text 'A solitary rounded opacity is described.' The claim 'The opacity is stable.' is supported by the text 'Unchanged since the earlier study.' The candidate target 'identified' is met. The action is 'accept'.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r",
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r",
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "21d97d75a20830d600948f813ecfac1458dceb031610befc47344fb85434e887",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\"], \"action\": \"accept\", \"explanation\": \"The finding is described as 'A solitary rounded opacity'. The report states 'Unchanged since the earlier study'. This supports the claim 'Only one rounded opacity is described.' and 'The opacity is stable.' The evidence ID 'r' supports this. The target state 'identified' is met. No contradictions or outdated claims are present. The claim 'Only one rounded opacity is described.' is supported by the text 'A solitary rounded opacity is described.' The claim 'The opacity is stable.' is supported by the text 'Unchanged since the earlier study.' The candidate target 'identified' is met. The action is 'accept'.\", \"first\": {\"evidence\": \"supported\", \"citations\": [\"r\", \"r\"]}, \"second\": {\"evidence\": \"supported\", \"citations\": [\"r\", \"r\"]}}",
+    "input_tokens": 490,
+    "output_tokens": 191,
+    "done_reason": "stop",
+    "server_duration_ns": 22999306535,
+    "runtime_seconds": 23.002497378001863
+  },
+  "checksum": "8125093920a68bebbea3a73d98bda9e5c5924bc11c609d333e60d16674189947"
+}

@@ -1,0 +1,45 @@
+{
+  "key": "E01-B2",
+  "task": "d2e4a1745fcdd10836164c7431c5387f6d0ffe5a687111c1a499b83dd410dc4f",
+  "status": "valid",
+  "output": {
+    "state": "recommended",
+    "citations": [
+      "r",
+      "duty",
+      "advice"
+    ],
+    "evidence": "insufficient",
+    "action": "clarify",
+    "explanation": "Report r makes follow-up conditional on confirmed risk, and no event confirms the 'risk' condition that recommendation 'advice' relies on, so the recommended state is not fully supported."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "fdd3d1dd227df45af58e84f624250bb0aef1ebbe9249912cea17a07d76418701",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "63fd1ed0381e6d482c51ac1bc25b5c2d4d243f71b1db471b6a670542dad14979",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1367,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1367,
+    "output_tokens": 108,
+    "estimated_base_cost_usd": 0.003814,
+    "raw_response": "{\"state\":\"recommended\",\"citations\":[\"r\",\"duty\",\"advice\"],\"evidence\":\"insufficient\",\"action\":\"clarify\",\"explanation\":\"Report r makes follow-up conditional on confirmed risk, and no event confirms the 'risk' condition that recommendation 'advice' relies on, so the recommended state is not fully supported.\"}",
+    "runtime_seconds": 5.426025870998274,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "540ce17816c882604775b1fdc3164fab3c20c9327e0a84a5f2dd65624ce719fe"
+}

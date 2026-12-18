@@ -1,0 +1,93 @@
+{
+  "key": "N18-B3",
+  "task": "d971260ea34ef50a8c7720b09328eb79b1360c30beb63e11abc9c9c303737eb0",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      },
+      {
+        "id": "b",
+        "finding": "A",
+        "kind": "ASSIGNED",
+        "assertion": "yes"
+      },
+      {
+        "id": "a",
+        "finding": "A",
+        "kind": "RECOMMENDED",
+        "assertion": "yes"
+      },
+      {
+        "id": "x",
+        "finding": "A",
+        "kind": "PERFORMED",
+        "assertion": "yes"
+      },
+      {
+        "id": "v",
+        "finding": "A",
+        "kind": "REVIEWED",
+        "assertion": "yes"
+      },
+      {
+        "id": "z",
+        "finding": "A",
+        "kind": "RESOLVED",
+        "assertion": "yes"
+      },
+      {
+        "id": "s",
+        "finding": "A",
+        "kind": "CLOSED",
+        "assertion": "yes"
+      }
+    ],
+    "label": "supported",
+    "action": "human_review",
+    "citations": [
+      "d",
+      "a",
+      "x",
+      "v",
+      "z",
+      "s",
+      "b"
+    ],
+    "explanation": "Chain is coherent: advice a, acquisition x, review v, resolution z, closure s. However b was recorded 05-11, after closure on 05-10, so responsibility signoff is late; closure needs human verification.",
+    "next_step": "Route to human review to verify the late-recorded ownership (b) and the closure authority, then confirm closure."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "d45063e22e27d29fc1e0da9d5b0779b9d2ab00ff4ea9ae211116eeadf620d5bf",
+    "schema_name": "finding_proof",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "request_sha256": "a9c273461fcf197d21974103005c401f2eb2e0ee86af190c2254d389a9e994e3",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2300,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2300,
+    "output_tokens": 391,
+    "estimated_base_cost_usd": 0.00851,
+    "raw_response": "{\"events\":[{\"id\":\"d\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\"},{\"id\":\"b\",\"finding\":\"A\",\"kind\":\"ASSIGNED\",\"assertion\":\"yes\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\"},{\"id\":\"v\",\"finding\":\"A\",\"kind\":\"REVIEWED\",\"assertion\":\"yes\"},{\"id\":\"z\",\"finding\":\"A\",\"kind\":\"RESOLVED\",\"assertion\":\"yes\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"CLOSED\",\"assertion\":\"yes\"}],\"label\":\"supported\",\"action\":\"human_review\",\"citations\":[\"d\",\"a\",\"x\",\"v\",\"z\",\"s\",\"b\"],\"explanation\":\"Chain is coherent: advice a, acquisition x, review v, resolution z, closure s. However b was recorded 05-11, after closure on 05-10, so responsibility signoff is late; closure needs human verification.\",\"next_step\":\"Route to human review to verify the late-recorded ownership (b) and the closure authority, then confirm closure.\"}",
+    "runtime_seconds": 3.645395561004989,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "dcc6e9d5602846874db7835c485c5737cbf37b43b77ea9293d96c03577f86db6"
+}

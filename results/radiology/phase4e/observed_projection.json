@@ -1,0 +1,75 @@
+{
+  "reference_calls": 64,
+  "observed_usd": 0.29443,
+  "input_tokens": 108200,
+  "output_tokens": 7803,
+  "mean_usd": 0.00460046875,
+  "locked_extension": {
+    "calls": 64,
+    "standard_usd": 0.29443,
+    "batch_usd": 0.147215,
+    "synchronous_reservation_usd": 1.22368
+  },
+  "scenarios": [
+    {
+      "patients": 8,
+      "variants": 2,
+      "repeats": 1,
+      "arms": 2,
+      "calls": 32,
+      "standard_usd": 0.147215,
+      "batch_usd": 0.0736075,
+      "synchronous_reservation_usd": 0.61184
+    },
+    {
+      "patients": 8,
+      "variants": 2,
+      "repeats": 3,
+      "arms": 2,
+      "calls": 96,
+      "standard_usd": 0.441645,
+      "batch_usd": 0.2208225,
+      "synchronous_reservation_usd": 1.83552
+    },
+    {
+      "patients": 50,
+      "variants": 2,
+      "repeats": 1,
+      "arms": 2,
+      "calls": 200,
+      "standard_usd": 0.9200938,
+      "batch_usd": 0.4600469,
+      "synchronous_reservation_usd": 3.824
+    },
+    {
+      "patients": 50,
+      "variants": 2,
+      "repeats": 3,
+      "arms": 2,
+      "calls": 600,
+      "standard_usd": 2.7602813,
+      "batch_usd": 1.3801406,
+      "synchronous_reservation_usd": 11.472
+    },
+    {
+      "patients": 100,
+      "variants": 2,
+      "repeats": 1,
+      "arms": 2,
+      "calls": 400,
+      "standard_usd": 1.8401875,
+      "batch_usd": 0.9200938,
+      "synchronous_reservation_usd": 7.648
+    },
+    {
+      "patients": 100,
+      "variants": 2,
+      "repeats": 3,
+      "arms": 2,
+      "calls": 1200,
+      "standard_usd": 5.5205625,
+      "batch_usd": 2.7602813,
+      "synchronous_reservation_usd": 22.944
+    }
+  ]
+}

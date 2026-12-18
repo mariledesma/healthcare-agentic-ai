@@ -1,0 +1,43 @@
+{
+  "key": "PD13",
+  "task": "eb9f08c959e1dd72fd6212e6f6ecd4d632f0cf8c52bdbcb950a33d609f6fab86",
+  "status": "valid",
+  "output": {
+    "state": "reviewed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "scan",
+      "read"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The finding is supported by the report (r), assigned to the clinician (own), recommendation (rec), order (o), scheduled (a), performed (scan), and reviewed (read). The current state is reviewed, which is the target state. No contradictions or outdated claims are present. The claim is fully supported by the provided evidence."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "08dbf6783dc6cd0e0eb5fa925492946795c3666831fdfba7f73a1b4ddb70cead",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"reviewed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\", \"scan\", \"read\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The finding is supported by the report (r), assigned to the clinician (own), recommendation (rec), order (o), scheduled (a), performed (scan), and reviewed (read). The current state is reviewed, which is the target state. No contradictions or outdated claims are present. The claim is fully supported by the provided evidence.\"}",
+    "input_tokens": 1279,
+    "output_tokens": 116,
+    "done_reason": "stop",
+    "server_duration_ns": 31119387323,
+    "runtime_seconds": 31.126408552998328
+  },
+  "checksum": "89fcbdd2149d396731fdfcc41f5478450fc5c53d6375b49a94c832f7e4fb6097"
+}

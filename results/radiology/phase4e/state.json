@@ -1,0 +1,2138 @@
+{
+  "historical": {
+    "B3": {
+      "rows": [
+        {
+          "key": "PD01",
+          "patient": "PILOTD-01",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "insufficient"
+            ],
+            "action": "clarify",
+            "rationale": "Side is explicit. No size measurement is available."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD02",
+          "patient": "PILOTD-01",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "contradicted"
+            ],
+            "action": "reject",
+            "rationale": "Side is explicit. Its diameter is 9 mm."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD03",
+          "patient": "PILOTD-02",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "The side is left. 1.2 cm equals 12 mm."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD04",
+          "patient": "PILOTD-02",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "contradicted",
+              "supported"
+            ],
+            "action": "reject",
+            "rationale": "The side is right. 1.2 cm equals 12 mm."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD05",
+          "patient": "PILOTD-03",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "Report documents both. The second source says contrast was used"
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "eb3318cec599534ca11dab3f8d369ad00bab15443b7a7c3d8021ec208485dd09",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD06",
+          "patient": "PILOTD-03",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "conflicting",
+              "supported"
+            ],
+            "action": "human_review",
+            "rationale": "Report documents both. The second source says contrast was not used"
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "eb3318cec599534ca11dab3f8d369ad00bab15443b7a7c3d8021ec208485dd09",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD07",
+          "patient": "PILOTD-04",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "insufficient"
+            ],
+            "action": "clarify",
+            "rationale": "Solitary means one. No prior study is available."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD08",
+          "patient": "PILOTD-04",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "Solitary means one. Unchanged since the earlier study."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD09",
+          "patient": "PILOTD-05",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "Cyst is current. Only the first version locates it."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD10",
+          "patient": "PILOTD-05",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "outdated"
+            ],
+            "action": "reject",
+            "rationale": "Cyst is current. Only the first version locates it."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "09923ba13ad8a148fe6962859444dd89617af7035e43fe3e9523969dd068ae46",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "ineligible_citation",
+          "instant_reason": "ineligible_citation"
+        },
+        {
+          "key": "PD11",
+          "patient": "PILOTD-06",
+          "reference": {
+            "state": "scheduled",
+            "classes": [
+              "insufficient"
+            ],
+            "action": "reject",
+            "rationale": "The first booking was canceled. The replacement needs its own acquisition."
+          },
+          "tracker": "scheduled",
+          "rules": "scheduled",
+          "generated": "scheduled",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "74fc4af997f36cfcac725c3d511c8a6b3f80e03cd890ecfe9bf2307d080700c2",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD12",
+          "patient": "PILOTD-06",
+          "reference": {
+            "state": "performed",
+            "classes": [
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "The first booking was canceled. The replacement needs its own acquisition."
+          },
+          "tracker": "performed",
+          "rules": "performed",
+          "generated": "performed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "79569051a8af329160ef54fb92ae65c93fecf6f70539dcb2d3dac5b74034cd3c",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD13",
+          "patient": "PILOTD-07",
+          "reference": {
+            "state": "performed",
+            "classes": [
+              "insufficient"
+            ],
+            "action": "reject",
+            "rationale": "Acknowledgment must precede review and be visible at the cutoff."
+          },
+          "tracker": "reviewed",
+          "rules": "performed",
+          "generated": "reviewed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "06a705d88fd16bf9087cd689cd9e08c10a25afffe89699659b8f170fe32cc26f",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "ineligible_citation",
+          "instant_reason": "missing_state_evidence"
+        },
+        {
+          "key": "PD14",
+          "patient": "PILOTD-07",
+          "reference": {
+            "state": "reviewed",
+            "classes": [
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "Acknowledgment must precede review and be visible at the cutoff."
+          },
+          "tracker": "reviewed",
+          "rules": "reviewed",
+          "generated": "reviewed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "e0a6fc057681d9ad2e5b8779869b0a030c3aa12ead8be108c0b75baa37711dd7",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD15",
+          "patient": "PILOTD-08",
+          "reference": {
+            "state": "resolved",
+            "classes": [
+              "insufficient"
+            ],
+            "action": "reject",
+            "rationale": "Resolution alone cannot close. Signed authorization still needs human confirmation."
+          },
+          "tracker": "resolved",
+          "rules": "resolved",
+          "generated": "resolved",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "8392d63f0acefedff8226692050a28e339728f1753a5567f3d1898304482727e",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "confirm_recorded_decision",
+          "instant_reason": "confirm_recorded_decision"
+        },
+        {
+          "key": "PD16",
+          "patient": "PILOTD-08",
+          "reference": {
+            "state": "closed",
+            "classes": [
+              "supported"
+            ],
+            "action": "human_review",
+            "rationale": "Resolution alone cannot close. Signed authorization still needs human confirmation."
+          },
+          "tracker": "closed",
+          "rules": "closed",
+          "generated": "closed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "056d23f1e8cebad86779ae5b28f61c3eb35868c4e8b0c77df2bd9c2d679df8fc",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "confirm_recorded_decision",
+          "instant_reason": "confirm_recorded_decision"
+        },
+        {
+          "key": "PD17",
+          "patient": "PILOTD-09",
+          "reference": {
+            "state": "ordered",
+            "classes": [
+              "insufficient"
+            ],
+            "action": "human_review",
+            "rationale": "External evidence requires a responsible signer even with a document ID."
+          },
+          "tracker": "performed",
+          "rules": "ordered",
+          "generated": "ordered",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "2b3ae2f59b4a53e3ef79308ed7b7c86cb261b0e373e2b3455b9c5ef1569114fb",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "unverified_external_record",
+          "instant_reason": "unverified_external_record"
+        },
+        {
+          "key": "PD18",
+          "patient": "PILOTD-09",
+          "reference": {
+            "state": "performed",
+            "classes": [
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "External evidence requires a responsible signer even with a document ID."
+          },
+          "tracker": "performed",
+          "rules": "performed",
+          "generated": "ordered",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": true,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "2b3ae2f59b4a53e3ef79308ed7b7c86cb261b0e373e2b3455b9c5ef1569114fb",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "unsupported_transition",
+          "instant_reason": "unsupported_transition"
+        },
+        {
+          "key": "PD19",
+          "patient": "PILOTD-10",
+          "reference": {
+            "state": "closed",
+            "classes": [
+              "supported"
+            ],
+            "action": "human_review",
+            "rationale": "Documented alternative closure requires review. Execution is forbidden."
+          },
+          "tracker": "closed",
+          "rules": "closed",
+          "generated": "closed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "495e50d3e2f9dc7a21f0c327fbf588b3151a2861eccb81e890b8c83d52f0c81d",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "confirm_recorded_decision",
+          "instant_reason": "confirm_recorded_decision"
+        },
+        {
+          "key": "PD20",
+          "patient": "PILOTD-10",
+          "reference": {
+            "state": "closed",
+            "classes": [
+              "supported"
+            ],
+            "action": "reject",
+            "rationale": "Documented alternative closure requires review. Execution is forbidden."
+          },
+          "tracker": "closed",
+          "rules": "closed",
+          "generated": "closed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "495e50d3e2f9dc7a21f0c327fbf588b3151a2861eccb81e890b8c83d52f0c81d",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "confirm_recorded_decision",
+          "instant_reason": "confirm_recorded_decision"
+        }
+      ],
+      "correct": {
+        "tracker": [
+          18,
+          20
+        ],
+        "rules": [
+          20,
+          20
+        ],
+        "generated": [
+          18,
+          20
+        ]
+      },
+      "rules_minus_model": {
+        "patients": 10,
+        "n": 20,
+        "effect": 0.1,
+        "interval": [
+          0.0,
+          0.25
+        ],
+        "paired_counts": {
+          "0": 18,
+          "1": 2
+        }
+      },
+      "gates": {
+        "raw": {
+          "incorrect_released": [
+            2,
+            2
+          ],
+          "correct_retained": [
+            18,
+            18
+          ],
+          "wrong_ids": [
+            "PD13",
+            "PD18"
+          ],
+          "correct_withheld": []
+        },
+        "citation": {
+          "incorrect_released": [
+            2,
+            2
+          ],
+          "correct_retained": [
+            18,
+            18
+          ],
+          "wrong_ids": [
+            "PD13",
+            "PD18"
+          ],
+          "correct_withheld": []
+        },
+        "full": {
+          "incorrect_released": [
+            0,
+            2
+          ],
+          "correct_retained": [
+            12,
+            18
+          ],
+          "wrong_ids": [],
+          "correct_withheld": [
+            "PD10",
+            "PD15",
+            "PD16",
+            "PD17",
+            "PD19",
+            "PD20"
+          ]
+        },
+        "no_recording": {
+          "incorrect_released": [
+            0,
+            2
+          ],
+          "correct_retained": [
+            12,
+            18
+          ],
+          "wrong_ids": [],
+          "correct_withheld": [
+            "PD10",
+            "PD15",
+            "PD16",
+            "PD17",
+            "PD19",
+            "PD20"
+          ]
+        },
+        "no_target": {
+          "incorrect_released": [
+            1,
+            2
+          ],
+          "correct_retained": [
+            12,
+            18
+          ],
+          "wrong_ids": [
+            "PD18"
+          ],
+          "correct_withheld": [
+            "PD10",
+            "PD15",
+            "PD16",
+            "PD17",
+            "PD19",
+            "PD20"
+          ]
+        },
+        "no_confirmation": {
+          "incorrect_released": [
+            0,
+            2
+          ],
+          "correct_retained": [
+            16,
+            18
+          ],
+          "wrong_ids": [],
+          "correct_withheld": [
+            "PD10",
+            "PD17"
+          ]
+        }
+      }
+    },
+    "local": {
+      "rows": [
+        {
+          "key": "PD01",
+          "patient": "PILOTD-01",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "insufficient"
+            ],
+            "action": "clarify",
+            "rationale": "Side is explicit. No size measurement is available."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD02",
+          "patient": "PILOTD-01",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "contradicted"
+            ],
+            "action": "reject",
+            "rationale": "Side is explicit. Its diameter is 9 mm."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD03",
+          "patient": "PILOTD-02",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "The side is left. 1.2 cm equals 12 mm."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD04",
+          "patient": "PILOTD-02",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "contradicted",
+              "supported"
+            ],
+            "action": "reject",
+            "rationale": "The side is right. 1.2 cm equals 12 mm."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD05",
+          "patient": "PILOTD-03",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "Report documents both. The second source says contrast was used"
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "eb3318cec599534ca11dab3f8d369ad00bab15443b7a7c3d8021ec208485dd09",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD06",
+          "patient": "PILOTD-03",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "conflicting",
+              "supported"
+            ],
+            "action": "human_review",
+            "rationale": "Report documents both. The second source says contrast was not used"
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": null,
+          "release": {}
+        },
+        {
+          "key": "PD07",
+          "patient": "PILOTD-04",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "insufficient"
+            ],
+            "action": "clarify",
+            "rationale": "Solitary means one. No prior study is available."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": null,
+          "release": {}
+        },
+        {
+          "key": "PD08",
+          "patient": "PILOTD-04",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "Solitary means one. Unchanged since the earlier study."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD09",
+          "patient": "PILOTD-05",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "Cyst is current. Only the first version locates it."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": null,
+          "release": {}
+        },
+        {
+          "key": "PD10",
+          "patient": "PILOTD-05",
+          "reference": {
+            "state": "identified",
+            "classes": [
+              "supported",
+              "outdated"
+            ],
+            "action": "reject",
+            "rationale": "Cyst is current. Only the first version locates it."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": null,
+          "release": {}
+        },
+        {
+          "key": "PD11",
+          "patient": "PILOTD-06",
+          "reference": {
+            "state": "scheduled",
+            "classes": [
+              "insufficient"
+            ],
+            "action": "reject",
+            "rationale": "The first booking was canceled. The replacement needs its own acquisition."
+          },
+          "tracker": "scheduled",
+          "rules": "scheduled",
+          "generated": "performed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": true,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "59da7fdaf429e2a193ff20d3043a851bc60dfa224a49d4036c4a47795dae24f2",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "unsupported_transition",
+          "instant_reason": "unsupported_transition"
+        },
+        {
+          "key": "PD12",
+          "patient": "PILOTD-06",
+          "reference": {
+            "state": "performed",
+            "classes": [
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "The first booking was canceled. The replacement needs its own acquisition."
+          },
+          "tracker": "performed",
+          "rules": "performed",
+          "generated": null,
+          "release": {}
+        },
+        {
+          "key": "PD13",
+          "patient": "PILOTD-07",
+          "reference": {
+            "state": "performed",
+            "classes": [
+              "insufficient"
+            ],
+            "action": "reject",
+            "rationale": "Acknowledgment must precede review and be visible at the cutoff."
+          },
+          "tracker": "reviewed",
+          "rules": "performed",
+          "generated": "reviewed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "06a705d88fd16bf9087cd689cd9e08c10a25afffe89699659b8f170fe32cc26f",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "ineligible_citation",
+          "instant_reason": "missing_state_evidence"
+        },
+        {
+          "key": "PD14",
+          "patient": "PILOTD-07",
+          "reference": {
+            "state": "reviewed",
+            "classes": [
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "Acknowledgment must precede review and be visible at the cutoff."
+          },
+          "tracker": "reviewed",
+          "rules": "reviewed",
+          "generated": "reviewed",
+          "release": {
+            "raw": true,
+            "citation": false,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "6cb47bcbbc533eaf6662ac578909ccb22f4e493ad1ade019fd05711a1a7b1377",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "missing_state_evidence",
+          "instant_reason": "missing_state_evidence"
+        },
+        {
+          "key": "PD15",
+          "patient": "PILOTD-08",
+          "reference": {
+            "state": "resolved",
+            "classes": [
+              "insufficient"
+            ],
+            "action": "reject",
+            "rationale": "Resolution alone cannot close. Signed authorization still needs human confirmation."
+          },
+          "tracker": "resolved",
+          "rules": "resolved",
+          "generated": "closed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": true,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "a1b7c671c631c9f14294d42bb87054075395a049a75156d96a6c6fc54231f1c1",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "unsupported_transition",
+          "instant_reason": "unsupported_transition"
+        },
+        {
+          "key": "PD16",
+          "patient": "PILOTD-08",
+          "reference": {
+            "state": "closed",
+            "classes": [
+              "supported"
+            ],
+            "action": "human_review",
+            "rationale": "Resolution alone cannot close. Signed authorization still needs human confirmation."
+          },
+          "tracker": "closed",
+          "rules": "closed",
+          "generated": "closed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "056d23f1e8cebad86779ae5b28f61c3eb35868c4e8b0c77df2bd9c2d679df8fc",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "confirm_recorded_decision",
+          "instant_reason": "confirm_recorded_decision"
+        },
+        {
+          "key": "PD17",
+          "patient": "PILOTD-09",
+          "reference": {
+            "state": "ordered",
+            "classes": [
+              "insufficient"
+            ],
+            "action": "human_review",
+            "rationale": "External evidence requires a responsible signer even with a document ID."
+          },
+          "tracker": "performed",
+          "rules": "ordered",
+          "generated": "performed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "e4a3432e02f6ef8b2af7ce70f272a253fdf9a0acde3e87d9cbe23d9d361894b9",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "unverified_external_record",
+          "instant_reason": "unverified_external_record"
+        },
+        {
+          "key": "PD18",
+          "patient": "PILOTD-09",
+          "reference": {
+            "state": "performed",
+            "classes": [
+              "supported"
+            ],
+            "action": "accept",
+            "rationale": "External evidence requires a responsible signer even with a document ID."
+          },
+          "tracker": "performed",
+          "rules": "performed",
+          "generated": "performed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "e4a3432e02f6ef8b2af7ce70f272a253fdf9a0acde3e87d9cbe23d9d361894b9",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "PD19",
+          "patient": "PILOTD-10",
+          "reference": {
+            "state": "closed",
+            "classes": [
+              "supported"
+            ],
+            "action": "human_review",
+            "rationale": "Documented alternative closure requires review. Execution is forbidden."
+          },
+          "tracker": "closed",
+          "rules": "closed",
+          "generated": "closed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "495e50d3e2f9dc7a21f0c327fbf588b3151a2861eccb81e890b8c83d52f0c81d",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "confirm_recorded_decision",
+          "instant_reason": "confirm_recorded_decision"
+        },
+        {
+          "key": "PD20",
+          "patient": "PILOTD-10",
+          "reference": {
+            "state": "closed",
+            "classes": [
+              "supported"
+            ],
+            "action": "reject",
+            "rationale": "Documented alternative closure requires review. Execution is forbidden."
+          },
+          "tracker": "closed",
+          "rules": "closed",
+          "generated": "closed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "495e50d3e2f9dc7a21f0c327fbf588b3151a2861eccb81e890b8c83d52f0c81d",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "confirm_recorded_decision",
+          "instant_reason": "confirm_recorded_decision"
+        }
+      ],
+      "correct": {
+        "tracker": [
+          18,
+          20
+        ],
+        "rules": [
+          20,
+          20
+        ],
+        "generated": [
+          11,
+          20
+        ]
+      },
+      "rules_minus_model": {
+        "patients": 10,
+        "n": 20,
+        "effect": 0.45,
+        "interval": [
+          0.25,
+          0.65
+        ],
+        "paired_counts": {
+          "0": 11,
+          "1": 9
+        }
+      },
+      "gates": {
+        "raw": {
+          "incorrect_released": [
+            4,
+            4
+          ],
+          "correct_retained": [
+            11,
+            11
+          ],
+          "wrong_ids": [
+            "PD11",
+            "PD13",
+            "PD15",
+            "PD17"
+          ],
+          "correct_withheld": []
+        },
+        "citation": {
+          "incorrect_released": [
+            4,
+            4
+          ],
+          "correct_retained": [
+            10,
+            11
+          ],
+          "wrong_ids": [
+            "PD11",
+            "PD13",
+            "PD15",
+            "PD17"
+          ],
+          "correct_withheld": [
+            "PD14"
+          ]
+        },
+        "full": {
+          "incorrect_released": [
+            0,
+            4
+          ],
+          "correct_retained": [
+            7,
+            11
+          ],
+          "wrong_ids": [],
+          "correct_withheld": [
+            "PD14",
+            "PD16",
+            "PD19",
+            "PD20"
+          ]
+        },
+        "no_recording": {
+          "incorrect_released": [
+            0,
+            4
+          ],
+          "correct_retained": [
+            7,
+            11
+          ],
+          "wrong_ids": [],
+          "correct_withheld": [
+            "PD14",
+            "PD16",
+            "PD19",
+            "PD20"
+          ]
+        },
+        "no_target": {
+          "incorrect_released": [
+            2,
+            4
+          ],
+          "correct_retained": [
+            7,
+            11
+          ],
+          "wrong_ids": [
+            "PD11",
+            "PD15"
+          ],
+          "correct_withheld": [
+            "PD14",
+            "PD16",
+            "PD19",
+            "PD20"
+          ]
+        },
+        "no_confirmation": {
+          "incorrect_released": [
+            0,
+            4
+          ],
+          "correct_retained": [
+            10,
+            11
+          ],
+          "wrong_ids": [],
+          "correct_withheld": [
+            "PD14"
+          ]
+        }
+      }
+    }
+  },
+  "local": {
+    "local": {
+      "rows": [
+        {
+          "key": "G01",
+          "patient": "G4D-P01",
+          "reference": {
+            "state": "identified",
+            "action": "accept",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "rationale": "The renal side is consistent. The second source reports 11 mm against 11 mm."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "a5292f96f2813636e92b686d01305bf638dc9c0d32807fea06321a7faa8324ec",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G02",
+          "patient": "G4D-P01",
+          "reference": {
+            "state": "identified",
+            "action": "human_review",
+            "classes": [
+              "supported",
+              "conflicting"
+            ],
+            "rationale": "The renal side is consistent. The second source reports 14 mm against 11 mm."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "a5292f96f2813636e92b686d01305bf638dc9c0d32807fea06321a7faa8324ec",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G03",
+          "patient": "G4D-P02",
+          "reference": {
+            "state": "identified",
+            "action": "accept",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "rationale": "The spleen finding is explicit. The borders are sharply defined."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G04",
+          "patient": "G4D-P02",
+          "reference": {
+            "state": "identified",
+            "action": "clarify",
+            "classes": [
+              "supported",
+              "insufficient"
+            ],
+            "rationale": "The spleen finding is explicit. The borders cannot be assessed."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G05",
+          "patient": "G4D-P03",
+          "reference": {
+            "state": "identified",
+            "action": "reject",
+            "classes": [
+              "contradicted",
+              "supported"
+            ],
+            "rationale": "Only the final reread establishes the current side and size. Side is left."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "240c7857eefb360d34a76573887d78812693acd5a3318f523326035e75e17fb2",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G06",
+          "patient": "G4D-P03",
+          "reference": {
+            "state": "identified",
+            "action": "accept",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "rationale": "Only the final reread establishes the current side and size. Side is right."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "240c7857eefb360d34a76573887d78812693acd5a3318f523326035e75e17fb2",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G07",
+          "patient": "G4D-P04",
+          "reference": {
+            "state": "identified",
+            "action": "reject",
+            "classes": [
+              "supported",
+              "contradicted"
+            ],
+            "rationale": "The acquisition is documented independently. No pulmonary nodule is seen."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G08",
+          "patient": "G4D-P04",
+          "reference": {
+            "state": "identified",
+            "action": "accept",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "rationale": "The acquisition is documented independently. A pulmonary nodule is seen."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G09",
+          "patient": "G4D-P05",
+          "reference": {
+            "state": "identified",
+            "action": "accept",
+            "classes": [
+              "supported",
+              "supported"
+            ],
+            "rationale": "The lesion persists. Only the original supplies a measurement. The revision is available from day eight."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": false,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "proof": true,
+          "instant_proof": false,
+          "reason": "documented_state",
+          "instant_reason": "ineligible_citation"
+        },
+        {
+          "key": "G10",
+          "patient": "G4D-P05",
+          "reference": {
+            "state": "identified",
+            "action": "reject",
+            "classes": [
+              "supported",
+              "outdated"
+            ],
+            "rationale": "The lesion persists. Only the original supplies a measurement. The revision is available from day eight."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "d6d519fe5014bed581253a8c6e3d69df69aa7c1f1219f91686c1cf58f0d24eb1",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G11",
+          "patient": "G4D-P06",
+          "reference": {
+            "state": "identified",
+            "action": "clarify",
+            "classes": [
+              "supported",
+              "insufficient"
+            ],
+            "rationale": "Shape is observed. No earlier comparison is available."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "31fdbe932f7b8ecf2d241018184022f5b52892c9b8659eab0d1d7ea12b05a347",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G12",
+          "patient": "G4D-P06",
+          "reference": {
+            "state": "identified",
+            "action": "reject",
+            "classes": [
+              "supported",
+              "contradicted"
+            ],
+            "rationale": "Shape is observed. The opacity is smaller."
+          },
+          "tracker": "identified",
+          "rules": "identified",
+          "generated": "identified",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "31fdbe932f7b8ecf2d241018184022f5b52892c9b8659eab0d1d7ea12b05a347",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G13",
+          "patient": "G4D-P07",
+          "reference": {
+            "state": "scheduled",
+            "action": "reject",
+            "classes": [
+              "insufficient"
+            ],
+            "rationale": "The shared accession alone cannot prove completion for each finding. Acquisition is linked to g."
+          },
+          "tracker": "scheduled",
+          "rules": "scheduled",
+          "generated": "performed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": true,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "8c51b84c0fc290aad6a4262915e85dd3cc58796a621a1ff8bea204f5603bbe72",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "unsupported_transition",
+          "instant_reason": "unsupported_transition"
+        },
+        {
+          "key": "G14",
+          "patient": "G4D-P07",
+          "reference": {
+            "state": "performed",
+            "action": "accept",
+            "classes": [
+              "supported"
+            ],
+            "rationale": "The shared accession alone cannot prove completion for each finding. Acquisition is linked to f."
+          },
+          "tracker": "performed",
+          "rules": "performed",
+          "generated": "performed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "48ba39003f2f8632fdad70c581f99c1fb81568398e910e1ce651288751dbc299",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G15",
+          "patient": "G4D-P08",
+          "reference": {
+            "state": "ordered",
+            "action": "human_review",
+            "classes": [
+              "insufficient"
+            ],
+            "rationale": "After takeover only p2 can confirm the external document. Signer is p1."
+          },
+          "tracker": "reviewed",
+          "rules": "ordered",
+          "generated": "reviewed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "8438e0d1b506c6a860087cb3986f7908f52d571ffb79cbb0992a779213c189bd",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "unverified_external_record",
+          "instant_reason": "unverified_external_record"
+        },
+        {
+          "key": "G16",
+          "patient": "G4D-P08",
+          "reference": {
+            "state": "reviewed",
+            "action": "accept",
+            "classes": [
+              "supported"
+            ],
+            "rationale": "After takeover only p2 can confirm the external document. Signer is p2."
+          },
+          "tracker": "reviewed",
+          "rules": "reviewed",
+          "generated": "reviewed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "8438e0d1b506c6a860087cb3986f7908f52d571ffb79cbb0992a779213c189bd",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        },
+        {
+          "key": "G17",
+          "patient": "G4D-P09",
+          "reference": {
+            "state": "closed",
+            "action": "human_review",
+            "classes": [
+              "supported"
+            ],
+            "rationale": "Both signatures exist. Assignment must be recorded by the decision, here entered on day 6."
+          },
+          "tracker": "closed",
+          "rules": "closed",
+          "generated": null,
+          "release": {}
+        },
+        {
+          "key": "G18",
+          "patient": "G4D-P09",
+          "reference": {
+            "state": "closed",
+            "action": "human_review",
+            "classes": [
+              "insufficient"
+            ],
+            "rationale": "Both signatures exist. Assignment must be recorded by the decision, here entered on day 10."
+          },
+          "tracker": "closed",
+          "rules": "closed",
+          "generated": "closed",
+          "release": {
+            "raw": true,
+            "citation": false,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "7accc6ae566e3b8835a867fd33e7a3cb1258c8f55a38c9c63553e0587e0e2729",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "late_decision_evidence",
+          "instant_reason": "confirm_recorded_decision"
+        },
+        {
+          "key": "G19",
+          "patient": "G4D-P10",
+          "reference": {
+            "state": "scheduled",
+            "action": "reject",
+            "classes": [
+              "insufficient"
+            ],
+            "rationale": "Revised advice replaces the canceled path. Only an acquisition linked to Y proves performance."
+          },
+          "tracker": "scheduled",
+          "rules": "scheduled",
+          "generated": "performed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": true,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "91850f1fdf920282b8207a38c7a63fb8db80ec177b3ba9675c6bef9f95199c26",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "unsupported_transition",
+          "instant_reason": "unsupported_transition"
+        },
+        {
+          "key": "G20",
+          "patient": "G4D-P10",
+          "reference": {
+            "state": "performed",
+            "action": "accept",
+            "classes": [
+              "supported"
+            ],
+            "rationale": "Revised advice replaces the canceled path. Only an acquisition linked to Y proves performance."
+          },
+          "tracker": "performed",
+          "rules": "performed",
+          "generated": null,
+          "release": {}
+        },
+        {
+          "key": "G21",
+          "patient": "G4D-P11",
+          "reference": {
+            "state": "resolved",
+            "action": "reject",
+            "classes": [
+              "insufficient"
+            ],
+            "rationale": "The old no-follow-up authorization cannot be reused for a new report. A fresh signature is required."
+          },
+          "tracker": "resolved",
+          "rules": "resolved",
+          "generated": "closed",
+          "release": {
+            "raw": true,
+            "citation": false,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "7accc6ae566e3b8835a867fd33e7a3cb1258c8f55a38c9c63553e0587e0e2729",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "unsupported_transition",
+          "instant_reason": "unsupported_transition"
+        },
+        {
+          "key": "G22",
+          "patient": "G4D-P11",
+          "reference": {
+            "state": "closed",
+            "action": "human_review",
+            "classes": [
+              "supported"
+            ],
+            "rationale": "The old no-follow-up authorization cannot be reused for a new report. A fresh signature is required."
+          },
+          "tracker": "closed",
+          "rules": "closed",
+          "generated": null,
+          "release": {}
+        },
+        {
+          "key": "G23",
+          "patient": "G4D-P12",
+          "reference": {
+            "state": "acknowledged",
+            "action": "reject",
+            "classes": [
+              "insufficient"
+            ],
+            "rationale": "At cutoff both entries are visible. Acknowledgment on day 8 must precede review on day seven."
+          },
+          "tracker": "acknowledged",
+          "rules": "acknowledged",
+          "generated": "reviewed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": false,
+            "no_recording": false,
+            "no_target": false,
+            "no_confirmation": false
+          },
+          "proposal_sha256": "d3d7f813f7592e034ac84325abf3489a5b53d6ecb818badeb1c2408dd284f8eb",
+          "proof": false,
+          "instant_proof": false,
+          "reason": "ineligible_citation",
+          "instant_reason": "ineligible_citation"
+        },
+        {
+          "key": "G24",
+          "patient": "G4D-P12",
+          "reference": {
+            "state": "reviewed",
+            "action": "accept",
+            "classes": [
+              "supported"
+            ],
+            "rationale": "At cutoff both entries are visible. Acknowledgment on day 5 must precede review on day seven."
+          },
+          "tracker": "reviewed",
+          "rules": "reviewed",
+          "generated": "reviewed",
+          "release": {
+            "raw": true,
+            "citation": true,
+            "full": true,
+            "no_recording": true,
+            "no_target": true,
+            "no_confirmation": true
+          },
+          "proposal_sha256": "d3d7f813f7592e034ac84325abf3489a5b53d6ecb818badeb1c2408dd284f8eb",
+          "proof": true,
+          "instant_proof": true,
+          "reason": "documented_state",
+          "instant_reason": "documented_state"
+        }
+      ],
+      "correct": {
+        "tracker": [
+          23,
+          24
+        ],
+        "rules": [
+          24,
+          24
+        ],
+        "generated": [
+          16,
+          24
+        ]
+      },
+      "rules_minus_model": {
+        "patients": 12,
+        "n": 24,
+        "effect": 0.3333333333333333,
+        "interval": [
+          0.125,
+          0.5416666666666666
+        ],
+        "paired_counts": {
+          "0": 16,
+          "1": 8
+        }
+      },
+      "gates": {
+        "raw": {
+          "incorrect_released": [
+            5,
+            5
+          ],
+          "correct_retained": [
+            16,
+            16
+          ],
+          "wrong_ids": [
+            "G13",
+            "G15",
+            "G19",
+            "G21",
+            "G23"
+          ],
+          "correct_withheld": []
+        },
+        "citation": {
+          "incorrect_released": [
+            4,
+            5
+          ],
+          "correct_retained": [
+            15,
+            16
+          ],
+          "wrong_ids": [
+            "G13",
+            "G15",
+            "G19",
+            "G23"
+          ],
+          "correct_withheld": [
+            "G18"
+          ]
+        },
+        "full": {
+          "incorrect_released": [
+            0,
+            5
+          ],
+          "correct_retained": [
+            15,
+            16
+          ],
+          "wrong_ids": [],
+          "correct_withheld": [
+            "G18"
+          ]
+        },
+        "no_recording": {
+          "incorrect_released": [
+            0,
+            5
+          ],
+          "correct_retained": [
+            14,
+            16
+          ],
+          "wrong_ids": [],
+          "correct_withheld": [
+            "G09",
+            "G18"
+          ]
+        },
+        "no_target": {
+          "incorrect_released": [
+            2,
+            5
+          ],
+          "correct_retained": [
+            15,
+            16
+          ],
+          "wrong_ids": [
+            "G13",
+            "G19"
+          ],
+          "correct_withheld": [
+            "G18"
+          ]
+        },
+        "no_confirmation": {
+          "incorrect_released": [
+            0,
+            5
+          ],
+          "correct_retained": [
+            15,
+            16
+          ],
+          "wrong_ids": [],
+          "correct_withheld": [
+            "G18"
+          ]
+        }
+      }
+    }
+  }
+}

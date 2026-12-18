@@ -54,3 +54,63 @@ def verify_longitudinal(request: LongitudinalRequest):
                       audit_directory="results/radiology/audit_v2")
     except (ValueError, TypeError, KeyError, AttributeError) as error:
         raise HTTPException(status_code=422, detail="Invalid synthetic longitudinal input") from error
+
+
+class PatientVerificationRequest(BaseModel):
+    model_config = {"extra": "forbid"}
+    case: dict
+    proposals: list[dict]
+
+
+@app.post("/radiology/v3/verify-patient")
+def verify_patient_route(request: PatientVerificationRequest):
+    """Verify synthetic finding-scoped assertions with local inference and no clinical writes."""
+    from llm.research_providers import local_provider
+    from research.governance_c import verify_patient
+    from research.temporal_study import ROSTER
+    try:
+        return verify_patient(request.case, request.proposals, ROSTER, local_provider(),
+                              audit_directory="results/radiology/audit_v3")
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise HTTPException(status_code=422, detail="Invalid synthetic patient or proposal") from error
+
+
+@app.post("/radiology/v4/verify-patient")
+def verify_patient_v4(request: PatientVerificationRequest):
+    """Synthetic development endpoint. Server-side roster and loopback model only."""
+    from llm.research_providers import local_provider
+    from research.phase4 import verify_patient
+    from research.temporal_study import ROSTER
+    try:
+        return verify_patient(request.case, request.proposals, ROSTER, local_provider(),
+                              audit_directory="results/radiology/audit_v4")
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise HTTPException(status_code=422, detail="Invalid synthetic patient or proposal") from error
+
+
+class PairedRequest(LongitudinalRequest):
+    claims: list[str]
+
+
+@app.post("/radiology/v5/assess")
+def assess_paired(request: PairedRequest):
+    """Synthetic research assessment with separate state and two-part claim decisions."""
+    from llm.research_providers import local_provider
+    from research.phase4b import consult
+    try:
+        return consult(request.case, request.proposal, request.claims, local_provider(),
+                       audit_directory="results/radiology/audit_v5")
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise HTTPException(status_code=422, detail="Invalid synthetic case or claim contract") from error
+
+
+@app.post("/radiology/v6/assess")
+def assess_claim_evidence(request: PairedRequest):
+    """Synthetic claim-level verification with audited, local-only interpretation."""
+    from llm.research_providers import local_provider
+    from research.phase4c import consult
+    try:
+        return consult(request.case, request.proposal, request.claims, local_provider(),
+                       audit_directory="results/radiology/audit_v6")
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise HTTPException(status_code=422, detail="Invalid synthetic case or claim contract") from error

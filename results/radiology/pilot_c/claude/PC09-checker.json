@@ -1,0 +1,45 @@
+{
+  "key": "PC09-checker",
+  "task_sha256": "4885bd3ff435f4ebb6e067128799ebd086df6a3665a603f28c489f133870e0b4",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "7254235d810f0994a1b9b54c8abc89d450489ea4d3a0a42abc196ff46ff12ccd",
+        "schema_name": "source_relations",
+        "schema_sha256": "ef6f7d9d5ed085576ba06be3b13754d8276db06a9458e442640da3f60f001c23",
+        "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+        "request_sha256": "43c37fd0f7a3844665b726c96507b0543ce385f8a3f256a5a3a926d301e09390",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 677,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 677,
+        "output_tokens": 86,
+        "estimated_base_cost_usd": 0.002214,
+        "raw_response": "{\"S1\":{\"explanation\":\"The source only states that the comparison disk has been requested and that transfer status is unknown. It does not document that the comparison images were transferred to the archive, so the claim is not substantiated and not contradicted.\",\"relation\":\"unknown\"}}",
+        "runtime_seconds": 2.1803647079941584,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.180643041996518
+    }
+  ],
+  "output": {
+    "S1": {
+      "explanation": "The source only states that the comparison disk has been requested and that transfer status is unknown. It does not document that the comparison images were transferred to the archive, so the claim is not substantiated and not contradicted.",
+      "relation": "unknown"
+    }
+  },
+  "sha256": "de6dcff57e0e9a3ad540be91ac79a78278a85084a1bb409d307887be456d2d16"
+}

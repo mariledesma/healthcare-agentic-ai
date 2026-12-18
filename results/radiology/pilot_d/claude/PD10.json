@@ -1,0 +1,57 @@
+{
+  "key": "PD10",
+  "task": "d644097d4e75eaaee3406ffb588fd188cf400cae6a6054041dba2560e15a1d2d",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "v2"
+    ],
+    "action": "human_review",
+    "explanation": "Claim 1 (incidental cyst present) is supported: original report r found it and current revised report v2 confirms it. Claim 2 (right kidney) is outdated: only superseded report r states the right kidney, while current report v2 says location unspecified and does not support it. The candidate state 'identified' is substantiated by v2, with no recommendation, order, review, or closure documented. Because the location claim rests only on superseded evidence, it cannot be accepted; routing to human review to reconcile the revised report's missing location.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r",
+        "v2"
+      ]
+    },
+    "second": {
+      "evidence": "outdated",
+      "citations": [
+        "r",
+        "v2"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "6aa918f47b787ec769878e4309d8fd9d75b1af4eed9be368a11ec841ab52a677",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "e90477c60f899352a3fc5434b0de8a789a326cf50cfc3fda71e3201d6b813cfc",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1592,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1592,
+    "output_tokens": 248,
+    "estimated_base_cost_usd": 0.005664,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"v2\"],\"action\":\"human_review\",\"explanation\":\"Claim 1 (incidental cyst present) is supported: original report r found it and current revised report v2 confirms it. Claim 2 (right kidney) is outdated: only superseded report r states the right kidney, while current report v2 says location unspecified and does not support it. The candidate state 'identified' is substantiated by v2, with no recommendation, order, review, or closure documented. Because the location claim rests only on superseded evidence, it cannot be accepted; routing to human review to reconcile the revised report's missing location.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\",\"v2\"]},\"second\":{\"evidence\":\"outdated\",\"citations\":[\"r\",\"v2\"]}}",
+    "runtime_seconds": 2.8071832380010164,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "b6c41eba54ebe77691c3d44ccf88accc6b4a8f6b1affe194cad999b002ae7ee5"
+}

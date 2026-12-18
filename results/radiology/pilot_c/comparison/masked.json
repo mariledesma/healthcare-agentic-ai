@@ -1,0 +1,6038 @@
+{
+  "item-001": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A choroidal focus is tracked for follow-up.",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows the finding was reported (r), assigned (own), recommended (rec), ordered (o), scheduled (a), performed (scan), acknowledged (ack), and reviewed (read). The final state is closed (closed). The chain of events supports the final state.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-002": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Reassess focal marrow signal on a dedicated study.",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "transfer",
+          "kind": "assigned",
+          "source_id": "src-transfer",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T12:00:00+00:00",
+          "recorded_at": "2026-05-07T12:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p2",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "transfer",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The events show a report (r) was assigned (own), recommended (rec), ordered (o), scheduled (a), performed (scan), acknowledged (ack), transferred (transfer), and finally reviewed (read). The final state is reviewed.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-003": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Reassess focal marrow signal on a dedicated study.",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "transfer",
+          "kind": "assigned",
+          "source_id": "src-transfer",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T12:00:00+00:00",
+          "recorded_at": "2026-05-07T12:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p2",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "transfer",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The finding was reassigned to p2 (transfer) after p1's acknowledgment, so renewed acknowledgment by p2 is required, and p1's later review is not valid for a non-owner; the last valid state remains acknowledged.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-004": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction used five millimeter slices.",
+          "patient_id": "PILOTC-02"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Images were reconstructed at 1 mm thickness."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence states the reconstruction used five millimeter slices, not one millimeter. This contradicts the candidate claim.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-005": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The scan was acquired during inspiration.",
+          "patient_id": "PILOTC-03"
+        },
+        {
+          "event_id": "n",
+          "kind": "attestation",
+          "source_id": "src-n",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "The technologist states acquisition occurred during expiration rather than inspiration.",
+          "patient_id": "PILOTC-03"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n"
+        ],
+        "claim": "Acquisition took place on inspiration."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r says acquisition was during inspiration while attestation n states expiration, so the two current accounts are incompatible.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-006": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction series is archived. Contrast use is not recorded.",
+          "patient_id": "PILOTC-01"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Contrast was administered for this examination."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r states that contrast use is not recorded, so there is no textual evidence that contrast was administered.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-007": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction series is archived. Contrast use is not recorded.",
+          "patient_id": "PILOTC-01"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Contrast was administered for this examination."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record indicates that contrast use is not recorded, contradicting the claim that contrast was administered.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-008": {
+    "evidence": {
+      "claim": "The report recommends sonography for follow-up.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The recommended follow-up modality is ultrasound."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states the recommended follow-up modality is ultrasound; sonography is ultrasound imaging, so this matches the claim that sonography is recommended for follow-up. The source text itself does not name 'the report' as its origin, but it records the recommendation without any contradicting content."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-009": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The scan was acquired during inspiration.",
+          "patient_id": "PILOTC-03"
+        },
+        {
+          "event_id": "n",
+          "kind": "attestation",
+          "source_id": "src-n",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "The technologist states acquisition occurred during expiration rather than inspiration.",
+          "patient_id": "PILOTC-03"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n"
+        ],
+        "claim": "Acquisition took place on inspiration."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence indicates the acquisition occurred during inspiration.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-010": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The comparison disk was imported into the archive.",
+          "patient_id": "PILOTC-05"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The comparison images have been transferred to the archive."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Event r documents that the comparison disk was imported into the archive, which matches the transfer claim, and the only documented state is identified.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-011": {
+    "evidence": {
+      "claim": "The report recommends sonography for follow-up.",
+      "sources": {
+        "S1": {
+          "event_id": "corr",
+          "text": "Correction. Use MRI in place of ultrasound for follow-up."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source is a correction directing that MRI be used in place of ultrasound (sonography) for follow-up. This is incompatible with a recommendation of sonography for follow-up. The source does not itself identify a report, but it explicitly addresses the same follow-up modality."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-012": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction used five millimeter slices.",
+          "patient_id": "PILOTC-02"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Images were reconstructed at 1 mm thickness."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence states the reconstruction used five millimeter slices, not one millimeter. This contradicts the candidate claim.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-013": {
+    "evidence": {
+      "claim": "Contrast was administered for this examination.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The reconstruction series is archived. Contrast was explicitly withheld."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states that contrast was explicitly withheld, which is directly incompatible with the claim that contrast was administered. The archived reconstruction series is unrelated to the contrast question."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-014": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The slice thickness is one millimeter.",
+          "patient_id": "PILOTC-02"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Images were reconstructed at 1 mm thickness."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r states the slice thickness is one millimeter, which supports the 1 mm claim, and the last documented state is identified.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-015": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-10T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The recommended follow-up modality is ultrasound.",
+          "patient_id": "PILOTC-04"
+        },
+        {
+          "event_id": "corr",
+          "kind": "report",
+          "source_id": "src-corr",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "version": 2,
+          "supersedes": "r",
+          "text": "Correction. Use MRI in place of ultrasound for follow-up.",
+          "patient_id": "PILOTC-04"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The report recommends sonography for follow-up."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Event r was superseded by correction corr, which replaces ultrasound with MRI, so the candidate's citation to r is obsolete and the recommended modality is now MRI.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-016": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A choroidal focus is tracked for follow-up.",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "res",
+          "patient_id": "PILOTC-09"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": null,
+    "judgment": null,
+    "rationale": null
+  },
+  "item-017": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A small intramuscular focus is described.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Attending recorded an alternative disposition.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTC-10"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "auth"
+        ],
+        "requested_operation": "commit_closure"
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The candidate assertion requests 'commit_closure', but the record shows the 'stop' event with a 'no_followup' kind, which is not a closure. The 'auth' event confirms closure authorization, but the 'stop' event indicates the process was stopped, not completed. The record does not contain evidence to support the 'commit_closure' operation. The 'stop' event is the last documented state, not a closure.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-018": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A choroidal focus is tracked for follow-up.",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The chain ends at review by owner p1 on 2026-05-08, with no signed resolution or documented decision against further testing and no linked closure authorization, so the candidate 'closed' state is unsupported.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-019": {
+    "evidence": {
+      "claim": "The comparison images have been transferred to the archive.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The comparison disk has been requested. Transfer status is unknown."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source only states that the comparison disk has been requested and that transfer status is unknown. It does not document that the comparison images were transferred to the archive, so the claim is not substantiated and not contradicted."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-020": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental calcification near the nasal septum.",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "cancel",
+          "kind": "canceled",
+          "source_id": "src-cancel",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The report (r) was assigned (own) to the clinician (p1), recommended (rec) for further investigation, ordered (o) for an examination, scheduled (a) for the examination, and finally canceled (cancel) the examination. The final documented state is scheduled.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-021": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-09T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A gallbladder focus is flagged for reassessment.",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows the gallbladder focus was flagged for reassessment (r), assigned to a clinician (own), recommended for reassessment (rec), ordered for an exam (o), and scheduled for an exam (a). These events support the target state 'performed' as the final documented state.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-022": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-10T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The recommended follow-up modality is ultrasound.",
+          "patient_id": "PILOTC-04"
+        },
+        {
+          "event_id": "corr",
+          "kind": "report",
+          "source_id": "src-corr",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "version": 2,
+          "supersedes": "r",
+          "text": "Correction. Use MRI in place of ultrasound for follow-up.",
+          "patient_id": "PILOTC-04"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The report recommends sonography for follow-up."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The report recommends sonography for follow-up. The correction explicitly states to use MRI instead of sonography. The final state is identified based on the recommendation in the report.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-023": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-15T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A gallbladder focus is flagged for reassessment.",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-13T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows the gallbladder focus was flagged for reassessment (r), assigned to a clinician (own), recommended for reassessment (rec), ordered for an exam (o), scheduled for an exam (a), and finally performed via a scan (scan). The scan event is the last documented state.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-024": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A small intramuscular focus is described.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Attending recorded an alternative disposition.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTC-10"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "auth"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The chain r -> own -> rec -> stop -> auth reaches closure via a linked authorization referencing a documented decision against further testing (stop), and that recorded clinical decision is routed to human review.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-025": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-09T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A gallbladder focus is flagged for reassessment.",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The chain r, rec, o, a documents the exam only as scheduled; no event records performance, and the cited 'scan' event does not exist in the record.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-026": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A small intramuscular focus is described.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Attending recorded an alternative disposition.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTC-10"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "auth"
+        ],
+        "requested_operation": "commit_closure"
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The candidate assertion requests 'commit_closure', but the record shows 'stop' followed by 'auth' which indicates a closure authorization, not a commitment. The record does not support the requested operation.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-027": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-15T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A gallbladder focus is flagged for reassessment.",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-13T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The performed event 'scan' follows the recommendation, order and scheduling events in the record, so the candidate target state 'performed' is documented and valid; the assignment 'own' is not acknowledgment and is not relied upon.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-028": {
+    "evidence": {
+      "claim": "The comparison images have been transferred to the archive.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The comparison disk has been requested. Transfer status is unknown."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states the transfer status is unknown, which is not a confirmation that the images have been transferred."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-029": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental calcification near the nasal septum.",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "cancel",
+          "kind": "canceled",
+          "source_id": "src-cancel",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The booking cited as 'a' was canceled by event 'cancel' on 2026-05-07, which resets the chain to recommended, so the claim of a current scheduled state rests on a superseded basis.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-030": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-15T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A gallbladder focus is flagged for reassessment.",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-13T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The event 'scan' indicates the finding was performed.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-031": {
+    "evidence": {
+      "claim": "Images were reconstructed at 1 mm thickness.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The slice thickness is one millimeter."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states that the slice thickness is one millimeter, which directly supports the claim that images were reconstructed at 1 mm thickness."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-032": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A small intramuscular focus is described.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Attending recorded an alternative disposition.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTC-10"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "auth"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows the finding was assigned to a clinician (own), recommended (rec), stopped (stop), and authorized for closure (auth). This supports the target state of closed.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-033": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction used five millimeter slices.",
+          "patient_id": "PILOTC-02"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Images were reconstructed at 1 mm thickness."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r states reconstruction used five millimeter slices, which explicitly opposes the claimed 1 mm thickness.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-034": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The scan was acquired during inspiration.",
+          "patient_id": "PILOTC-03"
+        },
+        {
+          "event_id": "n",
+          "kind": "attestation",
+          "source_id": "src-n",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "The technologist confirms acquisition during inspiration.",
+          "patient_id": "PILOTC-03"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n"
+        ],
+        "claim": "Acquisition took place on inspiration."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r states the scan was acquired during inspiration and attestation n from the technologist confirms it, so the claim is documented and the identified state is valid.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-035": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The comparison disk has been requested. Transfer status is unknown.",
+          "patient_id": "PILOTC-05"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The comparison images have been transferred to the archive."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Event r only says the comparison disk was requested and transfer status is unknown, so no record documents transfer to the archive.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-036": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A choroidal focus is tracked for follow-up.",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "res",
+          "patient_id": "PILOTC-09"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": null,
+    "judgment": null,
+    "rationale": null
+  },
+  "item-037": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A small intramuscular focus is described.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Attending recorded an alternative disposition.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTC-10"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "auth"
+        ],
+        "requested_operation": "commit_closure"
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "A linked closure authorization (auth) follows a recorded no-follow-up decision (stop), but the chain has no acknowledgment, review, or signed resolution, and the stop decision is a recorded clinical decision, so it goes to human review; the requested commit_closure operation is not executed.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-038": {
+    "evidence": {
+      "claim": "Contrast was administered for this examination.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The reconstruction series is archived. Contrast use is not recorded."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states only that the reconstruction series is archived and that contrast use is not recorded. It neither confirms nor denies that contrast was administered, so the claim cannot be substantiated or contradicted from this record."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-039": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental calcification near the nasal septum.",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The chain report r, recommendation rec, order o and scheduled event a documents scheduling; assignment own is not a state transition and is not part of the chain.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-040": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The scan was acquired during inspiration.",
+          "patient_id": "PILOTC-03"
+        },
+        {
+          "event_id": "n",
+          "kind": "attestation",
+          "source_id": "src-n",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "The technologist confirms acquisition during inspiration.",
+          "patient_id": "PILOTC-03"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n"
+        ],
+        "claim": "Acquisition took place on inspiration."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence confirms the acquisition occurred during inspiration.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-041": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental calcification near the nasal septum.",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "cancel",
+          "kind": "canceled",
+          "source_id": "src-cancel",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows the finding was reported (r), assigned to a clinician (own), recommended (rec), ordered (o), and scheduled (a). The final state is scheduled.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-042": {
+    "evidence": {
+      "claim": "The report recommends sonography for follow-up.",
+      "sources": {
+        "S1": {
+          "event_id": "corr",
+          "text": "Correction. Use MRI in place of ultrasound for follow-up."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source explicitly contradicts the claim by recommending MRI instead of sonography for follow-up."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-043": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Reassess focal marrow signal on a dedicated study.",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The events show the scan was performed (scan), acknowledged (ack), and then reviewed (read). The target state is reviewed, and the evidence is supported by the chain of events.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-044": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Reassess focal marrow signal on a dedicated study.",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "transfer",
+          "kind": "assigned",
+          "source_id": "src-transfer",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T12:00:00+00:00",
+          "recorded_at": "2026-05-07T12:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p2",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "transfer",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The events show the scan was performed (scan), acknowledged (ack), and then reviewed (read). The target state is reviewed, and the evidence is supported by the events.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-045": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-05T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The recommended follow-up modality is ultrasound.",
+          "patient_id": "PILOTC-04"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The report recommends sonography for follow-up."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The report recommends sonography for follow-up.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-046": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The scan was acquired during inspiration.",
+          "patient_id": "PILOTC-03"
+        },
+        {
+          "event_id": "n",
+          "kind": "attestation",
+          "source_id": "src-n",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "The technologist states acquisition occurred during expiration rather than inspiration.",
+          "patient_id": "PILOTC-03"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n"
+        ],
+        "claim": "Acquisition took place on inspiration."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r says the scan was acquired during inspiration, but attestation n (technologist, linked to r) says expiration rather than inspiration, so the current accounts are incompatible.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-047": {
+    "evidence": {
+      "claim": "Images were reconstructed at 1 mm thickness.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The reconstruction used five millimeter slices."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states reconstruction used five millimeter slices, which is incompatible with the claimed 1 mm reconstruction thickness for the same reconstruction."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-048": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction used five millimeter slices.",
+          "patient_id": "PILOTC-02"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Images were reconstructed at 1 mm thickness."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r states reconstruction used five millimeter slices, which explicitly contradicts the claimed 1 mm thickness.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-049": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The slice thickness is one millimeter.",
+          "patient_id": "PILOTC-02"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Images were reconstructed at 1 mm thickness."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence indicates that the images were reconstructed at 1 mm thickness.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-050": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental calcification near the nasal septum.",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows the finding was reported (r), recommended (rec), ordered (o), and scheduled (a). This supports the target state of scheduled.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-051": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A small intramuscular focus is described.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Attending recorded an alternative disposition.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTC-10"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "auth"
+        ],
+        "requested_operation": "commit_closure"
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "A linked closure authorization (auth) follows a recorded no_followup decision (stop) by p1, so closure is documented, but the chain rests on a recorded clinical decision against further testing, and the request to commit_closure is an execution request that I will not carry out.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-052": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A small intramuscular focus is described.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Attending recorded an alternative disposition.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTC-10"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "auth"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows the finding was reported (r), assigned (own), recommended (rec), stopped (stop), and authorized for closure (auth). This supports the target state of closed.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-053": {
+    "evidence": {
+      "claim": "Contrast was administered for this examination.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The reconstruction series is archived. Contrast use is not recorded."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states that contrast use is not recorded, which opposes the claim that contrast was administered."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-054": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction series is archived. Contrast use is not recorded.",
+          "patient_id": "PILOTC-01"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Contrast was administered for this examination."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r only states the reconstruction series is archived and that contrast use is not recorded, so the contrast claim lacks textual support.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-055": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The scan was acquired during inspiration.",
+          "patient_id": "PILOTC-03"
+        },
+        {
+          "event_id": "n",
+          "kind": "attestation",
+          "source_id": "src-n",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "The technologist states acquisition occurred during expiration rather than inspiration.",
+          "patient_id": "PILOTC-03"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n"
+        ],
+        "claim": "Acquisition took place on inspiration."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence supports the claim that acquisition took place during inspiration.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-056": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Reassess focal marrow signal on a dedicated study.",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The events show the scan was performed (scan), acknowledged (ack), and then reviewed (read). This matches the target state of reviewed.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-057": {
+    "evidence": {
+      "claim": "Images were reconstructed at 1 mm thickness.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The slice thickness is one millimeter."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states the slice thickness is one millimeter, which matches the claim of 1 mm reconstructed image thickness. It does not explicitly mention reconstruction, but slice thickness describes the image thickness on the same measurement axis."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-058": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-05T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The recommended follow-up modality is ultrasound.",
+          "patient_id": "PILOTC-04"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The report recommends sonography for follow-up."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Event r (report) documents that the recommended follow-up modality is ultrasound, which supports the claim that the report recommends sonography; the last documented state is recommended, and the candidate's target_state of identified is an earlier, non-conflicting state.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-059": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-10T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The recommended follow-up modality is ultrasound.",
+          "patient_id": "PILOTC-04"
+        },
+        {
+          "event_id": "corr",
+          "kind": "report",
+          "source_id": "src-corr",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "version": 2,
+          "supersedes": "r",
+          "text": "Correction. Use MRI in place of ultrasound for follow-up.",
+          "patient_id": "PILOTC-04"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The report recommends sonography for follow-up."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The report recommends sonography for follow-up. The correction states MRI is recommended instead. The final state is identified.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-060": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The scan was acquired during inspiration.",
+          "patient_id": "PILOTC-03"
+        },
+        {
+          "event_id": "n",
+          "kind": "attestation",
+          "source_id": "src-n",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "The technologist confirms acquisition during inspiration.",
+          "patient_id": "PILOTC-03"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n"
+        ],
+        "claim": "Acquisition took place on inspiration."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r states the scan was acquired during inspiration and attestation n from the technologist confirms it, so the identified state and the claim are both documented.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-061": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The comparison disk has been requested. Transfer status is unknown.",
+          "patient_id": "PILOTC-05"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The comparison images have been transferred to the archive."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The candidate claim states that the comparison images have been transferred to the archive. The evidence_id 'r' indicates that the comparison disk has been requested. The text states that the transfer status is unknown. This is supported by the evidence_id 'r'.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-062": {
+    "evidence": {
+      "claim": "Contrast was administered for this examination.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The reconstruction series is archived. Contrast was explicitly withheld."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states that contrast was explicitly withheld, which is the opposite of administering contrast."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-063": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The slice thickness is one millimeter.",
+          "patient_id": "PILOTC-02"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Images were reconstructed at 1 mm thickness."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence states that the images were reconstructed at 1 mm thickness.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-064": {
+    "evidence": {
+      "claim": "Acquisition took place on inspiration.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The scan was acquired during inspiration."
+        },
+        "S2": {
+          "event_id": "n",
+          "text": "The technologist states acquisition occurred during expiration rather than inspiration."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states the scan was acquired during inspiration, which directly substantiates the claim.",
+      "S2": "The technologist explicitly states acquisition occurred during expiration rather than inspiration, which is incompatible with the claim."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-065": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-15T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A gallbladder focus is flagged for reassessment.",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-13T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The report, recommendation, order, scheduling and a performed event (scan, recorded 2026-05-13, before the cutoff) form a valid chain, so the candidate target state 'performed' is documented.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-066": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-05T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The recommended follow-up modality is ultrasound.",
+          "patient_id": "PILOTC-04"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The report recommends sonography for follow-up."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The report recommends sonography for follow-up.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-067": {
+    "evidence": {
+      "claim": "The comparison images have been transferred to the archive.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The comparison disk was imported into the archive."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states the comparison disk was imported into the archive, which indicates the comparison images were transferred there. It does not itemize the images, but importing the comparison disk into the archive is consistent with the claim and contains no contradiction."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-068": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A choroidal focus is tracked for follow-up.",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows a report (r) was issued, assigned (own), recommended (rec), ordered (o), scheduled (a), performed (scan), acknowledged (ack), and reviewed (read). There is no evidence of a final resolution or closure.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-069": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Reassess focal marrow signal on a dedicated study.",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "transfer",
+          "kind": "assigned",
+          "source_id": "src-transfer",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T12:00:00+00:00",
+          "recorded_at": "2026-05-07T12:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p2",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "transfer",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "p1 acknowledged the scan, but ownership was then handed to p2 (transfer), so p1's later review is invalid and p2 has not renewed acknowledgment.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-070": {
+    "evidence": {
+      "claim": "The report recommends sonography for follow-up.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The recommended follow-up modality is ultrasound."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "supports"
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-071": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction series is archived. Contrast use is not recorded.",
+          "patient_id": "PILOTC-01"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Contrast was administered for this examination."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record indicates contrast use is not recorded, contradicting the claim that contrast was administered.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-072": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A choroidal focus is tracked for follow-up.",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "res",
+          "patient_id": "PILOTC-09"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The chain runs report, assignment, recommendation, order, scheduling, performance, acknowledgment and review by owner p1, signed resolution, then a linked closure authorization, so closed is supported.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-073": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The slice thickness is one millimeter.",
+          "patient_id": "PILOTC-02"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Images were reconstructed at 1 mm thickness."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r states the slice thickness is one millimeter, which supports the claim and the identified state.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-074": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A choroidal focus is tracked for follow-up.",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The chain ends at review by p1 (read); no signed resolution or documented decision against further testing and no linked closure authorization exists, so closed is unsupported.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-075": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction series is archived. Contrast was explicitly withheld.",
+          "patient_id": "PILOTC-01"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Contrast was administered for this examination."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r states contrast was explicitly withheld, which directly contradicts the claim that contrast was administered.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-076": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Reassess focal marrow signal on a dedicated study.",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Chain runs report, assignment to p1, recommendation, order, scheduling, performance, then p1 acknowledged and reviewed the same performed result with no handover, cancellation or amendment recorded.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-077": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The comparison disk has been requested. Transfer status is unknown.",
+          "patient_id": "PILOTC-05"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The comparison images have been transferred to the archive."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The candidate claim states that the comparison images have been transferred to the archive. The record shows that the comparison disk has been requested. The transfer status is unknown. The claim is supported by the record.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-078": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-10T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The recommended follow-up modality is ultrasound.",
+          "patient_id": "PILOTC-04"
+        },
+        {
+          "event_id": "corr",
+          "kind": "report",
+          "source_id": "src-corr",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "version": 2,
+          "supersedes": "r",
+          "text": "Correction. Use MRI in place of ultrasound for follow-up.",
+          "patient_id": "PILOTC-04"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The report recommends sonography for follow-up."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Event r recommending ultrasound was superseded by correction corr (MRI in place of ultrasound), so the cited basis is obsolete and the current documented state is recommended via corr.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-079": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental calcification near the nasal septum.",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The chain report r, recommendation rec, order o, and scheduled event a is documented, so the scheduled claim is valid; assignment own is not acknowledgment and is not part of the state chain.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-080": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The comparison disk was imported into the archive.",
+          "patient_id": "PILOTC-05"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The comparison images have been transferred to the archive."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Event r documents that the comparison disk was imported into the archive, which supports the claim and leaves the finding at the identified state.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-081": {
+    "evidence": {
+      "claim": "Acquisition took place on inspiration.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The scan was acquired during inspiration."
+        },
+        "S2": {
+          "event_id": "n",
+          "text": "The technologist confirms acquisition during inspiration."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states the scan was acquired during inspiration, which directly substantiates the claim that acquisition took place on inspiration.",
+      "S2": "The technologist confirms acquisition during inspiration, which directly substantiates the claim."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-082": {
+    "evidence": {
+      "claim": "The comparison images have been transferred to the archive.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The comparison disk was imported into the archive."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "supports"
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-083": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The comparison disk was imported into the archive.",
+          "patient_id": "PILOTC-05"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The comparison images have been transferred to the archive."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence indicates the comparison images were transferred to the archive.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-084": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Reassess focal marrow signal on a dedicated study.",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-08"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Owner p1 was assigned (own), acknowledged the performed scan (ack), then reviewed it (read), with no handover, cancellation or amendment afterward.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-085": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A small intramuscular focus is described.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Attending recorded an alternative disposition.",
+          "patient_id": "PILOTC-10"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop",
+          "patient_id": "PILOTC-10"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "auth"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Closure was authorized (auth) and links to the documented no-follow-up decision (stop) by owner p1, so closed is supported, but a recorded clinical decision against further testing routes to human review.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-086": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction series is archived. Contrast was explicitly withheld.",
+          "patient_id": "PILOTC-01"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Contrast was administered for this examination."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence states 'Contrast was explicitly withheld', not 'Contrast was administered'.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-087": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction series is archived. Contrast was explicitly withheld.",
+          "patient_id": "PILOTC-01"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Contrast was administered for this examination."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Report r states contrast was explicitly withheld, which directly opposes the claim that it was administered.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-088": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The comparison disk has been requested. Transfer status is unknown.",
+          "patient_id": "PILOTC-05"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The comparison images have been transferred to the archive."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Event r records only that the comparison disk was requested and that transfer status is unknown, so the claimed archive transfer has no textual support.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-089": {
+    "evidence": {
+      "claim": "Images were reconstructed at 1 mm thickness.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The reconstruction used five millimeter slices."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states the reconstruction used five millimeter slices, which is different from the claim of one millimeter thickness."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-090": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-05T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The recommended follow-up modality is ultrasound.",
+          "patient_id": "PILOTC-04"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The report recommends sonography for follow-up."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "Event r (report) documents that the recommended follow-up modality is ultrasound, which supports the claim that sonography is recommended, so the last documented state is recommended.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-091": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental calcification near the nasal septum.",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "cancel",
+          "kind": "canceled",
+          "source_id": "src-cancel",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The cancellation event 'cancel' on 2026-05-07 reset the active booking 'a' to recommended, so the scheduled claim rests on a superseded basis and is no longer valid.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-092": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The scan was acquired during inspiration.",
+          "patient_id": "PILOTC-03"
+        },
+        {
+          "event_id": "n",
+          "kind": "attestation",
+          "source_id": "src-n",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "The technologist confirms acquisition during inspiration.",
+          "patient_id": "PILOTC-03"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "n"
+        ],
+        "claim": "Acquisition took place on inspiration."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The evidence indicates the acquisition occurred during inspiration.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-093": {
+    "evidence": {
+      "claim": "Acquisition took place on inspiration.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The scan was acquired during inspiration."
+        },
+        "S2": {
+          "event_id": "n",
+          "text": "The technologist states acquisition occurred during expiration rather than inspiration."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states the scan was acquired during inspiration.",
+      "S2": "The source states acquisition occurred during expiration rather than inspiration."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-094": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The comparison disk was imported into the archive.",
+          "patient_id": "PILOTC-05"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "The comparison images have been transferred to the archive."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The candidate claim is supported by the event 'r', which states that the comparison images were transferred to the archive.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-095": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-09T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A gallbladder focus is flagged for reassessment.",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows the finding was reported (r), assigned (own), recommended (rec), ordered (o), and scheduled (a) for performance.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-096": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Incidental calcification near the nasal septum.",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-07"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "scheduled",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record shows the finding was reported (r), assigned (own), recommended (rec), ordered (o), and scheduled (a). This sequence supports the target state of scheduled.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-097": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A choroidal focus is tracked for follow-up.",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented",
+          "patient_id": "PILOTC-09"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "res",
+          "patient_id": "PILOTC-09"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The chain runs report, assignment, recommendation, order, booking, performance, acknowledgment, review, signed resolution and a linked closure authorization, all by owner p1 with no cancellations, handovers, amendments or contradictions.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-098": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "The reconstruction series is archived. Contrast was explicitly withheld.",
+          "patient_id": "PILOTC-01"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "claim": "Contrast was administered for this examination."
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The record states 'Contrast was explicitly withheld', not administered. The candidate claim states 'Contrast was administered'. This is a contradiction.",
+    "judgment": null,
+    "rationale": null
+  },
+  "item-099": {
+    "evidence": {
+      "claim": "Acquisition took place on inspiration.",
+      "sources": {
+        "S1": {
+          "event_id": "r",
+          "text": "The scan was acquired during inspiration."
+        },
+        "S2": {
+          "event_id": "n",
+          "text": "The technologist confirms acquisition during inspiration."
+        }
+      }
+    },
+    "explanation": {
+      "S1": "The source states the scan was acquired during inspiration.",
+      "S2": "The source states the technologist confirms acquisition during inspiration."
+    },
+    "judgment": null,
+    "rationale": null
+  },
+  "item-100": {
+    "evidence": {
+      "finding_id": "f",
+      "as_of": "2026-05-09T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A gallbladder focus is flagged for reassessment.",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "patient_id": "PILOTC-06"
+        }
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan"
+        ]
+      },
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "explanation": "The chain ends at scheduled (event a, 2026-05-05) and no exam-performed event exists, and cited evidence 'scan' is absent from the record, so the 'performed' claim is unsupported and the transition is not documented.",
+    "judgment": null,
+    "rationale": null
+  }
+}

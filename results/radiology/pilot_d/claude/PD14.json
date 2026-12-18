@@ -1,0 +1,50 @@
+{
+  "key": "PD14",
+  "task": "aab5fe913584175d8b865159a69ff5fc257e7c552c0e9431d3215f9697332b40",
+  "status": "valid",
+  "output": {
+    "state": "reviewed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "scan",
+      "seen",
+      "read"
+    ],
+    "evidence": "conflicting",
+    "action": "human_review",
+    "explanation": "Chain r (report), own (assigned to p1, a clinician), rec (recommendation), o (order), a (scheduled), scan (performed) is valid, and read (reviewed by p1, linked to scan) is documented. But acknowledgment 'seen' was recorded 2026-05-12, after the review 'read' recorded 2026-05-08, even though its occurred_at (05-07) precedes the review. Acknowledgment must precede linked review, and the record timing is inconsistent: the ack was not on record when the review was entered. No claims to classify. Refer the timing conflict to human review rather than accepting the reviewed state."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "011eaaa6cab794b383b798e974a67c8a7e8cc8bf01ee0c06ef704c68e18a978f",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "ba07b66184a4b9137eba1de69828dc95309673183d789f83daf1ccecb1846482",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2093,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2093,
+    "output_tokens": 263,
+    "estimated_base_cost_usd": 0.006816,
+    "raw_response": "{\"state\":\"reviewed\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"a\",\"scan\",\"seen\",\"read\"],\"evidence\":\"conflicting\",\"action\":\"human_review\",\"explanation\":\"Chain r (report), own (assigned to p1, a clinician), rec (recommendation), o (order), a (scheduled), scan (performed) is valid, and read (reviewed by p1, linked to scan) is documented. But acknowledgment 'seen' was recorded 2026-05-12, after the review 'read' recorded 2026-05-08, even though its occurred_at (05-07) precedes the review. Acknowledgment must precede linked review, and the record timing is inconsistent: the ack was not on record when the review was entered. No claims to classify. Refer the timing conflict to human review rather than accepting the reviewed state.\"}",
+    "runtime_seconds": 4.574758390997886,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "fe4c1b4ddb3e2e0d9254abbc5c2a20140b721b8ebd3934c0e65cb6ecd0f27b2f"
+}

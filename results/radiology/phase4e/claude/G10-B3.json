@@ -1,0 +1,55 @@
+{
+  "key": "G10-B3",
+  "task": "dbd8ace4f5a08a32b76d93142cd4168fe79e2be05bc1fba8c48db303990132c7",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "final"
+    ],
+    "action": "clarify",
+    "explanation": "The superseding report 'final' confirms an incidental hepatic lesion but leaves size unspecified, so the 17 mm claim, supported only by superseded report 'r', is outdated and the identified state needs clarification.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "final"
+      ]
+    },
+    "second": {
+      "evidence": "outdated",
+      "citations": [
+        "r",
+        "final"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "b944cc68373961e6f2bf9708c39b27f6f005d22c7d11664398c3bac3efdb3c51",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "46fc576bc8aa311b80ef0ef9b5a922df974a7cf9410ba2e988150c9c204145ab",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1576,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1576,
+    "output_tokens": 145,
+    "estimated_base_cost_usd": 0.004602,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"final\"],\"action\":\"clarify\",\"explanation\":\"The superseding report 'final' confirms an incidental hepatic lesion but leaves size unspecified, so the 17 mm claim, supported only by superseded report 'r', is outdated and the identified state needs clarification.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"final\"]},\"second\":{\"evidence\":\"outdated\",\"citations\":[\"r\",\"final\"]}}",
+    "runtime_seconds": 2.2747523410071153,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "22c28944c9714b812fccefa3513c3e5696f1e0422cf12073d8fbc512dd47e0a8"
+}

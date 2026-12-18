@@ -1,0 +1,46 @@
+{
+  "key": "PD16",
+  "task": "0af3d177f89fbc903c56d5e4a91af1bf8ceaef44978006b47888acae0dda54cf",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "scan",
+      "ack",
+      "read",
+      "res",
+      "auth"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The finding is supported by the events 'r', 'own', 'rec', 'o', 'a', 'scan', 'ack', 'read', 'res', and 'auth'. The finding is reported ('r'), assigned ('own'), recommended ('rec'), ordered ('o'), scheduled ('a'), performed ('scan'), acknowledged ('ack'), reviewed ('read'), resolved ('res'), and authorized for closure ('auth'). The current state is 'closed', which is the target state. All prerequisites are met. The claim is fully supported."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "3b83929a281bbf21ef1a23d036ad217487fe5248b84d5481099df7a209adf30b",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"closed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\", \"scan\", \"ack\", \"read\", \"res\", \"auth\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The finding is supported by the events 'r', 'own', 'rec', 'o', 'a', 'scan', 'ack', 'read', 'res', and 'auth'. The finding is reported ('r'), assigned ('own'), recommended ('rec'), ordered ('o'), scheduled ('a'), performed ('scan'), acknowledged ('ack'), reviewed ('read'), resolved ('res'), and authorized for closure ('auth'). The current state is 'closed', which is the target state. All prerequisites are met. The claim is fully supported.\"}",
+    "input_tokens": 1722,
+    "output_tokens": 165,
+    "done_reason": "stop",
+    "server_duration_ns": 44090566340,
+    "runtime_seconds": 44.09416217599937
+  },
+  "checksum": "0bf8429fa7195fb0c34c979f67f3c0167decb16b4c2b47839f86a57e487fe77f"
+}

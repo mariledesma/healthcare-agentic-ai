@@ -1,0 +1,51 @@
+{
+  "key": "PC13-B2",
+  "task_sha256": "de73205d22a6cc4935b0e67e7ceb1352c7ce24ab5c2d40df9c03ead3963587de",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "e35112671b0653a3f6b509f8777351d082a5743d3bd9dc61194702d14338dcb5",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "6afeb183a1c4a2ee5391e8c776a1c172d58c9c66018dc8eeea5c502348a1f8bf",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1653,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1653,
+        "output_tokens": 107,
+        "estimated_base_cost_usd": 0.004376,
+        "raw_response": "{\"state\":\"scheduled\",\"citations\":[\"r\",\"rec\",\"o\",\"a\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"The chain report r, recommendation rec, order o, and scheduled event a is documented, so the scheduled claim is valid; assignment own is not acknowledgment and is not part of the state chain.\"}",
+        "runtime_seconds": 2.5861783000000287,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.586741578998044
+    }
+  ],
+  "output": {
+    "state": "scheduled",
+    "citations": [
+      "r",
+      "rec",
+      "o",
+      "a"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The chain report r, recommendation rec, order o, and scheduled event a is documented, so the scheduled claim is valid; assignment own is not acknowledgment and is not part of the state chain."
+  },
+  "sha256": "ae3b8edcd7176e35c46582276ef63f0b7895b6c786e59691e1da7a621d1c5512"
+}

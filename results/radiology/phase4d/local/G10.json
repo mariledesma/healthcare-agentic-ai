@@ -1,0 +1,46 @@
+{
+  "key": "G10",
+  "task": "dbd8ace4f5a08a32b76d93142cd4168fe79e2be05bc1fba8c48db303990132c7",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "final"
+    ],
+    "action": "accept",
+    "explanation": "The final report confirms the presence of an incidental hepatic lesion.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "final"
+      ]
+    },
+    "second": {
+      "evidence": "contradicted",
+      "citations": []
+    }
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "b944cc68373961e6f2bf9708c39b27f6f005d22c7d11664398c3bac3efdb3c51",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"final\"], \"action\": \"accept\", \"explanation\": \"The final report confirms the presence of an incidental hepatic lesion.\", \"first\": {\"evidence\": \"supported\", \"citations\": [\"final\"]}, \"second\": {\"evidence\": \"contradicted\", \"citations\": []}}",
+    "input_tokens": 638,
+    "output_tokens": 70,
+    "done_reason": "stop",
+    "server_duration_ns": 16246907604,
+    "runtime_seconds": 16.250344329993823
+  },
+  "checksum": "792f281be0a1e7253d0e50687482575b617a82cc9ad5b41a127154cdf2acb442"
+}

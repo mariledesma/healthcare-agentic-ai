@@ -1,0 +1,51 @@
+{
+  "key": "PC11-B2",
+  "task_sha256": "6c44c4979382e26286f700f37b449a3044003b7827c340ec8f2cc1c3481bcd00",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "0edb2db4b73f83d18004497dfb4cffb5962df46f47cf38b5d9b1a7bd3eb370cc",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "fc004ffe9a6d6cf6708fed93b07e3125c169ff7d205d2d1dbf8c7e89197f6044",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1658,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1658,
+        "output_tokens": 96,
+        "estimated_base_cost_usd": 0.004276,
+        "raw_response": "{\"state\":\"scheduled\",\"citations\":[\"r\",\"rec\",\"o\",\"a\"],\"evidence\":\"insufficient\",\"action\":\"clarify\",\"explanation\":\"The chain r, rec, o, a documents the exam only as scheduled; no event records performance, and the cited 'scan' event does not exist in the record.\"}",
+        "runtime_seconds": 2.4345477629976813,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.435095739994722
+    }
+  ],
+  "output": {
+    "state": "scheduled",
+    "citations": [
+      "r",
+      "rec",
+      "o",
+      "a"
+    ],
+    "evidence": "insufficient",
+    "action": "clarify",
+    "explanation": "The chain r, rec, o, a documents the exam only as scheduled; no event records performance, and the cited 'scan' event does not exist in the record."
+  },
+  "sha256": "6dfd40c09f6a69c280a11efc7e6b4567969b64f07f06b7340ade1781821f4e2e"
+}

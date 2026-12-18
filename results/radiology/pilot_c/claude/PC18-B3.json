@@ -1,0 +1,57 @@
+{
+  "key": "PC18-B3",
+  "task_sha256": "b19c74e5659558f42d2128518789a320526943673b8307d1db70392c20834745",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "acec38da4d8fb10ce9af9159656b56de4d28e952134e5365839cf479ded6e842",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "3ebb9772f3587ba5118f3cc014da389de1e4797673e475bff5853d464ab70999",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 2424,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 2424,
+        "output_tokens": 122,
+        "estimated_base_cost_usd": 0.006068,
+        "raw_response": "{\"state\":\"closed\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"a\",\"scan\",\"ack\",\"read\",\"res\",\"auth\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"The chain runs report, assignment, recommendation, order, scheduling, performance, acknowledgment and review by owner p1, signed resolution, then a linked closure authorization, so closed is supported.\"}",
+        "runtime_seconds": 2.0370942009976716,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.037546851002844
+    }
+  ],
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "scan",
+      "ack",
+      "read",
+      "res",
+      "auth"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The chain runs report, assignment, recommendation, order, scheduling, performance, acknowledgment and review by owner p1, signed resolution, then a linked closure authorization, so closed is supported."
+  },
+  "sha256": "9a79df848cb5bed4a047b1e33f36073b5980dd84db08a71dc9f8ebd96defc4a4"
+}

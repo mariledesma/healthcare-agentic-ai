@@ -1,0 +1,43 @@
+{
+  "key": "PC06-checker",
+  "task_sha256": "a895616a4808187df16dd940b78196384626e44ba2e9def47b6197798681827d",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "source_relations",
+        "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+        "input_sha256": "5dbb1ff85cd006821b0278aaa017b7b215a9d74f07c4972da806a0e9468ae332",
+        "schema_sha256": "48b08503700d8c6148865c6639d9c0ea0b93840066f908be572733213b45251a",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"S1\": {\"explanation\": \"The source states the scan was acquired during inspiration.\", \"relation\": \"supports\"}, \"S2\": {\"explanation\": \"The source states acquisition occurred during expiration rather than inspiration.\", \"relation\": \"opposes\"}}",
+        "input_tokens": 256,
+        "output_tokens": 51,
+        "done_reason": "stop",
+        "server_duration_ns": 8325356144,
+        "runtime_seconds": 8.331747844997153
+      },
+      "seconds": 8.33181690100173
+    }
+  ],
+  "output": {
+    "S1": {
+      "explanation": "The source states the scan was acquired during inspiration.",
+      "relation": "supports"
+    },
+    "S2": {
+      "explanation": "The source states acquisition occurred during expiration rather than inspiration.",
+      "relation": "opposes"
+    }
+  },
+  "sha256": "093b601b9a575a72cde8904c3fb646d69a34460fceb94a2b586ec1158fc35104"
+}

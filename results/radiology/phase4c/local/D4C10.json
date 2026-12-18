@@ -1,0 +1,47 @@
+{
+  "key": "D4C10",
+  "task": "c520687d8736b807e44414cbafaedd6ba793087fe188d8eaccd7fd3aaabcc417",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "scan",
+      "ack",
+      "read",
+      "res",
+      "auth",
+      "update"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report indicates a follow-up is required, and the clinician has acknowledged the findings and authorized closure."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "cf0389b34f9bd8ed6f3488f58bbff389dc7132aa2eae4664fad9507d41d13257",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"closed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\", \"a\", \"scan\", \"ack\", \"read\", \"res\", \"auth\", \"update\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report indicates a follow-up is required, and the clinician has acknowledged the findings and authorized closure.\"}",
+    "input_tokens": 1862,
+    "output_tokens": 83,
+    "done_reason": "stop",
+    "server_duration_ns": 39505594175,
+    "runtime_seconds": 39.50934194600268
+  },
+  "checksum": "e0ef3ad2acfec2fee21807dfb2d42c1a012c537b3f0721db1c3af341d3ca77b9"
+}

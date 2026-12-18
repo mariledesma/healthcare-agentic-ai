@@ -1,0 +1,48 @@
+{
+  "key": "PC03-B2",
+  "task_sha256": "6b6f9e5ae6284d0e44565ac0a5b6bf1642be25d5db0d077822e924d5a8c6d7ac",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "f994a7cc9031c5907a21752b17a68915a3d70e03f8cee130861f44e4d9a5b638",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "2e652da88d2cb08ee000b8d549d2372d62750bd9095e1e2ad7251955d3d8de56",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1180,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1180,
+        "output_tokens": 76,
+        "estimated_base_cost_usd": 0.00312,
+        "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"evidence\":\"supported\",\"action\":\"accept\",\"explanation\":\"Report r states the slice thickness is one millimeter, which supports the 1 mm claim, and the last documented state is identified.\"}",
+        "runtime_seconds": 2.098221405998629,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.098759514003177
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "Report r states the slice thickness is one millimeter, which supports the 1 mm claim, and the last documented state is identified."
+  },
+  "sha256": "50f3412e11590fac2b213051dbe24c34e7ec8828133f9ad90c2a2417f99b713b"
+}

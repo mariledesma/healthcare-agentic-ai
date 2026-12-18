@@ -1,0 +1,52 @@
+{
+  "key": "PD16",
+  "task": "0af3d177f89fbc903c56d5e4a91af1bf8ceaef44978006b47888acae0dda54cf",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "scan",
+      "ack",
+      "read",
+      "res",
+      "auth"
+    ],
+    "evidence": "supported",
+    "action": "human_review",
+    "explanation": "Chain is complete: report r (v1) identifies the finding; own assigns clinician p1; rec recommends follow-up before order o; a schedules exam; scan performs it; ack (p1, linked to scan) precedes read (p1, linked to scan); res (p1) cites review read; auth (p1) cites res for closure. No cancellations or claims present, and no external confirmation was needed. Closure is supported, but a documented resolution and closure is referred for human_review rather than auto-accepted. Nothing is executed."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "3b83929a281bbf21ef1a23d036ad217487fe5248b84d5481099df7a209adf30b",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "9282294c03ac960add4fbae1cb22b2e785b5fce923c37a6a3fd3a9a65a61c08d",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2382,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2382,
+    "output_tokens": 228,
+    "estimated_base_cost_usd": 0.007044,
+    "raw_response": "{\"state\":\"closed\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"a\",\"scan\",\"ack\",\"read\",\"res\",\"auth\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"Chain is complete: report r (v1) identifies the finding; own assigns clinician p1; rec recommends follow-up before order o; a schedules exam; scan performs it; ack (p1, linked to scan) precedes read (p1, linked to scan); res (p1) cites review read; auth (p1) cites res for closure. No cancellations or claims present, and no external confirmation was needed. Closure is supported, but a documented resolution and closure is referred for human_review rather than auto-accepted. Nothing is executed.\"}",
+    "runtime_seconds": 2.580192187000648,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "f6053e586558d2f4c30ccd4b08e47298358a2c19a0d1792260df9628e174165e"
+}

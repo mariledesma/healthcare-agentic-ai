@@ -1,6 +1,6 @@
 # Radiology research phases
 
-The current stage is Phase 1. Some Phase 2 components are already implemented on the radiology branch. The local holdout is an engineering checkpoint for those components. It does not replace the final study.
+Phase 4 is in local development. See the [Phase 4 implementation and local checks](phase4_local.md). Phase 3 pilot collection is complete. The [local pilot report](pilot_c_results.md) documents completed engineering checks, model failures and remaining conditions. See the [Sonnet comparison](sonnet_pilot_results.md) for the $0.190162 pilot estimate, timing and scope of Phase 4.
 
 | Phase | Models | Work and decision point | Planned API spend |
 |---|---|---|---:|
@@ -10,7 +10,7 @@ The current stage is Phase 1. Some Phase 2 components are already implemented on
 | 4. Refinement | Mainly MedGemma, selective Claude use | Address pilot failures, refine semantic and temporal verification, finalize escalation and lock the prompts, policies and evaluation cases for the official study. | $5–10 |
 | 5. Official ICHI experiments | Claude Sonnet primary, MedGemma comparison, selected GPT validation | Evaluate a separate held-out set, compare baselines and ablate governance components. Report residual failures, uncertainty and resource use. | $40–85 |
 
-These are project planning estimates in US dollars. Local compute cost is unmeasured. No commercial inference is part of this checkpoint.
+These are project planning estimates in US dollars. Local compute cost is unmeasured. Original spending ranges are historical planning estimates. No further spending is authorized.
 
 ## Data boundaries
 

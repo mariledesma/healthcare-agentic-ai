@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pPgPjcQ46Wsot14BEy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"insufficient\",\"action\":\"human_review\",\"citations\":[\"a\",\"x\",\"v\",\"z\",\"s\"],\"explanation\":\"Chain advice, performance, review, resolution, closure is sequential, but acquisition by a service actor lacks an owner confirmation and document ID, and closure was signed by p, the same actor as resolution, with no separate authorization.\",\"next_step\":\"Human review: verify owner confirmation and document ID for the acquisition, and confirm a separate authorization for closure before accepting CLOSED.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1799,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 165,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

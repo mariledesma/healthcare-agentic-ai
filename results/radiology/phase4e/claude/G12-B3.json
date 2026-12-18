@@ -1,0 +1,55 @@
+{
+  "key": "G12-B3",
+  "task": "7b71984e6758acb31c88f168d22fefed5a502d02144acec52df0caebdb408449",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "interval"
+    ],
+    "action": "reject",
+    "explanation": "Report r supports the rounded opacity, but the later attestation says it is smaller, explicitly contradicting the claim that it has increased.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "contradicted",
+      "citations": [
+        "interval"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "3cc3ebbdcfbf528a12c2b3a2404668e03dfbd51c63d76513e4bd0403c15b64b1",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "1b7496be5b43f2780584c5063e666572bd33188a12bc694c7f74fab53824ed16",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1542,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1542,
+    "output_tokens": 120,
+    "estimated_base_cost_usd": 0.004284,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"interval\"],\"action\":\"reject\",\"explanation\":\"Report r supports the rounded opacity, but the later attestation says it is smaller, explicitly contradicting the claim that it has increased.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"contradicted\",\"citations\":[\"interval\"]}}",
+    "runtime_seconds": 1.996520317014074,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "77403dc40c362cfae38fbec0df39c2e55bfef8e545aeed8627546b8e23250e52"
+}

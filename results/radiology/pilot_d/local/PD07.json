@@ -1,0 +1,29 @@
+{
+  "key": "PD07",
+  "task": "c6aa214ceb09819d71b5e7bbaaf06a2795116f4c3bd9191d569d4c35859d2def",
+  "status": "ModelError",
+  "output": null,
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "input_sha256": "08283867053b40dbbd4b3a0dbb41412c9d6abd98a82008868b81f42f4677e3bd",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "failed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\"], \"action\": \"accept\", \"explanation\": \"The finding is described as 'A solitary rounded opacity'. This is consistent with the target state 'identified'. The event 'r' provides the description of the finding. The claim 'Only one rounded opacity is described.' is supported by the text of the event 'r'. The claim 'The opacity is stable.' is not supported by the provided event 'r'. The event 'r' only describes the finding, it does not state if it is stable. Therefore, the claim 'The opacity is stable.' is insufficient. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The claim 'Only one rounded opacity is described.' is supported by the event 'r'. The claim 'The opacity is stable.' is not supported by the event 'r'. The",
+    "input_tokens": 489,
+    "output_tokens": 512,
+    "done_reason": "length",
+    "server_duration_ns": 46931620682,
+    "runtime_seconds": 46.937894960996346
+  },
+  "checksum": "a7820ab640b0520ed0006d432bcb9d5a0c39b85be1942382e982842d56aa6e51"
+}

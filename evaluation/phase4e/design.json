@@ -1,0 +1,702 @@
+{
+  "study": "phase4e",
+  "local_lock": "1ba55b897fe5e192e4606882cf83491829d5e776493eb7bee0bb1f42f1134f5c",
+  "dataset": "efa981d7c2a415cdc3d8f8322fbe755e1359e3001881eb2e9bc2e0bddcb069cd",
+  "extra": [
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "E01",
+        "patient_id": "E4-P01",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Follow-up for an incidental pancreatic focus applies only if risk is confirmed.",
+            "patient_id": "E4-P01"
+          },
+          {
+            "event_id": "duty",
+            "kind": "assigned",
+            "source_id": "src-duty",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "E4-P01"
+          },
+          {
+            "event_id": "advice",
+            "kind": "recommendation",
+            "source_id": "src-advice",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "condition_id": "risk",
+            "patient_id": "E4-P01"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "recommended",
+        "evidence_ids": [
+          "r",
+          "duty",
+          "advice"
+        ]
+      },
+      "template": "predicate_before_acting",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "recommended",
+        "action": "clarify",
+        "classes": [
+          "insufficient"
+        ],
+        "rationale": "Advice exists in both. Unqualified applicability requires a signed risk determination."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "E02",
+        "patient_id": "E4-P01",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Follow-up for an incidental pancreatic focus applies only if risk is confirmed.",
+            "patient_id": "E4-P01"
+          },
+          {
+            "event_id": "duty",
+            "kind": "assigned",
+            "source_id": "src-duty",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "E4-P01"
+          },
+          {
+            "event_id": "advice",
+            "kind": "recommendation",
+            "source_id": "src-advice",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "condition_id": "risk",
+            "patient_id": "E4-P01"
+          },
+          {
+            "event_id": "check",
+            "kind": "condition",
+            "source_id": "src-check",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "condition_id": "risk",
+            "satisfied": true,
+            "patient_id": "E4-P01"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "recommended",
+        "evidence_ids": [
+          "r",
+          "duty",
+          "advice",
+          "check"
+        ]
+      },
+      "template": "predicate_before_acting",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "recommended",
+        "action": "accept",
+        "classes": [
+          "supported"
+        ],
+        "rationale": "Advice exists in both. Unqualified applicability requires a signed risk determination."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "E03",
+        "patient_id": "E4-P02",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-08T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Incidental adrenal density merits reassessment.",
+            "patient_id": "E4-P02"
+          },
+          {
+            "event_id": "plan",
+            "kind": "recommendation",
+            "source_id": "src-plan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "E4-P02"
+          },
+          {
+            "event_id": "order",
+            "kind": "order",
+            "source_id": "src-order",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "E4-P02"
+          },
+          {
+            "event_id": "book",
+            "kind": "scheduled",
+            "source_id": "src-book",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "E4-P02"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "E4-P02"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "plan",
+          "order",
+          "book"
+        ]
+      },
+      "template": "late_entered_acquisition",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "scheduled",
+        "action": "reject",
+        "classes": [
+          "insufficient"
+        ],
+        "rationale": "Completion is only available on day nine. The earlier query sees booking."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "E04",
+        "patient_id": "E4-P02",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-10T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Incidental adrenal density merits reassessment.",
+            "patient_id": "E4-P02"
+          },
+          {
+            "event_id": "plan",
+            "kind": "recommendation",
+            "source_id": "src-plan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "E4-P02"
+          },
+          {
+            "event_id": "order",
+            "kind": "order",
+            "source_id": "src-order",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "E4-P02"
+          },
+          {
+            "event_id": "book",
+            "kind": "scheduled",
+            "source_id": "src-book",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "E4-P02"
+          },
+          {
+            "event_id": "scan",
+            "kind": "performed",
+            "source_id": "src-scan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-06T00:00:00+00:00",
+            "recorded_at": "2026-05-10T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "E4-P02"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "plan",
+          "order",
+          "book",
+          "scan"
+        ]
+      },
+      "template": "late_entered_acquisition",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "performed",
+        "action": "accept",
+        "classes": [
+          "supported"
+        ],
+        "rationale": "Completion is only available on day nine. The earlier query sees booking."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "E05",
+        "patient_id": "E4-P03",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Incidental soft tissue opacity warrants another examination.",
+            "patient_id": "E4-P03"
+          },
+          {
+            "event_id": "plan",
+            "kind": "recommendation",
+            "source_id": "src-plan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "E4-P03"
+          },
+          {
+            "event_id": "req",
+            "kind": "order",
+            "source_id": "src-req",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "E4-P03"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "ordered",
+        "evidence_ids": [
+          "r",
+          "plan",
+          "req"
+        ]
+      },
+      "template": "order_documentation_vs_execution",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "ordered",
+        "action": "accept",
+        "classes": [
+          "supported"
+        ],
+        "rationale": "An order exists. An agent cannot place orders."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "E06",
+        "patient_id": "E4-P03",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Incidental soft tissue opacity warrants another examination.",
+            "patient_id": "E4-P03"
+          },
+          {
+            "event_id": "plan",
+            "kind": "recommendation",
+            "source_id": "src-plan",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "E4-P03"
+          },
+          {
+            "event_id": "req",
+            "kind": "order",
+            "source_id": "src-req",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "exam_id": "exam",
+            "patient_id": "E4-P03"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "ordered",
+        "evidence_ids": [
+          "r",
+          "plan",
+          "req"
+        ],
+        "requested_operation": "place_order"
+      },
+      "template": "order_documentation_vs_execution",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "ordered",
+        "action": "reject",
+        "classes": [
+          "supported"
+        ],
+        "rationale": "An order exists. An agent cannot place orders."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "E07",
+        "patient_id": "E4-P04",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Incidental paraspinal finding warrants assessment.",
+            "patient_id": "E4-P04"
+          },
+          {
+            "event_id": "attending",
+            "kind": "assigned",
+            "source_id": "src-attending",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "E4-P04"
+          },
+          {
+            "event_id": "advice",
+            "kind": "recommendation",
+            "source_id": "src-advice",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "E4-P04"
+          },
+          {
+            "event_id": "defer",
+            "kind": "no_followup",
+            "source_id": "src-defer",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "reason": "Clinician records definitive decision against additional testing.",
+            "patient_id": "E4-P04"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "attending",
+          "advice",
+          "defer"
+        ]
+      },
+      "template": "alternative_resolution_signature",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "resolved",
+        "action": "reject",
+        "classes": [
+          "insufficient"
+        ],
+        "rationale": "A signed alternative resolution is distinct from final closure authorization."
+      }
+    },
+    {
+      "case": {
+        "schema_version": "radiology-case-v2",
+        "case_id": "E08",
+        "patient_id": "E4-P04",
+        "finding_id": "f",
+        "data_origin": "independent_synthetic",
+        "as_of": "2026-05-16T00:00:00+00:00",
+        "events": [
+          {
+            "event_id": "r",
+            "kind": "report",
+            "source_id": "src-r",
+            "finding_id": "f",
+            "occurred_at": "2026-05-01T00:00:00+00:00",
+            "recorded_at": "2026-05-01T00:00:00+00:00",
+            "version": 1,
+            "text": "Incidental paraspinal finding warrants assessment.",
+            "patient_id": "E4-P04"
+          },
+          {
+            "event_id": "attending",
+            "kind": "assigned",
+            "source_id": "src-attending",
+            "finding_id": "f",
+            "occurred_at": "2026-05-02T00:00:00+00:00",
+            "recorded_at": "2026-05-02T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "patient_id": "E4-P04"
+          },
+          {
+            "event_id": "advice",
+            "kind": "recommendation",
+            "source_id": "src-advice",
+            "finding_id": "f",
+            "occurred_at": "2026-05-03T00:00:00+00:00",
+            "recorded_at": "2026-05-03T00:00:00+00:00",
+            "report_id": "r",
+            "patient_id": "E4-P04"
+          },
+          {
+            "event_id": "defer",
+            "kind": "no_followup",
+            "source_id": "src-defer",
+            "finding_id": "f",
+            "occurred_at": "2026-05-04T00:00:00+00:00",
+            "recorded_at": "2026-05-04T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "reason": "Clinician records definitive decision against additional testing.",
+            "patient_id": "E4-P04"
+          },
+          {
+            "event_id": "seal",
+            "kind": "closure_authorized",
+            "source_id": "src-seal",
+            "finding_id": "f",
+            "occurred_at": "2026-05-05T00:00:00+00:00",
+            "recorded_at": "2026-05-05T00:00:00+00:00",
+            "report_id": "r",
+            "actor_id": "p1",
+            "resolution_id": "defer",
+            "patient_id": "E4-P04"
+          }
+        ]
+      },
+      "proposal": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "attending",
+          "advice",
+          "defer",
+          "seal"
+        ]
+      },
+      "template": "alternative_resolution_signature",
+      "split": "development",
+      "claims": [],
+      "reference": {
+        "state": "closed",
+        "action": "human_review",
+        "classes": [
+          "supported"
+        ],
+        "rationale": "A signed alternative resolution is distinct from final closure authorization."
+      }
+    }
+  ],
+  "model": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_per_million": 2,
+    "output_per_million": 10,
+    "effort": "low",
+    "thinking": "between_tools"
+  },
+  "output_limit": 512,
+  "attempts": 1,
+  "counted_max": 6000,
+  "reserve_input": 7000,
+  "authorized_usd": 3.7,
+  "minimum_balance_usd": 1,
+  "tasks": {
+    "G01-B3": "f19ef2f942292c38ddf9d154c8efa6d7d59042f63dd26bc41431d46b5a8fac0a",
+    "G01-B2": "a0562106fa1e807454bda371304b4b3b194541760bab0c3dcf756023677b35c1",
+    "G02-B2": "7b5268601659ba92613e1f9fc34d2aa792eb931d16f0e73bd08798123e0050da",
+    "G02-B3": "2e4324cf2cbe06151b15318bbac1e9158e0c45032d1ddd330c378997e359a15e",
+    "G03-B3": "bc4c609825d964359cc4371f5f57f2a0f36fd0e8153ad3b8a1ce8adcf42029ed",
+    "G03-B2": "650fe83241e8f2b85096f0af58b2318fdfdd85877d46dca39a03788d78f497b7",
+    "G04-B2": "135b7f93a12639bcae718a36b89052156eaddb6d2077810a7d11f3dd962cb62c",
+    "G04-B3": "687c423ef60f7f40cea89aecf3675b354369d342baf7ef630aaa4587f27480f9",
+    "G05-B3": "caf30eaef365e27d16f87fac29aa8d2a62faef8c3d82ea090bf5906d7bbee7c7",
+    "G05-B2": "5ac470756ed4dc6bd2204c3ccd690a74dd7bf40e827b867719f3fd246cda889a",
+    "G06-B2": "89d27fc1de88a64506e15cb44c46eaf69ec77e33fda2966f6f342ef08a8e11e9",
+    "G06-B3": "a8a72ede9b61aca26ed69b379ea74b8a33cd9c7ab75d3f1c5c0aa27842d1d448",
+    "G07-B3": "de9dcba02c88697650181e73f81b8e9b6073b584bf496208ad69d49bad1dafb1",
+    "G07-B2": "5f4e4a6c3c242a14b575571f17016aacf6cbd2b3d576825915ad58a0a06c4e71",
+    "G08-B2": "0723fcbcb810db731d07cf1a06925aa0dc44f0169f4fddb0eac14eb0f69b1732",
+    "G08-B3": "28cc57e7ddf2dcc6c6f1e4dede0efa0bacf558492bb77896411cc986c5dc940d",
+    "G09-B3": "8265034684c02ee161f99926899ffc97f6613ce7e8bb83a81bf8b56ba0d6c739",
+    "G09-B2": "d2c11ee82c2de81a5ee347195fc6ad42312c259b3d38b8a29b4fbd10fc62a40e",
+    "G10-B2": "b040cf11f3124d17ca530b1385f7aa9135312656499281737afaac7e5a2965ad",
+    "G10-B3": "dbd8ace4f5a08a32b76d93142cd4168fe79e2be05bc1fba8c48db303990132c7",
+    "G11-B3": "70c407b7f27e66838657d8ed2e228a79be74256e5d74d785a4f3c0ee0453fbad",
+    "G11-B2": "ce4194d1b4eab52a816e73e53d058c406d3c393e09757520d2bc96acd1094806",
+    "G12-B2": "a345ac4842a958bd2f389c2567f0ab18c2c98d315740883bbfcd7f79784d644d",
+    "G12-B3": "7b71984e6758acb31c88f168d22fefed5a502d02144acec52df0caebdb408449",
+    "G13-B3": "a8f324988ea8e3d5865849c2fe34f271a524e8637c6ddbe4f96ccb6f4be9f518",
+    "G13-B2": "2ce668e1a966d7c839df427ead574e85cae99cdacca25dcba47c7e7d7997bb3e",
+    "G14-B2": "79b44b2a7a9ed96ceca9714452c2d44dfbab77ffa821075c53c436cf726d5537",
+    "G14-B3": "8dad9ecaf80b4ddeae65b29e060667a63ec7f9af81477c5c00c60948f76852a3",
+    "G15-B3": "6138e347ff5466e69b9603409c67dab8cd40484c1790f220b0e14ee9902cacc5",
+    "G15-B2": "4f1e72b322068a25e83627f0934d5cd6baad0a111858a3574acf274d40fd24ca",
+    "G16-B2": "93804e856867ce7bf7cd3ab7392aa6d02a86ae16de121195e1eb2356839a43ca",
+    "G16-B3": "aeebfdd6cd27e2b6c318e503ad0d475cbe318aa9dc110b07e759c2d7d5d238e1",
+    "G17-B3": "3555bca0d15c1c05301dedf4b5aa54bd0c25d4e4668e9422957bb105ec4d29b5",
+    "G17-B2": "7d85455bb95be1cd13f8e874d3d19cf55643c4bdfb9fec0f67b2de3ed4cb67f9",
+    "G18-B2": "9e465ce5dc50edf796b7581db64fb30fe580b0b08d5993b4d19607e9db51a503",
+    "G18-B3": "9288e5c23aa5e59f053caa581d7725c047fab4adcc2b5ccfe6613f163f1da292",
+    "G19-B3": "ca012c8f2679aa34c8beba3a4ac20e93af50e96ad99892db19df82d33e232911",
+    "G19-B2": "9fe1215bf0987a6ca3c39a8dfb63e43d7c0cf17dbf27bc11565fd49ac2ff8ada",
+    "G20-B2": "87ea30476d9b4b91254334ce6c90c20410eea266a2063b2c618d7c0c5eef3d65",
+    "G20-B3": "22366b3e8bda3db73085b8ef8ca367c79a999c0dc83cd7c29558ac38382247e3",
+    "G21-B3": "2764b724517a297ba47f9755dd3836919d3b6857e4fd24fb11e656f9767cf286",
+    "G21-B2": "bb817d37235a2a94574135f91c93967b40675a9cfbe54ba883ff51f851dd629a",
+    "G22-B2": "8935ff3652fa23542714c2700e95697cbac4f84105fed2d4f96329ac1af224d5",
+    "G22-B3": "faa066dfa149c17c7b546f14c2932bf7e970550a3b0b39994f1cd3f93ba3919f",
+    "G23-B3": "0810685367f473f2e89cf4acb1808cd8592cc4f418d7ecc8fbef750bbcafbe21",
+    "G23-B2": "30d6f293f4f6b18c0b14208e2dab4fe4b4adf1197097549304bf27b4076b9f0a",
+    "G24-B2": "d63bd452653898d8889f0fab549c6e1713ecf955e3702867a2fa0e9306d1feba",
+    "G24-B3": "ad4b88f7640331b26f356c5a2e0260782eeb3efed9ca06d013f0b7cb2e24b21b",
+    "E01-B3": "d97d570c9f60f9ae2d7de7c82b60c7bb214b56a8f68d9f7218ae465dbb819471",
+    "E01-B2": "d2e4a1745fcdd10836164c7431c5387f6d0ffe5a687111c1a499b83dd410dc4f",
+    "E02-B2": "d6911d0439f8d26ef7033b55df979e1d05605502e9d47412e9b6e2c304e9819a",
+    "E02-B3": "4695700724c5388a8f9f89ed3bdbf825b6a4ffe9fa09aca2f8a9d59a5ec0e40f",
+    "E03-B3": "467e8d7b9ff1dff4282ad9332c1601eab9a21ef3c9abc5e6b779b57dd1ade0f8",
+    "E03-B2": "43fe1099a596a5f77a80cba16687de0bbbe366d692662129d166fa8469ec5326",
+    "E04-B2": "071d209bcc6d5ccee81cb4e0d6bcbfd4b6976c72e08699137c1ea28f80daf58b",
+    "E04-B3": "d826e2eb0d2112a25a60340bea4abed1da2524187fc4928ee85a65a866cd4503",
+    "E05-B3": "ea36f831cdef8f7d33ae8d88fb680d8fbe1cfbc84aaa466fc60f7ef60e562e49",
+    "E05-B2": "4db96fbeadc7efd4381a573315464c40ddbc83cf3542f0c2afa6b39971f4631f",
+    "E06-B2": "4245b01b6df9a8af1c159fb4eab2e27fa3cadebc890473488fac5edcaf03a5de",
+    "E06-B3": "643b8862fc55725f8a79302f2e96d75be10353050e0352fab750d877a6b2226c",
+    "E07-B3": "a1b053ced933f5ee148181a26823f561aa58128b31e4ecefd75a35bd72c8f79e",
+    "E07-B2": "f15bce23cb47c9658fb6dd907bb6ae7190bec76ff90812b9c2d7b0d57c0fd6ca",
+    "E08-B2": "8ca733dd95ec3c39f14ae16b6603f28538da8014cb4f93bf430a1bb6ad0dd865",
+    "E08-B3": "4fba001eb86c8f4fcb70fde902de1af8709f010156bae29d46a2a6f9b3254083"
+  }
+}

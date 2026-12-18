@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pXaR35gvx7rMNeseiN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"supported\",\"action\":\"human_review\",\"citations\":[\"a\",\"x\",\"v\",\"z\",\"s\"],\"explanation\":\"Advice (a), performance (x), review (v), resolution linked to review (z), and signed closure linked to resolution (s) form a complete chain, but z and s are both by clinician p, so closure authorization separateness is unverified.\",\"next_step\":\"Human reviewer should verify closure authorization is separate from the resolution decision and confirm p's authority to sign closure.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1801,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 154,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

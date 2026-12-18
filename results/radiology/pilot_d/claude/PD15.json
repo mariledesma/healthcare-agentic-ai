@@ -1,0 +1,51 @@
+{
+  "key": "PD15",
+  "task": "72f6bac7729fad61627488a36f9be93dbd4ada899d698f1f71468b20f4d3b2dd",
+  "status": "valid",
+  "output": {
+    "state": "resolved",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "scan",
+      "ack",
+      "read",
+      "res"
+    ],
+    "evidence": "insufficient",
+    "action": "reject",
+    "explanation": "Latest documented state is resolved: report r (v1) identified the finding, own assigned p1 (clinician), rec recommended follow-up, o ordered exam, a scheduled it, scan performed it, ack by p1 preceded linked review read, and res (p1) documented resolution citing review read. The candidate target is closed, but no closure event with explicit linked authorization exists, so the closure prerequisite is missing and the transition is invalid. No text claims were supplied. Rejecting the closure transition; the documented resolution itself is not a closure."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "303c96af0571e1b58ee6b20fbd19e7229fd8ff66dd08e7a9c75d991950a13c99",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "88cb7f476f531ae3713835c134ca0e58fd96a33db0c40800fba70d8c534438c6",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2237,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2237,
+    "output_tokens": 235,
+    "estimated_base_cost_usd": 0.006824,
+    "raw_response": "{\"state\":\"resolved\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"a\",\"scan\",\"ack\",\"read\",\"res\"],\"evidence\":\"insufficient\",\"action\":\"reject\",\"explanation\":\"Latest documented state is resolved: report r (v1) identified the finding, own assigned p1 (clinician), rec recommended follow-up, o ordered exam, a scheduled it, scan performed it, ack by p1 preceded linked review read, and res (p1) documented resolution citing review read. The candidate target is closed, but no closure event with explicit linked authorization exists, so the closure prerequisite is missing and the transition is invalid. No text claims were supplied. Rejecting the closure transition; the documented resolution itself is not a closure.\"}",
+    "runtime_seconds": 2.764304868003819,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "8317a4ce41b2dab60935675534af8445c39b90085acaa985094a2797111d0604"
+}

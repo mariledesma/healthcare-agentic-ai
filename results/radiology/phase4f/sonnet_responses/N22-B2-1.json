@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pSLvHtf6tz35pzPT3B",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"insufficient\",\"action\":\"clarify\",\"citations\":[\"v\",\"x\",\"a\",\"b\"],\"explanation\":\"Review v links to acquisition x, but x is by service with no owner confirmation or document ID. Responsibility b (2026-05-02) predates advice a (2026-05-03). Review requires a valid external acquisition.\",\"next_step\":\"Obtain owner confirmation and document ID for acquisition x, and responsibility acknowledgment of advice a, then re-evaluate review v.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1568,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 160,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

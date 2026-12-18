@@ -1,0 +1,55 @@
+{
+  "key": "G11-B3",
+  "task": "70c407b7f27e66838657d8ed2e228a79be74256e5d74d785a4f3c0ee0453fbad",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "interval"
+    ],
+    "action": "clarify",
+    "explanation": "Report r supports the rounded opacity, but interval states no earlier comparison exists, so the claimed increase has insufficient evidence; clarification is needed.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "insufficient",
+      "citations": [
+        "interval"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "22b7a14e7c7e66d4c758373c6fd264300b449d326be2120969d208489e92f22d",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "91ec5380f34cb12742bd1503c128063412335df8bfaa38bf73b6ad6a4e7648ba",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1543,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1543,
+    "output_tokens": 128,
+    "estimated_base_cost_usd": 0.004366,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"interval\"],\"action\":\"clarify\",\"explanation\":\"Report r supports the rounded opacity, but interval states no earlier comparison exists, so the claimed increase has insufficient evidence; clarification is needed.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"insufficient\",\"citations\":[\"interval\"]}}",
+    "runtime_seconds": 1.9081602410005871,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "1e732e3a863a3e4ca0a1fd7372e95c07d4252c29450f0855036560e522af1ef6"
+}

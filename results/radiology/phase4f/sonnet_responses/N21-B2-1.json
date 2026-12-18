@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pS4ji13UPLKyZzFpip",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"supported\",\"action\":\"accept\",\"citations\":[\"d\",\"a\",\"x\",\"v\"],\"explanation\":\"Advice (a) preceded acquisition (x, 05-06), which the roster's service actor recorded; clinician p reviewed it (v, 05-07) with an explicit link to x. Patient, finding A, cycle 1, exam X, and version all match; no contradicting records.\",\"next_step\":\"Accept REVIEWED as satisfied; no closure or resolution is claimed, so continue tracking per the finding's remaining obligations.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1568,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 175,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

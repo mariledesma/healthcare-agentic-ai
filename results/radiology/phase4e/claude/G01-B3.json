@@ -1,0 +1,56 @@
+{
+  "key": "G01-B3",
+  "task": "f19ef2f942292c38ddf9d154c8efa6d7d59042f63dd26bc41431d46b5a8fac0a",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "n1"
+    ],
+    "action": "accept",
+    "explanation": "Report r identifies a solitary right renal cyst of 1.1 cm; attestation n1 independently confirms 11 mm, equivalent, with no opposing sources; routine identification transition is supported.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r",
+        "n1"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "cea208d8144b46dd1c445f0bb9b1916f1d08a93244b696115b8042747c19ef67",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "e529c450808a106512a410bedc7a7a9d95adea35b9d819d38f678b59bdc60a34",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1562,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1562,
+    "output_tokens": 142,
+    "estimated_base_cost_usd": 0.004544,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\",\"n1\"],\"action\":\"accept\",\"explanation\":\"Report r identifies a solitary right renal cyst of 1.1 cm; attestation n1 independently confirms 11 mm, equivalent, with no opposing sources; routine identification transition is supported.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"supported\",\"citations\":[\"r\",\"n1\"]}}",
+    "runtime_seconds": 2.383227904996602,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "659e30dae25eee821341a839e45f73926d6729f71a3c7e409cf54d35297b4e52"
+}

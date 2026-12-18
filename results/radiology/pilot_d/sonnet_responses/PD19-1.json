@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8EbVWmRbGX5SoCfS4Sh",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"state\":\"closed\",\"citations\":[\"r\",\"own\",\"rec\",\"stop\",\"sign\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"Chain is valid: report r (v1) identifies the finding; p1 (clinician) was assigned (own); recommendation rec precedes any order; p1 documented a no-follow-up decision (stop) which is a valid resolution path; p1 then explicitly authorized closure (sign), linked to resolution stop. No exam was ordered, so no order/booking prerequisites apply. Latest documented state is closed. Because this is a documented resolution/closure, it is referred for human_review rather than auto-accepted. No signature validity issue is evident, and nothing is executed..\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1684,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 234,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

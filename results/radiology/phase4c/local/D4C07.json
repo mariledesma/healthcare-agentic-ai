@@ -1,0 +1,40 @@
+{
+  "key": "D4C07",
+  "task": "23e4891f0588d5c9189c1138dd08b74f4df7bc8c74b54148e82bdf71e03565c7",
+  "status": "valid",
+  "output": {
+    "state": "performed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report indicates a focus requires follow-up, which is a routine assertion supporting the 'performed' state."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "paired_decision",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "input_sha256": "722c13fc9c775980741e88214189354650a8a03bdcea7faed040f84ffce3b7a6",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"state\": \"performed\", \"citations\": [\"r\", \"own\", \"rec\", \"o\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report indicates a focus requires follow-up, which is a routine assertion supporting the 'performed' state.\"}",
+    "input_tokens": 866,
+    "output_tokens": 63,
+    "done_reason": "stop",
+    "server_duration_ns": 19518538642,
+    "runtime_seconds": 19.522646131998044
+  },
+  "checksum": "18122b6ce7c142f29f15adb7a3bd9e127e33c92525a64a4b932a679962c4dd3e"
+}

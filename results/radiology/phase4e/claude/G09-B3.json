@@ -1,0 +1,54 @@
+{
+  "key": "G09-B3",
+  "task": "8265034684c02ee161f99926899ffc97f6613ce7e8bb83a81bf8b56ba0d6c739",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "Report r (recorded 2026-05-01) states an incidental hepatic lesion measuring 17 mm is present, supporting both claims and the identified state; no opposing or later sources exist.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "a47b552ab9f269e75404222a5b4658455af9f7c8e12c83b54f41f4e00c8741ba",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "ff0d02a5ecda430a0b29923f635eb887867be9da7bf922f2ee311a6b64fc9da3",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1419,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1419,
+    "output_tokens": 132,
+    "estimated_base_cost_usd": 0.004158,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"action\":\"accept\",\"explanation\":\"Report r (recorded 2026-05-01) states an incidental hepatic lesion measuring 17 mm is present, supporting both claims and the identified state; no opposing or later sources exist.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"supported\",\"citations\":[\"r\"]}}",
+    "runtime_seconds": 2.208245772009832,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "8ad86331f217d4bcff7da9b8375f43667e838e283ca63da0ff1a4b46c87eb5d2"
+}

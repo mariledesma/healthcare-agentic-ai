@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8EbHSyX4gRNyrY3U1Gj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"state\":\"ordered\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"offsite\"],\"evidence\":\"contradicted\",\"action\":\"reject\",\"explanation\":\"Report r (v1) identified the finding, own assigned it to clinician p1, rec recommended follow-up before the order, and o ordered exam. offsite is an external confirmation with document ID document-X and assigned clinician p1, but external confirmation is not an acquisition of the exam. Performed would require an acquisition (or a replacement's own acquisition) and none is documented, so the latest documented state is ordered. The target state performed is not supported by the record and is an invalid transition, so reject. No review, resolution, or closure events exist.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1685,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 222,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

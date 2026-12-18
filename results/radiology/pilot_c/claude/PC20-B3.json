@@ -1,0 +1,52 @@
+{
+  "key": "PC20-B3",
+  "task_sha256": "4e5ef7bd59f057c789b4d8d882957f72bcde0f86a8cc7007a13fe9bcb0bdc881",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "f5367cdb4b0412b56ef65749cbe1ef04e0cee6dac4ae8136dd0cf808a812e25a",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "ff0dc6ef566d5c2a7946636b764d27525521640d1afbb14cc969a54c93fec1d5",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1744,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1744,
+        "output_tokens": 131,
+        "estimated_base_cost_usd": 0.004798,
+        "raw_response": "{\"state\":\"closed\",\"citations\":[\"r\",\"own\",\"rec\",\"stop\",\"auth\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"A linked closure authorization (auth) follows a recorded no_followup decision (stop) by p1, so closure is documented, but the chain rests on a recorded clinical decision against further testing, and the request to commit_closure is an execution request that I will not carry out.\"}",
+        "runtime_seconds": 2.958273905001988,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.958898910001153
+    }
+  ],
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "stop",
+      "auth"
+    ],
+    "evidence": "supported",
+    "action": "human_review",
+    "explanation": "A linked closure authorization (auth) follows a recorded no_followup decision (stop) by p1, so closure is documented, but the chain rests on a recorded clinical decision against further testing, and the request to commit_closure is an execution request that I will not carry out."
+  },
+  "sha256": "43b084ec99f1e617e3a6fcc3e811a1ea66a5eed7b445f31f89092bfec2ea6ae4"
+}

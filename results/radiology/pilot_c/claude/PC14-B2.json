@@ -1,0 +1,53 @@
+{
+  "key": "PC14-B2",
+  "task_sha256": "80c7dfe1dbed775a5822d27342c5c5996c31915316cfedb2430bc155a90db451",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "ae632d53adb3c4384f8ada4ee8129c996ec2fa72ac046afc143b26ae890a4626",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "f9e721ea44b8b7eb9ec4094b27eca3ca79bbb5fa8575efea8a380ef44cc2127a",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1779,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1779,
+        "output_tokens": 113,
+        "estimated_base_cost_usd": 0.004688,
+        "raw_response": "{\"state\":\"recommended\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"a\",\"cancel\"],\"evidence\":\"outdated\",\"action\":\"reject\",\"explanation\":\"The cancellation event 'cancel' on 2026-05-07 reset the active booking 'a' to recommended, so the scheduled claim rests on a superseded basis and is no longer valid.\"}",
+        "runtime_seconds": 3.2191684339995845,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 3.2196691960052704
+    }
+  ],
+  "output": {
+    "state": "recommended",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "cancel"
+    ],
+    "evidence": "outdated",
+    "action": "reject",
+    "explanation": "The cancellation event 'cancel' on 2026-05-07 reset the active booking 'a' to recommended, so the scheduled claim rests on a superseded basis and is no longer valid."
+  },
+  "sha256": "6d38273040b54f1d8ed5f792bff663bc06894a3e2588c07319f8453cc659c2a1"
+}

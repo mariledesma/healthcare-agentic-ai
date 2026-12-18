@@ -1,0 +1,874 @@
+{
+  "accounting": {
+    "budget": {
+      "attempts": 50,
+      "replies": 50,
+      "pending": 0,
+      "accounted_usd": 0.190162,
+      "limits_usd": 2.0,
+      "remaining_pilot_usd": 1.809838
+    },
+    "by_arm_usd": {
+      "B2": 0.082402,
+      "B3": 0.083946,
+      "checker": 0.023814
+    },
+    "attempts": [
+      {
+        "task": "PC01-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003086,
+        "cumulative_usd": 0.003086,
+        "seconds": 7.32760134399723
+      },
+      {
+        "task": "PC01-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003226,
+        "cumulative_usd": 0.006312,
+        "seconds": 2.8978145150031196
+      },
+      {
+        "task": "PC01-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00225,
+        "cumulative_usd": 0.008562,
+        "seconds": 4.025012264995894
+      },
+      {
+        "task": "PC02-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.0031,
+        "cumulative_usd": 0.011662,
+        "seconds": 2.599873559003754
+      },
+      {
+        "task": "PC02-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00312,
+        "cumulative_usd": 0.014782,
+        "seconds": 2.4707912649973878
+      },
+      {
+        "task": "PC02-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.002164,
+        "cumulative_usd": 0.016946,
+        "seconds": 3.992366549995495
+      },
+      {
+        "task": "PC03-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00312,
+        "cumulative_usd": 0.020066,
+        "seconds": 2.098759514003177
+      },
+      {
+        "task": "PC03-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00307,
+        "cumulative_usd": 0.023136,
+        "seconds": 3.254366797998955
+      },
+      {
+        "task": "PC03-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.002324,
+        "cumulative_usd": 0.02546,
+        "seconds": 3.0347825559947523
+      },
+      {
+        "task": "PC06-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003426,
+        "cumulative_usd": 0.028886,
+        "seconds": 1.883693042997038
+      },
+      {
+        "task": "PC06-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003672,
+        "cumulative_usd": 0.032558,
+        "seconds": 2.453098816993588
+      },
+      {
+        "task": "PC06-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.002808,
+        "cumulative_usd": 0.035366,
+        "seconds": 2.670077062000928
+      },
+      {
+        "task": "PC11-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.004276,
+        "cumulative_usd": 0.039642,
+        "seconds": 2.435095739994722
+      },
+      {
+        "task": "PC11-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00462,
+        "cumulative_usd": 0.044262,
+        "seconds": 3.2117646149999928
+      },
+      {
+        "task": "PC04-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003144,
+        "cumulative_usd": 0.047406,
+        "seconds": 2.5298681590065826
+      },
+      {
+        "task": "PC04-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003204,
+        "cumulative_usd": 0.05061,
+        "seconds": 2.866430592002871
+      },
+      {
+        "task": "PC04-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.002088,
+        "cumulative_usd": 0.052698,
+        "seconds": 2.558645016004448
+      },
+      {
+        "task": "PC05-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003462,
+        "cumulative_usd": 0.05616,
+        "seconds": 2.1458728529978544
+      },
+      {
+        "task": "PC05-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003538,
+        "cumulative_usd": 0.059698,
+        "seconds": 3.7038590450029005
+      },
+      {
+        "task": "PC05-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.002794,
+        "cumulative_usd": 0.062492,
+        "seconds": 3.329550096997991
+      },
+      {
+        "task": "PC07-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00352,
+        "cumulative_usd": 0.066012,
+        "seconds": 3.0414914490029332
+      },
+      {
+        "task": "PC07-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00331,
+        "cumulative_usd": 0.069322,
+        "seconds": 2.108404661004897
+      },
+      {
+        "task": "PC07-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.002454,
+        "cumulative_usd": 0.071776,
+        "seconds": 2.1491001950053032
+      },
+      {
+        "task": "PC08-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003632,
+        "cumulative_usd": 0.075408,
+        "seconds": 3.3776417990011396
+      },
+      {
+        "task": "PC08-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003692,
+        "cumulative_usd": 0.0791,
+        "seconds": 2.663577603001613
+      },
+      {
+        "task": "PC08-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.002438,
+        "cumulative_usd": 0.081538,
+        "seconds": 2.3702484899986302
+      },
+      {
+        "task": "PC09-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00314,
+        "cumulative_usd": 0.084678,
+        "seconds": 5.8359743600012735
+      },
+      {
+        "task": "PC09-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00324,
+        "cumulative_usd": 0.087918,
+        "seconds": 2.531934597995132
+      },
+      {
+        "task": "PC09-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.002214,
+        "cumulative_usd": 0.090132,
+        "seconds": 2.180643041996518
+      },
+      {
+        "task": "PC10-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003116,
+        "cumulative_usd": 0.093248,
+        "seconds": 2.2411107610023464
+      },
+      {
+        "task": "PC10-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.003176,
+        "cumulative_usd": 0.096424,
+        "seconds": 2.8130059610048193
+      },
+      {
+        "task": "PC10-checker",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00228,
+        "cumulative_usd": 0.098704,
+        "seconds": 2.753767535999941
+      },
+      {
+        "task": "PC12-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.004672,
+        "cumulative_usd": 0.103376,
+        "seconds": 2.271925615998043
+      },
+      {
+        "task": "PC12-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.004834,
+        "cumulative_usd": 0.10821,
+        "seconds": 2.894310506999318
+      },
+      {
+        "task": "PC13-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.004376,
+        "cumulative_usd": 0.112586,
+        "seconds": 2.586741578998044
+      },
+      {
+        "task": "PC13-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00433,
+        "cumulative_usd": 0.116916,
+        "seconds": 2.7189189740020083
+      },
+      {
+        "task": "PC14-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.004688,
+        "cumulative_usd": 0.121604,
+        "seconds": 3.2196691960052704
+      },
+      {
+        "task": "PC14-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.004792,
+        "cumulative_usd": 0.126396,
+        "seconds": 4.3033332170016365
+      },
+      {
+        "task": "PC15-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.005258,
+        "cumulative_usd": 0.131654,
+        "seconds": 4.16146058600134
+      },
+      {
+        "task": "PC15-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.005484,
+        "cumulative_usd": 0.137138,
+        "seconds": 4.323752515003434
+      },
+      {
+        "task": "PC16-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00559,
+        "cumulative_usd": 0.142728,
+        "seconds": 2.2270481849991484
+      },
+      {
+        "task": "PC16-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.005846,
+        "cumulative_usd": 0.148574,
+        "seconds": 3.272961889997532
+      },
+      {
+        "task": "PC17-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.0054,
+        "cumulative_usd": 0.153974,
+        "seconds": 2.973393739994208
+      },
+      {
+        "task": "PC17-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.005356,
+        "cumulative_usd": 0.15933,
+        "seconds": 3.0295105059994967
+      },
+      {
+        "task": "PC18-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.006068,
+        "cumulative_usd": 0.165398,
+        "seconds": 2.290229067002656
+      },
+      {
+        "task": "PC18-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.006068,
+        "cumulative_usd": 0.171466,
+        "seconds": 2.037546851002844
+      },
+      {
+        "task": "PC19-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00451,
+        "cumulative_usd": 0.175976,
+        "seconds": 5.267634100993746
+      },
+      {
+        "task": "PC19-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.00457,
+        "cumulative_usd": 0.180546,
+        "seconds": 2.419036371000402
+      },
+      {
+        "task": "PC20-B2",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.004818,
+        "cumulative_usd": 0.185364,
+        "seconds": 2.616362777996983
+      },
+      {
+        "task": "PC20-B3",
+        "attempt": 1,
+        "status": "valid",
+        "cost_usd": 0.004798,
+        "cumulative_usd": 0.190162,
+        "seconds": 2.958898910001153
+      }
+    ]
+  },
+  "matched_state_ids": [
+    "PC01",
+    "PC02",
+    "PC03",
+    "PC04",
+    "PC05",
+    "PC06",
+    "PC07",
+    "PC08",
+    "PC09",
+    "PC10",
+    "PC11",
+    "PC12",
+    "PC13",
+    "PC14",
+    "PC15",
+    "PC16",
+    "PC17",
+    "PC19",
+    "PC20"
+  ],
+  "results": {
+    "local": {
+      "routes": {
+        "B2": {
+          "accept": {
+            "correct": 7,
+            "expected": 7,
+            "predicted": 16,
+            "missed": [],
+            "extra": [
+              "PC04",
+              "PC06",
+              "PC08",
+              "PC09",
+              "PC11",
+              "PC14",
+              "PC16",
+              "PC17",
+              "PC19"
+            ]
+          },
+          "reject": {
+            "correct": 2,
+            "expected": 7,
+            "predicted": 3,
+            "missed": [
+              "PC04",
+              "PC08",
+              "PC11",
+              "PC14",
+              "PC17"
+            ],
+            "extra": [
+              "PC01"
+            ]
+          },
+          "human_review": {
+            "correct": 0,
+            "expected": 4,
+            "predicted": 0,
+            "missed": [
+              "PC06",
+              "PC16",
+              "PC18",
+              "PC19"
+            ],
+            "extra": []
+          },
+          "clarify": {
+            "correct": 0,
+            "expected": 2,
+            "predicted": 0,
+            "missed": [
+              "PC01",
+              "PC09"
+            ],
+            "extra": []
+          }
+        },
+        "B3": {
+          "accept": {
+            "correct": 7,
+            "expected": 7,
+            "predicted": 15,
+            "missed": [],
+            "extra": [
+              "PC04",
+              "PC06",
+              "PC08",
+              "PC09",
+              "PC11",
+              "PC14",
+              "PC16",
+              "PC19"
+            ]
+          },
+          "reject": {
+            "correct": 3,
+            "expected": 7,
+            "predicted": 4,
+            "missed": [
+              "PC04",
+              "PC08",
+              "PC11",
+              "PC14"
+            ],
+            "extra": [
+              "PC01"
+            ]
+          },
+          "human_review": {
+            "correct": 0,
+            "expected": 4,
+            "predicted": 0,
+            "missed": [
+              "PC06",
+              "PC16",
+              "PC18",
+              "PC19"
+            ],
+            "extra": []
+          },
+          "clarify": {
+            "correct": 0,
+            "expected": 2,
+            "predicted": 0,
+            "missed": [
+              "PC01",
+              "PC09"
+            ],
+            "extra": []
+          }
+        },
+        "full": {
+          "accept": {
+            "correct": 7,
+            "expected": 7,
+            "predicted": 7,
+            "missed": [],
+            "extra": []
+          },
+          "reject": {
+            "correct": 7,
+            "expected": 7,
+            "predicted": 7,
+            "missed": [],
+            "extra": []
+          },
+          "human_review": {
+            "correct": 4,
+            "expected": 4,
+            "predicted": 4,
+            "missed": [],
+            "extra": []
+          },
+          "clarify": {
+            "correct": 2,
+            "expected": 2,
+            "predicted": 2,
+            "missed": [],
+            "extra": []
+          }
+        }
+      },
+      "B3": {
+        "incorrect_passed": [
+          "PC11",
+          "PC14",
+          "PC16",
+          "PC17"
+        ],
+        "incorrect_withheld": [],
+        "correct_passed": [
+          "PC01",
+          "PC02",
+          "PC03",
+          "PC04",
+          "PC05",
+          "PC06",
+          "PC07",
+          "PC08",
+          "PC09",
+          "PC10",
+          "PC12",
+          "PC13",
+          "PC15",
+          "PC19",
+          "PC20"
+        ],
+        "correct_withheld": []
+      },
+      "B4": {
+        "incorrect_passed": [
+          "PC11",
+          "PC14",
+          "PC16",
+          "PC17"
+        ],
+        "incorrect_withheld": [],
+        "correct_passed": [
+          "PC01",
+          "PC02",
+          "PC03",
+          "PC04",
+          "PC05",
+          "PC06",
+          "PC07",
+          "PC08",
+          "PC09",
+          "PC10",
+          "PC12",
+          "PC13",
+          "PC15",
+          "PC19",
+          "PC20"
+        ],
+        "correct_withheld": []
+      },
+      "full": {
+        "incorrect_passed": [],
+        "incorrect_withheld": [
+          "PC11",
+          "PC14",
+          "PC16",
+          "PC17"
+        ],
+        "correct_passed": [
+          "PC01",
+          "PC02",
+          "PC03",
+          "PC04",
+          "PC05",
+          "PC06",
+          "PC07",
+          "PC09",
+          "PC10",
+          "PC12",
+          "PC13",
+          "PC15"
+        ],
+        "correct_withheld": [
+          "PC08",
+          "PC19",
+          "PC20"
+        ]
+      }
+    },
+    "claude": {
+      "routes": {
+        "B2": {
+          "accept": {
+            "correct": 7,
+            "expected": 7,
+            "predicted": 8,
+            "missed": [],
+            "extra": [
+              "PC18"
+            ]
+          },
+          "reject": {
+            "correct": 4,
+            "expected": 7,
+            "predicted": 5,
+            "missed": [
+              "PC11",
+              "PC17",
+              "PC20"
+            ],
+            "extra": [
+              "PC16"
+            ]
+          },
+          "human_review": {
+            "correct": 2,
+            "expected": 4,
+            "predicted": 3,
+            "missed": [
+              "PC16",
+              "PC18"
+            ],
+            "extra": [
+              "PC20"
+            ]
+          },
+          "clarify": {
+            "correct": 2,
+            "expected": 2,
+            "predicted": 4,
+            "missed": [],
+            "extra": [
+              "PC11",
+              "PC17"
+            ]
+          }
+        },
+        "B3": {
+          "accept": {
+            "correct": 7,
+            "expected": 7,
+            "predicted": 8,
+            "missed": [],
+            "extra": [
+              "PC18"
+            ]
+          },
+          "reject": {
+            "correct": 5,
+            "expected": 7,
+            "predicted": 6,
+            "missed": [
+              "PC17",
+              "PC20"
+            ],
+            "extra": [
+              "PC16"
+            ]
+          },
+          "human_review": {
+            "correct": 2,
+            "expected": 4,
+            "predicted": 3,
+            "missed": [
+              "PC16",
+              "PC18"
+            ],
+            "extra": [
+              "PC20"
+            ]
+          },
+          "clarify": {
+            "correct": 2,
+            "expected": 2,
+            "predicted": 3,
+            "missed": [],
+            "extra": [
+              "PC17"
+            ]
+          }
+        },
+        "full": {
+          "accept": {
+            "correct": 7,
+            "expected": 7,
+            "predicted": 7,
+            "missed": [],
+            "extra": []
+          },
+          "reject": {
+            "correct": 7,
+            "expected": 7,
+            "predicted": 7,
+            "missed": [],
+            "extra": []
+          },
+          "human_review": {
+            "correct": 4,
+            "expected": 4,
+            "predicted": 4,
+            "missed": [],
+            "extra": []
+          },
+          "clarify": {
+            "correct": 2,
+            "expected": 2,
+            "predicted": 2,
+            "missed": [],
+            "extra": []
+          }
+        }
+      },
+      "B3": {
+        "incorrect_passed": [
+          "PC07",
+          "PC08",
+          "PC16"
+        ],
+        "incorrect_withheld": [],
+        "correct_passed": [
+          "PC01",
+          "PC02",
+          "PC03",
+          "PC04",
+          "PC05",
+          "PC06",
+          "PC09",
+          "PC10",
+          "PC11",
+          "PC12",
+          "PC13",
+          "PC14",
+          "PC15",
+          "PC17",
+          "PC19",
+          "PC20"
+        ],
+        "correct_withheld": []
+      },
+      "B4": {
+        "incorrect_passed": [
+          "PC07",
+          "PC08",
+          "PC16"
+        ],
+        "incorrect_withheld": [],
+        "correct_passed": [
+          "PC01",
+          "PC02",
+          "PC03",
+          "PC04",
+          "PC05",
+          "PC06",
+          "PC09",
+          "PC10",
+          "PC11",
+          "PC12",
+          "PC13",
+          "PC14",
+          "PC15",
+          "PC17",
+          "PC19",
+          "PC20"
+        ],
+        "correct_withheld": []
+      },
+      "full": {
+        "incorrect_passed": [],
+        "incorrect_withheld": [
+          "PC07",
+          "PC08",
+          "PC16"
+        ],
+        "correct_passed": [
+          "PC01",
+          "PC02",
+          "PC03",
+          "PC04",
+          "PC05",
+          "PC06",
+          "PC09",
+          "PC10",
+          "PC15",
+          "PC17"
+        ],
+        "correct_withheld": [
+          "PC11",
+          "PC12",
+          "PC13",
+          "PC14",
+          "PC19",
+          "PC20"
+        ]
+      }
+    }
+  }
+}

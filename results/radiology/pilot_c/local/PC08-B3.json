@@ -1,0 +1,43 @@
+{
+  "key": "PC08-B3",
+  "task_sha256": "851a357bc25627c5658c0b14fe69260c1f9629f30a9b40e6f480fe46a0dc2efe",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "111b503a159002ba6c2997ea6eda61760f8096b8b5a94f75fa9e0b12c37bc99b",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\", \"corr\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The report recommends sonography for follow-up. The correction states MRI is recommended instead. The final state is identified.\"}",
+        "input_tokens": 659,
+        "output_tokens": 60,
+        "done_reason": "stop",
+        "server_duration_ns": 13654260380,
+        "runtime_seconds": 13.65829108699836
+      },
+      "seconds": 13.658396104998246
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r",
+      "corr"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The report recommends sonography for follow-up. The correction states MRI is recommended instead. The final state is identified."
+  },
+  "sha256": "089375f8f9c4c27fb3281e75f2656f9f8e71e9ebe5094348ab35990ecbaef96e"
+}

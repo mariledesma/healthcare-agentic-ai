@@ -1,0 +1,39 @@
+{
+  "key": "PC02-checker",
+  "task_sha256": "02f211977827c62f452028808cfc493961d86f5e54df750b8d673e0db34228ed",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "source_relations",
+        "system_prompt_sha256": "95e6a2acc6815daf6cad95b3a64e7a5829a14629e52575302a465a6b59bcfc23",
+        "input_sha256": "43d2a25648f1218293391b7b5a8e387690a5d99823a7a86143c61d93282d5d26",
+        "schema_sha256": "ef6f7d9d5ed085576ba06be3b13754d8276db06a9458e442640da3f60f001c23",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"S1\": {\"explanation\": \"The source states that contrast was explicitly withheld, which is the opposite of administering contrast.\", \"relation\": \"opposes\"}}",
+        "input_tokens": 232,
+        "output_tokens": 34,
+        "done_reason": "stop",
+        "server_duration_ns": 6158976783,
+        "runtime_seconds": 6.163435447000666
+      },
+      "seconds": 6.163513907995366
+    }
+  ],
+  "output": {
+    "S1": {
+      "explanation": "The source states that contrast was explicitly withheld, which is the opposite of administering contrast.",
+      "relation": "opposes"
+    }
+  },
+  "sha256": "70e61cced6fd935c3900d8ced93b0360a4ed29e6524e46828701323d5808cea2"
+}

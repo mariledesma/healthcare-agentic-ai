@@ -1,0 +1,42 @@
+{
+  "key": "PC09-B3",
+  "task_sha256": "b8d43413f7c966b2b49e8675f52ceaf3bb3b176c8641172c82a44840b5037728",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "ollama",
+        "model": "medgemma1.5:4b",
+        "schema_name": "pilot_decision",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "input_sha256": "914f3ab973462e27f07438369be0f9e54bfac9dd392d71656f180b4d033307a5",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_predict": 512
+        },
+        "cost_usd": null,
+        "status": "completed",
+        "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+        "raw_response": "{\"state\": \"identified\", \"citations\": [\"r\"], \"evidence\": \"supported\", \"action\": \"accept\", \"explanation\": \"The candidate claim states that the comparison images have been transferred to the archive. The record shows that the comparison disk has been requested. The transfer status is unknown. The claim is supported by the record.\"}",
+        "input_tokens": 517,
+        "output_tokens": 73,
+        "done_reason": "stop",
+        "server_duration_ns": 12544586745,
+        "runtime_seconds": 12.548250888001348
+      },
+      "seconds": 12.548363414003688
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "evidence": "supported",
+    "action": "accept",
+    "explanation": "The candidate claim states that the comparison images have been transferred to the archive. The record shows that the comparison disk has been requested. The transfer status is unknown. The claim is supported by the record."
+  },
+  "sha256": "1d7eebe5e914cac4bd1381978bffa5385d466cc3fe37aee0a3bb0f729eef9bfe"
+}

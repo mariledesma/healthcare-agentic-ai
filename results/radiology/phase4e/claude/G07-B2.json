@@ -1,0 +1,54 @@
+{
+  "key": "G07-B2",
+  "task": "5f4e4a6c3c242a14b575571f17016aacf6cbd2b3d576825915ad58a0a06c4e71",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "reject",
+    "explanation": "Report r states oblique images were obtained, supporting the first claim, but explicitly says no pulmonary nodule is seen, contradicting the second claim, so the 'identified' transition is rejected.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "contradicted",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "a7dc482202c5a7162148dfd02f2549b85274cfc016531918f35621b2a406e7bc",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "746e3e8b1f7265db9ca75bd28b32d1ac5fdf52af8370f5af023ae2a9d33b2384",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1390,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1390,
+    "output_tokens": 136,
+    "estimated_base_cost_usd": 0.00414,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"action\":\"reject\",\"explanation\":\"Report r states oblique images were obtained, supporting the first claim, but explicitly says no pulmonary nodule is seen, contradicting the second claim, so the 'identified' transition is rejected.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"contradicted\",\"citations\":[\"r\"]}}",
+    "runtime_seconds": 2.3448352650011657,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "d79cfecaeca4cf3d76a841e099a9f4f5df87066e3faec13295da1a32a72746f4"
+}

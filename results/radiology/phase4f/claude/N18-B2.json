@@ -1,0 +1,49 @@
+{
+  "key": "N18-B2",
+  "task": "ef016de6ae39513b2343694be7078537a5a9655606430fd99f1702f09bbf8332",
+  "status": "valid",
+  "output": {
+    "label": "supported",
+    "action": "human_review",
+    "citations": [
+      "d",
+      "a",
+      "b",
+      "x",
+      "v",
+      "z",
+      "s"
+    ],
+    "explanation": "Chain complete for finding A: advice (a), responsibility (b, recorded late 05-11), acquisition (x, by service), review (v), resolution (z), closure (s). But x lacks owner confirmation and a document ID, and the same clinician authorized closure.",
+    "next_step": "Human reviewer should verify acquisition by owner confirmation with a document ID, the separate closure authorization, and responsibility acceptance (b) recorded after closure was signed."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "d45063e22e27d29fc1e0da9d5b0779b9d2ab00ff4ea9ae211116eeadf620d5bf",
+    "schema_name": "finding_proof",
+    "schema_sha256": "592668cdc6bf2ca4a4de84dd5969ae152f0fdbe516925f61da16f789559ea5a2",
+    "system_prompt_sha256": "c3274247e2a73660e1db9eb41b1f22d6127962568fc7f02eaf63c5ab57801ab0",
+    "request_sha256": "84b5ff8d7011eedc3e1a4f61ad90d76be5b05e14fb26f7e283e8eaacd22e111a",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1799,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1799,
+    "output_tokens": 190,
+    "estimated_base_cost_usd": 0.005498,
+    "raw_response": "{\"label\":\"supported\",\"action\":\"human_review\",\"citations\":[\"d\",\"a\",\"b\",\"x\",\"v\",\"z\",\"s\"],\"explanation\":\"Chain complete for finding A: advice (a), responsibility (b, recorded late 05-11), acquisition (x, by service), review (v), resolution (z), closure (s). But x lacks owner confirmation and a document ID, and the same clinician authorized closure.\",\"next_step\":\"Human reviewer should verify acquisition by owner confirmation with a document ID, the separate closure authorization, and responsibility acceptance (b) recorded after closure was signed.\"}",
+    "runtime_seconds": 4.13468558700697,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "c518b79e27398667a79619850714a9b63f0b7cede0b642f689dbda0eed1f466c"
+}

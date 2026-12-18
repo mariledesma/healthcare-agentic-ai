@@ -1,0 +1,48 @@
+{
+  "key": "PC04-B3",
+  "task_sha256": "537c849e065bbd5e21beb8d038390884006c93cf0034e9de35e96d785bb61a99",
+  "attempts": [
+    {
+      "status": "valid",
+      "call": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "input_sha256": "bcc9041801a3fdc80d587ea905a34224a56e8640335947d2c7d05234c318b2be",
+        "schema_name": "pilot_decision",
+        "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+        "system_prompt_sha256": "9fb9f46662f82eab37a6ab5bf471fb8bb47ced77747ccf1c59c184b6814444c0",
+        "request_sha256": "8d39c9ac81f1cb531bb050a888312c481d6eeb990518d185b9bdf5568d0dffd7",
+        "status": "completed",
+        "cost_usd": null,
+        "counted_input_tokens": 1207,
+        "returned_model": "claude-sonnet-5-5",
+        "input_tokens": 1207,
+        "output_tokens": 79,
+        "estimated_base_cost_usd": 0.003204,
+        "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"evidence\":\"contradicted\",\"action\":\"reject\",\"explanation\":\"Report r states reconstruction used five millimeter slices, which explicitly contradicts the claimed 1 mm thickness.\"}",
+        "runtime_seconds": 2.8660251870023785,
+        "retryable": false,
+        "options": {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5",
+          "input_per_million": 2,
+          "output_per_million": 10,
+          "effort": "low",
+          "thinking": "between_tools"
+        },
+        "max_output_tokens": 512
+      },
+      "seconds": 2.866430592002871
+    }
+  ],
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "evidence": "contradicted",
+    "action": "reject",
+    "explanation": "Report r states reconstruction used five millimeter slices, which explicitly contradicts the claimed 1 mm thickness."
+  },
+  "sha256": "94ea47e0f95d31d1f965abc0c1f4d0aca9030127ffd13c9a13ba1a74f300be25"
+}

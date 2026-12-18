@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8pQC7f4SAmddwmDrcdb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"label\":\"supported\",\"action\":\"human_review\",\"citations\":[\"d\",\"a\",\"b\",\"x\",\"v\",\"z\",\"s\"],\"explanation\":\"Chain complete for finding A: advice (a), responsibility (b, recorded late 05-11), acquisition (x, by service), review (v), resolution (z), closure (s). But x lacks owner confirmation and a document ID, and the same clinician authorized closure.\",\"next_step\":\"Human reviewer should verify acquisition by owner confirmation with a document ID, the separate closure authorization, and responsibility acceptance (b) recorded after closure was signed.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1799,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 190,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

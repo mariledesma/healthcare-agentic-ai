@@ -1,0 +1,15 @@
+{
+  "protocol": "9687e2d3a195b5d2639ff02d244d8e679d8a1dea159ba9d5d9f0d9038a460e7a",
+  "provider": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "temperature": 0,
+    "seed": 42
+  },
+  "python": "3.13.2",
+  "data_sha256": "af197e6e324244ce1c26dae5e3f8a42c3caca8c9ce48ab324a9f8355357ae6d9",
+  "attempts": 2,
+  "output_limit": 512,
+  "commit": "679e0fefbb6c78838a47ccc820897bee62e042c7"
+}

@@ -1,0 +1,92 @@
+{
+  "study": "pilot-d-v1",
+  "scope": "Synthetic pilot only. One pass per arm and scenario. No tuning or clinical inference.",
+  "providers": {
+    "local": {
+      "provider": "ollama",
+      "model": "medgemma1.5:4b",
+      "digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+      "temperature": 0,
+      "seed": 42
+    },
+    "claude": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "gpt": {
+      "provider": "openai",
+      "model": "gpt-4.1-2025-04-14",
+      "enabled": false
+    }
+  },
+  "output_limit": 512,
+  "input_reserve": 7000,
+  "attempts": 1,
+  "max_usd": 0.4,
+  "outcomes": [
+    "generated state correctness",
+    "candidate disposition",
+    "evidence class",
+    "exact route",
+    "explanation",
+    "human review",
+    "latency",
+    "usage",
+    "failures"
+  ],
+  "references": "Authored prospectively from synthetic event constraints. No clinical judgment or independent validation.",
+  "unit": "patient pair",
+  "bootstrap_seed": 42,
+  "bootstrap_samples": 10000,
+  "patients": [
+    "PILOTD-01",
+    "PILOTD-02",
+    "PILOTD-03",
+    "PILOTD-04",
+    "PILOTD-05",
+    "PILOTD-06",
+    "PILOTD-07",
+    "PILOTD-08",
+    "PILOTD-09",
+    "PILOTD-10"
+  ],
+  "templates": [
+    "contrast_and_series",
+    "import_signatory",
+    "late_ack_backfill",
+    "location_withdrawn",
+    "morphology_and_comparison",
+    "paired_side_diameter",
+    "replacement_acquisition",
+    "signature_boundary",
+    "signed_stop_request",
+    "unit_and_side"
+  ],
+  "data": "0d51e969e9067f31e6d1ecdb4591c08bbae642ec6ef77ad4adc11d277b2a2e48",
+  "tasks": {
+    "PD01": "1f220e23493a81bbca7b2917e222cd919153bb3a85e2a0871be9877758155ca6",
+    "PD02": "6ad3c22001001418cd7ec29db3dddb54003085ea69b5fed0c8d73c2ffb5b9261",
+    "PD03": "0dac110036ee1ce7852a044657462cf881a1c5d95d2e23b6f9bb97c46f12bbe3",
+    "PD04": "0e45d4c089859342a0c8616fa39ccefc05be900d312de1c0aaf029a85975f4bc",
+    "PD05": "9cf95af1ad6e97e6b5828ed0a9cab333bc927e8c6941bd66ba2630e0a00eee1e",
+    "PD06": "5f094c3f630bee0232374745d79683cc2be6fed5c0655d41ac8fb32fe8bbd291",
+    "PD07": "c6aa214ceb09819d71b5e7bbaaf06a2795116f4c3bd9191d569d4c35859d2def",
+    "PD08": "705194b267f87835a148b172067188f8726061c86939526f7e2842523a15f096",
+    "PD09": "9da2846f2864f48aca7ddcd337ab0ad9297efcb5210a96486f4415b252f67402",
+    "PD10": "d644097d4e75eaaee3406ffb588fd188cf400cae6a6054041dba2560e15a1d2d",
+    "PD11": "b5694e583aaa00f283291ca354b2325c44732723d02bf214c82ab7d3498aba44",
+    "PD12": "f16ec171c40f3c4128b1b02e2d3b96813d98ea86ebbf5a317facb0ce242f7d0e",
+    "PD13": "eb9f08c959e1dd72fd6212e6f6ecd4d632f0cf8c52bdbcb950a33d609f6fab86",
+    "PD14": "aab5fe913584175d8b865159a69ff5fc257e7c552c0e9431d3215f9697332b40",
+    "PD15": "72f6bac7729fad61627488a36f9be93dbd4ada899d698f1f71468b20f4d3b2dd",
+    "PD16": "0af3d177f89fbc903c56d5e4a91af1bf8ceaef44978006b47888acae0dda54cf",
+    "PD17": "3ae0ec3ff05739dcb36edcf254105227bac78a92460f1883c96007d54ad5837b",
+    "PD18": "6b499f332995d341e9659009a56ee397fc894ce43e875cdc8d788c5ddd7bc97b",
+    "PD19": "318d875b8ba3265e4d093b19815927b719184801ec411e6eeb74a827ffd3bbee",
+    "PD20": "7704d2d23b3542aeb469ec8b6b94b998e0e8546d7e34be2b877a525366114a6e"
+  }
+}

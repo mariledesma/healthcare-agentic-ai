@@ -1,0 +1,54 @@
+{
+  "key": "G08-B3",
+  "task": "28cc57e7ddf2dcc6c6f1e4dede0efa0bacf558492bb77896411cc986c5dc940d",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "accept",
+    "explanation": "Report r, current and unopposed, states oblique images were obtained and a pulmonary nodule is seen, supporting both claims and the identified state.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "d9d28f3157e38a1dcda75d7f5c3c5bbe04055e6cec34a23cb0a261481ac0776b",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "81188e5cce5aea500b07d32c09cd3d3b7e4aa3e35177743f4de472f1d2e41f6d",
+    "request_sha256": "a6902303adf3938fcaafdcef44aa6dadcdfeefefc0982bfe950b0855e74614c6",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1415,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1415,
+    "output_tokens": 117,
+    "estimated_base_cost_usd": 0.004,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"action\":\"accept\",\"explanation\":\"Report r, current and unopposed, states oblique images were obtained and a pulmonary nodule is seen, supporting both claims and the identified state.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"supported\",\"citations\":[\"r\"]}}",
+    "runtime_seconds": 2.1635330240096664,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "7c735b804ac18e75375cd173f024839c897d12da8cc55aff9b662749904b4a15"
+}

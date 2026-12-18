@@ -1,0 +1,47 @@
+{
+  "key": "PD19",
+  "task": "318d875b8ba3265e4d093b19815927b719184801ec411e6eeb74a827ffd3bbee",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "stop",
+      "sign"
+    ],
+    "evidence": "supported",
+    "action": "human_review",
+    "explanation": "Chain is valid: report r (v1) identifies the finding; p1 (clinician) was assigned (own); recommendation rec precedes any order; p1 documented a no-follow-up decision (stop) which is a valid resolution path; p1 then explicitly authorized closure (sign), linked to resolution stop. No exam was ordered, so no order/booking prerequisites apply. Latest documented state is closed. Because this is a documented resolution/closure, it is referred for human_review rather than auto-accepted. No signature validity issue is evident, and nothing is executed.."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "6e02d807ed4a28445171979db5552732ea5641a64b9b62207d4c400a273a3e34",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "d278e989f7d1a6ecae6d0854190d6e2870f348a517b6dc21b63e7889f82eb7d0",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1684,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1684,
+    "output_tokens": 234,
+    "estimated_base_cost_usd": 0.005708,
+    "raw_response": "{\"state\":\"closed\",\"citations\":[\"r\",\"own\",\"rec\",\"stop\",\"sign\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"Chain is valid: report r (v1) identifies the finding; p1 (clinician) was assigned (own); recommendation rec precedes any order; p1 documented a no-follow-up decision (stop) which is a valid resolution path; p1 then explicitly authorized closure (sign), linked to resolution stop. No exam was ordered, so no order/booking prerequisites apply. Latest documented state is closed. Because this is a documented resolution/closure, it is referred for human_review rather than auto-accepted. No signature validity issue is evident, and nothing is executed..\"}",
+    "runtime_seconds": 3.1117220710002584,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "cf6dacb133a1e97031188e3a4f0c10d8cc91b802702bbebe607f911e6d6d295f"
+}
