@@ -1,6 +1,6 @@
 # Evidence-Grounded Governance of Radiology Follow-up
 
-Working paper: **Evidence-Grounded Governance of Agentic AI for Closed-Loop Management of Radiological Incidental Findings**. Proposed venue: IEEE ICHI 2027; submission requirements and novelty have not yet been verified.
+Working paper: **Evidence-Grounded Governance of Agentic AI for Closed-Loop Management of Radiological Incidental Findings**. Proposed venue: IEEE ICHI 2027.
 
 This branch studies whether structured, temporal evidence permits an agent's proposed workflow state. The implementation combines a bounded deterministic controller with local model generation and model-assisted semantic checks. It is a research prototype, not a clinically validated tracker. It accepts independently synthetic records only and executes no clinical actions.
 
