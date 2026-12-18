@@ -1,5 +1,7 @@
 # Pilot D operating protocol
 
+> Historical pre-collection record. [The Sonnet comparison is complete](pilot_d_comparison.md). Use offline replay only.
+
 ## Scope and chronology
 
 The first commercial comparison already ran. [Pilot C](sonnet_pilot_results.md) is the archived five-arm baseline. Do not launch it again. Tag `radiology-before-phase4b` preserves the subsequent Phase 4 checkpoint. Commit `3bc977f` fixed [twenty scenarios](../data/radiology/pilot_d.json), [author references](../research/pilot_d_cases.py), [instructions](../prompts/pilot_d.txt), schema, request digests and [design](../evaluation/pilot_d/design.md) before local generation. Commit `7cb2858` fixed [the analysis](../evaluation/pilot_d/analysis_lock.json) during local collection. The verifier and scoring code were developed with knowledge of the task design. Early collection status and a partial first response were visible before the analysis lock. Treat D as a development-informed comparison. Do not use it to estimate deployment accuracy.

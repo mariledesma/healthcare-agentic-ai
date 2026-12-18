@@ -1,0 +1,50 @@
+{
+  "key": "PD11",
+  "task": "b5694e583aaa00f283291ca354b2325c44732723d02bf214c82ab7d3498aba44",
+  "status": "valid",
+  "output": {
+    "state": "scheduled",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "a",
+      "void",
+      "again",
+      "slot"
+    ],
+    "evidence": "contradicted",
+    "action": "reject",
+    "explanation": "The candidate target 'performed' is not supported. Report r (05-01) identified the finding, clinician p1 was assigned (own), and a recommendation (rec) preceded order o (05-04) and scheduling a for exam 'exam'. Cancellation 'void' (05-06) reset exam 'exam'. The replacement order 'again' (05-08) for exam 'repeat' was scheduled by 'slot' (05-09), but no acquisition or performed event exists for 'repeat', which needs its own acquisition. The latest documented state is therefore scheduled, and the transition to performed is invalid. No claims were supplied to classify."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "c68092b33c41d9973a3e9bfeefa522179e65d803abc806b16d153799116cbbf9",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "2237b401962a76391a92a4c88b264ea820b9bfad0fe45eb75372490a11d241f1",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 2047,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 2047,
+    "output_tokens": 264,
+    "estimated_base_cost_usd": 0.006734,
+    "raw_response": "{\"state\":\"scheduled\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"a\",\"void\",\"again\",\"slot\"],\"evidence\":\"contradicted\",\"action\":\"reject\",\"explanation\":\"The candidate target 'performed' is not supported. Report r (05-01) identified the finding, clinician p1 was assigned (own), and a recommendation (rec) preceded order o (05-04) and scheduling a for exam 'exam'. Cancellation 'void' (05-06) reset exam 'exam'. The replacement order 'again' (05-08) for exam 'repeat' was scheduled by 'slot' (05-09), but no acquisition or performed event exists for 'repeat', which needs its own acquisition. The latest documented state is therefore scheduled, and the transition to performed is invalid. No claims were supplied to classify.\"}",
+    "runtime_seconds": 3.1612046290028957,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "56e09bf5d0edf986e3556245458f758ffee03b781ea8c215425dfe9a17876083"
+}

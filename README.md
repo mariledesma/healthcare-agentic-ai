@@ -6,7 +6,9 @@ This branch studies whether structured, temporal evidence permits an agent's pro
 
 ## Current research checkpoint
 
-[Phase 4 follow-up results](docs/phase4b_results.md) and the [Pilot D operating protocol](docs/pilot_d_protocol.md) cover canceled and replacement exams, two-part claim checks, separate explanation scoring and the new local MedGemma baseline. Use `POST /radiology/v5/assess` for a case, a proposal and a claims list of length zero or two. To preview Sonnet offline use `python -m research.sonnet_d`. Further commercial collection requires separate approval.
+[Pilot D comparison](docs/pilot_d_comparison.md) records 20 Sonnet generations, 15 matched MedGemma responses, governance tradeoffs and the receipt audit. Paid collection is closed. Use the offline commands in that report for replay.
+
+[Phase 4 local results](docs/phase4b_results.md) and the [original protocol](docs/pilot_d_protocol.md) describe the baseline and the new workflow. Use `POST /radiology/v5/assess` for a synthetic case, proposal and claims list of length zero or two.
 
 ## Prior local checkpoint
 

@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8Eb3sQx9xcxiRGnQecg",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"state\":\"ordered\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"offsite\"],\"evidence\":\"contradicted\",\"action\":\"reject\",\"explanation\":\"Candidate target 'performed' is not supported. Report r identified the finding, own assigned clinician p1, rec recommended follow-up, and o ordered exam, so the latest valid state is ordered. Event offsite did record external confirmation with document-X, but it was entered by clerk, a coordinator rather than the assigned clinician p1, so it does not satisfy the external confirmation requirement. No acquisition event for exam exists, so performance is undocumented and the transition to performed is invalid.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1686,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 210,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

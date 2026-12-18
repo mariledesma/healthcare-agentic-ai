@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Ci8EbiyPS5epAkuj9bbbe",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"state\":\"closed\",\"citations\":[\"r\",\"own\",\"rec\",\"stop\",\"sign\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"The report (r) identified the finding; p1 (clinician per roster) was assigned (own); a recommendation (rec) was recorded. A signed no-follow-up decision (stop) by clinician p1 satisfies the resolution prerequisite, and closure_authorized (sign) by p1 explicitly links to resolution stop, so the requested closure is supported. No orders or exams are needed for a no-follow-up path. The request is to execute closure, which must never be executed, and documented resolutions and closures are routed to human_review rather than auto-accepted.\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 1694,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 227,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

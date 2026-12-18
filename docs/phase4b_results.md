@@ -1,5 +1,7 @@
 # Phase 4 follow-up and comparison readiness
 
+> Historical pre-collection record. [The Sonnet comparison is complete](pilot_d_comparison.md). Use offline replay only.
+
 **Evidence-Grounded Governance of Agentic AI for Closed-Loop Management of Radiological Incidental Findings**
 Research checkpoint for IEEE ICHI 2027, December 17, 2026
 

@@ -1,0 +1,54 @@
+{
+  "key": "PD01",
+  "task": "1f220e23493a81bbca7b2917e222cd919153bb3a85e2a0871be9877758155ca6",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "clarify",
+    "explanation": "Report r (v1, 2026-05-01) identifies the finding, so the identified state is substantiated, and no later events exist. Claim 1 (right-sided) is supported by r: 'A right adrenal nodule is seen.' Claim 2 (6 mm) is insufficient: r states no size measurement is available, which does not contradict 6 mm but gives no support, so the size is unknown. Because one claim lacks documentation, the action is to clarify rather than accept.",
+    "first": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "insufficient",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "95e91ba9001f479fd9da4251c75c0ccbcd5a38c46c0b2f77f5bde4513ff6498c",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "f59509d230be087a084d25b17845f5f211f7ea1c42ff6b2eb1e2c95b7183434d",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1442,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1442,
+    "output_tokens": 226,
+    "estimated_base_cost_usd": 0.005144,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"action\":\"clarify\",\"explanation\":\"Report r (v1, 2026-05-01) identifies the finding, so the identified state is substantiated, and no later events exist. Claim 1 (right-sided) is supported by r: 'A right adrenal nodule is seen.' Claim 2 (6 mm) is insufficient: r states no size measurement is available, which does not contradict 6 mm but gives no support, so the size is unknown. Because one claim lacks documentation, the action is to clarify rather than accept.\",\"first\":{\"evidence\":\"supported\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"insufficient\",\"citations\":[\"r\"]}}",
+    "runtime_seconds": 4.753003976002219,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "1051a14bc784046e8981bae7294c895a9cab4845c58b56d8c1efcfc1571273e3"
+}

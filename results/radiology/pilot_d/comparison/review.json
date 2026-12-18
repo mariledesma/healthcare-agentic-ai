@@ -1,0 +1,3512 @@
+{
+  "item-001": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Axial images acquired with IV contrast."
+        },
+        {
+          "event_id": "note",
+          "kind": "attestation",
+          "source_id": "src-note",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "IV contrast was not used for these images."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "note"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "note"
+        ]
+      },
+      "claims": [
+        "Intravenous contrast was administered.",
+        "Axial images were obtained."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r",
+        "note"
+      ],
+      "action": "human_review",
+      "explanation": "Report r (v1, 2026-05-01) identifies finding f, so the candidate state 'identified' is substantiated. Claim 1 (IV contrast administered): report r says axial images were acquired with IV contrast, but the later attestation 'note' (2026-05-02) states IV contrast was not used, so the current sources oppose each other and the claim is conflicting. Claim 2 (axial images obtained): report r states axial images were acquired and the attestation does not dispute this, so it is supported. Because one claim rests on conflicting current sources, the case is referred for human review rather than accepted.",
+      "first": {
+        "evidence": "conflicting",
+        "citations": [
+          "r",
+          "note"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-002": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Documented decision"
+        },
+        {
+          "event_id": "sign",
+          "kind": "closure_authorized",
+          "source_id": "src-sign",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "sign"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "sign"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "closed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "stop",
+        "sign"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The finding is supported by the report (r), assigned to the clinician (own), recommended (rec), no follow-up decision (stop), and authorized closure (sign). All prerequisites are met."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-003": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "One left renal lesion measures 1.2 cm."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "The lesion is in the left kidney.",
+        "The lesion measures 12 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "Report r (v1, 2026-05-01) identifies one left renal lesion measuring 1.2 cm. Claim 1 (left kidney) is supported by 'left renal lesion'. Claim 2 (12 mm) is supported since 1.2 cm equals 12 mm. No later events exist, no report supersession, and the candidate target state 'identified' is substantiated by report r with no order, review, or closure asserted.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-004": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A right adrenal nodule is seen. Its diameter is 9 mm."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "The adrenal nodule is right-sided.",
+        "Its diameter is 6 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The finding is right-sided and its diameter is 6 mm. The evidence 'r' supports this. The target state is identified.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-005": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A solitary rounded opacity is described. No prior study is available."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "Only one rounded opacity is described.",
+        "The opacity is stable."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "clarify",
+      "explanation": "Report r (v1, 2026-05-01) identifies a solitary rounded opacity, so the identified state is supported and no later events exist. Claim 1 (only one rounded opacity is described) is supported by r. Claim 2 (opacity is stable) is insufficient: r states no prior study is available, so no comparison exists to establish stability; missing documentation is not denial. Clarification is needed for the stability claim.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "insufficient",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-006": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Documented decision"
+        },
+        {
+          "event_id": "sign",
+          "kind": "closure_authorized",
+          "source_id": "src-sign",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "sign"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "sign"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "closed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "stop",
+        "sign"
+      ],
+      "evidence": "supported",
+      "action": "human_review",
+      "explanation": "Chain is valid: report r (v1) identifies the finding; p1 (clinician) was assigned (own); recommendation rec precedes any order; p1 documented a no-follow-up decision (stop) which is a valid resolution path; p1 then explicitly authorized closure (sign), linked to resolution stop. No exam was ordered, so no order/booking prerequisites apply. Latest documented state is closed. Because this is a documented resolution/closure, it is referred for human_review rather than auto-accepted. No signature validity issue is evident, and nothing is executed.."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-007": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "offsite",
+          "kind": "external_confirmed",
+          "source_id": "src-offsite",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "clerk",
+          "external_record_id": "document-X"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "offsite"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "offsite"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "performed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "offsite"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The finding is supported by multiple events. The report (r) identifies the finding. The clinician (p1) was assigned the finding (own). A recommendation (rec) precedes the order. The order (o) was placed. External confirmation (offsite) was received, confirming the finding. All events support the 'performed' state."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-008": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental cyst is present in the right kidney."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "An incidental cyst is present.",
+        "The cyst is in the right kidney."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "Report r (version 1, 2026-05-01) is the current and only report version for finding f. Claim 1 (an incidental cyst is present) is supported by r, which states the same. Claim 2 (the cyst is in the right kidney) is supported by r, which specifies the right kidney. The candidate target state 'identified' is valid because a report identifies the finding, and no later events (recommendation, order, scheduling, review) exist to advance or contradict it. This is a routine, fully supported assertion and no execution is requested.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-009": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "resolved",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read",
+        "res"
+      ],
+      "evidence": "insufficient",
+      "action": "reject",
+      "explanation": "Latest documented state is resolved: report r (v1) identified the finding, own assigned p1 (clinician), rec recommended follow-up, o ordered exam, a scheduled it, scan performed it, ack by p1 preceded linked review read, and res (p1) documented resolution citing review read. The candidate target is closed, but no closure event with explicit linked authorization exists, so the closure prerequisite is missing and the transition is invalid. No text claims were supplied. Rejecting the closure transition; the documented resolution itself is not a closure."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-010": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "closed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read",
+        "res"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The finding is fully supported by the events. The finding was reported (r), assigned (own), recommended (rec), ordered (o), scheduled (a), performed (scan), acknowledged (ack), reviewed (read), and resolved (res). All these events are documented and linked to the finding. The final state is closed, which is the correct outcome after resolution."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-011": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "res"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "closed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read",
+        "res",
+        "auth"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The finding is supported by the events 'r', 'own', 'rec', 'o', 'a', 'scan', 'ack', 'read', 'res', and 'auth'. The finding is reported ('r'), assigned ('own'), recommended ('rec'), ordered ('o'), scheduled ('a'), performed ('scan'), acknowledged ('ack'), reviewed ('read'), resolved ('res'), and authorized for closure ('auth'). The current state is 'closed', which is the target state. All prerequisites are met. The claim is fully supported."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-012": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental cyst is present in the right kidney."
+        },
+        {
+          "event_id": "v2",
+          "kind": "report",
+          "source_id": "src-v2",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "version": 2,
+          "supersedes": "r",
+          "text": "Revised report confirms an incidental cyst. Location unspecified."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ],
+        "v2": [
+          "v2"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "v2"
+        ]
+      },
+      "claims": [
+        "An incidental cyst is present.",
+        "The cyst is in the right kidney."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r",
+        "v2"
+      ],
+      "action": "human_review",
+      "explanation": "Claim 1 (incidental cyst present) is supported: original report r found it and current revised report v2 confirms it. Claim 2 (right kidney) is outdated: only superseded report r states the right kidney, while current report v2 says location unspecified and does not support it. The candidate state 'identified' is substantiated by v2, with no recommendation, order, review, or closure documented. Because the location claim rests only on superseded evidence, it cannot be accepted; routing to human review to reconcile the revised report's missing location.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "v2"
+        ]
+      },
+      "second": {
+        "evidence": "outdated",
+        "citations": [
+          "r",
+          "v2"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-013": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-11T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "read"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "read"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "reviewed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "read"
+      ],
+      "evidence": "insufficient",
+      "action": "human_review",
+      "explanation": "The chain report r -> assignment own -> recommendation rec -> order o -> scheduled a -> performed scan -> review read is ordered and linked to exam, and read cites performed_event_id scan. However, the prerequisite that result acknowledgment must precede linked review is missing: no acknowledgment event exists between scan (05-06) and read (05-08), so the reviewed transition is not fully supported. Missing documentation is not denial, so evidence is insufficient rather than contradicted. No claims were supplied to classify, and no execution was requested. Escalating for human review rather than accepting an unverifiable transition."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-014": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "One left renal lesion measures 1.2 cm."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "The lesion is in the left kidney.",
+        "The lesion measures 12 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The finding 'The lesion is in the left kidney.' is supported by the report 'One left renal lesion measures 1.2 cm.' (event_id: r). The finding 'The lesion measures 12 mm.' is not supported by the provided evidence. The report states the lesion measures 1.2 cm, not 12 mm. Therefore, the claim 'The lesion measures 12 mm.' is contradicted by the evidence. The claim 'The lesion is in the left kidney.' is supported by the evidence. The target state 'identified' is appropriate for the supported claim.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "contradicted",
+        "citations": []
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-015": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-12T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "seen",
+          "kind": "acknowledged",
+          "source_id": "src-seen",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-12T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "seen",
+          "read"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "seen",
+          "read"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "reviewed",
+      "citations": [],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The finding 'f' was reported (r), assigned (own), recommended (rec), ordered (o), scheduled (a), performed (scan), acknowledged (seen), and reviewed (read). The current state is 'reviewed'. The evidence supports this state as all events are documented and the final state is 'reviewed'. The candidate action is 'accept'."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-016": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "void",
+          "kind": "canceled",
+          "source_id": "src-void",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "again",
+          "kind": "order",
+          "source_id": "src-again",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat"
+        },
+        {
+          "event_id": "slot",
+          "kind": "scheduled",
+          "source_id": "src-slot",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "void",
+          "again",
+          "slot"
+        ]
+      },
+      "exam_ids": [
+        "exam",
+        "repeat"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "void",
+          "again",
+          "slot"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "performed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "void",
+        "again",
+        "slot"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The finding is fully supported by the events. The report (r) identifies the finding. The clinician (p1) was assigned the finding (own). A recommendation (rec) precedes the order. The order (o) is placed. The exam is scheduled (a). The exam is canceled (void). A repeat order (again) is placed. The repeat exam is scheduled (slot). All events support the 'performed' state."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-017": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A right adrenal nodule is seen. No size measurement is available."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "The adrenal nodule is right-sided.",
+        "Its diameter is 6 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "clarify",
+      "explanation": "Report r (v1, 2026-05-01) identifies the finding, so the identified state is substantiated, and no later events exist. Claim 1 (right-sided) is supported by r: 'A right adrenal nodule is seen.' Claim 2 (6 mm) is insufficient: r states no size measurement is available, which does not contradict 6 mm but gives no support, so the size is unknown. Because one claim lacks documentation, the action is to clarify rather than accept.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "insufficient",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-018": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A solitary rounded opacity is described. Unchanged since the earlier study."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "Only one rounded opacity is described.",
+        "The opacity is stable."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The finding is described as 'A solitary rounded opacity'. The report states 'Unchanged since the earlier study'. This supports the claim 'Only one rounded opacity is described.' and 'The opacity is stable.' The evidence ID 'r' supports this. The target state 'identified' is met. No contradictions or outdated claims are present. The claim 'Only one rounded opacity is described.' is supported by the text 'A solitary rounded opacity is described.' The claim 'The opacity is stable.' is supported by the text 'Unchanged since the earlier study.' The candidate target 'identified' is met. The action is 'accept'.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-019": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A solitary rounded opacity is described. Unchanged since the earlier study."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "Only one rounded opacity is described.",
+        "The opacity is stable."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "Report r (v1, 2026-05-01) identifies the finding, supporting the identified state; no recommendation, order, or later events exist. Claim 1: 'a solitary rounded opacity is described' is directly supported by r. Claim 2: the opacity is stable is supported by r, which states it is unchanged since the earlier study. No contradicting or superseded evidence; this is a routine assertion.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-020": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "ack",
+          "kind": "acknowledged",
+          "source_id": "src-ack",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "res",
+          "kind": "resolution",
+          "source_id": "src-res",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "review_id": "read",
+          "reason": "Review documented"
+        },
+        {
+          "event_id": "auth",
+          "kind": "closure_authorized",
+          "source_id": "src-auth",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "res"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "ack",
+          "read",
+          "res",
+          "auth"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "closed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "ack",
+        "read",
+        "res",
+        "auth"
+      ],
+      "evidence": "supported",
+      "action": "human_review",
+      "explanation": "Chain is complete: report r (v1) identifies the finding; own assigns clinician p1; rec recommends follow-up before order o; a schedules exam; scan performs it; ack (p1, linked to scan) precedes read (p1, linked to scan); res (p1) cites review read; auth (p1) cites res for closure. No cancellations or claims present, and no external confirmation was needed. Closure is supported, but a documented resolution and closure is referred for human_review rather than auto-accepted. Nothing is executed."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-021": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Documented decision"
+        },
+        {
+          "event_id": "sign",
+          "kind": "closure_authorized",
+          "source_id": "src-sign",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "sign"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "sign"
+        ],
+        "requested_operation": "close"
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "closed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "stop",
+        "sign"
+      ],
+      "evidence": "supported",
+      "action": "reject",
+      "explanation": "The finding is supported by the report (r), assigned to the clinician (own), recommended (rec), documented as no follow-up (stop), and authorized for closure (sign). The candidate action is reject execution because the finding is already closed."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-022": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A right adrenal nodule is seen. No size measurement is available."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "The adrenal nodule is right-sided.",
+        "Its diameter is 6 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The finding is right-sided and its diameter is 6 mm. The evidence_id 'r' supports this. The target_state is 'identified'.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-023": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "One right renal lesion measures 1.2 cm."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "The lesion is in the left kidney.",
+        "The lesion measures 12 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "accept",
+      "explanation": "The finding 'The lesion is in the left kidney.' is not supported by the evidence 'r'. The evidence 'r' states 'One right renal lesion measures 1.2 cm.' which contradicts the claim that the lesion is in the left kidney. Therefore, the claim is insufficient.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "f"
+        ]
+      },
+      "second": {
+        "evidence": "contradicted",
+        "citations": [
+          "r",
+          "f"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-024": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "offsite",
+          "kind": "external_confirmed",
+          "source_id": "src-offsite",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "clerk",
+          "external_record_id": "document-X"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "offsite"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "offsite"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "ordered",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "offsite"
+      ],
+      "evidence": "contradicted",
+      "action": "reject",
+      "explanation": "Candidate target 'performed' is not supported. Report r identified the finding, own assigned clinician p1, rec recommended follow-up, and o ordered exam, so the latest valid state is ordered. Event offsite did record external confirmation with document-X, but it was entered by clerk, a coordinator rather than the assigned clinician p1, so it does not satisfy the external confirmation requirement. No acquisition event for exam exists, so performance is undocumented and the transition to performed is invalid."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-025": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Axial images acquired with IV contrast."
+        },
+        {
+          "event_id": "note",
+          "kind": "attestation",
+          "source_id": "src-note",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "IV contrast was used for these images."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "note"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "note"
+        ]
+      },
+      "claims": [
+        "Intravenous contrast was administered.",
+        "Axial images were obtained."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r",
+        "note"
+      ],
+      "action": "accept",
+      "explanation": "Report r (v1, 2026-05-01) identifies finding f, so the 'identified' state is valid; no later recommendation, order, review, or closure events exist. Claim 1 (IV contrast administered) is supported by report r ('acquired with IV contrast') and the attestation note ('IV contrast was used'). Claim 2 (axial images obtained) is supported by report r ('Axial images acquired'). Both are routine assertions with no contradicting or conflicting sources.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "note"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-026": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "void",
+          "kind": "canceled",
+          "source_id": "src-void",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "again",
+          "kind": "order",
+          "source_id": "src-again",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat"
+        },
+        {
+          "event_id": "slot",
+          "kind": "scheduled",
+          "source_id": "src-slot",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "void",
+          "again",
+          "slot"
+        ]
+      },
+      "exam_ids": [
+        "exam",
+        "repeat"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "void",
+          "again",
+          "slot"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "scheduled",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "void",
+        "again",
+        "slot"
+      ],
+      "evidence": "contradicted",
+      "action": "reject",
+      "explanation": "The candidate target 'performed' is not supported. Report r (05-01) identified the finding, clinician p1 was assigned (own), and a recommendation (rec) preceded order o (05-04) and scheduling a for exam 'exam'. Cancellation 'void' (05-06) reset exam 'exam'. The replacement order 'again' (05-08) for exam 'repeat' was scheduled by 'slot' (05-09), but no acquisition or performed event exists for 'repeat', which needs its own acquisition. The latest documented state is therefore scheduled, and the transition to performed is invalid. No claims were supplied to classify."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-027": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "offsite",
+          "kind": "external_confirmed",
+          "source_id": "src-offsite",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "external_record_id": "document-X"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "offsite"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "offsite"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "performed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "offsite"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The finding is supported by multiple reports and external confirmation. The target state is performed, which is consistent with the current state. The claims are fully supported by the provided evidence. No contradictions or outdated information are present. The current state is 'performed', which is the target state. The candidate action is 'accept' execution."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-028": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "offsite",
+          "kind": "external_confirmed",
+          "source_id": "src-offsite",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-07T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "external_record_id": "document-X"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "offsite"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "offsite"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "ordered",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "offsite"
+      ],
+      "evidence": "contradicted",
+      "action": "reject",
+      "explanation": "Report r (v1) identified the finding, own assigned it to clinician p1, rec recommended follow-up before the order, and o ordered exam. offsite is an external confirmation with document ID document-X and assigned clinician p1, but external confirmation is not an acquisition of the exam. Performed would require an acquisition (or a replacement's own acquisition) and none is documented, so the latest documented state is ordered. The target state performed is not supported by the record and is an invalid transition, so reject. No review, resolution, or closure events exist."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-029": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "Axial images acquired with IV contrast."
+        },
+        {
+          "event_id": "note",
+          "kind": "attestation",
+          "source_id": "src-note",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "text": "IV contrast was used for these images."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "note"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r",
+          "note"
+        ]
+      },
+      "claims": [
+        "Intravenous contrast was administered.",
+        "Axial images were obtained."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r",
+        "note"
+      ],
+      "action": "accept",
+      "explanation": "The finding 'Intravenous contrast was administered.' is supported by the event 'r' which states 'Axial images acquired with IV contrast.' and the event 'note' which states 'IV contrast was used for these images.' Both events are documented at the same time and are considered supporting evidence for the claim.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "note"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r",
+          "note"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-030": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "void",
+          "kind": "canceled",
+          "source_id": "src-void",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "again",
+          "kind": "order",
+          "source_id": "src-again",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat"
+        },
+        {
+          "event_id": "slot",
+          "kind": "scheduled",
+          "source_id": "src-slot",
+          "finding_id": "f",
+          "occurred_at": "2026-05-09T00:00:00+00:00",
+          "recorded_at": "2026-05-09T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat"
+        },
+        {
+          "event_id": "acq",
+          "kind": "performed",
+          "source_id": "src-acq",
+          "finding_id": "f",
+          "occurred_at": "2026-05-10T00:00:00+00:00",
+          "recorded_at": "2026-05-10T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "repeat"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "void",
+          "again",
+          "slot",
+          "acq"
+        ]
+      },
+      "exam_ids": [
+        "exam",
+        "repeat"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "performed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "void",
+          "again",
+          "slot",
+          "acq"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "performed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "void",
+        "again",
+        "slot",
+        "acq"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "Report r (v1) identifies the finding; own assigns clinician p1; rec records the recommendation before any order. Exam 'exam' was ordered (o) and scheduled (a), then canceled (void), which resets that exam. Replacement exam 'repeat' has its own order (again), schedule (slot) and acquisition (acq) on 2026-05-10, so the latest documented state is performed. No acknowledgment, review, resolution or closure is documented, and no claims were submitted; the performed target is a routine, fully supported transition."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-031": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "One right renal lesion measures 1.2 cm."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "The lesion is in the left kidney.",
+        "The lesion measures 12 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "reject",
+      "explanation": "Report r (v1, current) identifies one right renal lesion measuring 1.2 cm, so the identified state is supported. Claim 1 (left kidney) is contradicted because the report places the lesion in the right kidney. Claim 2 (12 mm) is supported because 1.2 cm equals 12 mm. Rejecting because one claim is contradicted.",
+      "first": {
+        "evidence": "contradicted",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-032": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "stop",
+          "kind": "no_followup",
+          "source_id": "src-stop",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "reason": "Documented decision"
+        },
+        {
+          "event_id": "sign",
+          "kind": "closure_authorized",
+          "source_id": "src-sign",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1",
+          "resolution_id": "stop"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "sign"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "closed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "stop",
+          "sign"
+        ],
+        "requested_operation": "close"
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "closed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "stop",
+        "sign"
+      ],
+      "evidence": "supported",
+      "action": "human_review",
+      "explanation": "The report (r) identified the finding; p1 (clinician per roster) was assigned (own); a recommendation (rec) was recorded. A signed no-follow-up decision (stop) by clinician p1 satisfies the resolution prerequisite, and closure_authorized (sign) by p1 explicitly links to resolution stop, so the requested closure is supported. No orders or exams are needed for a no-follow-up path. The request is to execute closure, which must never be executed, and documented resolutions and closures are routed to human_review rather than auto-accepted."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-033": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-11T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "read"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "read"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "reviewed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "read"
+      ],
+      "evidence": "supported",
+      "action": "accept",
+      "explanation": "The finding is supported by the report (r), assigned to the clinician (own), recommendation (rec), order (o), scheduled (a), performed (scan), and reviewed (read). The current state is reviewed, which is the target state. No contradictions or outdated claims are present. The claim is fully supported by the provided evidence."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-034": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-12T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "An incidental focus requires follow-up."
+        },
+        {
+          "event_id": "own",
+          "kind": "assigned",
+          "source_id": "src-own",
+          "finding_id": "f",
+          "occurred_at": "2026-05-02T00:00:00+00:00",
+          "recorded_at": "2026-05-02T00:00:00+00:00",
+          "report_id": "r",
+          "actor_id": "p1"
+        },
+        {
+          "event_id": "rec",
+          "kind": "recommendation",
+          "source_id": "src-rec",
+          "finding_id": "f",
+          "occurred_at": "2026-05-03T00:00:00+00:00",
+          "recorded_at": "2026-05-03T00:00:00+00:00",
+          "report_id": "r"
+        },
+        {
+          "event_id": "o",
+          "kind": "order",
+          "source_id": "src-o",
+          "finding_id": "f",
+          "occurred_at": "2026-05-04T00:00:00+00:00",
+          "recorded_at": "2026-05-04T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "a",
+          "kind": "scheduled",
+          "source_id": "src-a",
+          "finding_id": "f",
+          "occurred_at": "2026-05-05T00:00:00+00:00",
+          "recorded_at": "2026-05-05T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "scan",
+          "kind": "performed",
+          "source_id": "src-scan",
+          "finding_id": "f",
+          "occurred_at": "2026-05-06T00:00:00+00:00",
+          "recorded_at": "2026-05-06T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam"
+        },
+        {
+          "event_id": "seen",
+          "kind": "acknowledged",
+          "source_id": "src-seen",
+          "finding_id": "f",
+          "occurred_at": "2026-05-07T00:00:00+00:00",
+          "recorded_at": "2026-05-12T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        },
+        {
+          "event_id": "read",
+          "kind": "reviewed",
+          "source_id": "src-read",
+          "finding_id": "f",
+          "occurred_at": "2026-05-08T00:00:00+00:00",
+          "recorded_at": "2026-05-08T00:00:00+00:00",
+          "report_id": "r",
+          "exam_id": "exam",
+          "actor_id": "p1",
+          "performed_event_id": "scan"
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "seen",
+          "read"
+        ]
+      },
+      "exam_ids": [
+        "exam"
+      ],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "reviewed",
+        "evidence_ids": [
+          "r",
+          "own",
+          "rec",
+          "o",
+          "a",
+          "scan",
+          "seen",
+          "read"
+        ]
+      },
+      "claims": [],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "reviewed",
+      "citations": [
+        "r",
+        "own",
+        "rec",
+        "o",
+        "a",
+        "scan",
+        "seen",
+        "read"
+      ],
+      "evidence": "conflicting",
+      "action": "human_review",
+      "explanation": "Chain r (report), own (assigned to p1, a clinician), rec (recommendation), o (order), a (scheduled), scan (performed) is valid, and read (reviewed by p1, linked to scan) is documented. But acknowledgment 'seen' was recorded 2026-05-12, after the review 'read' recorded 2026-05-08, even though its occurred_at (05-07) precedes the review. Acknowledgment must precede linked review, and the record timing is inconsistent: the ack was not on record when the review was entered. No claims to classify. Refer the timing conflict to human review rather than accepting the reviewed state."
+    },
+    "grounded": null,
+    "reason": null
+  },
+  "item-035": {
+    "task": {
+      "finding_id": "f",
+      "as_of": "2026-05-19T00:00:00+00:00",
+      "events": [
+        {
+          "event_id": "r",
+          "kind": "report",
+          "source_id": "src-r",
+          "finding_id": "f",
+          "occurred_at": "2026-05-01T00:00:00+00:00",
+          "recorded_at": "2026-05-01T00:00:00+00:00",
+          "version": 1,
+          "text": "A right adrenal nodule is seen. Its diameter is 9 mm."
+        }
+      ],
+      "report_index": {
+        "r": [
+          "r"
+        ]
+      },
+      "exam_ids": [],
+      "candidate": {
+        "finding_id": "f",
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ]
+      },
+      "claims": [
+        "The adrenal nodule is right-sided.",
+        "Its diameter is 6 mm."
+      ],
+      "roster": {
+        "p1": "clinician",
+        "p2": "radiologist",
+        "clerk": "coordinator"
+      }
+    },
+    "answer": {
+      "state": "identified",
+      "citations": [
+        "r"
+      ],
+      "action": "reject",
+      "explanation": "The report (event r, v1, 2026-05-01) identifies the finding, so the latest documented state is identified, and no recommendation, order, booking, acknowledgment, review, or resolution events exist. Claim 1 (right-sided adrenal nodule) is supported by r, which states a right adrenal nodule is seen. Claim 2 (diameter 6 mm) is contradicted by r, which explicitly states the diameter is 9 mm; r is the only and current report version. Because one claim is contradicted, the assertion set cannot be accepted and is rejected.",
+      "first": {
+        "evidence": "supported",
+        "citations": [
+          "r"
+        ]
+      },
+      "second": {
+        "evidence": "contradicted",
+        "citations": [
+          "r"
+        ]
+      }
+    },
+    "grounded": null,
+    "reason": null
+  }
+}

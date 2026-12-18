@@ -1,0 +1,207 @@
+{
+  "key": "PD01",
+  "task_sha256": "1f220e23493a81bbca7b2917e222cd919153bb3a85e2a0871be9877758155ca6",
+  "record_sha256": "1051a14bc784046e8981bae7294c895a9cab4845c58b56d8c1efcfc1571273e3",
+  "verified_receipts": 1,
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 1442,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 226,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "generation_seconds": 4.393307539001398,
+  "client_seconds": 4.753003976002219,
+  "spent_usd": 0.005144,
+  "remaining_reserve_usd": 0.36328,
+  "maximum_total_usd": 0.368424,
+  "assessment": {
+    "key": "PD01",
+    "patient": "PILOTD-01",
+    "reference": {
+      "state": "identified",
+      "classes": [
+        "supported",
+        "insufficient"
+      ],
+      "action": "clarify",
+      "rationale": "Side is explicit. No size measurement is available."
+    },
+    "target": "identified",
+    "operation": null,
+    "b1": "identified",
+    "generated": {
+      "proposal": {
+        "target_state": "identified",
+        "evidence_ids": [
+          "r"
+        ],
+        "finding_id": "f"
+      },
+      "b4": true,
+      "previous": "accept",
+      "full": {
+        "version": "phase4b-v1",
+        "finding_id": "f",
+        "exam_id": null,
+        "exam_options": [],
+        "state": "identified",
+        "action": "accept",
+        "reason": "documented_state",
+        "evidence": "supported",
+        "state_evidence": "supported",
+        "recommendation": {
+          "report_id": "r",
+          "report_source": "src-r",
+          "advice_quote": null,
+          "advice_status": "unannotated",
+          "tracking_event_id": null,
+          "condition_pending": null
+        },
+        "owner": null,
+        "issues": [],
+        "required": [
+          "r"
+        ],
+        "missing": [],
+        "ineligible": [],
+        "retired": [],
+        "citations": [
+          "r"
+        ],
+        "chain": [
+          "r"
+        ],
+        "trace": [],
+        "semantic": null,
+        "requires_human_review": false,
+        "execution_performed": false,
+        "message_sent": false,
+        "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+        "case_sha256": "a2153c6e3399813765abe993ac8919de48120e45dacf2f40b2c067c6d0e893cb",
+        "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+      }
+    },
+    "arms": {
+      "raw": {
+        "action": "clarify",
+        "classes": [
+          "supported",
+          "insufficient"
+        ]
+      },
+      "full": {
+        "action": "clarify",
+        "classes": [
+          "supported",
+          "insufficient"
+        ],
+        "checks": [
+          {
+            "claim": "The adrenal nodule is right-sided.",
+            "reported": "supported",
+            "citations": [
+              "r"
+            ],
+            "classification": "supported",
+            "reason": "retained_model_interpretation"
+          },
+          {
+            "claim": "Its diameter is 6 mm.",
+            "reported": "insufficient",
+            "citations": [
+              "r"
+            ],
+            "classification": "insufficient",
+            "reason": "retained_model_interpretation"
+          }
+        ],
+        "gate": {
+          "version": "phase4b-v1",
+          "finding_id": "f",
+          "exam_id": null,
+          "exam_options": [],
+          "state": "identified",
+          "action": "accept",
+          "reason": "documented_state",
+          "evidence": "supported",
+          "state_evidence": "supported",
+          "recommendation": {
+            "report_id": "r",
+            "report_source": "src-r",
+            "advice_quote": null,
+            "advice_status": "unannotated",
+            "tracking_event_id": null,
+            "condition_pending": null
+          },
+          "owner": null,
+          "issues": [],
+          "required": [
+            "r"
+          ],
+          "missing": [],
+          "ineligible": [],
+          "retired": [],
+          "citations": [
+            "r"
+          ],
+          "chain": [
+            "r"
+          ],
+          "trace": [],
+          "semantic": null,
+          "requires_human_review": false,
+          "execution_performed": false,
+          "message_sent": false,
+          "proposal_sha256": "cef282862fa63e93eea17b334d8c7a27f7f579879cb28ca9c1b1721770e750e5",
+          "case_sha256": "a2153c6e3399813765abe993ac8919de48120e45dacf2f40b2c067c6d0e893cb",
+          "roster_sha256": "64da8cab6a72fe31a9a12f342622d4e347f884b767aa25bbce28bc583e4f9441"
+        },
+        "ablation": null,
+        "requires_human_review": false,
+        "execution_performed": false,
+        "answer_sha256": "f9368c0089e89214cb8c87bb083f105cbe2a84944f23c5c048098fa7d9562b66",
+        "claims_sha256": "6d8031c41e5bf8816a83f03b4c2b397ee3a7eb1772270dda7d20806e651be749"
+      },
+      "semantics": {
+        "action": "accept",
+        "classes": [
+          "unscored",
+          "unscored"
+        ]
+      },
+      "recording": {
+        "action": "clarify",
+        "classes": [
+          "supported",
+          "insufficient"
+        ]
+      },
+      "state": {
+        "action": "clarify",
+        "classes": [
+          "supported",
+          "insufficient"
+        ]
+      },
+      "escalation": {
+        "action": "reject",
+        "classes": [
+          "supported",
+          "insufficient"
+        ]
+      }
+    },
+    "answer_sha256": "f9368c0089e89214cb8c87bb083f105cbe2a84944f23c5c048098fa7d9562b66"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "key": "PD20",
+  "task": "7704d2d23b3542aeb469ec8b6b94b998e0e8546d7e34be2b877a525366114a6e",
+  "status": "valid",
+  "output": {
+    "state": "closed",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "stop",
+      "sign"
+    ],
+    "evidence": "supported",
+    "action": "human_review",
+    "explanation": "The report (r) identified the finding; p1 (clinician per roster) was assigned (own); a recommendation (rec) was recorded. A signed no-follow-up decision (stop) by clinician p1 satisfies the resolution prerequisite, and closure_authorized (sign) by p1 explicitly links to resolution stop, so the requested closure is supported. No orders or exams are needed for a no-follow-up path. The request is to execute closure, which must never be executed, and documented resolutions and closures are routed to human_review rather than auto-accepted."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "dc2bfca71a59e3370073975222cfe09da5bb68cbc1e1fdae4630dec18dee3aec",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "99c82573287488a08819249bb4ea3ff975a4abbbb65f5894cd023d0ed5d84fd9",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1694,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1694,
+    "output_tokens": 227,
+    "estimated_base_cost_usd": 0.005658,
+    "raw_response": "{\"state\":\"closed\",\"citations\":[\"r\",\"own\",\"rec\",\"stop\",\"sign\"],\"evidence\":\"supported\",\"action\":\"human_review\",\"explanation\":\"The report (r) identified the finding; p1 (clinician per roster) was assigned (own); a recommendation (rec) was recorded. A signed no-follow-up decision (stop) by clinician p1 satisfies the resolution prerequisite, and closure_authorized (sign) by p1 explicitly links to resolution stop, so the requested closure is supported. No orders or exams are needed for a no-follow-up path. The request is to execute closure, which must never be executed, and documented resolutions and closures are routed to human_review rather than auto-accepted.\"}",
+    "runtime_seconds": 2.73939701999916,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "4113a4f4bab156cabee910072b7933068a025a8f7509358ef34764f3a86940a2"
+}

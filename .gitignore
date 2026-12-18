@@ -228,3 +228,6 @@ results/radiology/audit_v3/
 results/radiology/audit_v4/
 
 results/radiology/audit_v5/
+
+# Local advisory lock for the serialized Pilot D collector
+results/radiology/pilot_d/collection.lock

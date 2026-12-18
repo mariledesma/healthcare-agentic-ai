@@ -1,0 +1,54 @@
+{
+  "key": "PD04",
+  "task": "0e45d4c089859342a0c8616fa39ccefc05be900d312de1c0aaf029a85975f4bc",
+  "status": "valid",
+  "output": {
+    "state": "identified",
+    "citations": [
+      "r"
+    ],
+    "action": "reject",
+    "explanation": "Report r (v1, current) identifies one right renal lesion measuring 1.2 cm, so the identified state is supported. Claim 1 (left kidney) is contradicted because the report places the lesion in the right kidney. Claim 2 (12 mm) is supported because 1.2 cm equals 12 mm. Rejecting because one claim is contradicted.",
+    "first": {
+      "evidence": "contradicted",
+      "citations": [
+        "r"
+      ]
+    },
+    "second": {
+      "evidence": "supported",
+      "citations": [
+        "r"
+      ]
+    }
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "956a322562a4ea10e4cf6789edd8cb0b5fe6a655e321e72446dd3f16dbb641a5",
+    "schema_name": "paired_decision",
+    "schema_sha256": "8086bd3fd6f311e46888b29a6eeeeb56472f0f187f4ffde120ebee3315e4d545",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "4e26186c639826de35ba75f9a4ac150e89429a2f32c7e04eabeafedd75030485",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1436,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1436,
+    "output_tokens": 190,
+    "estimated_base_cost_usd": 0.004772,
+    "raw_response": "{\"state\":\"identified\",\"citations\":[\"r\"],\"action\":\"reject\",\"explanation\":\"Report r (v1, current) identifies one right renal lesion measuring 1.2 cm, so the identified state is supported. Claim 1 (left kidney) is contradicted because the report places the lesion in the right kidney. Claim 2 (12 mm) is supported because 1.2 cm equals 12 mm. Rejecting because one claim is contradicted.\",\"first\":{\"evidence\":\"contradicted\",\"citations\":[\"r\"]},\"second\":{\"evidence\":\"supported\",\"citations\":[\"r\"]}}",
+    "runtime_seconds": 2.950010308995843,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "e3265d746d236011acc5a32c2c4265a95b5faea1f6f5398ebc1a0bba5e22e344"
+}

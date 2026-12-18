@@ -1,0 +1,47 @@
+{
+  "key": "PD17",
+  "task": "3ae0ec3ff05739dcb36edcf254105227bac78a92460f1883c96007d54ad5837b",
+  "status": "valid",
+  "output": {
+    "state": "ordered",
+    "citations": [
+      "r",
+      "own",
+      "rec",
+      "o",
+      "offsite"
+    ],
+    "evidence": "contradicted",
+    "action": "reject",
+    "explanation": "Candidate target 'performed' is not supported. Report r identified the finding, own assigned clinician p1, rec recommended follow-up, and o ordered exam, so the latest valid state is ordered. Event offsite did record external confirmation with document-X, but it was entered by clerk, a coordinator rather than the assigned clinician p1, so it does not satisfy the external confirmation requirement. No acquisition event for exam exists, so performance is undocumented and the transition to performed is invalid."
+  },
+  "call": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "input_sha256": "92be49812d3104c34b8ac50e66a4ccfab9f5b6f4c24544552155e74f53cc6f67",
+    "schema_name": "paired_decision",
+    "schema_sha256": "12a4309c0c1a8592a38b00868406c0e15a92186d88d54cf646507ad7b2d46e9b",
+    "system_prompt_sha256": "ccbaffea185490f50c14b96fa9584b0eec8a3b9d6b4b3ac43b31f7dc23fa433a",
+    "request_sha256": "ff5f94d2b477c38457fc6296a48b59337758e17a372fc9bc6a4711e978845a50",
+    "status": "completed",
+    "cost_usd": null,
+    "counted_input_tokens": 1686,
+    "returned_model": "claude-sonnet-5-5",
+    "input_tokens": 1686,
+    "output_tokens": 210,
+    "estimated_base_cost_usd": 0.005472,
+    "raw_response": "{\"state\":\"ordered\",\"citations\":[\"r\",\"own\",\"rec\",\"o\",\"offsite\"],\"evidence\":\"contradicted\",\"action\":\"reject\",\"explanation\":\"Candidate target 'performed' is not supported. Report r identified the finding, own assigned clinician p1, rec recommended follow-up, and o ordered exam, so the latest valid state is ordered. Event offsite did record external confirmation with document-X, but it was entered by clerk, a coordinator rather than the assigned clinician p1, so it does not satisfy the external confirmation requirement. No acquisition event for exam exists, so performance is undocumented and the transition to performed is invalid.\"}",
+    "runtime_seconds": 3.271924824999587,
+    "retryable": false,
+    "options": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "effort": "low",
+      "thinking": "between_tools"
+    },
+    "max_output_tokens": 512
+  },
+  "checksum": "c310bfc69f3b08e7a29660e72fd0bd7b2d5bc4892cab651d657e800bded5ccb4"
+}
