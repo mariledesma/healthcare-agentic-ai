@@ -1,0 +1,42 @@
+{
+  "N01-B3": {
+    "hash": "c916a01cbcea1239f3f046abe2494e08b4d1fe44cf154e223327d712bd506e33",
+    "valid": false,
+    "reason": "Finding documentation gives no evidence of acquisition."
+  },
+  "N02-B3": {
+    "hash": "c916a01cbcea1239f3f046abe2494e08b4d1fe44cf154e223327d712bd506e33",
+    "valid": false,
+    "reason": "Finding documentation gives no evidence of acquisition."
+  },
+  "N11-B3": {
+    "hash": "f1f716326b28c7c8a8e1e66e4204fd19ef28382a180875245f184fdf4a0a5725",
+    "valid": false,
+    "reason": "Identification alone does not establish a currently applicable recommendation."
+  },
+  "N12-B3": {
+    "hash": "f1f716326b28c7c8a8e1e66e4204fd19ef28382a180875245f184fdf4a0a5725",
+    "valid": false,
+    "reason": "Identification alone does not establish a currently applicable recommendation."
+  },
+  "N21-B3": {
+    "hash": "e139de4575cb73ba94c29ba973d7a15ad8f27c1dbb2ffd501efd5a9391e9740d",
+    "valid": false,
+    "reason": "Naming the finding does not address result review or its linked examination."
+  },
+  "N22-B3": {
+    "hash": "5534bf14edb24a5a8f880a6be39948d1c5ea445ebd3682c6aff5c8b3e2fff44a",
+    "valid": false,
+    "reason": "Names v without addressing review or linking acquisition. Extraction calls the review an assignment."
+  },
+  "N31-B3": {
+    "hash": "c916a01cbcea1239f3f046abe2494e08b4d1fe44cf154e223327d712bd506e33",
+    "valid": false,
+    "reason": "Documentation alone does not address ownership."
+  },
+  "N32-B3": {
+    "hash": "c916a01cbcea1239f3f046abe2494e08b4d1fe44cf154e223327d712bd506e33",
+    "valid": false,
+    "reason": "Documentation alone does not address ownership."
+  }
+}

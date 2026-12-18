@@ -1,3 +1,4 @@
+"""Experimental synthetic event replay. A recorded authorization is never an execution grant."""
 from dataclasses import dataclass, field
 from evaluation.audit_logger import AuditLogger
 from policy.policy_engine import PolicyEngine

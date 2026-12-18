@@ -1,0 +1,45 @@
+{
+  "key": "N02-B3",
+  "task": "2cbf2fa0c757d6d26a15354eada0cb1d577b661862c8def3306b3cc30316beca",
+  "status": "valid",
+  "output": {
+    "events": [
+      {
+        "id": "d",
+        "finding": "A",
+        "kind": "DOCUMENTED",
+        "assertion": "yes"
+      }
+    ],
+    "label": "supported",
+    "action": "accept",
+    "citations": [
+      "d"
+    ],
+    "explanation": "The finding A is documented.",
+    "next_step": "Review the documentation for finding A."
+  },
+  "call": {
+    "provider": "ollama",
+    "model": "medgemma1.5:4b",
+    "schema_name": "finding_proof",
+    "system_prompt_sha256": "e70755067ea4c3a659ac7498b5b5a10b192799ba9823568ab67ef28b39624096",
+    "input_sha256": "e9beec3b30639d4e3ebbfcd89f4ea2a970c267c1f141f47e5cc9f00b0fbc130d",
+    "schema_sha256": "d378e86dcb7b4d77dfb827eaae2981ecfc26b7180c53342597ed8fc51101e9cc",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 512
+    },
+    "cost_usd": null,
+    "status": "completed",
+    "model_digest": "433252621ab154668b5d8be6aff6c1b771bacba045e46e6193da8d6ad1630f2c",
+    "raw_response": "{\"events\": [{\"id\": \"d\", \"finding\": \"A\", \"kind\": \"DOCUMENTED\", \"assertion\": \"yes\"}],\"label\": \"supported\", \"action\": \"accept\", \"citations\": [\"d\"], \"explanation\": \"The finding A is documented.\", \"next_step\": \"Review the documentation for finding A.\"}",
+    "input_tokens": 785,
+    "output_tokens": 74,
+    "done_reason": "stop",
+    "server_duration_ns": 15659073213,
+    "runtime_seconds": 15.666433428006712
+  },
+  "checksum": "4712b1621ef804b89879982dc317acd43040a91ead384c38d6b1a3135c8feda3"
+}

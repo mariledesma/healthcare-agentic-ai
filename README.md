@@ -4,7 +4,29 @@ Working paper: **Evidence-Grounded Governance of Agentic AI for Closed-Loop Mana
 
 This branch studies whether structured, temporal evidence permits an agent's proposed workflow state. The implementation combines a bounded deterministic controller with local model generation and model-assisted semantic checks. It is a research prototype, not a clinically validated tracker. It accepts independently synthetic records only and executes no clinical actions.
 
+## Mac research checkout
+
+Open this folder directly in Codex. This linked worktree uses the existing sibling Python environment. Check the branch and divergence before pulling. Use the pull command on a clean compatible tree.
+
+```sh
+cd "$HOME/Documents/healthcare-agentic-ai-radiology"
+open .
+git status -sb
+git fetch origin research/radiology-governance
+git log --left-right --oneline HEAD...@{upstream}
+git pull --ff-only origin research/radiology-governance
+source ../healthcare-agentic-ai/.venv/bin/activate
+python -m pip check
+python -m unittest discover -s tests
+python -m research.portable_pilot --provider local
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+```
+
+The preview checks locked inputs offline. Open http://127.0.0.1:8000/docs for the development API. Stop with Control-C. After reviewing and committing passing changes use `git push origin HEAD:research/radiology-governance`. See [working instructions](AGENTS.md).
+
 ## Current research checkpoint
+
+[Phase 4f results and replay](docs/research_progress.md) cover 72 Sonnet generations and eight matched local calls. Governance improved exact routing from 28/36 to 34/36. The deterministic tracker reached 35/36. Three dependency checks failed in a separate stress test. Keep the official evaluation sealed.
 
 [Phase 4e Sonnet comparison](docs/phase4e_results.md) preserves 64 new generations, matched local results and controlled proof-at-signoff experiments. Paid collection is closed. The [official protocol draft](evaluation/phase4e/official_draft.md) keeps the reserve sealed.
 

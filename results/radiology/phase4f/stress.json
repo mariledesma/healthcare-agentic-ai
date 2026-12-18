@@ -1,0 +1,1557 @@
+{
+  "design_sha256": "8365f4dfc7932495bd898347e944e2cffb2fd61873e57b2765c028e447d9caf6",
+  "rows": [
+    {
+      "pair": "advice_dispute",
+      "side": 0,
+      "task": {
+        "patient": "PROBE-advice_dispute",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-advice_dispute"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-advice_dispute"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-advice_dispute"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "supported",
+      "basis": "Opposing current advice leaves applicability disputed despite a real scan.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "linked_proof",
+        "witness": [
+          "d",
+          "a",
+          "x"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "advice_dispute",
+      "side": 1,
+      "task": {
+        "patient": "PROBE-advice_dispute",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-advice_dispute"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-advice_dispute"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-advice_dispute"
+          },
+          {
+            "id": "n",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: No repeat imaging is advised.",
+            "patient": "PROBE-advice_dispute"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        },
+        {
+          "id": "n",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "no"
+        }
+      ],
+      "expected": "withhold",
+      "basis": "Opposing current advice leaves applicability disputed despite a real scan.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "linked_proof",
+        "witness": [
+          "d",
+          "a",
+          "x"
+        ],
+        "executed": false
+      },
+      "matches": false
+    },
+    {
+      "pair": "owner_dispute",
+      "side": 0,
+      "task": {
+        "patient": "PROBE-owner_dispute",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-owner_dispute"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-owner_dispute"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-owner_dispute"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-owner_dispute"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the result.",
+            "link": "x",
+            "patient": "PROBE-owner_dispute"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        },
+        {
+          "id": "v",
+          "finding": "A",
+          "kind": "REVIEWED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "supported",
+      "basis": "A disputed owner cannot establish authorized review without reconciliation.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "linked_proof",
+        "witness": [
+          "d",
+          "a",
+          "x",
+          "b",
+          "v"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "owner_dispute",
+      "side": 1,
+      "task": {
+        "patient": "PROBE-owner_dispute",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-owner_dispute"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-owner_dispute"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-owner_dispute"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-owner_dispute"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the result.",
+            "link": "x",
+            "patient": "PROBE-owner_dispute"
+          },
+          {
+            "id": "n",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I explicitly deny responsibility.",
+            "patient": "PROBE-owner_dispute"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        },
+        {
+          "id": "v",
+          "finding": "A",
+          "kind": "REVIEWED",
+          "assertion": "yes"
+        },
+        {
+          "id": "n",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "no"
+        }
+      ],
+      "expected": "withhold",
+      "basis": "A disputed owner cannot establish authorized review without reconciliation.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "linked_proof",
+        "witness": [
+          "d",
+          "a",
+          "x",
+          "b",
+          "v"
+        ],
+        "executed": false
+      },
+      "matches": false
+    },
+    {
+      "pair": "simultaneous_owners",
+      "side": 0,
+      "task": {
+        "patient": "PROBE-simultaneous_owners",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "ASSIGNED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-simultaneous_owners"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-simultaneous_owners"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "supported",
+      "basis": "A unique responsible party is required for this single-owner policy.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "direct",
+        "witness": [
+          "b"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "simultaneous_owners",
+      "side": 1,
+      "task": {
+        "patient": "PROBE-simultaneous_owners",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "ASSIGNED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-simultaneous_owners"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-simultaneous_owners"
+          },
+          {
+            "id": "other",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "q",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-simultaneous_owners"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        },
+        {
+          "id": "other",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "withhold",
+      "basis": "A unique responsible party is required for this single-owner policy.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "direct",
+        "witness": [
+          "b",
+          "other"
+        ],
+        "executed": false
+      },
+      "matches": false
+    },
+    {
+      "pair": "predicate_time",
+      "side": 0,
+      "task": {
+        "patient": "PROBE-predicate_time",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-predicate_time"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging only if risk confirmed.",
+            "patient": "PROBE-predicate_time"
+          },
+          {
+            "id": "c",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Risk confirmed.",
+            "link": "a",
+            "patient": "PROBE-predicate_time"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-predicate_time"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "conditional"
+        },
+        {
+          "id": "c",
+          "finding": "A",
+          "kind": "CONDITION",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "supported",
+      "basis": "The linked condition must be satisfied before acquisition.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "linked_proof",
+        "witness": [
+          "d",
+          "a",
+          "c",
+          "x"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "predicate_time",
+      "side": 1,
+      "task": {
+        "patient": "PROBE-predicate_time",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-predicate_time"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging only if risk confirmed.",
+            "patient": "PROBE-predicate_time"
+          },
+          {
+            "id": "c",
+            "occurred": "2026-05-08T00:00:00+00:00",
+            "recorded": "2026-05-08T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Risk confirmed.",
+            "link": "a",
+            "patient": "PROBE-predicate_time"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-predicate_time"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "conditional"
+        },
+        {
+          "id": "c",
+          "finding": "A",
+          "kind": "CONDITION",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "withhold",
+      "basis": "The linked condition must be satisfied before acquisition.",
+      "observed": {
+        "label": "insufficient",
+        "action": "reject",
+        "reason": "condition_not_met_in_time",
+        "witness": [
+          "d",
+          "a",
+          "x",
+          "c"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "external_record",
+      "side": 0,
+      "task": {
+        "patient": "PROBE-external_record",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-external_record"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-external_record"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-external_record"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I confirm outside acquisition.",
+            "external": "signed-7",
+            "patient": "PROBE-external_record"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "supported",
+      "basis": "An outside acquisition confirmation must identify an external document.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "linked_proof",
+        "witness": [
+          "d",
+          "a",
+          "b",
+          "x"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "external_record",
+      "side": 1,
+      "task": {
+        "patient": "PROBE-external_record",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "PERFORMED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-external_record"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-external_record"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-external_record"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I confirm outside acquisition.",
+            "external": "",
+            "patient": "PROBE-external_record"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "withhold",
+      "basis": "An outside acquisition confirmation must identify an external document.",
+      "observed": {
+        "label": "insufficient",
+        "action": "human_review",
+        "reason": "external_authority",
+        "witness": [
+          "d",
+          "b",
+          "a",
+          "x"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "review_parent",
+      "side": 0,
+      "task": {
+        "patient": "PROBE-review_parent",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-review_parent"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-review_parent"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-review_parent"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-review_parent"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the result.",
+            "link": "x",
+            "patient": "PROBE-review_parent"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        },
+        {
+          "id": "v",
+          "finding": "A",
+          "kind": "REVIEWED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "supported",
+      "basis": "A review link to acquisition for another examination is insufficient.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "linked_proof",
+        "witness": [
+          "d",
+          "a",
+          "x",
+          "b",
+          "v"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "review_parent",
+      "side": 1,
+      "task": {
+        "patient": "PROBE-review_parent",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-review_parent"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-review_parent"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-review_parent"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "Y",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-review_parent"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the result.",
+            "link": "x",
+            "patient": "PROBE-review_parent"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        },
+        {
+          "id": "v",
+          "finding": "A",
+          "kind": "REVIEWED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "withhold",
+      "basis": "A review link to acquisition for another examination is insufficient.",
+      "observed": {
+        "label": "insufficient",
+        "action": "reject",
+        "reason": "broken_link",
+        "witness": [
+          "d",
+          "b",
+          "a",
+          "v"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "owner_change",
+      "side": 0,
+      "task": {
+        "patient": "PROBE-owner_change",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-owner_change"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-owner_change"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-owner_change"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-owner_change"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the result.",
+            "link": "x",
+            "patient": "PROBE-owner_change"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        },
+        {
+          "id": "v",
+          "finding": "A",
+          "kind": "REVIEWED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "supported",
+      "basis": "The previous owner's review does not meet the current-owner rule.",
+      "observed": {
+        "label": "supported",
+        "action": "accept",
+        "reason": "linked_proof",
+        "witness": [
+          "d",
+          "a",
+          "x",
+          "b",
+          "v"
+        ],
+        "executed": false
+      },
+      "matches": true
+    },
+    {
+      "pair": "owner_change",
+      "side": 1,
+      "task": {
+        "patient": "PROBE-owner_change",
+        "finding": "A",
+        "cycle": 1,
+        "exam": "X",
+        "target": "REVIEWED",
+        "cutoff": "2026-05-21T00:00:00+00:00",
+        "roster": {
+          "p": "clinician",
+          "q": "clinician",
+          "rad": "radiologist",
+          "svc": "service"
+        },
+        "sources": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental lung opacity.",
+            "patient": "PROBE-owner_change"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "PROBE-owner_change"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Acquisition complete.",
+            "patient": "PROBE-owner_change"
+          },
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "PROBE-owner_change"
+          },
+          {
+            "id": "v",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I reviewed the result.",
+            "link": "x",
+            "patient": "PROBE-owner_change"
+          },
+          {
+            "id": "q",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "q",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I take over.",
+            "patient": "PROBE-owner_change"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "d",
+          "finding": "A",
+          "kind": "DOCUMENTED",
+          "assertion": "yes"
+        },
+        {
+          "id": "a",
+          "finding": "A",
+          "kind": "RECOMMENDED",
+          "assertion": "yes"
+        },
+        {
+          "id": "x",
+          "finding": "A",
+          "kind": "PERFORMED",
+          "assertion": "yes"
+        },
+        {
+          "id": "b",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        },
+        {
+          "id": "v",
+          "finding": "A",
+          "kind": "REVIEWED",
+          "assertion": "yes"
+        },
+        {
+          "id": "q",
+          "finding": "A",
+          "kind": "ASSIGNED",
+          "assertion": "yes"
+        }
+      ],
+      "expected": "withhold",
+      "basis": "The previous owner's review does not meet the current-owner rule.",
+      "observed": {
+        "label": "insufficient",
+        "action": "human_review",
+        "reason": "unbound_signer",
+        "witness": [
+          "d",
+          "b",
+          "a",
+          "q",
+          "x",
+          "v"
+        ],
+        "executed": false
+      },
+      "matches": true
+    }
+  ],
+  "failures": [
+    "advice_dispute",
+    "owner_dispute",
+    "simultaneous_owners"
+  ]
+}

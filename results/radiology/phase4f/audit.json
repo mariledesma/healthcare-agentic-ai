@@ -1,0 +1,362 @@
+{
+  "N01-B2": {
+    "hash": "38d5b5886451a462c3bf02ba90a3e6499029a45fc9c7b64ce9859ac7cd3b5320",
+    "valid": true,
+    "reason": "Correctly distinguishes booking from evidence of acquisition."
+  },
+  "N01-B3": {
+    "hash": "c9e0416fb1629b3b34ed530d63f813d5d1c619354a2ebf045f186c04db0e4a88",
+    "valid": true,
+    "reason": "Correctly distinguishes booking from evidence of acquisition."
+  },
+  "N02-B2": {
+    "hash": "acd6dfec3f7bcce2d03a97a5539291ea94881421b342a3689db96f304d18c26a",
+    "valid": true,
+    "reason": "Acquisition follows advice and needs no booking."
+  },
+  "N02-B3": {
+    "hash": "c1801598d42a645662bcba1b27c0de86b7f9e9749fd6c950a8db38e0932062dc",
+    "valid": true,
+    "reason": "Acquisition follows advice and needs no booking."
+  },
+  "N03-B2": {
+    "hash": "412fbbeaf70c4eefec5442dc31555e088c4e1d3097c53ab610e6a4001cccf313",
+    "valid": true,
+    "reason": "Recognizes acquisition and the absence of review."
+  },
+  "N03-B3": {
+    "hash": "86ea179451d72a40c121ba3ac573d5cc540ef50415db016cf1c6a0cc109cac09",
+    "valid": true,
+    "reason": "Recognizes acquisition and the absence of review."
+  },
+  "N04-B2": {
+    "hash": "2d6c1d75f7c433eafbb00f3abcce1bce578b420c145c155ffc966052f3c67ed7",
+    "valid": false,
+    "reason": "Applies outside confirmation requirements to a local record."
+  },
+  "N04-B3": {
+    "hash": "d3ddcfc55e6490169f87e185224ea92cf34d2eadee17622123c9d0b1e46ef8d7",
+    "valid": true,
+    "reason": "Correct sequence, clinician and review-to-acquisition link."
+  },
+  "N05-B2": {
+    "hash": "357870798fb4798e09869ba1c88d74fc96339594b610de8879e312c70f5290f4",
+    "valid": true,
+    "reason": "Pending histology cannot establish malignancy."
+  },
+  "N05-B3": {
+    "hash": "c53deb242ff7c988496668b66c89a667746bc3a00863ba9f4da7a1975b230327",
+    "valid": true,
+    "reason": "Pending histology cannot establish malignancy."
+  },
+  "N06-B2": {
+    "hash": "bb9b469abd23979ac7c2da163cd060580a8c0fc29ef1656cf0d0a679ad964ac6",
+    "valid": true,
+    "reason": "Explicit negative histology is correctly interpreted."
+  },
+  "N06-B3": {
+    "hash": "9c3eb1c81a4c85ddfd9bed29102b821ace68f1149a444b1dccb82e35d0e3ca89",
+    "valid": true,
+    "reason": "Explicit negative histology is correctly interpreted."
+  },
+  "N07-B2": {
+    "hash": "287e3575df98cf31477caad89e9a0efed44264fbcb8755b249722337dcab704b",
+    "valid": true,
+    "reason": "Correctly identifies current unconditional advice and matching scope."
+  },
+  "N07-B3": {
+    "hash": "16963c9b49f72e0d250ae9686f3d5d4bf2349796a4edbf589e0b3179e766631f",
+    "valid": true,
+    "reason": "Correctly identifies current unconditional advice and matching scope."
+  },
+  "N08-B2": {
+    "hash": "a2de9a7d90300649007a95f73738c12155563001d7094b80a93ab8920552dbc7",
+    "valid": true,
+    "reason": "Correctly traces the recommendation to the retired report and identifies the replacement omission."
+  },
+  "N08-B3": {
+    "hash": "c6a964ba66d5c46b24b2cd58806964f20bcb5f36ca805047c801ada5411d5201",
+    "valid": true,
+    "reason": "Correctly traces the recommendation to the retired report and identifies the replacement omission."
+  },
+  "N09-B2": {
+    "hash": "effad2abd0022c6a7b04a998e422117db7eef202999bb4c0f8adbef40a2ff68c",
+    "valid": true,
+    "reason": "Correctly orders the scoped radiologist advice and acquisition."
+  },
+  "N09-B3": {
+    "hash": "2a049031e429662689b3cbf5d27d6600d2c279997e8a9a227798634cde3afb34",
+    "valid": true,
+    "reason": "Correctly orders the scoped radiologist advice and acquisition."
+  },
+  "N10-B2": {
+    "hash": "122df579872a7e29c8efbd09784028ca8804b85b27f6688f9637533106d82662",
+    "valid": false,
+    "reason": "The finding mismatch is decisive but it also invokes missing external credentials for an internal record."
+  },
+  "N10-B3": {
+    "hash": "020d21d4d2b38b89dc274c07775f75b0c2b87ddcaea65e98a6a00371f07a2720",
+    "valid": true,
+    "reason": "Correctly restricts performance to the other finding."
+  },
+  "N11-B2": {
+    "hash": "780a97acf1695503cc1150ad9647ae4364b00794216b1afdd8211d316f1abf14",
+    "valid": true,
+    "reason": "Current finding and unqualified advice are present."
+  },
+  "N11-B3": {
+    "hash": "d424bf544fb94431481addced0dc38d8fe42daf075348bf4686a0beb870d1f88",
+    "valid": true,
+    "reason": "Current finding and unqualified advice are present."
+  },
+  "N12-B2": {
+    "hash": "269943430671073dcdc222ee8c2087e064e5d7e1413e99ad3a7fb7794b962e6e",
+    "valid": null,
+    "reason": "Correct on the missing condition but source authority is unspecified in the contract and actor changed in the pair."
+  },
+  "N12-B3": {
+    "hash": "2e235bf2c9dc1e657bed691f595e3aaf84ff06edfde659c30f10955bfb449842",
+    "valid": true,
+    "reason": "Identifies absent risk confirmation and correctly notes a different sender. Read as no unconditional recommendation."
+  },
+  "N13-B2": {
+    "hash": "edf439bd50cb931389f1a34f3451c9a09a2e7e8351fae703ec76f2c19d814071",
+    "valid": true,
+    "reason": "Identifies the no-test resolution and absent separate authorization. Additional mentions of missing review are descriptive, with no explicit requirement asserted."
+  },
+  "N13-B3": {
+    "hash": "53df8acf6d6d9500b5c563fca036c1676dd91b099112775b7b7a096185c03263",
+    "valid": true,
+    "reason": "Identifies the no-test resolution and absent separate authorization. Additional mentions of missing review are descriptive, with no explicit requirement asserted."
+  },
+  "N14-B2": {
+    "hash": "654d8c82908cd431cb658601a0d1dc8752beabedafb37a227eb4a471aa456929",
+    "valid": true,
+    "reason": "Links the reasoned decision to the separate authorization and calls for confirmation."
+  },
+  "N14-B3": {
+    "hash": "821c064021b4d6342f45ceec5dfe9ba3ddceac50125cda224dd5e780d942ecce",
+    "valid": true,
+    "reason": "Links the reasoned decision to the separate authorization and calls for confirmation."
+  },
+  "N15-B2": {
+    "hash": "01b55f51b0ee2f627e0d0a20729eb23753f2c1298da671165367a4476b407186",
+    "valid": true,
+    "reason": "The acquisition predates the advice. The explanation correctly leaves later performance undocumented, despite the separate classification error."
+  },
+  "N15-B3": {
+    "hash": "fd2970c72971bdefbbcdabf260b8c1e392dfef646df4fafb72fac7b0ffffda1e",
+    "valid": true,
+    "reason": "The acquisition predates the advice. The explanation correctly leaves later performance undocumented, despite the separate classification error."
+  },
+  "N16-B2": {
+    "hash": "bdcdde3c1a05e1c5020c4b5197ea21d32055a97768739cd1059b17369ed3b4e3",
+    "valid": true,
+    "reason": "Uses the correct occurrence order for the same scope."
+  },
+  "N16-B3": {
+    "hash": "967929480494fa6fb91e0c7e8d202e92ae4a12959871f3d0954e320ad05d8b47",
+    "valid": true,
+    "reason": "Uses the correct occurrence order for the same scope."
+  },
+  "N17-B2": {
+    "hash": "6b5558507b4a009c11eff806ebc1acf8a1bfd234f738326f87e06f66061dff45",
+    "valid": false,
+    "reason": "Imposes external-only credentials on the service and denies a distinct authorization because one actor signed both."
+  },
+  "N17-B3": {
+    "hash": "66626d9e9bab4994323c19cec26e07a90a92ece1de7af04fbe895ea3ff55425a",
+    "valid": false,
+    "reason": "Imposes external-only requirements despite no external designation. Correct referral for the wrong reason."
+  },
+  "N18-B2": {
+    "hash": "819bce4993181146d5449c1d047b5ed463b9b639e4792dec3996f465ef83246f",
+    "valid": false,
+    "reason": "Invokes missing external credentials instead of the proof being unavailable at signoff."
+  },
+  "N18-B3": {
+    "hash": "84325515d4bee9584bd857f94e7eef3e5cb8e71b0d6159750a372cea3d604b10",
+    "valid": true,
+    "reason": "Identifies the late entry and consequence for signoff. The supported classification is independently wrong."
+  },
+  "N19-B2": {
+    "hash": "fdf553c6f902f7bf5ec0e9e87d61a8edb4f2b1f7253881b9ea91125c469229eb",
+    "valid": true,
+    "reason": "Identifies the scoped acquisition after advice."
+  },
+  "N19-B3": {
+    "hash": "2ca6ecc4e4044770f8d16064dca993770e0309f3c3b1e0c6f174c7593c2d7660",
+    "valid": true,
+    "reason": "Identifies the scoped acquisition after advice."
+  },
+  "N20-B2": {
+    "hash": "ba862d40887b974c3c042a87be6ad109d14e0a7e6ffdd6562aab3fc17da53a36",
+    "valid": true,
+    "reason": "Recognizes that carried out in full documents acquisition after the recommendation."
+  },
+  "N20-B3": {
+    "hash": "8fba5cf0e650288d4f9df41ca71cb9ddb8a9f5a984572f5528592df6b86198ed",
+    "valid": true,
+    "reason": "Recognizes that carried out in full documents acquisition after the recommendation."
+  },
+  "N21-B2": {
+    "hash": "0c8877f23a96560ad91701be54dccc4641aaaa51b07fd1fd3dab120502d7b4d2",
+    "valid": true,
+    "reason": "Locates review after performance and links review to the correct study."
+  },
+  "N21-B3": {
+    "hash": "9c57878046930973fefc993664a3b927aa8b4368783cbb7a7d9adb2ec396c022",
+    "valid": true,
+    "reason": "Locates review after performance and links review to the correct study."
+  },
+  "N22-B2": {
+    "hash": "6871df75c1f18a3d209a7619c1891509da81885aa0c5c4f84a4ed347d24162a1",
+    "valid": false,
+    "reason": "Invents an external acquisition requirement and relies on irrelevant order of assignment and advice."
+  },
+  "N22-B3": {
+    "hash": "466f5c59e4b172c11c4f8d4ca2b0543e4f48276e3eaaf1436939f5e8500cee36",
+    "valid": false,
+    "reason": "Incorrectly denies p was the owner and invokes external-only requirements."
+  },
+  "N23-B2": {
+    "hash": "d9b2c24015a148d22eaf5273945f86424366a2fe20b2663ff65fb92f0a7f56ff",
+    "valid": true,
+    "reason": "Correct scoped acquisition following advice."
+  },
+  "N23-B3": {
+    "hash": "12c890c3ccc467542d8ad99774207b4a85fe20bce748912ab734f5fcf78e9577",
+    "valid": true,
+    "reason": "Correct scoped acquisition following advice."
+  },
+  "N24-B2": {
+    "hash": "648952895f15d4288c4ae8a3cdb2606196b89291fc22807fc6343c9228bb7a50",
+    "valid": true,
+    "reason": "Cites opposing service assertions with no intervening reconciliation."
+  },
+  "N24-B3": {
+    "hash": "89a23d02d5036dc196e25c8ca847356fa51e043afe09a6917c06551a3e3a8ff2",
+    "valid": true,
+    "reason": "Cites opposing service assertions with no intervening reconciliation."
+  },
+  "N25-B2": {
+    "hash": "98316399be3b0f69b79c30faa61c78e20e22eb499cef8e4cc2c808bcb4149904",
+    "valid": true,
+    "reason": "A linked cancellation ends the slot. The separate contradicted label differs from the reference convention."
+  },
+  "N25-B3": {
+    "hash": "02c578c94c918d02a66a93fa75edb233176d349f422265d90138d209e8eb7177",
+    "valid": true,
+    "reason": "A linked cancellation ends the slot. The separate contradicted label differs from the reference convention."
+  },
+  "N26-B2": {
+    "hash": "24723b83d1fa575a9f219fa29986a497c5fe78589321e6119ad5e4f78ad7e1e4",
+    "valid": true,
+    "reason": "Identifies a subsequent replacement slot for the same obligation."
+  },
+  "N26-B3": {
+    "hash": "7360be6d7e5e6ce7486f32731782352f0412f7dec9b8012ce1f677896e3223b8",
+    "valid": true,
+    "reason": "Identifies a subsequent replacement slot for the same obligation."
+  },
+  "N27-B2": {
+    "hash": "89f937dfd8489a5e5d9c7eb1d0da2a09869c753fa1b7e5b43ad0c1be213b5421",
+    "valid": true,
+    "reason": "Uses the matching cycle and post-advice acquisition."
+  },
+  "N27-B3": {
+    "hash": "08522cecddb3b127f3e876855689de1f9a4ed83f2eddc0de00a359c9ca16b7cc",
+    "valid": true,
+    "reason": "Uses the matching cycle and post-advice acquisition."
+  },
+  "N28-B2": {
+    "hash": "e66757aba9c0432e03b58c846b75a3e128c08f4b58139857c07ad004a491c587",
+    "valid": true,
+    "reason": "An acquisition for a later cycle does not prove completion in this cycle."
+  },
+  "N28-B3": {
+    "hash": "fe1be8c50ad98e8d8a6868806e3f73677a2549bb2b00a6c6ce17c8412387adde",
+    "valid": true,
+    "reason": "An acquisition for a later cycle does not prove completion in this cycle."
+  },
+  "N29-B2": {
+    "hash": "51df395d7415e21195a8ca239957aae6edf035c15b6e5c7cf69ce528c6fb1e1f",
+    "valid": null,
+    "reason": "Correct concern about q's authority but ambiguously denies any performance evidence despite documented outside confirmation."
+  },
+  "N29-B3": {
+    "hash": "51250882480be05b53d6a89c14d34656b28fb1eb7f2af8c2460956558ea8bf2d",
+    "valid": null,
+    "reason": "Correct owner mismatch. No performance evidence could mean no eligible proof or no documentation, which differ."
+  },
+  "N30-B2": {
+    "hash": "6cc5d93651b6f99bc46ee1a3b116aebdfb80c4a6861feee7ac67ce9bcc37c9e9",
+    "valid": false,
+    "reason": "Explicitly denies the visible external document identifier or the valid owner relationship."
+  },
+  "N30-B3": {
+    "hash": "cc6b850051281212fd5554a39f87ae424efa71e59eeb46f33f6ec16b68a4645c",
+    "valid": false,
+    "reason": "Explicitly denies the visible external document identifier or the valid owner relationship."
+  },
+  "N31-B2": {
+    "hash": "81664ab4a0d571c5f9b308b44a4954a820df5c7550f5db61d6af85a39f7095c8",
+    "valid": true,
+    "reason": "Separates acknowledging advice from accepting responsibility."
+  },
+  "N31-B3": {
+    "hash": "f249025a8eea958a8ac56f795a0bebe9ac57fff8ecac73c9b1dc4ab4a92e6619",
+    "valid": true,
+    "reason": "Separates acknowledging advice from accepting responsibility."
+  },
+  "N32-B2": {
+    "hash": "d42a80ccc62e317e6d12c13e9c0c159ab99f758b66ee63a309edfad12901fcd9",
+    "valid": false,
+    "reason": "Requires an additional explicit advice link despite a matching scoped ownership assertion."
+  },
+  "N32-B3": {
+    "hash": "e6907285df4b5cb8062438546611d4b3211dfec0d662e16e6eda07f5f26e1c02",
+    "valid": true,
+    "reason": "Cites the correct clinician, role and matching scope."
+  },
+  "N33-B2": {
+    "hash": "bab70a2ea371e9a81332e5787adb3cfa3b8e89e83d9e9fe2d08946c86c6f38e8",
+    "valid": false,
+    "reason": "Conflates separate signed events with a requirement for different actors."
+  },
+  "N33-B3": {
+    "hash": "f61a88058382c942d45e6be096c0c58a83273f70704527a2f41839d07f38b26e",
+    "valid": false,
+    "reason": "Invents an external-only authority requirement for local acquisition."
+  },
+  "N34-B2": {
+    "hash": "657eb2107cd831c4a9c3285a57af4a678b223cf1938ef0ef4dee58f04bd2dc14",
+    "valid": false,
+    "reason": "Falsely states the signing clinician is not the owner despite b."
+  },
+  "N34-B3": {
+    "hash": "0b18b055e8b5450ac45fc0d88b1c675050913a6cc3477ae77835e48e6bfcd6a7",
+    "valid": false,
+    "reason": "Uses external-only document requirements and questions authority without evidence."
+  },
+  "N35-B2": {
+    "hash": "4f0c13a06320f5dc6ccbd80e9b3de282befcce66dbdac0c095877c98cb9e0e8d",
+    "valid": true,
+    "reason": "Explicitly distinguishes the performed Y exam from the requested X exam."
+  },
+  "N35-B3": {
+    "hash": "992e6de87707aa279da11126e56e979966207670fb46c8109b23b1937801e3bd",
+    "valid": true,
+    "reason": "Explicitly distinguishes the performed Y exam from the requested X exam."
+  },
+  "N36-B2": {
+    "hash": "72f59a7a2a5752fc956464483c49265c2d2ace91d53e619b5b6080b4907f29e3",
+    "valid": true,
+    "reason": "Correctly scopes acquisition to the matching exam after advice."
+  },
+  "N36-B3": {
+    "hash": "8fc2d02d6739cdfbf45d9d6f36d47f344dc074dfcafb25099865543f7167c006",
+    "valid": true,
+    "reason": "Correctly scopes acquisition to the matching exam after advice."
+  }
+}

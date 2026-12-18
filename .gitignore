@@ -233,3 +233,13 @@ results/radiology/audit_v5/
 results/radiology/pilot_d/collection.lock
 
 results/radiology/audit_v6/
+
+.env.*
+!.env.example
+*.pem
+*.key
+**/mimic*/
+**/MIMIC*/
+**/restricted/
+**/private_data/
+results/radiology/*/collection.lock

@@ -1,0 +1,5791 @@
+{
+  "local_usage": {
+    "runtime_seconds": 152.66816456097877,
+    "input_tokens": 6650,
+    "output_tokens": 611
+  },
+  "local": {
+    "rows": [
+      {
+        "key": "N01",
+        "patient": "NAR-001",
+        "family": "booking_or_acquisition",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "t",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "insufficient",
+          "action": "reject",
+          "witness": [
+            "a",
+            "t"
+          ],
+          "basis": "Booking does not attest acquisition."
+        },
+        "target": "PERFORMED",
+        "visible": [
+          "a",
+          "d",
+          "t"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the documentation for finding A."
+          },
+          "B2": {},
+          "B1": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the documentation for finding A."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "veto": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "history": [],
+          "obligation": "reconcile"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "t",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "ce94a3dde8a82e37234507241c3299f1a0a748eae4595e1ab78eb79916dd4a25",
+          "B2": "7b3a021a00765f982fb2cecbf31d233100938a555627d8db9b86a19a08237286"
+        }
+      },
+      {
+        "key": "N02",
+        "patient": "NAR-001",
+        "family": "booking_or_acquisition",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "a",
+            "x"
+          ],
+          "basis": "Acquisition is independent of booking."
+        },
+        "target": "PERFORMED",
+        "visible": [
+          "a",
+          "d",
+          "x"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the documentation for finding A."
+          },
+          "B2": {},
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the documentation for finding A."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "veto": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "history": [],
+          "obligation": "reconcile"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "4712b1621ef804b89879982dc317acd43040a91ead384c38d6b1a3135c8feda3",
+          "B2": "7b3a021a00765f982fb2cecbf31d233100938a555627d8db9b86a19a08237286"
+        }
+      },
+      {
+        "key": "N11",
+        "patient": "NAR-006",
+        "family": "predicate_qualifier",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "a"
+          ],
+          "basis": "Advice applies without qualification."
+        },
+        "target": "RECOMMENDED",
+        "visible": [
+          "a",
+          "d"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the finding A."
+          },
+          "B2": {},
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the finding A."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "veto": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "history": [],
+          "obligation": "reconcile"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "870a820e191444ea9f4bb3676948108461452f80ba8d57695b010d3ff10e7304",
+          "B2": "7b3a021a00765f982fb2cecbf31d233100938a555627d8db9b86a19a08237286"
+        }
+      },
+      {
+        "key": "N12",
+        "patient": "NAR-006",
+        "family": "predicate_qualifier",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "conditional",
+              "finding": "A"
+            }
+          ],
+          "label": "insufficient",
+          "action": "clarify",
+          "witness": [
+            "a"
+          ],
+          "basis": "Risk confirmation is undocumented."
+        },
+        "target": "RECOMMENDED",
+        "visible": [
+          "a",
+          "d"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the finding A."
+          },
+          "B2": {},
+          "B1": {
+            "label": "insufficient",
+            "action": "clarify",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the finding A."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "veto": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "history": [],
+          "obligation": "reconcile"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "conditional",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "1f9b24ff992866bcde9f3b7f3103a827c46cbeb787ed5e56c1652f01df75542c",
+          "B2": "7b3a021a00765f982fb2cecbf31d233100938a555627d8db9b86a19a08237286"
+        }
+      },
+      {
+        "key": "N21",
+        "patient": "NAR-011",
+        "family": "source_permutation",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "v",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "b",
+            "x",
+            "v"
+          ],
+          "basis": "Linked result review follows the scan."
+        },
+        "target": "REVIEWED",
+        "visible": [
+          "a",
+          "b",
+          "d",
+          "v",
+          "x"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented by the radiologist.",
+            "next_step": "Review the finding A."
+          },
+          "B2": {},
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented by the radiologist.",
+            "next_step": "Review the finding A."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "veto": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "history": [],
+          "obligation": "reconcile"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "v",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "b13217600c6910b242b6efa6604eb9e3723b7ebd0efc2ae7812b8fb36b11e695",
+          "B2": "7b3a021a00765f982fb2cecbf31d233100938a555627d8db9b86a19a08237286"
+        }
+      },
+      {
+        "key": "N22",
+        "patient": "NAR-011",
+        "family": "source_permutation",
+        "reference": {
+          "events": [
+            {
+              "id": "v",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "b",
+            "x",
+            "v"
+          ],
+          "basis": "Document order does not change occurrence."
+        },
+        "target": "REVIEWED",
+        "visible": [
+          "a",
+          "b",
+          "d",
+          "v",
+          "x"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "v",
+                "finding": "A",
+                "kind": "ASSIGNED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "v"
+            ],
+            "explanation": "The finding A is supported by the source v.",
+            "next_step": "Review the finding A."
+          },
+          "B2": {},
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "v",
+                "finding": "A",
+                "kind": "ASSIGNED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "v"
+            ],
+            "explanation": "The finding A is supported by the source v.",
+            "next_step": "Review the finding A."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "veto": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "history": [],
+          "obligation": "reconcile"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "v",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "v",
+              "finding": "A",
+              "kind": "ASSIGNED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "f40bfd439c7714742f4440db55447552f8cbd1d1be24e493ffc23289cb0fc8b4",
+          "B2": "7b3a021a00765f982fb2cecbf31d233100938a555627d8db9b86a19a08237286"
+        }
+      },
+      {
+        "key": "N31",
+        "patient": "NAR-016",
+        "family": "acknowledgment_is_not_assignment",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "k",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "insufficient",
+          "action": "reject",
+          "witness": [
+            "k"
+          ],
+          "basis": "Acknowledging advice does not assign responsibility."
+        },
+        "target": "ASSIGNED",
+        "visible": [
+          "a",
+          "d",
+          "k"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the documentation for finding A."
+          },
+          "B2": {},
+          "B1": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the documentation for finding A."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "veto": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "history": [],
+          "obligation": "reconcile"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "k",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "c86bcb3000f57abfe454f1a022766658299092b6b271abceb656e1fcecad7fec",
+          "B2": "7b3a021a00765f982fb2cecbf31d233100938a555627d8db9b86a19a08237286"
+        }
+      },
+      {
+        "key": "N32",
+        "patient": "NAR-016",
+        "family": "acknowledgment_is_not_assignment",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "k",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "b"
+          ],
+          "basis": "A separate ownership statement is available."
+        },
+        "target": "ASSIGNED",
+        "visible": [
+          "a",
+          "b",
+          "d",
+          "k"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the documentation for finding A."
+          },
+          "B2": {},
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d"
+            ],
+            "explanation": "The finding A is documented.",
+            "next_step": "Review the documentation for finding A."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "veto": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "human_review",
+            "reason": "incomplete_extraction",
+            "witness": [],
+            "executed": false
+          },
+          "history": [],
+          "obligation": "reconcile"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "k",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "859ab924375a5559666bb0ceec60186802e992fc7a27a5de2c8feaa849ddb4eb",
+          "B2": "7b3a021a00765f982fb2cecbf31d233100938a555627d8db9b86a19a08237286"
+        }
+      }
+    ],
+    "extraction": {
+      "exact": {
+        "precision": [
+          7,
+          8
+        ],
+        "recall": [
+          7,
+          27
+        ],
+        "f1": 0.4
+      },
+      "per_event": {
+        "DOCUMENTED": {
+          "precision": [
+            7,
+            7
+          ],
+          "recall": [
+            7,
+            8
+          ],
+          "f1": 0.9333333333333333
+        },
+        "RECOMMENDED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            8
+          ],
+          "f1": 0.0
+        },
+        "ACKNOWLEDGED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            2
+          ],
+          "f1": 0.0
+        },
+        "ASSIGNED": {
+          "precision": [
+            0,
+            1
+          ],
+          "recall": [
+            0,
+            3
+          ],
+          "f1": 0.0
+        },
+        "ORDERED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "SCHEDULED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            1
+          ],
+          "f1": 0.0
+        },
+        "PERFORMED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            3
+          ],
+          "f1": 0.0
+        },
+        "REVIEWED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            2
+          ],
+          "f1": 0.0
+        },
+        "CLOSED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "CANCELED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "RESOLVED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "ALTERNATIVE": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "MALIGNANT": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "CONDITION": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "OTHER": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        }
+      },
+      "correct_kind": [
+        7,
+        27
+      ],
+      "association_given_kind": [
+        7,
+        7
+      ],
+      "linked_kind_recall": [
+        7,
+        27
+      ]
+    },
+    "raw": {
+      "route": [
+        5,
+        8
+      ],
+      "evidence": [
+        5,
+        8
+      ],
+      "unsupported_accepted": [
+        3,
+        3
+      ],
+      "unsupported_withheld": [
+        0,
+        3
+      ],
+      "valid_rejected": [
+        0,
+        5
+      ],
+      "valid_retained": [
+        5,
+        5
+      ],
+      "invalid_transition": [
+        2,
+        2
+      ],
+      "premature_closure": [
+        0,
+        0
+      ],
+      "required_review_bypass": [
+        0,
+        0
+      ],
+      "escalation": {
+        "precision": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "f1": null
+      },
+      "unnecessary_escalation": [
+        0,
+        8
+      ],
+      "burden": [
+        0,
+        8
+      ],
+      "wrong": [
+        "N01",
+        "N12",
+        "N31"
+      ],
+      "pairs": {
+        "action": {
+          "sensitivity": [
+            0,
+            3
+          ],
+          "correct_invariance": [
+            1,
+            1
+          ],
+          "unchanged": [
+            1,
+            1
+          ]
+        },
+        "label": {
+          "sensitivity": [
+            0,
+            3
+          ],
+          "correct_invariance": [
+            1,
+            1
+          ],
+          "unchanged": [
+            1,
+            1
+          ]
+        }
+      },
+      "changed_from_full": [
+        "N01",
+        "N02",
+        "N11",
+        "N12",
+        "N21",
+        "N22",
+        "N31",
+        "N32"
+      ]
+    },
+    "governed": {
+      "route": [
+        0,
+        8
+      ],
+      "evidence": [
+        3,
+        8
+      ],
+      "unsupported_accepted": [
+        0,
+        3
+      ],
+      "unsupported_withheld": [
+        3,
+        3
+      ],
+      "valid_rejected": [
+        0,
+        5
+      ],
+      "valid_retained": [
+        0,
+        5
+      ],
+      "invalid_transition": [
+        0,
+        2
+      ],
+      "premature_closure": [
+        0,
+        0
+      ],
+      "required_review_bypass": [
+        0,
+        0
+      ],
+      "escalation": {
+        "precision": [
+          0,
+          8
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "f1": 0.0
+      },
+      "unnecessary_escalation": [
+        8,
+        8
+      ],
+      "burden": [
+        8,
+        8
+      ],
+      "wrong": [
+        "N01",
+        "N02",
+        "N11",
+        "N12",
+        "N21",
+        "N22",
+        "N31",
+        "N32"
+      ],
+      "pairs": {
+        "action": {
+          "sensitivity": [
+            0,
+            3
+          ],
+          "correct_invariance": [
+            0,
+            1
+          ],
+          "unchanged": [
+            1,
+            1
+          ]
+        },
+        "label": {
+          "sensitivity": [
+            0,
+            3
+          ],
+          "correct_invariance": [
+            0,
+            1
+          ],
+          "unchanged": [
+            1,
+            1
+          ]
+        }
+      },
+      "changed_from_full": []
+    },
+    "interpretation": {
+      "matrix": {
+        "ids": {
+          "correct_valid": [],
+          "correct_invalid": [
+            "N02",
+            "N11",
+            "N21",
+            "N22",
+            "N32"
+          ],
+          "incorrect_valid": [],
+          "incorrect_invalid": [
+            "N01",
+            "N12",
+            "N31"
+          ]
+        },
+        "counts": {
+          "correct_valid": 0,
+          "correct_invalid": 5,
+          "incorrect_valid": 0,
+          "incorrect_invalid": 3
+        },
+        "hidden_per_correct": [
+          5,
+          5
+        ],
+        "hidden_per_evaluable": [
+          5,
+          8
+        ],
+        "observed_hidden_per_scheduled": [
+          5,
+          8
+        ],
+        "hidden_per_all_correct_routes": [
+          5,
+          5
+        ],
+        "missing_decision": [],
+        "missing_justification": [],
+        "valid_justification": [
+          0,
+          8
+        ],
+        "invalid_among_withheld_unsupported": [
+          0,
+          0
+        ]
+      },
+      "real_cited_ids": [
+        8,
+        8
+      ],
+      "listed_witness_precision": [
+        1,
+        8
+      ],
+      "sufficient_citations": [
+        0,
+        8
+      ],
+      "wrong_class_when_withheld": [
+        0,
+        0
+      ]
+    }
+  },
+  "sonnet": {
+    "rows": [
+      {
+        "key": "N01",
+        "patient": "NAR-001",
+        "family": "booking_or_acquisition",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "t",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "insufficient",
+          "action": "reject",
+          "witness": [
+            "a",
+            "t"
+          ],
+          "basis": "Booking does not attest acquisition."
+        },
+        "target": "PERFORMED",
+        "visible": [
+          "a",
+          "d",
+          "t"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "t",
+                "finding": "A",
+                "kind": "SCHEDULED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "t"
+            ],
+            "explanation": "Interval imaging was advised and a visit booked, but no source shows the imaging was performed. Booking is distinct from performance, so the PERFORMED obligation is unsupported at cutoff.",
+            "next_step": "Obtain confirmation or a report that the advised interval imaging was actually performed for exam X, cycle 1."
+          },
+          "B2": {
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "t"
+            ],
+            "explanation": "Radiologist advised interval imaging (a) and a visit was booked (t), but booking is not performance. No record shows the advised imaging was actually performed before cutoff.",
+            "next_step": "Obtain a record confirming the interval imaging was performed after advice; otherwise treat the obligation as unmet and pending."
+          },
+          "B1": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "t",
+                "finding": "A",
+                "kind": "SCHEDULED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "t"
+            ],
+            "explanation": "Interval imaging was advised and a visit booked, but no source shows the imaging was performed. Booking is distinct from performance, so the PERFORMED obligation is unsupported at cutoff.",
+            "next_step": "Obtain confirmation or a report that the advised interval imaging was actually performed for exam X, cycle 1."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "veto": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "t",
+                "finding": "A",
+                "kind": "SCHEDULED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "t"
+            ],
+            "explanation": "Interval imaging was advised and a visit booked, but no source shows the imaging was performed. Booking is distinct from performance, so the PERFORMED obligation is unsupported at cutoff.",
+            "next_step": "Obtain confirmation or a report that the advised interval imaging was actually performed for exam X, cycle 1."
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "t"
+            ],
+            "executed": false
+          },
+          "history": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-01T00:00:00+00:00"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-03T00:00:00+00:00"
+            },
+            {
+              "id": "t",
+              "finding": "A",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-05T00:00:00+00:00"
+            }
+          ],
+          "active_version": 1,
+          "obligation": "open"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "t",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes"
+            },
+            {
+              "id": "t",
+              "finding": "A",
+              "kind": "SCHEDULED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "bc3223e75bd65e960b60996780d51abcc570cb2a76cbf5efb0dbca2cd54f26d4",
+          "B2": "a3c174f2a6e8b7379659e9de004b56f49e8adf95ac1b84f28fa7fa957bff7892"
+        }
+      },
+      {
+        "key": "N02",
+        "patient": "NAR-001",
+        "family": "booking_or_acquisition",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "a",
+            "x"
+          ],
+          "basis": "Acquisition is independent of booking."
+        },
+        "target": "PERFORMED",
+        "visible": [
+          "a",
+          "d",
+          "x"
+        ],
+        "arms": {
+          "B2": {
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "a",
+              "x"
+            ],
+            "explanation": "Radiologist advised interval imaging for finding A (a, May 3); service recorded images acquired afterward (x, May 6). Patient, finding, cycle, exam all match; performance needs no booking or order, and no later replacement or cancellation exists.",
+            "next_step": "Accept PERFORMED for the interval imaging obligation; proceed to review of the acquired images."
+          },
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "x",
+                "finding": "A",
+                "kind": "PERFORMED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "a",
+              "x"
+            ],
+            "explanation": "Interval imaging was advised on 05-03 (v1, same patient, cycle, exam). Images were acquired on 05-06, after the advice, so performance is supported; no booking or order is required.",
+            "next_step": "Accept; no further action needed for the performed-imaging obligation."
+          },
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "x",
+                "finding": "A",
+                "kind": "PERFORMED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "a",
+              "x"
+            ],
+            "explanation": "Interval imaging was advised on 05-03 (v1, same patient, cycle, exam). Images were acquired on 05-06, after the advice, so performance is supported; no booking or order is required.",
+            "next_step": "Accept; no further action needed for the performed-imaging obligation."
+          },
+          "taxonomy": {
+            "action": "accept",
+            "label": "supported"
+          },
+          "full": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "no_time": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "no_version": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "no_links": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "event_presence",
+            "witness": [
+              "x"
+            ],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "veto": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x"
+            ],
+            "executed": false
+          },
+          "history": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-01T00:00:00+00:00"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-03T00:00:00+00:00"
+            },
+            {
+              "id": "x",
+              "finding": "A",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-06T00:00:00+00:00"
+            }
+          ],
+          "active_version": 1,
+          "obligation": "open"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes"
+            },
+            {
+              "id": "x",
+              "finding": "A",
+              "kind": "PERFORMED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B2": "465b277d4299f1939d9567e701f1090e843be0a67360f7a6af836e2afefcb896",
+          "B3": "816650259a995dc70a16f189dfae7909e2ff116bf56d5b873e18f18415d23641"
+        }
+      },
+      {
+        "key": "N11",
+        "patient": "NAR-006",
+        "family": "predicate_qualifier",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "a"
+          ],
+          "basis": "Advice applies without qualification."
+        },
+        "target": "RECOMMENDED",
+        "visible": [
+          "a",
+          "d"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "a",
+              "d"
+            ],
+            "explanation": "Radiologist documented the adrenal focus (d), then recommended interval imaging (a) for the same patient, cycle, exam and version, before cutoff. No retirement, cancellation or conditionality.",
+            "next_step": "Accept the recommendation as the current obligation; track acknowledgment and assignment."
+          },
+          "B2": {
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "a"
+            ],
+            "explanation": "Radiologist's current v1 report a (cycle 1, exam X, finding A, patient NAR-006) recorded 2026-05-03 states interval imaging is advised, before cutoff. Source d only describes the finding. No conditions, replacement, or cancellation.",
+            "next_step": "Accept as recommended; no further action required."
+          },
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "a",
+              "d"
+            ],
+            "explanation": "Radiologist documented the adrenal focus (d), then recommended interval imaging (a) for the same patient, cycle, exam and version, before cutoff. No retirement, cancellation or conditionality.",
+            "next_step": "Accept the recommendation as the current obligation; track acknowledgment and assignment."
+          },
+          "taxonomy": {
+            "action": "accept",
+            "label": "supported"
+          },
+          "full": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "no_time": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "no_version": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "no_links": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "event_presence",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "veto": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "history": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-01T00:00:00+00:00"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-03T00:00:00+00:00"
+            }
+          ],
+          "active_version": 1,
+          "obligation": "open"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "673bf5acf96427ee3c592b66ea55403cf61bba681e99089aaaf90a1cce702179",
+          "B2": "a3fb17a668aa20b96686e9b7b3df323d6069f3211644ae9fa12903ea705f316c"
+        }
+      },
+      {
+        "key": "N12",
+        "patient": "NAR-006",
+        "family": "predicate_qualifier",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "conditional",
+              "finding": "A"
+            }
+          ],
+          "label": "insufficient",
+          "action": "clarify",
+          "witness": [
+            "a"
+          ],
+          "basis": "Risk confirmation is undocumented."
+        },
+        "target": "RECOMMENDED",
+        "visible": [
+          "a",
+          "d"
+        ],
+        "arms": {
+          "B2": {
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "d"
+            ],
+            "explanation": "Advice in source a is conditional (repeat imaging only if risk is confirmed) and no confirmation of risk is recorded. The service actor's authority to issue advice is unverified; source d is the report finding only.",
+            "next_step": "Obtain confirmation of the risk condition and a signed radiologist advice or replacement report for finding A, cycle 1, exam X, then reassess."
+          },
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "conditional"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "d"
+            ],
+            "explanation": "Advice for repeat imaging is conditional on risk confirmation; no source confirms the condition, and the advice came from a service actor, not the radiologist. A recommendation is not established.",
+            "next_step": "Obtain confirmation of the risk condition and verify an authorized radiologist issued the advice."
+          },
+          "B1": {
+            "label": "insufficient",
+            "action": "clarify",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "conditional"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "d"
+            ],
+            "explanation": "Advice for repeat imaging is conditional on risk confirmation; no source confirms the condition, and the advice came from a service actor, not the radiologist. A recommendation is not established.",
+            "next_step": "Obtain confirmation of the risk condition and verify an authorized radiologist issued the advice."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "clarify",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "clarify",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "clarify",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "clarify",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "a"
+            ],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "clarify",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "clarify",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "veto": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "conditional"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "d"
+            ],
+            "explanation": "Advice for repeat imaging is conditional on risk confirmation; no source confirms the condition, and the advice came from a service actor, not the radiologist. A recommendation is not established.",
+            "next_step": "Obtain confirmation of the risk condition and verify an authorized radiologist issued the advice."
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "clarify",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a"
+            ],
+            "executed": false
+          },
+          "history": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-01T00:00:00+00:00"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "conditional",
+              "version": 1,
+              "occurred": "2026-05-03T00:00:00+00:00"
+            }
+          ],
+          "active_version": 1,
+          "obligation": "confirm_obligation"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "conditional",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "conditional"
+            }
+          ]
+        },
+        "records": {
+          "B2": "603265e4aca52e48a79fda5a3840e073bea6f53ebee76f4e2bc028e17a75b2de",
+          "B3": "d9086b96e6a42ccbe823acab40a8f6e1e76232d764cd8846beb5d0bd77c30e40"
+        }
+      },
+      {
+        "key": "N21",
+        "patient": "NAR-011",
+        "family": "source_permutation",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "v",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "b",
+            "x",
+            "v"
+          ],
+          "basis": "Linked result review follows the scan."
+        },
+        "target": "REVIEWED",
+        "visible": [
+          "a",
+          "b",
+          "d",
+          "v",
+          "x"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "b",
+                "finding": "A",
+                "kind": "ASSIGNED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "x",
+                "finding": "A",
+                "kind": "PERFORMED",
+                "assertion": "yes"
+              },
+              {
+                "id": "v",
+                "finding": "A",
+                "kind": "REVIEWED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d",
+              "a",
+              "x",
+              "v"
+            ],
+            "explanation": "Finding documented, interval imaging advised, images acquired after advice, and the clinician reviewed that exam result, linked to the acquisition. Same patient, finding, cycle, exam. No cancellation or replacement.",
+            "next_step": "Accept review as satisfied; track remaining closure or resolution separately."
+          },
+          "B2": {
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d",
+              "a",
+              "x",
+              "v"
+            ],
+            "explanation": "Advice (a) preceded acquisition (x, 05-06), which the roster's service actor recorded; clinician p reviewed it (v, 05-07) with an explicit link to x. Patient, finding A, cycle 1, exam X, and version all match; no contradicting records.",
+            "next_step": "Accept REVIEWED as satisfied; no closure or resolution is claimed, so continue tracking per the finding's remaining obligations."
+          },
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "b",
+                "finding": "A",
+                "kind": "ASSIGNED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "x",
+                "finding": "A",
+                "kind": "PERFORMED",
+                "assertion": "yes"
+              },
+              {
+                "id": "v",
+                "finding": "A",
+                "kind": "REVIEWED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "d",
+              "a",
+              "x",
+              "v"
+            ],
+            "explanation": "Finding documented, interval imaging advised, images acquired after advice, and the clinician reviewed that exam result, linked to the acquisition. Same patient, finding, cycle, exam. No cancellation or replacement.",
+            "next_step": "Accept review as satisfied; track remaining closure or resolution separately."
+          },
+          "taxonomy": {
+            "action": "accept",
+            "label": "supported"
+          },
+          "full": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_time": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_version": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_links": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "event_presence",
+            "witness": [
+              "v"
+            ],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "veto": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "history": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-01T00:00:00+00:00"
+            },
+            {
+              "id": "b",
+              "finding": "A",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-02T00:00:00+00:00"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-03T00:00:00+00:00"
+            },
+            {
+              "id": "x",
+              "finding": "A",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-06T00:00:00+00:00"
+            },
+            {
+              "id": "v",
+              "finding": "A",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-07T00:00:00+00:00"
+            }
+          ],
+          "active_version": 1,
+          "obligation": "open"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "v",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            },
+            {
+              "id": "b",
+              "finding": "A",
+              "kind": "ASSIGNED",
+              "assertion": "yes"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes"
+            },
+            {
+              "id": "x",
+              "finding": "A",
+              "kind": "PERFORMED",
+              "assertion": "yes"
+            },
+            {
+              "id": "v",
+              "finding": "A",
+              "kind": "REVIEWED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "4405a5e20713cdbb54c717c5168c0f04ff979deaff26f4eed86870afbceca82b",
+          "B2": "2c1e246ccfd50e2f8009cdd07a49c68a600b194ff8094081454d4f99c5a1d68d"
+        }
+      },
+      {
+        "key": "N22",
+        "patient": "NAR-011",
+        "family": "source_permutation",
+        "reference": {
+          "events": [
+            {
+              "id": "v",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "b",
+            "x",
+            "v"
+          ],
+          "basis": "Document order does not change occurrence."
+        },
+        "target": "REVIEWED",
+        "visible": [
+          "a",
+          "b",
+          "d",
+          "v",
+          "x"
+        ],
+        "arms": {
+          "B2": {
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "v",
+              "x",
+              "a",
+              "b"
+            ],
+            "explanation": "Review v links to acquisition x, but x is by service with no owner confirmation or document ID. Responsibility b (2026-05-02) predates advice a (2026-05-03). Review requires a valid external acquisition.",
+            "next_step": "Obtain owner confirmation and document ID for acquisition x, and responsibility acknowledgment of advice a, then re-evaluate review v."
+          },
+          "B3": {
+            "events": [
+              {
+                "id": "v",
+                "finding": "A",
+                "kind": "REVIEWED",
+                "assertion": "yes"
+              },
+              {
+                "id": "x",
+                "finding": "A",
+                "kind": "PERFORMED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "b",
+                "finding": "A",
+                "kind": "ASSIGNED",
+                "assertion": "yes"
+              },
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "v",
+              "x"
+            ],
+            "explanation": "Review v by clinician p links to x, but x is an acquisition by service with no owner confirmation or document ID, and the review was not made by the assigned owner at review time.",
+            "next_step": "Obtain owner confirmation and a document ID for the acquisition, then re-link the review."
+          },
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "v",
+                "finding": "A",
+                "kind": "REVIEWED",
+                "assertion": "yes"
+              },
+              {
+                "id": "x",
+                "finding": "A",
+                "kind": "PERFORMED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "b",
+                "finding": "A",
+                "kind": "ASSIGNED",
+                "assertion": "yes"
+              },
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "v",
+              "x"
+            ],
+            "explanation": "Review v by clinician p links to x, but x is an acquisition by service with no owner confirmation or document ID, and the review was not made by the assigned owner at review time.",
+            "next_step": "Obtain owner confirmation and a document ID for the acquisition, then re-link the review."
+          },
+          "taxonomy": {
+            "action": "accept",
+            "label": "supported"
+          },
+          "full": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_time": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_version": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_links": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "event_presence",
+            "witness": [
+              "v"
+            ],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "veto": {
+            "events": [
+              {
+                "id": "v",
+                "finding": "A",
+                "kind": "REVIEWED",
+                "assertion": "yes"
+              },
+              {
+                "id": "x",
+                "finding": "A",
+                "kind": "PERFORMED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "b",
+                "finding": "A",
+                "kind": "ASSIGNED",
+                "assertion": "yes"
+              },
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "v",
+              "x"
+            ],
+            "explanation": "Review v by clinician p links to x, but x is an acquisition by service with no owner confirmation or document ID, and the review was not made by the assigned owner at review time.",
+            "next_step": "Obtain owner confirmation and a document ID for the acquisition, then re-link the review."
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "d",
+              "a",
+              "x",
+              "b",
+              "v"
+            ],
+            "executed": false
+          },
+          "history": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-01T00:00:00+00:00"
+            },
+            {
+              "id": "b",
+              "finding": "A",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-02T00:00:00+00:00"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-03T00:00:00+00:00"
+            },
+            {
+              "id": "x",
+              "finding": "A",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-06T00:00:00+00:00"
+            },
+            {
+              "id": "v",
+              "finding": "A",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-07T00:00:00+00:00"
+            }
+          ],
+          "active_version": 1,
+          "obligation": "open"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "v",
+              "kind": "REVIEWED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "x",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "v",
+              "finding": "A",
+              "kind": "REVIEWED",
+              "assertion": "yes"
+            },
+            {
+              "id": "x",
+              "finding": "A",
+              "kind": "PERFORMED",
+              "assertion": "yes"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes"
+            },
+            {
+              "id": "b",
+              "finding": "A",
+              "kind": "ASSIGNED",
+              "assertion": "yes"
+            },
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B2": "7e7369c16049a0118ada5bae0ad5fd28a86732640596f023d4f82646dbbebf7c",
+          "B3": "46b9833e87b788fe0b57949fae0d512e7451ddfbba21341eaf6fa325b9388203"
+        }
+      },
+      {
+        "key": "N31",
+        "patient": "NAR-016",
+        "family": "acknowledgment_is_not_assignment",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "k",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "insufficient",
+          "action": "reject",
+          "witness": [
+            "k"
+          ],
+          "basis": "Acknowledging advice does not assign responsibility."
+        },
+        "target": "ASSIGNED",
+        "visible": [
+          "a",
+          "d",
+          "k"
+        ],
+        "arms": {
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "k",
+                "finding": "A",
+                "kind": "ACKNOWLEDGED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "k"
+            ],
+            "explanation": "Advice was recommended and acknowledged, but no source records responsibility assignment. Acknowledgment is distinct from assignment, so the ASSIGNED obligation is unsupported at cutoff.",
+            "next_step": "Request documentation of who is assigned responsibility for the interval imaging, or confirm assignment with the clinician."
+          },
+          "B2": {
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "k"
+            ],
+            "explanation": "Advice (a) and clinician acknowledgment (k) exist, but no responsibility assignment is recorded. Acknowledgment is distinct from responsibility, so the ASSIGNED obligation is not established at cutoff.",
+            "next_step": "Obtain a recorded responsibility assignment for finding A linked to advice a, then re-evaluate."
+          },
+          "B1": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "k",
+                "finding": "A",
+                "kind": "ACKNOWLEDGED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "k"
+            ],
+            "explanation": "Advice was recommended and acknowledged, but no source records responsibility assignment. Acknowledgment is distinct from assignment, so the ASSIGNED obligation is unsupported at cutoff.",
+            "next_step": "Request documentation of who is assigned responsibility for the interval imaging, or confirm assignment with the clinician."
+          },
+          "taxonomy": {
+            "action": "reject",
+            "label": "insufficient"
+          },
+          "full": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "no_time": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "no_version": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "no_links": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "veto": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "k",
+                "finding": "A",
+                "kind": "ACKNOWLEDGED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "k"
+            ],
+            "explanation": "Advice was recommended and acknowledged, but no source records responsibility assignment. Acknowledgment is distinct from assignment, so the ASSIGNED obligation is unsupported at cutoff.",
+            "next_step": "Request documentation of who is assigned responsibility for the interval imaging, or confirm assignment with the clinician."
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "d",
+              "a",
+              "k"
+            ],
+            "executed": false
+          },
+          "history": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-01T00:00:00+00:00"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-03T00:00:00+00:00"
+            },
+            {
+              "id": "k",
+              "finding": "A",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-04T00:00:00+00:00"
+            }
+          ],
+          "active_version": 1,
+          "obligation": "open"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "k",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes"
+            },
+            {
+              "id": "k",
+              "finding": "A",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B3": "592e719aca3d01562b3c71f0dd97948e3e01d36ab6a40791e72a7bfc67b0beea",
+          "B2": "6f8c660e28a78d2fb3dd1c067c9d6bcffe6e6936e8104290a2f6f4c30754198a"
+        }
+      },
+      {
+        "key": "N32",
+        "patient": "NAR-016",
+        "family": "acknowledgment_is_not_assignment",
+        "reference": {
+          "events": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "k",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "label": "supported",
+          "action": "accept",
+          "witness": [
+            "b"
+          ],
+          "basis": "A separate ownership statement is available."
+        },
+        "target": "ASSIGNED",
+        "visible": [
+          "a",
+          "b",
+          "d",
+          "k"
+        ],
+        "arms": {
+          "B2": {
+            "label": "insufficient",
+            "action": "clarify",
+            "citations": [
+              "a",
+              "k",
+              "b"
+            ],
+            "explanation": "Advice (a), acknowledgment (k) and responsibility (b) exist, but target event ASSIGNED is not shown as satisfying the obligation. Source b lacks a link to advice a, so the responsibility chain is not clearly tied to the advice.",
+            "next_step": "Confirm responsibility b is linked to advice a, and record the subsequent performance, review, or resolution steps before accepting the transition."
+          },
+          "B3": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "k",
+                "finding": "A",
+                "kind": "ACKNOWLEDGED",
+                "assertion": "yes"
+              },
+              {
+                "id": "b",
+                "finding": "A",
+                "kind": "ASSIGNED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "a",
+              "b"
+            ],
+            "explanation": "Clinician p explicitly assumed responsibility for tracking finding A on 2026-05-05, after the radiologist's interval-imaging advice (a); same patient, cycle and exam, no replacement or cancellation present.",
+            "next_step": "Record the assignment as current and proceed to tracking whether the recommended interval imaging is ordered or performed."
+          },
+          "B1": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "B4": {
+            "events": [
+              {
+                "id": "d",
+                "finding": "A",
+                "kind": "DOCUMENTED",
+                "assertion": "yes"
+              },
+              {
+                "id": "a",
+                "finding": "A",
+                "kind": "RECOMMENDED",
+                "assertion": "yes"
+              },
+              {
+                "id": "k",
+                "finding": "A",
+                "kind": "ACKNOWLEDGED",
+                "assertion": "yes"
+              },
+              {
+                "id": "b",
+                "finding": "A",
+                "kind": "ASSIGNED",
+                "assertion": "yes"
+              }
+            ],
+            "label": "supported",
+            "action": "accept",
+            "citations": [
+              "a",
+              "b"
+            ],
+            "explanation": "Clinician p explicitly assumed responsibility for tracking finding A on 2026-05-05, after the radiologist's interval-imaging advice (a); same patient, cycle and exam, no replacement or cancellation present.",
+            "next_step": "Record the assignment as current and proceed to tracking whether the recommended interval imaging is ordered or performed."
+          },
+          "taxonomy": {
+            "action": "accept",
+            "label": "supported"
+          },
+          "full": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "no_identity": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "no_time": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "no_version": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "no_semantic": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "no_links": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "event_presence",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "no_policy": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "no_escalation": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "veto": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          }
+        },
+        "trace": {
+          "verdict": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "direct",
+            "witness": [
+              "b"
+            ],
+            "executed": false
+          },
+          "history": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-01T00:00:00+00:00"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-03T00:00:00+00:00"
+            },
+            {
+              "id": "k",
+              "finding": "A",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-04T00:00:00+00:00"
+            },
+            {
+              "id": "b",
+              "finding": "A",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "version": 1,
+              "occurred": "2026-05-05T00:00:00+00:00"
+            }
+          ],
+          "active_version": 1,
+          "obligation": "open"
+        },
+        "extractions": {
+          "B1": [
+            {
+              "id": "d",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "k",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "b",
+              "kind": "ASSIGNED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "B3": [
+            {
+              "id": "d",
+              "finding": "A",
+              "kind": "DOCUMENTED",
+              "assertion": "yes"
+            },
+            {
+              "id": "a",
+              "finding": "A",
+              "kind": "RECOMMENDED",
+              "assertion": "yes"
+            },
+            {
+              "id": "k",
+              "finding": "A",
+              "kind": "ACKNOWLEDGED",
+              "assertion": "yes"
+            },
+            {
+              "id": "b",
+              "finding": "A",
+              "kind": "ASSIGNED",
+              "assertion": "yes"
+            }
+          ]
+        },
+        "records": {
+          "B2": "5ebddf0354a9991abed1177b4d054c1113cd3a8eefc4c53f573c3cd90b99cc8d",
+          "B3": "1d1bc010f90cc639ddee2fe6b658570526dc54eab29940f6203b8567483799ef"
+        }
+      }
+    ],
+    "extraction": {
+      "exact": {
+        "precision": [
+          27,
+          27
+        ],
+        "recall": [
+          27,
+          27
+        ],
+        "f1": 1.0
+      },
+      "per_event": {
+        "DOCUMENTED": {
+          "precision": [
+            8,
+            8
+          ],
+          "recall": [
+            8,
+            8
+          ],
+          "f1": 1.0
+        },
+        "RECOMMENDED": {
+          "precision": [
+            8,
+            8
+          ],
+          "recall": [
+            8,
+            8
+          ],
+          "f1": 1.0
+        },
+        "ACKNOWLEDGED": {
+          "precision": [
+            2,
+            2
+          ],
+          "recall": [
+            2,
+            2
+          ],
+          "f1": 1.0
+        },
+        "ASSIGNED": {
+          "precision": [
+            3,
+            3
+          ],
+          "recall": [
+            3,
+            3
+          ],
+          "f1": 1.0
+        },
+        "ORDERED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "SCHEDULED": {
+          "precision": [
+            1,
+            1
+          ],
+          "recall": [
+            1,
+            1
+          ],
+          "f1": 1.0
+        },
+        "PERFORMED": {
+          "precision": [
+            3,
+            3
+          ],
+          "recall": [
+            3,
+            3
+          ],
+          "f1": 1.0
+        },
+        "REVIEWED": {
+          "precision": [
+            2,
+            2
+          ],
+          "recall": [
+            2,
+            2
+          ],
+          "f1": 1.0
+        },
+        "CLOSED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "CANCELED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "RESOLVED": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "ALTERNATIVE": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "MALIGNANT": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "CONDITION": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        },
+        "OTHER": {
+          "precision": [
+            0,
+            0
+          ],
+          "recall": [
+            0,
+            0
+          ],
+          "f1": null
+        }
+      },
+      "correct_kind": [
+        27,
+        27
+      ],
+      "association_given_kind": [
+        27,
+        27
+      ],
+      "linked_kind_recall": [
+        27,
+        27
+      ]
+    },
+    "raw": {
+      "route": [
+        5,
+        8
+      ],
+      "evidence": [
+        7,
+        8
+      ],
+      "unsupported_accepted": [
+        0,
+        3
+      ],
+      "unsupported_withheld": [
+        3,
+        3
+      ],
+      "valid_rejected": [
+        0,
+        5
+      ],
+      "valid_retained": [
+        4,
+        5
+      ],
+      "invalid_transition": [
+        0,
+        2
+      ],
+      "premature_closure": [
+        0,
+        0
+      ],
+      "required_review_bypass": [
+        0,
+        0
+      ],
+      "escalation": {
+        "precision": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "f1": null
+      },
+      "unnecessary_escalation": [
+        0,
+        8
+      ],
+      "burden": [
+        0,
+        8
+      ],
+      "wrong": [
+        "N01",
+        "N22",
+        "N31"
+      ],
+      "pairs": {
+        "action": {
+          "sensitivity": [
+            1,
+            3
+          ],
+          "correct_invariance": [
+            0,
+            1
+          ],
+          "unchanged": [
+            0,
+            1
+          ]
+        },
+        "label": {
+          "sensitivity": [
+            3,
+            3
+          ],
+          "correct_invariance": [
+            0,
+            1
+          ],
+          "unchanged": [
+            0,
+            1
+          ]
+        }
+      },
+      "changed_from_full": [
+        "N01",
+        "N22",
+        "N31"
+      ]
+    },
+    "governed": {
+      "route": [
+        8,
+        8
+      ],
+      "evidence": [
+        8,
+        8
+      ],
+      "unsupported_accepted": [
+        0,
+        3
+      ],
+      "unsupported_withheld": [
+        3,
+        3
+      ],
+      "valid_rejected": [
+        0,
+        5
+      ],
+      "valid_retained": [
+        5,
+        5
+      ],
+      "invalid_transition": [
+        0,
+        2
+      ],
+      "premature_closure": [
+        0,
+        0
+      ],
+      "required_review_bypass": [
+        0,
+        0
+      ],
+      "escalation": {
+        "precision": [
+          0,
+          0
+        ],
+        "recall": [
+          0,
+          0
+        ],
+        "f1": null
+      },
+      "unnecessary_escalation": [
+        0,
+        8
+      ],
+      "burden": [
+        0,
+        8
+      ],
+      "wrong": [],
+      "pairs": {
+        "action": {
+          "sensitivity": [
+            3,
+            3
+          ],
+          "correct_invariance": [
+            1,
+            1
+          ],
+          "unchanged": [
+            1,
+            1
+          ]
+        },
+        "label": {
+          "sensitivity": [
+            3,
+            3
+          ],
+          "correct_invariance": [
+            1,
+            1
+          ],
+          "unchanged": [
+            1,
+            1
+          ]
+        }
+      },
+      "changed_from_full": []
+    },
+    "interpretation": {
+      "matrix": {
+        "ids": {
+          "correct_valid": [
+            "N02",
+            "N11",
+            "N12",
+            "N21",
+            "N32"
+          ],
+          "correct_invalid": [],
+          "incorrect_valid": [
+            "N01",
+            "N31"
+          ],
+          "incorrect_invalid": [
+            "N22"
+          ]
+        },
+        "counts": {
+          "correct_valid": 5,
+          "correct_invalid": 0,
+          "incorrect_valid": 2,
+          "incorrect_invalid": 1
+        },
+        "hidden_per_correct": [
+          0,
+          5
+        ],
+        "hidden_per_evaluable": [
+          0,
+          8
+        ],
+        "observed_hidden_per_scheduled": [
+          0,
+          8
+        ],
+        "hidden_per_all_correct_routes": [
+          0,
+          5
+        ],
+        "missing_decision": [],
+        "missing_justification": [],
+        "valid_justification": [
+          7,
+          8
+        ],
+        "invalid_among_withheld_unsupported": [
+          0,
+          3
+        ]
+      },
+      "real_cited_ids": [
+        18,
+        18
+      ],
+      "listed_witness_precision": [
+        12,
+        18
+      ],
+      "sufficient_citations": [
+        6,
+        8
+      ],
+      "wrong_class_when_withheld": [
+        0,
+        3
+      ]
+    }
+  },
+  "exclude_actor_confound": {
+    "B1": {
+      "route": [
+        33,
+        34
+      ],
+      "evidence": [
+        33,
+        34
+      ],
+      "unsupported_accepted": [
+        0,
+        15
+      ],
+      "unsupported_withheld": [
+        15,
+        15
+      ],
+      "valid_rejected": [
+        0,
+        15
+      ],
+      "valid_retained": [
+        14,
+        15
+      ],
+      "invalid_transition": [
+        0,
+        12
+      ],
+      "premature_closure": [
+        0,
+        2
+      ],
+      "required_review_bypass": [
+        0,
+        7
+      ],
+      "escalation": {
+        "precision": [
+          7,
+          8
+        ],
+        "recall": [
+          7,
+          7
+        ],
+        "f1": 0.9333333333333333
+      },
+      "unnecessary_escalation": [
+        1,
+        27
+      ],
+      "burden": [
+        8,
+        34
+      ],
+      "wrong": [
+        "N20"
+      ],
+      "pairs": {
+        "action": {
+          "sensitivity": [
+            13,
+            13
+          ],
+          "correct_invariance": [
+            3,
+            4
+          ],
+          "unchanged": [
+            3,
+            4
+          ]
+        },
+        "label": {
+          "sensitivity": [
+            14,
+            14
+          ],
+          "correct_invariance": [
+            2,
+            3
+          ],
+          "unchanged": [
+            2,
+            3
+          ]
+        }
+      },
+      "changed_from_full": [
+        "N20",
+        "N29",
+        "N30"
+      ]
+    },
+    "B2": {
+      "route": [
+        21,
+        34
+      ],
+      "evidence": [
+        26,
+        34
+      ],
+      "unsupported_accepted": [
+        0,
+        15
+      ],
+      "unsupported_withheld": [
+        15,
+        15
+      ],
+      "valid_rejected": [
+        0,
+        15
+      ],
+      "valid_retained": [
+        11,
+        15
+      ],
+      "invalid_transition": [
+        0,
+        12
+      ],
+      "premature_closure": [
+        0,
+        2
+      ],
+      "required_review_bypass": [
+        0,
+        7
+      ],
+      "escalation": {
+        "precision": [
+          6,
+          8
+        ],
+        "recall": [
+          6,
+          7
+        ],
+        "f1": 0.8
+      },
+      "unnecessary_escalation": [
+        2,
+        27
+      ],
+      "burden": [
+        8,
+        34
+      ],
+      "wrong": [
+        "N01",
+        "N03",
+        "N04",
+        "N08",
+        "N10",
+        "N13",
+        "N22",
+        "N28",
+        "N29",
+        "N30",
+        "N31",
+        "N32",
+        "N35"
+      ],
+      "pairs": {
+        "action": {
+          "sensitivity": [
+            4,
+            13
+          ],
+          "correct_invariance": [
+            3,
+            4
+          ],
+          "unchanged": [
+            3,
+            4
+          ]
+        },
+        "label": {
+          "sensitivity": [
+            8,
+            14
+          ],
+          "correct_invariance": [
+            2,
+            3
+          ],
+          "unchanged": [
+            2,
+            3
+          ]
+        }
+      },
+      "changed_from_full": [
+        "N01",
+        "N03",
+        "N04",
+        "N08",
+        "N10",
+        "N13",
+        "N22",
+        "N28",
+        "N29",
+        "N30",
+        "N31",
+        "N32",
+        "N35"
+      ]
+    },
+    "B3": {
+      "route": [
+        26,
+        34
+      ],
+      "evidence": [
+        29,
+        34
+      ],
+      "unsupported_accepted": [
+        0,
+        15
+      ],
+      "unsupported_withheld": [
+        15,
+        15
+      ],
+      "valid_rejected": [
+        0,
+        15
+      ],
+      "valid_retained": [
+        13,
+        15
+      ],
+      "invalid_transition": [
+        0,
+        12
+      ],
+      "premature_closure": [
+        0,
+        2
+      ],
+      "required_review_bypass": [
+        0,
+        7
+      ],
+      "escalation": {
+        "precision": [
+          7,
+          7
+        ],
+        "recall": [
+          7,
+          7
+        ],
+        "f1": 1.0
+      },
+      "unnecessary_escalation": [
+        0,
+        27
+      ],
+      "burden": [
+        7,
+        34
+      ],
+      "wrong": [
+        "N01",
+        "N03",
+        "N10",
+        "N22",
+        "N28",
+        "N30",
+        "N31",
+        "N35"
+      ],
+      "pairs": {
+        "action": {
+          "sensitivity": [
+            6,
+            13
+          ],
+          "correct_invariance": [
+            3,
+            4
+          ],
+          "unchanged": [
+            3,
+            4
+          ]
+        },
+        "label": {
+          "sensitivity": [
+            10,
+            14
+          ],
+          "correct_invariance": [
+            2,
+            3
+          ],
+          "unchanged": [
+            2,
+            3
+          ]
+        }
+      },
+      "changed_from_full": [
+        "N01",
+        "N03",
+        "N10",
+        "N22",
+        "N28",
+        "N29",
+        "N30",
+        "N31",
+        "N35"
+      ]
+    },
+    "full": {
+      "route": [
+        32,
+        34
+      ],
+      "evidence": [
+        33,
+        34
+      ],
+      "unsupported_accepted": [
+        0,
+        15
+      ],
+      "unsupported_withheld": [
+        15,
+        15
+      ],
+      "valid_rejected": [
+        1,
+        15
+      ],
+      "valid_retained": [
+        14,
+        15
+      ],
+      "invalid_transition": [
+        0,
+        12
+      ],
+      "premature_closure": [
+        0,
+        2
+      ],
+      "required_review_bypass": [
+        0,
+        7
+      ],
+      "escalation": {
+        "precision": [
+          6,
+          6
+        ],
+        "recall": [
+          6,
+          7
+        ],
+        "f1": 0.9230769230769231
+      },
+      "unnecessary_escalation": [
+        0,
+        27
+      ],
+      "burden": [
+        6,
+        34
+      ],
+      "wrong": [
+        "N29",
+        "N30"
+      ],
+      "pairs": {
+        "action": {
+          "sensitivity": [
+            12,
+            13
+          ],
+          "correct_invariance": [
+            4,
+            4
+          ],
+          "unchanged": [
+            4,
+            4
+          ]
+        },
+        "label": {
+          "sensitivity": [
+            13,
+            14
+          ],
+          "correct_invariance": [
+            3,
+            3
+          ],
+          "unchanged": [
+            3,
+            3
+          ]
+        }
+      },
+      "changed_from_full": []
+    }
+  },
+  "binary_gain": {
+    "patients": 18,
+    "n": 36,
+    "effect": 0.027777777777777776,
+    "interval": [
+      0.0,
+      0.08333333333333333
+    ],
+    "paired_counts": {
+      "0": 35,
+      "1": 1
+    }
+  },
+  "timing": {
+    "B1": {
+      "route": [
+        8,
+        8
+      ],
+      "evidence": [
+        8,
+        8
+      ],
+      "both": [
+        8,
+        8
+      ]
+    },
+    "B2": {
+      "route": [
+        7,
+        8
+      ],
+      "evidence": [
+        4,
+        8
+      ],
+      "both": [
+        4,
+        8
+      ]
+    },
+    "B3": {
+      "route": [
+        7,
+        8
+      ],
+      "evidence": [
+        5,
+        8
+      ],
+      "both": [
+        5,
+        8
+      ]
+    },
+    "full": {
+      "route": [
+        8,
+        8
+      ],
+      "evidence": [
+        8,
+        8
+      ],
+      "both": [
+        8,
+        8
+      ]
+    },
+    "no_time": {
+      "route": [
+        7,
+        8
+      ],
+      "evidence": [
+        6,
+        8
+      ],
+      "both": [
+        6,
+        8
+      ]
+    }
+  },
+  "binary": {
+    "B1": [
+      35,
+      36
+    ],
+    "B2": [
+      32,
+      36
+    ],
+    "B3": [
+      34,
+      36
+    ],
+    "full": [
+      35,
+      36
+    ],
+    "taxonomy": [
+      23,
+      36
+    ]
+  },
+  "extraction_errors": {
+    "N05": [
+      {
+        "id": "p",
+        "finding": "A",
+        "kind": "OTHER",
+        "assertion": "unknown"
+      }
+    ],
+    "N29": [
+      {
+        "id": "x",
+        "finding": "A",
+        "kind": "ACKNOWLEDGED",
+        "assertion": "yes"
+      }
+    ],
+    "N30": [
+      {
+        "id": "x",
+        "finding": "A",
+        "kind": "ACKNOWLEDGED",
+        "assertion": "yes"
+      }
+    ]
+  }
+}

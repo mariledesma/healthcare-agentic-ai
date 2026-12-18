@@ -1,5 +1,7 @@
 # Evidence-Grounded Governance of Agentic AI for Closed-Loop Management of Radiological Incidental Findings
 
+[Latest Phase 4f results and offline reproduction](phase4f_checkpoint.md) · December 18, 2026
+
 ## Phase 1 recovery and error audit
 
 The working tree contained completed outputs beyond the last progress message. All 20 local MedGemma 1.5 4B calls were saved. All passed schema and quotation checks. None failed or required regeneration. The other 20 proposals have no model call by design. Offline replay reconstructed all 40 decisions and the saved metrics. Commit `184c33b` and tag `radiology-holdout-a-results` preserve the original study. The earlier verifier remains at `c9b6029` and the case lock at `2861ff3`. The original discharge work remains on archive branch `archive/discharge-before-radiology-2026-12-15` at `b9977cd`.
