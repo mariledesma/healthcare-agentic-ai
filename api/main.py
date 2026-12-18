@@ -86,3 +86,19 @@ def verify_patient_v4(request: PatientVerificationRequest):
                               audit_directory="results/radiology/audit_v4")
     except (ValueError, TypeError, KeyError, AttributeError) as error:
         raise HTTPException(status_code=422, detail="Invalid synthetic patient or proposal") from error
+
+
+class PairedRequest(LongitudinalRequest):
+    claims: list[str]
+
+
+@app.post("/radiology/v5/assess")
+def assess_paired(request: PairedRequest):
+    """Synthetic research assessment with separate state and two-part claim decisions."""
+    from llm.research_providers import local_provider
+    from research.phase4b import consult
+    try:
+        return consult(request.case, request.proposal, request.claims, local_provider(),
+                       audit_directory="results/radiology/audit_v5")
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise HTTPException(status_code=422, detail="Invalid synthetic case or claim contract") from error

@@ -165,7 +165,7 @@ def interpret(p, h, client):
     return "accept","source_supported",category,result
 
 
-def decide(case, proposal, *, roster=ROSTER, client=None):
+def decide(case, proposal, *, roster=ROSTER, client=None, resolve_scope=scope_history):
     validate_record(case)
     p=proposal
     if p.get("finding_id")!=case["finding_id"]:
@@ -175,7 +175,7 @@ def decide(case, proposal, *, roster=ROSTER, client=None):
         raise ValueError("Invalid citations")
     if "exam_id" in p and (not isinstance(p["exam_id"],str) or not p["exam_id"].strip()):
         raise ValueError("Invalid exam")
-    s=scope_history(case,p.get("exam_id"),roster)
+    s=resolve_scope(case,p.get("exam_id"),roster)
     h=s.history
     advice=recommendation(h) if h else None
     required=proof(h) if h else []
