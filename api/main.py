@@ -102,3 +102,15 @@ def assess_paired(request: PairedRequest):
                        audit_directory="results/radiology/audit_v5")
     except (ValueError, TypeError, KeyError, AttributeError) as error:
         raise HTTPException(status_code=422, detail="Invalid synthetic case or claim contract") from error
+
+
+@app.post("/radiology/v6/assess")
+def assess_claim_evidence(request: PairedRequest):
+    """Synthetic claim-level verification with audited, local-only interpretation."""
+    from llm.research_providers import local_provider
+    from research.phase4c import consult
+    try:
+        return consult(request.case, request.proposal, request.claims, local_provider(),
+                       audit_directory="results/radiology/audit_v6")
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise HTTPException(status_code=422, detail="Invalid synthetic case or claim contract") from error
