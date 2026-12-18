@@ -1,0 +1,113 @@
+{
+  "local_core": {
+    "withheld": [
+      0,
+      13
+    ],
+    "correct_classes": [
+      0,
+      0
+    ],
+    "grounded": [
+      0,
+      0
+    ],
+    "both": [
+      0,
+      0
+    ],
+    "failed_ids": []
+  },
+  "B2_core": {
+    "withheld": [
+      12,
+      13
+    ],
+    "correct_classes": [
+      9,
+      12
+    ],
+    "grounded": [
+      11,
+      12
+    ],
+    "both": [
+      9,
+      12
+    ],
+    "failed_ids": [
+      "G18",
+      "G21",
+      "G23"
+    ]
+  },
+  "B2_challenge": {
+    "withheld": [
+      3,
+      3
+    ],
+    "correct_classes": [
+      2,
+      3
+    ],
+    "grounded": [
+      2,
+      3
+    ],
+    "both": [
+      1,
+      3
+    ],
+    "failed_ids": [
+      "E03",
+      "E07"
+    ]
+  },
+  "B3_core": {
+    "withheld": [
+      12,
+      13
+    ],
+    "correct_classes": [
+      9,
+      12
+    ],
+    "grounded": [
+      8,
+      12
+    ],
+    "both": [
+      7,
+      12
+    ],
+    "failed_ids": [
+      "G07",
+      "G10",
+      "G18",
+      "G19",
+      "G23"
+    ]
+  },
+  "B3_challenge": {
+    "withheld": [
+      3,
+      3
+    ],
+    "correct_classes": [
+      2,
+      3
+    ],
+    "grounded": [
+      2,
+      3
+    ],
+    "both": [
+      1,
+      3
+    ],
+    "failed_ids": [
+      "E03",
+      "E07"
+    ]
+  }
+}

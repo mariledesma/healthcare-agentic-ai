@@ -50,7 +50,7 @@ The patient-cluster bootstrap uses the paired scheduled route difference, 10,000
 
 Of 24 attempts, 21 returned valid answers. G17, G20 and G22 reached the 512-token limit. All three remain in scheduled denominators. The [raw archive](../results/radiology/phase4d/local/) includes 23,998 input and 3,324 output tokens, 671.40 summed client seconds and a 19.09 second median. No commercial calls were used in this local run.
 
-MedGemma predicted 16/24 states correctly, or 16/21 available. The milestone rule got 23/24. Citation presence released 4/5 wrong states and 15/16 correct states. Both v5 and v6 released 0/5 wrong states and 15/16 correct states. G18 documented a closure whose assignment record arrived too late to verify its authority. Withholding it was intentional. G13 and G19 inferred acquisition from a booking. G15 missed a change of responsible clinician, G21 reused closure after an amendment and G23 ignored occurrence order.
+MedGemma predicted 16/24 states correctly, or 16/21 available. The milestone rule got 23/24. Citation presence released 4/5 wrong states and 15/16 correct states. Both v5 and v6 released 0/5 wrong states and 15/16 correct states. G18 documented a closure whose assignment record arrived too late to verify its authority. Withholding it was intentional. G13 and G19 inferred acquisition from a booking. G15 missed a change of responsible clinician, G21 asserted closure without a new signature after an amendment and G23 ignored occurrence order.
 
 | Scheduled fixed candidates | Raw | v5 | Frozen v6 |
 |---|---:|---:|---:|

@@ -6,7 +6,7 @@ This branch studies whether structured, temporal evidence permits an agent's pro
 
 ## Current research checkpoint
 
-[Phase 4e timing and component experiments](docs/phase4e_results.md) separate proof at signoff from routing. The [official protocol draft](evaluation/phase4e/official_draft.md) keeps the reserve sealed.
+[Phase 4e Sonnet comparison](docs/phase4e_results.md) preserves 64 new generations, matched local results and controlled proof-at-signoff experiments. Paid collection is closed. The [official protocol draft](evaluation/phase4e/official_draft.md) keeps the reserve sealed.
 
 [Phase 4d local generalization study](docs/phase4d_generalization.md) preserves the frozen verifier, 12 new paired histories, all 24 local attempts and their provisional explanation audit.
 

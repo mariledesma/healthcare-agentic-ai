@@ -168,3 +168,29 @@ class OfflineEvidence(TestCase):
             first.write_text(json.dumps(altered))
             with self.assertRaises(Stop):
                 checked(root,plan()[1])
+
+
+class CommercialArchive(TestCase):
+    def test_exact_replay_without_inference(self):
+        from research.phase4e_review import review
+        from research.phase4e_state import study
+        from research.phase4e_cost import estimates
+        with patch("urllib.request.OpenerDirector.open",side_effect=AssertionError), \
+             patch("llm.research_providers.CommercialProvider.generate_json",side_effect=AssertionError):
+            archive=review()
+            self.assertEqual(len(archive["packet"]),85)
+            for field in ("patient_id","report_index","reference","answer_sha256"):
+                self.assertNotIn('"'+field+'"',json.dumps(archive["packet"]))
+            for name,values in archive.items():
+                self.assertEqual(values,read(ROOT/"review"/(name+".json")))
+            self.assertEqual(json.loads(json.dumps(study(True))),read(ROOT/"paired_state.json"))
+            costs=read(ROOT/"comparison.json")["spending"]["calls"]
+            data=[dict(r,input_tokens=r["input"],output_tokens=r["output"]) for r in costs]
+            self.assertEqual(estimates(data),read(ROOT/"observed_projection.json"))
+
+    def test_no_unsettled_or_repeated_charges(self):
+        n,spent=checked(ROOT,plan()[1])
+        self.assertEqual(n,64)
+        self.assertLessEqual(spent,64*RESERVE)
+        self.assertEqual(spent,2944300)
+        self.assertEqual(len(list((ROOT/"sonnet_responses").glob("*.json"))),64)
