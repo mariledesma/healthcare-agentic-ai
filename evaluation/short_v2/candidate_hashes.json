@@ -1,0 +1,33 @@
+{
+  "status": "draft",
+  "primary": 64,
+  "families": 8,
+  "patients": 32,
+  "blockers": [
+    "adjudication",
+    "index metadata",
+    "provider lock",
+    "budget",
+    "author signoff"
+  ],
+  "files": {
+    "research/short_v2.py": "3b88b646b0d3e71e994978cb6358f5a796c43ac9bc2ebc9e4ccc773db7dc2dc6",
+    "research/short_agent.py": "263581945e84a7801ec26f99df767c704ce0b6778dc4bac9bc2f742a8ba91fd5",
+    "research/short_parity.py": "f3753a42cbe974bcb72be84e800e5cd375b58b17a125f8a042d9e06c01a2b7a6",
+    "research/phase4f_design.py": "43e541b1caac2a40fabcbb01c86ce82eb8e4bc99869af6cd9145ba13ed9986ee",
+    "research/phase4f_proof.py": "282aceca97b28885ebd780d45353fd35a45838fb033876fe4b3125080aa8fd14",
+    "research/phase4g.py": "31bb1c2260b968ffa9221bb019480e42292600d81430669a736d9e7e330bd2f3",
+    "research/index_trial.py": "245f5dbfd3a7b1c394907367b0c7b7452ed1ae1946c94ca3a917189b029e87b5",
+    "research/short_statistics.py": "d8083da4b2d4c687573940558856730ac93767f5a92c7b7c670767c277054784",
+    "research/review_kit.py": "3852bb3a319218334899e5216aa7495a28f9e670df4d612d176022987edad395",
+    "research/short_agreement.py": "e4970c3f31d99456fce43d47a56f7da0bc4942f0ac43721f5c555939dab0d6a4",
+    "research/short_review.py": "0fe13143acc9bcb6aa9b715172cdbf753bbdb90459c5ef401a1887b89c176dec",
+    "research/radiology.py": "47ec24e50aebfc9f51ea44ddbfd07986d830c3452e8fb684ca49f7d3078f3c8f",
+    "evaluation/short_v2/design.json": "4b50e58a57f4b65c2816380803d6aebdd9fd8c7980bc14f97fe6420dbd536655",
+    "evaluation/short_v2/README.md": "42963889c41443ac179abfcf9180f6ba744d7e88b95aef084da0bc85ba4f14fc",
+    "docs/short_gate.md": "1e33c8a194a978896c6ceaa9eef47004d5b0830fed695ba0a80aa62c614df500",
+    "research/reader.html": "f58165d0c93613d6e70ec5e4e505edcf94ad792d1e6f39cc43fd4ad6d4f115f8",
+    "llm/sonnet_budget.py": "3aa9c5678af8bf5c748c3a0fa72402544e023b4622c12de0e57a1bb645bc8cd9",
+    "llm/pilot_transport.py": "fb79a6fbe20b56e14aba3da57f40879841e29977a2c6e1586bb0e4dd330252d7"
+  }
+}

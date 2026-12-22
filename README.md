@@ -119,3 +119,7 @@ Run `python -m research.phase4g` for frozen dependency replay and `python -m res
 ### Pre-freeze comparison
 
 [Acquisition benchmark and independent reviewer guide](evaluation/short_v2/README.md). Run `python -m unittest discover -s tests -p test_short_v2.py` for offline checks. The versioned draft is unscored.
+
+## Indexed development study and private review
+
+Read [the evidence and freeze checklist](docs/short_gate.md). Offline replay uses `python -m research.index_summary`. Verify the candidate inventory with `python -m research.preflight_short | diff - evaluation/short_v2/candidate_hashes.json`. The current roster is unscored. The private_review directory stays local.

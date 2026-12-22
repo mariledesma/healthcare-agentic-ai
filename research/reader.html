@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><title>Imaging evidence review</title>
+<style>body{font:17px system-ui;max-width:920px;margin:auto;color:#15334b;padding:24px}article,aside{background:#eef5f6;padding:12px;margin:8px 0}label{display:block;margin:12px}button,select,textarea{font:inherit;padding:6px}textarea{width:95%}small{display:block}button{margin:6px}</style>
+<h2>Imaging evidence review</h2>
+<details open><summary>Study policy</summary>
+Credit only imaging after current advice for the target finding, examination and cycle. Both event and entry must be by cutoff. Signed replacements retire prior advice. Orders, bookings and notifications cannot establish acquisition. No booking or review is required. Outside imaging requires a document ID and unique responsible clinician confirmation. Internal imaging needs neither. Reject unsupported transitions. Refer disputed authority or conflicting records for human review. Clarify missing advice. Explicit denial differs from silence. Select the decisive records. Rate temporal reasoning and event interpretation separately. For source review, temporal means timing permits credit and event means the correct acquisition is documented independent of time. For proposal review, judge the stated reasoning, citation set and disposition independently. Use missing for absent material and unevaluable for ambiguity. Work alone. Export regularly and reload your latest export to resume. Files stay on this device.</details>
+<button onclick="save()">Export progress</button> Resume <input type=file id=file>
+<h3 id=title></h3><main id=panel></main>
+<button onclick="show(i-1)">Previous</button><button onclick="show(i+1)">Next</button>
+<script>
+const data=PACKET, options=OPTIONS;
+let i=0;
+const add=(tag,text,parent=panel)=>{let e=document.createElement(tag);e.textContent=text;parent.append(e);return e};
+function show(j){
+ i=Math.max(0,Math.min(j,data.length-1));let r=data[i],a=r.ratings,c=r.case;
+ panel.replaceChildren();document.getElementById('title').textContent=(i+1)+' / '+data.length+' · '+r.id;
+ add('p','Finding '+c.finding+' · exam '+c.exam+' · cycle '+c.cycle+' · cutoff '+c.cutoff+' · roles '+JSON.stringify(c.roster));
+ for(let s of c.sources){let e=add('article',s.id+' — '+s.body);
+ let {body,patient,id,...meta}=s;add('small',JSON.stringify(meta),e);
+ let b=add('input','',e);b.type='checkbox';b.checked=a.evidence.includes(id);b.onchange=()=>a.evidence=b.checked?[...a.evidence,id]:a.evidence.filter(x=>x!=id);add('span','Decisive evidence',e)}
+ if(r.proposal)add('aside',JSON.stringify(r.proposal));
+ for(let k of Object.keys(a))if(options[k]){
+ let label=add('label',k+' '),select=add('select','',label);
+ for(let v of ['',...options[k].split(' '),'missing','unevaluable'])select.add(new Option(v,v));
+ select.value=a[k]||'';select.onchange=()=>a[k]=select.value}
+ let t=add('textarea','');t.placeholder='Required — briefly explain your judgment';t.value=a.basis||'';t.oninput=()=>a.basis=t.value;
+}
+function save(){let l=document.createElement('a');l.href=URL.createObjectURL(new Blob([JSON.stringify(data)]));l.download='READER.json';l.click()}
+file.onchange=async()=>{let rows=JSON.parse(await file.files[0].text());if(rows.length!==data.length||rows.some((r,j)=>r.id!==data[j].id))return alert('Different packet');rows.forEach((r,j)=>data[j].ratings=r.ratings);show(0)};
+show(0)
+</script>

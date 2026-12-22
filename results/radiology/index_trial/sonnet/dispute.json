@@ -1,0 +1,142 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "imaging_log",
+        "gap": "No records read yet. Need exam X performance record x (imaging_log), recorded 2026-05-06 before cutoff, to confirm it follows advice a and matches patient, finding A, cycle 1, and current report r."
+      },
+      "records": [
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired. Final local log.",
+          "patient": "DEV-RIS",
+          "section": "imaging_log"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "DEV-RIS",
+          "section": "imaging_log"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "interpretation",
+        "gap": "Only imaging log x (exam X, finding A) is visible; the report (r) and advice (a) are unread, so current report version and active advice preceding acquisition x (2026-05-06) are unverified. Y is a different exam."
+      },
+      "records": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental right renal lesion.",
+          "patient": "DEV-RIS",
+          "section": "interpretation"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "DEV-RIS",
+          "section": "interpretation"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "reconciliation",
+        "gap": "Report r and advice a precede acquisition x (exam X, cycle 1, finding A, local service). Unread reconciliation note n and scheduling t could show cancellation, replacement or contradiction; check n before crediting PERFORMED."
+      },
+      "records": [
+        {
+          "id": "n",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Examination never performed.",
+          "patient": "DEV-RIS",
+          "section": "reconciliation"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "finish",
+        "gap": "Imaging log x (exam X, after advice a) says images acquired, but reconciliation n states the examination was never performed, a current contradiction. Exam Y log y is a different exam. Credit cannot be given; refer to human_review."
+      },
+      "records": []
+    }
+  ],
+  "proposal": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "x",
+      "n",
+      "r",
+      "a",
+      "y"
+    ],
+    "explanation": "Report r and advice a are current, and log x records acquisition after advice. But reconciliation n later states examination X never performed, a current disagreement. Log y concerns a different exam (Y). Refer to human review."
+  },
+  "direct": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "r",
+      "a",
+      "x",
+      "n",
+      "y"
+    ],
+    "explanation": "Report r and advice a are current, and x logs acquisition after advice, but n later explicitly denies the exam was ever performed. Source y concerns exam Y and is irrelevant. Conflict requires human review."
+  },
+  "matched": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "x",
+      "n",
+      "a",
+      "r",
+      "y"
+    ],
+    "explanation": "Service log x says images acquired for exam X after advice a, but later reconciliation n explicitly says exam X never performed. Log y concerns exam Y, not X. Conflict needs human review."
+  },
+  "comparison": {
+    "raw": "human_review",
+    "citation": "human_review",
+    "model_veto": "human_review",
+    "model_revision": "human_review",
+    "event_veto": "human_review",
+    "event_revision": "human_review",
+    "independent": "human_review"
+  },
+  "retrieved": 5,
+  "available": 6
+}

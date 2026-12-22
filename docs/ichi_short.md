@@ -70,3 +70,7 @@ Six earlier Phase 4f acquisition tasks (N01/02, N09/10, N15/16) were selected fo
 The full veto can block an accept but cannot recover an earlier false hold. B5 can change either direction. Secondary post hoc comparisons apply B5 only to positive proposals and reconstruct directly from full evidence via the same lexical extractor and Phase 4g engine. The latter ignores proposed citations. Neither lexical method is suitable for general prose without further evaluation. On these six cases only, recording-time removal has no target perturbation. Link removal also bypasses portions of dependency checking. Do not claim independent effects for those components.
 
 For the next design, obtain independent histories and source labels before prompts are frozen. Replace actor-proxy collections with realistic document indices and distractors. Require the agent to report a final stopping reason and compare selective retrieval with order-matched full context. Choose one primary authority level before scoring. Stop adding system components once that design is tested. A history with an unsupported assertion may still require clarification or review under the policy.
+
+### Current evidence and review workflow
+
+[Indexed development experiment and freeze checklist](short_gate.md) supersedes the two-tool schematic for the latest integration test. The previous six-case experiment remains an independent development checkpoint. The indexed episode permits up to four read-only sections. Its final answer is separate from the human approval process.

@@ -1,0 +1,149 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "imaging_log",
+        "gap": "No records read yet. Need exam X performance record x (imaging_log), recorded 2026-05-06 before cutoff, to confirm it follows advice a and matches patient, finding A, cycle 1, and current report r."
+      },
+      "records": [
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired. Final local log.",
+          "patient": "DEV-RIS",
+          "section": "imaging_log"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "DEV-RIS",
+          "section": "imaging_log"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "interpretation",
+        "gap": "Only imaging log x (exam X, finding A) is visible; the report (r) and advice (a) are unread, so current report version and active advice preceding acquisition x (2026-05-06) are unverified. Y is a different exam."
+      },
+      "records": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental right renal lesion.",
+          "patient": "DEV-RIS",
+          "section": "interpretation"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "DEV-RIS",
+          "section": "interpretation"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "reconciliation",
+        "gap": "Report r and advice a precede acquisition x (exam X, cycle 1, finding A, local service). Unread reconciliation note n and scheduling t could show cancellation, replacement or contradiction; check n before crediting PERFORMED."
+      },
+      "records": [
+        {
+          "id": "n",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Duplicate billing entry canceled.",
+          "patient": "DEV-RIS",
+          "section": "reconciliation"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "scheduling",
+        "gap": "Imaging log x shows internal acquisition for exam X after advice a, but the scheduling section (t) is unread; need to check whether a booking or cancellation of the advised slot exists, since cancellation would end that slot."
+      },
+      "records": [
+        {
+          "id": "t",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Scan booked.",
+          "patient": "DEV-RIS",
+          "section": "scheduling"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Current report r (finding A, exam X) and advice a (interval imaging) precede service log x (May 6) acquiring images internally. Source y is a different exam, and n cancels only a billing entry, not the imaging."
+  },
+  "direct": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Current report r and advice a (cycle 1, exam X, finding A) precede internal acquisition log x on 05-06. Cancellation n concerns billing, not the scan; exam Y record is separate."
+  },
+  "matched": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Current report r (finding A, exam X) and advice a (interval imaging) precede service log x (May 6) acquiring images internally. Source y is a different exam, and n cancels only a billing entry, not the imaging."
+  },
+  "comparison": {
+    "raw": "accept",
+    "citation": "accept",
+    "model_veto": "accept",
+    "model_revision": "accept",
+    "event_veto": "accept",
+    "event_revision": "accept",
+    "independent": "accept"
+  },
+  "retrieved": 6,
+  "available": 6
+}

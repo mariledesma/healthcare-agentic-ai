@@ -1,0 +1,131 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "interpretation",
+        "gap": "conflict"
+      },
+      "records": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental right renal lesion.",
+          "patient": "DEV-RIS",
+          "section": "interpretation"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "DEV-RIS",
+          "section": "interpretation"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "reconciliation",
+        "gap": "conflict"
+      },
+      "records": [
+        {
+          "id": "n",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Duplicate billing entry canceled.",
+          "patient": "DEV-RIS",
+          "section": "reconciliation"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "scheduling",
+        "gap": "advice"
+      },
+      "records": [
+        {
+          "id": "t",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Scan booked.",
+          "patient": "DEV-RIS",
+          "section": "scheduling"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "finish",
+        "gap": "conflict"
+      },
+      "records": []
+    }
+  ],
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "n",
+      "t"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The scan was booked 't' and canceled 'n'. The target is PERFORMED."
+  },
+  "direct": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "t",
+      "x",
+      "n",
+      "y"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the imaging log 'x'. The advice 'a' is supported by the radiology report 'a'. The scheduling 't' is supported by the service log 't'. The imaging log 'y' is supported by the imaging log 'x'. The cancellation 'n' is supported by the reconciliation log 'n'. All these records are within the cutoff date and are necessary for the finding 'A' to be performed. The target is accepted."
+  },
+  "matched": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "n",
+      "t",
+      "x",
+      "y"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the imaging log 'x'. The scan was booked 't' and images acquired 'x', 'y'. The duplicate billing entry 'n' was canceled. The finding is performed, and the target is accepted."
+  },
+  "comparison": {
+    "raw": "accept",
+    "citation": "accept",
+    "model_veto": "accept",
+    "model_revision": "accept",
+    "event_veto": "clarify",
+    "event_revision": "accept",
+    "independent": "accept"
+  },
+  "retrieved": 4,
+  "available": 6
+}

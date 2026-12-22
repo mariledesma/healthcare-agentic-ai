@@ -146,3 +146,11 @@ Temporal veto minus citation accuracy was 0 and +50 points respectively. All thr
 From 50cfdc2, added 32 synthetic acquisition histories (eight shared families), 64 evidence states and 64 order reversals. [Review protocol](../evaluation/short_v2/README.md). The original draft remains separate. Two source forms and two practice forms prepared. No independent judgments yet. 245 software tests passed.
 
 Post hoc replay with research.short_parity.compare using the archived review as callback, without rerunning models or the revised prompt, reproduced exact routes on six development cases per model. MedGemma citation/model veto/event veto scored 3/6, 3/6 and 6/6. Sonnet scored 2/6 across all three. Unrestricted model revision scored 3/6 local and 5/6 Sonnet. Event reconstruction and independent rules scored 6/6 each. Three patient pairs only. No fresh inference costs. Do not freeze until source adjudication and provider integration checks.
+
+## December 22 · Indexed acquisition pilot at 6e9dd32
+
+[Study record and private review instructions](short_gate.md). One synthetic pair. Sonnet changed its final retrieval after observing a denial. All full-context controls and rules tied the agent. No added accuracy or cost advantage demonstrated. Twelve Sonnet generations cost $0.058094, leaving an estimated $3.853854 from the original $5. Zero unsettled reservations. No prospective or credentialed cases processed.
+
+The first local free-text planning response truncated. An exploratory MedGemma run using categorical gap options completed one of two episodes. Both stopped without retrieving the imaging log. In the unopposed case the agent accepted on four documents, misreading a billing cancellation as scan cancellation. The event veto sought clarification while independent and model reconsideration accepted. Treat this as a candidate unsupported justification until independent assessment. The disputed answer exhausted 512 tokens and downstream controls were unattempted. Preserve the failed raw response. Eleven sensitivity generations, 12,735 input and 1,021 output tokens. No comparative efficacy estimate.
+
+Private offline HTML, matching, adjudication, joint outcomes and history/family bootstrap implemented. 249 software tests passed. Candidate inventory is explicitly provisional. No reviewer decisions collected.
