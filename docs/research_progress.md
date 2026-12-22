@@ -109,3 +109,7 @@ python3 -c 'from research.replay_relations import replay_relations; print(replay
 ```
 
 Use a fresh output path for each replication. The archived first relation study is at commit `3b051f3`. The active gap policy differs. Original outcomes, raw responses and labels remain in the repository.
+
+## December 21, 2026 · External evidence staging
+
+[Protocol and data dictionary](physionet.md). Added local report screening, scoped amendment adjudication and RadNLI scoring. All 232 software tests passed including five new fixture tests. No credentialed data or new paid calls. External validity, actual coverage and benchmark performance remain open.

@@ -243,3 +243,10 @@ results/radiology/audit_v6/
 **/restricted/
 **/private_data/
 results/radiology/*/collection.lock
+**/radnli*.jsonl
+**/*.predictions.jsonl
+**/*.csv.gz
+**/history.json
+**/subjects.txt
+**/*.prepare.json
+**/*.score.json

@@ -103,3 +103,7 @@ Read [migration and scope](docs/radiology_transition.md) for preservation detail
 Archive branch: `archive/discharge-before-radiology-2026-12-15`, commit `b9977cd`. This preserves the prior implementation, UI, datasets, experiments, annotation tools and documentation. The current branch removes their discharge-specific implementations rather than relabeling old results as radiology findings.
 
 To inspect without switching branches: `git show archive/discharge-before-radiology-2026-12-15:README.md`.
+
+## External evidence
+
+[PhysioNet access, mapping and offline commands](docs/physionet.md) cover the synthetic-tested local adapter. Run `python -m unittest discover -s tests -p test_clinical_local.py` for fixture tests. Keep all real data outside Git and Codex.
