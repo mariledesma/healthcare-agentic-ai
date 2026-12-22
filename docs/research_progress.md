@@ -113,3 +113,11 @@ Use a fresh output path for each replication. The archived first relation study 
 ## December 21, 2026 · External evidence staging
 
 [Protocol and data dictionary](physionet.md). Added local report screening, scoped amendment adjudication and RadNLI scoring. All 232 software tests passed including five new fixture tests. No credentialed data or new paid calls. External validity, actual coverage and benchmark performance remain open.
+
+## December 21, 2026 · Phase 4g
+
+Starting at faf91fd, added a separate dependency guard on supported proofs. Active advice disputes by acquisition or acknowledgment, denials by the assigned actor during the relevant tenure and simultaneous distinct authorized owners trigger review. Currently scoped to the frozen single-obligation representation. This guard cannot recover omitted events or resolve selective amendments. Use research.phase4g.decision directly for new research. Frozen snapshots and live endpoints still use their respective prior logic.
+
+Post hoc regression on supplied events improved from 11/14 to 14/14 binary outcomes with 7/7 positive controls retained. All three previously missed disputes went to review. Replaying 36 lexical and 36 saved Sonnet extractions changed zero verdicts. These targeted repairs require independent validation.
+
+The local MedGemma smoke run on three invented pairs produced 2/3 correct, macro F1 0.556, neutral classified as contradiction 1/1, unsupported accepted 0/2, supported rejected 0/1. Synthetic smoke files are temporary. No external benchmark scores yet. 235 software tests passed. No paid calls.

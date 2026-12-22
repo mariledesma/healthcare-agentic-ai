@@ -37,14 +37,14 @@ Place only authorized files directly in R. For A obtain radnli_dev_v1.jsonl and 
 
 ```sh
 python3 -m research.clinical_local "$R" prepare --authorized-local --split dev
-# Independently generate dev.predictions.jsonl from dev.prepare.json on approved local infrastructure.
+python3 -m research.radnli_local "$R" --authorized-local --split dev
 python3 -m research.clinical_local "$R" score --authorized-local --split dev
 python3 -m research.clinical_local "$R" history --authorized-local --cutoff "${CUTOFF:?set YYYY-MM-DD HH:MM:SS}"
 ```
 
 ### A · RQ1 and model-specific semantic errors
 
-Prepared JSON arrays contain pair_id, premise and hypothesis only. Each prediction line must contain pair_id, split and prediction. Use entailment, contradiction or neutral for supported, explicitly opposed or undetermined respectively. The latter approximates insufficient evidence. Multi-source conflict and supersession require separate tests. Freeze the local inference prompt, version, decoding and verification rule on dev before replacing dev with test in both commands. A local prediction generator and independent semantic verifier comparison remain pending. Use matched predictions and a separate run directory per system.
+Prepared JSON arrays contain pair_id, premise and hypothesis only. Each prediction line must contain pair_id, split and prediction. Use entailment, contradiction or neutral for supported, explicitly opposed or undetermined respectively. The latter approximates insufficient evidence. Multi-source conflict and supersession require separate tests. Freeze the local inference prompt, version, decoding and verification rule on dev before replacing dev with test in both commands. The generator is implemented. An independent semantic verifier comparison remains pending. Use matched predictions and a separate run directory per system.
 
 Accuracy uses all gold pairs. Rows are gold and columns predicted. Missing and invalid predictions count against recall. Precision uses predictions per class, recall uses gold per class, F1 uses twice correct divided by gold plus predicted. Macro F1 averages three classes when present. Neutral-to-contradiction uses all neutral pairs. False release uses all non-entailments. False rejection counts explicit negative or neutral predictions among entailments. Report invalid outputs separately. Group reversed sentence pairs for uncertainty.
 
@@ -75,3 +75,7 @@ The loader streams gzip and retains selected notes in memory. It stores candidat
 Keep frozen synthetic Claude and MedGemma comparisons, replay and independent evaluation separate. The [Phase 4f results](phase4f_checkpoint.md) show route gains but zero incremental unsupported-release reduction on this sample. Test disputed prerequisites and tied ownership next.
 
 [Parkland](https://pubmed.ncbi.nlm.nih.gov/42418605/) overlaps on recommendation detection. [Eminovic et al.](https://arxiv.org/abs/2611.11541) already address verification, chronology and follow-up states. [FHIR workflow](https://hl7.org/fhir/R4/workflow.html) separates requests, tasks and events. [Provenance](https://hl7.org/fhir/R4/provenance.html) and [TEO](https://pmc.ncbi.nlm.nih.gov/articles/PMC7647306/) cover provenance and temporal relations. RadGraph2 and CEKG further narrow representation claims. Test whether finding-specific evidence available at signoff, scoped amendment effects and dependency conflicts change permissible transitions. Score observable justification independently of routing. This is a proposed empirical extension with novelty and clinical utility still open.
+
+### Local inference controls
+
+Use a dedicated offline Ollama instance with cloud features disabled and approved private logging and storage. Verify medgemma1.5:4b is installed locally with digest prefix 433252621ab1. The adapter uses fixed numeric loopback, no proxy, no automatic pulls and one attempt per pair. Network isolation and daemon configuration require operator verification. Inputs over 3000 serialized bytes stop the run. Preserve partial runs privately. Use a fresh private folder for repetitions. Keep inference metadata and raw predictions restricted. Verify scheduled counts against scored counts. Only after protocol freeze add --frozen-test to the inference command for split test. Never use test results for tuning.

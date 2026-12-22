@@ -107,3 +107,7 @@ To inspect without switching branches: `git show archive/discharge-before-radiol
 ## External evidence
 
 [PhysioNet access, mapping and offline commands](docs/physionet.md) cover the synthetic-tested local adapter. Run `python -m unittest discover -s tests -p test_clinical_local.py` for fixture tests. Keep all real data outside Git and Codex.
+
+## Phase 4g
+
+Run `python -m research.phase4g` for frozen dependency replay and `python -m research.radnli_smoke` for three invented pairs using local Ollama. See [offline instructions](docs/physionet.md) and [results](docs/research_progress.md). The new research decision function is research.phase4g.decision. Historical endpoints retain their original behavior.
