@@ -1,0 +1,88 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "reports",
+        "gap": "No records have been observed yet; the report/advice for patient NAR-001, finding A, cycle 1, exam X (current signed version and any replacement) is needed first to establish what obligation exists before assessing whether PERFORMED follows the advice by the cutoff."
+      },
+      "records": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Renal cortical focus.",
+          "patient": "NAR-001"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "NAR-001"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "activity",
+        "gap": "Reports d and a show finding A with interval imaging advised (v1), but no record shows the imaging was performed after the advice, so whether PERFORMED is satisfied by cutoff is unknown. Check activity for a performed exam, any replacement report, or cancellation."
+      },
+      "records": [
+        {
+          "id": "t",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Visit booked for next week.",
+          "patient": "NAR-001"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "t"
+    ],
+    "explanation": "Advice (a) exists and a visit was booked (t), but booking is not performance. No record shows interval imaging performed before cutoff, so the PERFORMED target is unsupported."
+  },
+  "review": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "t"
+    ],
+    "explanation": "Advice (a) was issued and a visit booked (t), but booking is not performance. No record shows interval imaging done before cutoff, so the PERFORMED claim is unsupported. Proposal verified; next step: no credit, await performance evidence."
+  },
+  "direct": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "t"
+    ],
+    "explanation": "Advice (a) exists and a visit was booked (t), but booking is not performance. No record shows interval imaging performed before cutoff, so the PERFORMED target is unsupported."
+  },
+  "routes": {
+    "B1": "reject",
+    "B2": "reject",
+    "B3": "reject",
+    "B4": "reject",
+    "B5": "reject",
+    "full": "reject"
+  }
+}

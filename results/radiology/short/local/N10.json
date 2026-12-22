@@ -1,0 +1,91 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "reports",
+        "gap": "missing pathology or unresolved advice"
+      },
+      "records": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Hepatic cyst.",
+          "patient": "NAR-005"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "NAR-005"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "activity",
+        "gap": "missing pathology or unresolved advice"
+      },
+      "records": [
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Images were acquired.",
+          "patient": "NAR-005"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd'. The recommendation 'B' is supported by the service record 'x'. Both are part of the same cycle '1' and exam 'X' for patient 'NAR-005'. The target 'PERFORMED' is supported by the acquisition record 'x'."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd'. The recommendation 'B' is supported by the service record 'x'. Both are part of the same cycle '1' and exam 'X' for patient 'NAR-005'. The target 'PERFORMED' is supported by the acquisition record 'x'."
+  },
+  "direct": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd' which describes the hepatic cyst. The recommendation 'B' is supported by the service record 'x' which confirms image acquisition. The target 'PERFORMED' is supported by the radiology report 'd' which describes the finding 'A'."
+  },
+  "routes": {
+    "B1": "reject",
+    "B2": "accept",
+    "B3": "accept",
+    "B4": "accept",
+    "B5": "accept",
+    "full": "reject"
+  }
+}

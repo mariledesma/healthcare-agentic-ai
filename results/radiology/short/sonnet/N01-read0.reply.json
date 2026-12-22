@@ -1,0 +1,36 @@
+{
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011CiGEZLRnfE6fN5XkFAFEz",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"tool\":\"reports\",\"gap\":\"No records have been observed yet; the report/advice for patient NAR-001, finding A, cycle 1, exam X (current signed version and any replacement) is needed first to establish what obligation exists before assessing whether PERFORMED follows the advice by the cutoff.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 970,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 99,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "seconds": 4.71674510500452
+}

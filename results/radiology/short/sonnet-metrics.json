@@ -1,0 +1,143 @@
+{
+  "n": 6,
+  "calls": 24,
+  "reused": 6,
+  "input": 32170,
+  "output": 2606,
+  "seconds": 77.62755677697714,
+  "tools": 12,
+  "metrics": {
+    "B1": {
+      "correct": 6,
+      "retained": 3,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 0,
+      "full_minus_arm": [
+        -0.6666666666666666,
+        -1.0,
+        -0.5
+      ]
+    },
+    "B2": {
+      "correct": 4,
+      "retained": 1,
+      "unsupported": 0,
+      "review": 1,
+      "clarify": 1,
+      "full_minus_arm": [
+        -0.3333333333333333,
+        -1.0,
+        0.0
+      ]
+    },
+    "B3": {
+      "correct": 2,
+      "retained": 0,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 2,
+      "full_minus_arm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "B4": {
+      "correct": 2,
+      "retained": 0,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 2,
+      "full_minus_arm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "B5": {
+      "correct": 5,
+      "retained": 3,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 1,
+      "full_minus_arm": [
+        -0.5,
+        -0.5,
+        -0.5
+      ]
+    },
+    "full": {
+      "correct": 2,
+      "retained": 0,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 2,
+      "full_minus_arm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "reconstruct": {
+      "correct": 6,
+      "retained": 3,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 0,
+      "full_minus_arm": [
+        -0.6666666666666666,
+        -1.0,
+        -0.5
+      ]
+    },
+    "B5_veto": {
+      "correct": 2,
+      "retained": 0,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 2,
+      "full_minus_arm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "recording": {
+      "correct": 2,
+      "retained": 0,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 2,
+      "full_minus_arm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "finding": {
+      "correct": 2,
+      "retained": 0,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 2,
+      "full_minus_arm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "transition": {
+      "correct": 2,
+      "retained": 0,
+      "unsupported": 0,
+      "review": 0,
+      "clarify": 2,
+      "full_minus_arm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

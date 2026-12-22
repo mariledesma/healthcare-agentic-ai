@@ -121,3 +121,22 @@ Starting at faf91fd, added a separate dependency guard on supported proofs. Acti
 Post hoc regression on supplied events improved from 11/14 to 14/14 binary outcomes with 7/7 positive controls retained. All three previously missed disputes went to review. Replaying 36 lexical and 36 saved Sonnet extractions changed zero verdicts. These targeted repairs require independent validation.
 
 The local MedGemma smoke run on three invented pairs produced 2/3 correct, macro F1 0.556, neutral classified as contradiction 1/1, unsupported accepted 0/2, supported rejected 0/1. Synthetic smoke files are temporary. No external benchmark scores yet. 235 software tests passed. No paid calls.
+
+## December 21, 2026 · Systems short-paper development pilot
+
+From 47e3316. [Methods and schedule](ichi_short.md). Six supplied acquisition targets from three synthetic histories per model. All proposed dispositions and justifications generated. Each entry is exact routes / unsupported released / valid retained, denominators 6 / 3 / 3.
+
+| Method | Sonnet 5.5 | MedGemma 1.5 4B |
+|---|---|---|
+| Independent acquisition rules |6 / 0 / 3|6 / 0 / 3|
+| Direct |4 / 0 / 1|3 / 3 / 3|
+| Agent |2 / 0 / 0|3 / 3 / 3|
+| Citation existence |2 / 0 / 0|3 / 3 / 3|
+| Independent model reconsideration |5 / 0 / 3|3 / 3 / 3|
+| Model veto only |2 / 0 / 0|3 / 3 / 3|
+| Temporal event veto |2 / 0 / 0|6 / 0 / 3|
+| Post hoc lexical reconstruction |6 / 0 / 3|6 / 0 / 3|
+
+Temporal veto minus citation accuracy was 0 and +50 points respectively. All three pairs had identical within-model differences, yielding degenerate bootstrap intervals [0,0] and [50,50] points. These cannot characterize population uncertainty. Sonnet referred none, clarified twice and rejected two valid claims. MedGemma accepted bookings, a different finding and pre-advice acquisition. Removing finding or transition checks each lost one local decision. No late-record intervention here. No closure claims. Both agents used both tools every time. Sonnet selected activity first four times, MedGemma always reports first. No selective retrieval advantage demonstrated. N09 Sonnet invented an ordering constraint corrected by independent review. Await blinded adjudication before scoring justification.
+
+24 paid generations, six reused slots, 32170 input and 2606 output tokens, $0.090400, 77.63 summed successful client seconds. Local 30 generations, 21371 input and 1862 output tokens, 563.29 seconds. Ledger estimate $3.911948 remaining. 240 software tests passed. Masked packet generation checked for 12 items. No human ratings. Reproduce via python -m research.short_results.

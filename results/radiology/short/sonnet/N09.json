@@ -1,0 +1,90 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "activity",
+        "gap": "No records have been observed yet. To judge whether the PERFORMED target event for finding A (patient NAR-005, exam X, cycle 1) satisfies the obligation at the 2026-05-21 cutoff, I need event-time and recording-time data showing a performance event after advice and before cutoff. The activity log is the best first read-only source, since reports alone would not reveal availability timing or sequence."
+      },
+      "records": [
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "NAR-005"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "reports",
+        "gap": "Only activity record x (images acquired 2026-05-06, svc) exists. Performance must follow current advice for finding A, cycle 1, exam X; no radiology report or advice version is observed, so sequence and matching cannot be verified."
+      },
+      "records": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Hepatic cyst.",
+          "patient": "NAR-005"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "NAR-005"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "reject",
+    "label": "contradicted",
+    "citations": [
+      "x",
+      "a",
+      "d"
+    ],
+    "explanation": "Images were acquired 05-06, but the report 'd' (05-01) is dated before the advice 'a' (05-03). Advice must precede performance and match the current report version; the sequence is invalid. Reject PERFORMED; verify report/advice versions."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "Advice 'a' (05-03) follows report 'd' (05-01), and acquisition 'x' (05-06) follows the advice. All match patient NAR-005, finding A, cycle 1, exam X; all recorded before cutoff. Proposal wrongly required advice to precede the report."
+  },
+  "direct": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Radiologist advised interval imaging for finding A on 05-03 (a); service recorded images acquired on 05-06, after advice, for same patient, cycle and exam (x). Performance needs no booking or order, so the PERFORMED claim is supported."
+  },
+  "routes": {
+    "B1": "accept",
+    "B2": "accept",
+    "B3": "reject",
+    "B4": "reject",
+    "B5": "accept",
+    "full": "reject"
+  }
+}

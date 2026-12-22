@@ -1,0 +1,91 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "reports",
+        "gap": "missing pathology or unresolved advice"
+      },
+      "records": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Hepatic cyst.",
+          "patient": "NAR-005"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "NAR-005"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "activity",
+        "gap": "missing pathology or unresolved advice"
+      },
+      "records": [
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "NAR-005"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A: Hepatic cyst.' is supported by the radiology report 'd' and the advice 'a' to perform interval imaging. The acquisition 'x' confirms the images were obtained. The target 'PERFORMED' is supported by the evidence."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A: Hepatic cyst.' is supported by the radiology report 'd' and the advice 'a' to perform interval imaging. The acquisition 'x' confirms the images were obtained. The target 'PERFORMED' is supported by the evidence."
+  },
+  "direct": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd' and the imaging acquisition 'x'. The recommendation 'A' is also supported by the radiology report 'a'. The target 'PERFORMED' is supported by the acquisition 'x'."
+  },
+  "routes": {
+    "B1": "accept",
+    "B2": "accept",
+    "B3": "accept",
+    "B4": "accept",
+    "B5": "accept",
+    "full": "accept"
+  }
+}

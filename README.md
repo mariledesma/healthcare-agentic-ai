@@ -111,3 +111,7 @@ To inspect without switching branches: `git show archive/discharge-before-radiol
 ## Phase 4g
 
 Run `python -m research.phase4g` for frozen dependency replay and `python -m research.radnli_smoke` for three invented pairs using local Ollama. See [offline instructions](docs/physionet.md) and [results](docs/research_progress.md). The new research decision function is research.phase4g.decision. Historical endpoints retain their original behavior.
+
+## IEEE ICHI 2027 Systems short paper
+
+[Focused question, event contract, agent diagram, annotation and schedule](docs/ichi_short.md). Use `python -m research.short_results` to reproduce the paired pilot from saved responses. The draft benchmark is unscored. The prior Phase 4f archive remains separate. Never run commercial collection on external data.

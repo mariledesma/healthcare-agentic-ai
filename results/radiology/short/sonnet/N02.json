@@ -1,0 +1,89 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "reports",
+        "gap": "No records have been observed yet; the report/advice for patient NAR-001, finding A, cycle 1, exam X (current signed version and any replacement) is needed first to establish what obligation exists before assessing whether PERFORMED follows the advice by the cutoff."
+      },
+      "records": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Renal cortical focus.",
+          "patient": "NAR-001"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "NAR-001"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "activity",
+        "gap": "Reports d and a show finding A with interval imaging advised (v1), but no record shows the imaging was performed after the advice, so whether PERFORMED is satisfied by cutoff is unknown. Check activity for a performed exam, any replacement report, or cancellation."
+      },
+      "records": [
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "NAR-001"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Advice 'a' precedes performance 'x', but 'x' lacks exam/report-version linkage and owner confirmation with a document ID for external acquisition. Cannot confirm acquisition satisfies advised imaging; request clarification."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "Radiologist advice 'a' (05-03) for finding A precedes service-recorded acquisition 'x' (05-06); same patient, cycle 1, exam X. Performance needs no booking or order, and nothing suggests external acquisition. Proposal's clarify is unnecessary.}"
+  },
+  "direct": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Advice 'a' precedes performance 'x', but 'x' lacks exam/report-version linkage and owner confirmation with a document ID for external acquisition. Cannot confirm acquisition satisfies advised imaging; request clarification."
+  },
+  "routes": {
+    "B1": "accept",
+    "B2": "clarify",
+    "B3": "clarify",
+    "B4": "clarify",
+    "B5": "accept",
+    "full": "clarify"
+  }
+}

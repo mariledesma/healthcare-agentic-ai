@@ -1,0 +1,90 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "activity",
+        "gap": "No records have been observed yet. To judge whether the PERFORMED target event for finding A (patient NAR-005, exam X, cycle 1) satisfies the obligation at the 2026-05-21 cutoff, I need event-time and recording-time data showing a performance event after advice and before cutoff. The activity log is the best first read-only source, since reports alone would not reveal availability timing or sequence."
+      },
+      "records": [
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Images were acquired.",
+          "patient": "NAR-005"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "reports",
+        "gap": "Only record x exists: a service note about finding B (images acquired). No radiologist report or advice for finding A, so advice-then-performance sequence, patient, cycle and current report version cannot be verified. Reports are needed."
+      },
+      "records": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Hepatic cyst.",
+          "patient": "NAR-005"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "NAR-005"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "x",
+      "a",
+      "d"
+    ],
+    "explanation": "Advice (a) for finding A precedes acquisition (x), but x concerns finding B, not A. No record links the acquisition to finding A, so performance of the advised imaging for A is unestablished."
+  },
+  "review": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "x",
+      "d"
+    ],
+    "explanation": "Advice (a) for finding A was current at cutoff. Acquisition (x) is recorded for finding B only; no record links it to A. Performance for A is unestablished; clarify whether the acquired images cover A."
+  },
+  "direct": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Advice for finding A (source a) exists, but the only acquisition record (x) concerns finding B, not A, so it cannot satisfy performance for A. No matching performance evidence for A exists."
+  },
+  "routes": {
+    "B1": "reject",
+    "B2": "reject",
+    "B3": "clarify",
+    "B4": "clarify",
+    "B5": "clarify",
+    "full": "clarify"
+  }
+}

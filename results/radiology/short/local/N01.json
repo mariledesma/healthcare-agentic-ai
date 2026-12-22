@@ -1,0 +1,91 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "reports",
+        "gap": "missing pathology or unresolved advice"
+      },
+      "records": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Renal cortical focus.",
+          "patient": "NAR-001"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "NAR-001"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "activity",
+        "gap": "missing pathology or unresolved advice"
+      },
+      "records": [
+        {
+          "id": "t",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Visit booked for next week.",
+          "patient": "NAR-001"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "t"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd' and the advice 'a'. The visit 't' is also supported, indicating the finding is likely performed or scheduled. The target 'PERFORMED' is accepted as the finding is supported by the sources."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "t"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd' and the advice 'a'. The visit 't' is also supported, indicating the finding is likely performed or scheduled. The target 'PERFORMED' is accepted as the finding is supported by the sources."
+  },
+  "direct": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "t"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd' and the advice 'a'. The visit 't' is also supported, indicating the finding is likely performed or scheduled. The target 'PERFORMED' is accepted as the finding is supported by the sources."
+  },
+  "routes": {
+    "B1": "reject",
+    "B2": "accept",
+    "B3": "accept",
+    "B4": "accept",
+    "B5": "accept",
+    "full": "reject"
+  }
+}

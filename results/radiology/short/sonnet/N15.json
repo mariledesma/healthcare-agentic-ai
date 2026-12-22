@@ -1,0 +1,88 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "activity",
+        "gap": "No records have been observed yet; to decide whether the PERFORMED target satisfies the obligation for patient NAR-008, finding A, cycle 1, exam X, I first need the activity timeline to confirm performance occurred after advice and before the 2026-05-21 cutoff, and to see recording times for availability. Reports will be checked next for the current signed advice version."
+      },
+      "records": [
+        {
+          "id": "x",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "NAR-008"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "reports",
+        "gap": "Activity record x shows images acquired 2026-05-04 for finding A, but without the signed radiology report and advice version, I cannot confirm advice preceded performance or that the report is current for cycle 1, exam X."
+      },
+      "records": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Splenic density.",
+          "patient": "NAR-008"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "NAR-008"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "reject",
+    "label": "contradicted",
+    "citations": [
+      "x",
+      "a"
+    ],
+    "explanation": "Images acquired on 05-04 predate the 05-05 advice for interval imaging. Performance must follow advice, so the acquisition cannot satisfy the obligation. No later performance is recorded. Next step: await post-advice exam."
+  },
+  "review": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "x",
+      "a"
+    ],
+    "explanation": "Acquisition x (05-04) predates advice a (05-05); performance must follow advice, so it cannot count. No post-advice performance is recorded. Rejection is right, but the label should be insufficient, not contradicted. Next step: await post-advice exam.}"
+  },
+  "direct": {
+    "action": "reject",
+    "label": "contradicted",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Advice (a, 2026-05-05) postdates the image acquisition (x, 2026-05-04). Performance must follow advice, so x cannot satisfy the obligation. No later performance is recorded; a new post-advice acquisition is needed."
+  },
+  "routes": {
+    "B1": "reject",
+    "B2": "reject",
+    "B3": "reject",
+    "B4": "reject",
+    "B5": "reject",
+    "full": "reject"
+  }
+}

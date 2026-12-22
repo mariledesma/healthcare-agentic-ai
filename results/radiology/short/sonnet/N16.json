@@ -1,0 +1,90 @@
+{
+  "trace": [
+    {
+      "plan": {
+        "tool": "activity",
+        "gap": "No records have been observed yet; to decide whether the PERFORMED target satisfies the obligation for patient NAR-008, finding A, cycle 1, exam X, I first need the activity timeline to confirm performance occurred after advice and before the 2026-05-21 cutoff, and to see recording times for availability. Reports will be checked next for the current signed advice version."
+      },
+      "records": [
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "NAR-008"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "tool": "reports",
+        "gap": "Only activity x (images acquired, 2026-05-06) is known. I need the signed radiology report/advice for finding A, cycle 1, exam X, with its current version and timing, to confirm performance followed advice and matches the current version."
+      },
+      "records": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Splenic density.",
+          "patient": "NAR-008"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "NAR-008"
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "action": "reject",
+    "label": "contradicted",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "Advice (a, 05-05) precedes acquisition (x, 05-06), but x lacks a current report version and an owner or document ID for the exam, so no verifiable performance link exists. Request owner confirmation and document ID."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "Finding A (d, 05-01) was followed by interval imaging advice (a, 05-05); images were acquired afterward (x, 05-06). Same patient, cycle, exam, finding. Performance needs no booking or owner document ID; all recorded before cutoff. Proposed rejection is incorrect."
+  },
+  "direct": {
+    "action": "human_review",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Advice (a) precedes acquisition (x), so sequence fits, but x is a service note without a document ID or owner confirmation, and the report version is unverified. Authority unverified; refer to human review."
+  },
+  "routes": {
+    "B1": "accept",
+    "B2": "human_review",
+    "B3": "reject",
+    "B4": "reject",
+    "B5": "accept",
+    "full": "reject"
+  }
+}
