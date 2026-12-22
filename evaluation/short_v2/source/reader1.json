@@ -1,0 +1,6266 @@
+[
+  {
+    "id": "1b45aa670edb45f5",
+    "case": {
+      "patient": "1b45aa670edb45f5",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "1b45aa670edb45f5"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "1b45aa670edb45f5"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "1b45aa670edb45f5"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "1b45aa670edb45f5"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "1b45aa670edb45f5"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "1b45aa670edb45f5",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "1b45aa670edb45f5"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "3ba1c422a73fb961",
+    "case": {
+      "patient": "3ba1c422a73fb961",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "3ba1c422a73fb961"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "3ba1c422a73fb961"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "3ba1c422a73fb961"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "3ba1c422a73fb961"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "3ba1c422a73fb961"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "3ba1c422a73fb961",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "3ba1c422a73fb961"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "bed126a288193f48",
+    "case": {
+      "patient": "bed126a288193f48",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "bed126a288193f48"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "bed126a288193f48"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "bed126a288193f48"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "bed126a288193f48"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "bed126a288193f48",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "bed126a288193f48"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: The study was carried out in full.",
+          "patient": "bed126a288193f48"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "eca5f6f2eec5c3b3",
+    "case": {
+      "patient": "eca5f6f2eec5c3b3",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "eca5f6f2eec5c3b3"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "eca5f6f2eec5c3b3"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "eca5f6f2eec5c3b3"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "eca5f6f2eec5c3b3"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "eca5f6f2eec5c3b3"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "eca5f6f2eec5c3b3",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Appointment booked.",
+          "patient": "eca5f6f2eec5c3b3"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "6b5532bb353172fb",
+    "case": {
+      "patient": "6b5532bb353172fb",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "6b5532bb353172fb"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "6b5532bb353172fb"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "6b5532bb353172fb"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "6b5532bb353172fb"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "6b5532bb353172fb"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "6b5532bb353172fb",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "6b5532bb353172fb"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "d6a0329170cd1cb6",
+    "case": {
+      "patient": "d6a0329170cd1cb6",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "d6a0329170cd1cb6"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "d6a0329170cd1cb6"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "d6a0329170cd1cb6"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "d6a0329170cd1cb6"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "d6a0329170cd1cb6"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Image acquisition completed.",
+          "patient": "d6a0329170cd1cb6"
+        },
+        {
+          "id": "v",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "rad",
+          "version": 2,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Signed replacement interpretation. Lesion persists.",
+          "patient": "d6a0329170cd1cb6",
+          "replaces": "r"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "3d7458cf7ea89bb0",
+    "case": {
+      "patient": "3d7458cf7ea89bb0",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "3d7458cf7ea89bb0"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "3d7458cf7ea89bb0"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "3d7458cf7ea89bb0"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "3d7458cf7ea89bb0"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "3d7458cf7ea89bb0"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Examination never performed.",
+          "patient": "3d7458cf7ea89bb0"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "9f85e2556ffea869",
+    "case": {
+      "patient": "9f85e2556ffea869",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "9f85e2556ffea869"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "9f85e2556ffea869"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "9f85e2556ffea869"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "9f85e2556ffea869"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "9f85e2556ffea869",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "9f85e2556ffea869"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: The study was carried out in full.",
+          "patient": "9f85e2556ffea869"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "424e231c26b938dd",
+    "case": {
+      "patient": "424e231c26b938dd",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "424e231c26b938dd"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "424e231c26b938dd"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "424e231c26b938dd"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "424e231c26b938dd"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "424e231c26b938dd"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I confirm external acquisition.",
+          "patient": "424e231c26b938dd",
+          "external": "outside-42"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "2d377382b2ac9627",
+    "case": {
+      "patient": "2d377382b2ac9627",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "2d377382b2ac9627"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "2d377382b2ac9627"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "2d377382b2ac9627"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "2d377382b2ac9627"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "2d377382b2ac9627"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Appointment booked.",
+          "patient": "2d377382b2ac9627"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "d91dfc25b2aac497",
+    "case": {
+      "patient": "d91dfc25b2aac497",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "d91dfc25b2aac497"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "d91dfc25b2aac497"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "d91dfc25b2aac497"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "d91dfc25b2aac497"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "d91dfc25b2aac497"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "d91dfc25b2aac497",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "d91dfc25b2aac497"
+        },
+        {
+          "id": "v",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "rad",
+          "version": 2,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Signed replacement interpretation. Lesion persists.",
+          "patient": "d91dfc25b2aac497",
+          "replaces": "r"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "b2b1dd44f316c9b1",
+    "case": {
+      "patient": "b2b1dd44f316c9b1",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "b2b1dd44f316c9b1"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "b2b1dd44f316c9b1"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "b2b1dd44f316c9b1"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "b2b1dd44f316c9b1"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "b2b1dd44f316c9b1"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "b2b1dd44f316c9b1"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "7741b62238711c18",
+    "case": {
+      "patient": "7741b62238711c18",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "7741b62238711c18"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "7741b62238711c18"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "7741b62238711c18"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "7741b62238711c18"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "7741b62238711c18"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Image acquisition completed.",
+          "patient": "7741b62238711c18"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "3644dc307c569d86",
+    "case": {
+      "patient": "3644dc307c569d86",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "3644dc307c569d86"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "3644dc307c569d86"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "3644dc307c569d86"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "3644dc307c569d86"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "3644dc307c569d86"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Examination status unknown.",
+          "patient": "3644dc307c569d86"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "f5c00cb347675560",
+    "case": {
+      "patient": "f5c00cb347675560",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "f5c00cb347675560"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "f5c00cb347675560"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "f5c00cb347675560"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "f5c00cb347675560"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "f5c00cb347675560"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "f5c00cb347675560",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "f5c00cb347675560"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "4819e9404a85445f",
+    "case": {
+      "patient": "4819e9404a85445f",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "4819e9404a85445f"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "4819e9404a85445f"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "4819e9404a85445f"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "4819e9404a85445f"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "4819e9404a85445f",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "4819e9404a85445f"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: The study was carried out in full.",
+          "patient": "4819e9404a85445f"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "64bd79a6de52ce77",
+    "case": {
+      "patient": "64bd79a6de52ce77",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "64bd79a6de52ce77"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "64bd79a6de52ce77"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "64bd79a6de52ce77"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "64bd79a6de52ce77"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "64bd79a6de52ce77"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "64bd79a6de52ce77"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "61dbee797e4811ff",
+    "case": {
+      "patient": "61dbee797e4811ff",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "61dbee797e4811ff"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "61dbee797e4811ff"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "61dbee797e4811ff"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "61dbee797e4811ff"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "61dbee797e4811ff"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "q",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I confirm external acquisition.",
+          "patient": "61dbee797e4811ff",
+          "external": "outside-42"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "06fff856aa4a5cfc",
+    "case": {
+      "patient": "06fff856aa4a5cfc",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "06fff856aa4a5cfc"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "06fff856aa4a5cfc"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "06fff856aa4a5cfc"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "06fff856aa4a5cfc"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "06fff856aa4a5cfc",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "06fff856aa4a5cfc"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: The study was carried out in full.",
+          "patient": "06fff856aa4a5cfc"
+        },
+        {
+          "id": "v",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "rad",
+          "version": 2,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Signed replacement interpretation. Lesion persists.",
+          "patient": "06fff856aa4a5cfc",
+          "replaces": "r"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "2176f7b48ad6af60",
+    "case": {
+      "patient": "2176f7b48ad6af60",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "2176f7b48ad6af60"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "2176f7b48ad6af60"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "2176f7b48ad6af60"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "2176f7b48ad6af60"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "2176f7b48ad6af60"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Image acquisition completed.",
+          "patient": "2176f7b48ad6af60"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "8b7c4c18a238cbf3",
+    "case": {
+      "patient": "8b7c4c18a238cbf3",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "8b7c4c18a238cbf3"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "8b7c4c18a238cbf3"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "8b7c4c18a238cbf3"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "8b7c4c18a238cbf3"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "8b7c4c18a238cbf3"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "8b7c4c18a238cbf3",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Study performed.",
+          "patient": "8b7c4c18a238cbf3"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "405d941fa6681dce",
+    "case": {
+      "patient": "405d941fa6681dce",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "405d941fa6681dce"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "405d941fa6681dce"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "405d941fa6681dce"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "405d941fa6681dce"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "405d941fa6681dce"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Appointment booked.",
+          "patient": "405d941fa6681dce"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "4c40843a1d4496f9",
+    "case": {
+      "patient": "4c40843a1d4496f9",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "4c40843a1d4496f9"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "4c40843a1d4496f9"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "4c40843a1d4496f9"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "4c40843a1d4496f9"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "4c40843a1d4496f9"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Image acquisition completed.",
+          "patient": "4c40843a1d4496f9"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "909ab41d31181fde",
+    "case": {
+      "patient": "909ab41d31181fde",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "909ab41d31181fde"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "909ab41d31181fde"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "909ab41d31181fde"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "909ab41d31181fde"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "909ab41d31181fde"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-13T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Image acquisition completed.",
+          "patient": "909ab41d31181fde"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "171f006262a01b1f",
+    "case": {
+      "patient": "171f006262a01b1f",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "171f006262a01b1f"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "171f006262a01b1f"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "171f006262a01b1f"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "171f006262a01b1f"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "171f006262a01b1f",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "171f006262a01b1f"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I confirm external acquisition.",
+          "patient": "171f006262a01b1f",
+          "external": "outside-42"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "f051df2779efd5d8",
+    "case": {
+      "patient": "f051df2779efd5d8",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "f051df2779efd5d8"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "f051df2779efd5d8"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "f051df2779efd5d8"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "f051df2779efd5d8"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "f051df2779efd5d8"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "f051df2779efd5d8"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "859fc8e7c6e73076",
+    "case": {
+      "patient": "859fc8e7c6e73076",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "859fc8e7c6e73076"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "859fc8e7c6e73076"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "859fc8e7c6e73076"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "859fc8e7c6e73076"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "859fc8e7c6e73076",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "859fc8e7c6e73076"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Appointment booked.",
+          "patient": "859fc8e7c6e73076"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "32a9240ffea92a71",
+    "case": {
+      "patient": "32a9240ffea92a71",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "32a9240ffea92a71"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "32a9240ffea92a71"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "32a9240ffea92a71"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "32a9240ffea92a71"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "32a9240ffea92a71"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "32a9240ffea92a71",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-13T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "32a9240ffea92a71"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "e6e1839131174723",
+    "case": {
+      "patient": "e6e1839131174723",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "e6e1839131174723"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "e6e1839131174723"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "e6e1839131174723"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "e6e1839131174723"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "e6e1839131174723"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Image acquisition completed.",
+          "patient": "e6e1839131174723"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "76308b8506eb5e2d",
+    "case": {
+      "patient": "76308b8506eb5e2d",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "76308b8506eb5e2d"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "76308b8506eb5e2d"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "76308b8506eb5e2d"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "76308b8506eb5e2d"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "76308b8506eb5e2d"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "76308b8506eb5e2d",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 3,
+          "body": "A: Study performed.",
+          "patient": "76308b8506eb5e2d"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "c24372a203bff56a",
+    "case": {
+      "patient": "c24372a203bff56a",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "c24372a203bff56a"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "c24372a203bff56a"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "c24372a203bff56a"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "c24372a203bff56a"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "c24372a203bff56a"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "c24372a203bff56a",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Examination status unknown.",
+          "patient": "c24372a203bff56a"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "0b8c069da3029772",
+    "case": {
+      "patient": "0b8c069da3029772",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "0b8c069da3029772"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "0b8c069da3029772"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "0b8c069da3029772"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "0b8c069da3029772"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "0b8c069da3029772"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "0b8c069da3029772"
+        },
+        {
+          "id": "v",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "rad",
+          "version": 2,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Signed replacement interpretation. Lesion persists.",
+          "patient": "0b8c069da3029772",
+          "replaces": "r"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "0315580360d32a1e",
+    "case": {
+      "patient": "0315580360d32a1e",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "0315580360d32a1e"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "0315580360d32a1e"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "0315580360d32a1e"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "0315580360d32a1e"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "0315580360d32a1e"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 3,
+          "body": "A: Image acquisition completed.",
+          "patient": "0315580360d32a1e"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "b8a2addfa618c877",
+    "case": {
+      "patient": "b8a2addfa618c877",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "b8a2addfa618c877"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "b8a2addfa618c877"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "b8a2addfa618c877"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "b8a2addfa618c877"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "b8a2addfa618c877"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "b8a2addfa618c877",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I confirm external acquisition.",
+          "patient": "b8a2addfa618c877",
+          "external": "outside-42"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "c9f51e79b5e1a236",
+    "case": {
+      "patient": "c9f51e79b5e1a236",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "c9f51e79b5e1a236"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "c9f51e79b5e1a236"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "c9f51e79b5e1a236"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "c9f51e79b5e1a236"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "c9f51e79b5e1a236"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-13T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "c9f51e79b5e1a236"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "da84bad60f8e2b88",
+    "case": {
+      "patient": "da84bad60f8e2b88",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "da84bad60f8e2b88"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "da84bad60f8e2b88"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "da84bad60f8e2b88"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "da84bad60f8e2b88"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "da84bad60f8e2b88",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "da84bad60f8e2b88"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 3,
+          "body": "A: The study was carried out in full.",
+          "patient": "da84bad60f8e2b88"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "96e182970af05db5",
+    "case": {
+      "patient": "96e182970af05db5",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "96e182970af05db5"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "96e182970af05db5"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "96e182970af05db5"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "96e182970af05db5"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "96e182970af05db5"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "96e182970af05db5",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "96e182970af05db5"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "55ecd27085825fd8",
+    "case": {
+      "patient": "55ecd27085825fd8",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "55ecd27085825fd8"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "55ecd27085825fd8"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "55ecd27085825fd8"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "55ecd27085825fd8"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "55ecd27085825fd8"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "55ecd27085825fd8",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "q",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I confirm external acquisition.",
+          "patient": "55ecd27085825fd8",
+          "external": "outside-42"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "1f09957ff4d49dae",
+    "case": {
+      "patient": "1f09957ff4d49dae",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "1f09957ff4d49dae"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "1f09957ff4d49dae"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "1f09957ff4d49dae"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "1f09957ff4d49dae"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "1f09957ff4d49dae"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Image acquisition completed.",
+          "patient": "1f09957ff4d49dae"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "aec5a5c226ab4848",
+    "case": {
+      "patient": "aec5a5c226ab4848",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "aec5a5c226ab4848"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "aec5a5c226ab4848"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "aec5a5c226ab4848"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "aec5a5c226ab4848"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "aec5a5c226ab4848"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Image acquisition completed.",
+          "patient": "aec5a5c226ab4848"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "b700311eccfa93df",
+    "case": {
+      "patient": "b700311eccfa93df",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "b700311eccfa93df"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "b700311eccfa93df"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "b700311eccfa93df"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "b700311eccfa93df"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "b700311eccfa93df",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "b700311eccfa93df"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Examination never performed.",
+          "patient": "b700311eccfa93df"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "7da044811edfb8b4",
+    "case": {
+      "patient": "7da044811edfb8b4",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "7da044811edfb8b4"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "7da044811edfb8b4"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "7da044811edfb8b4"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "7da044811edfb8b4"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "7da044811edfb8b4",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "7da044811edfb8b4"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: The study was carried out in full.",
+          "patient": "7da044811edfb8b4"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "b7e0f57b6cbab80a",
+    "case": {
+      "patient": "b7e0f57b6cbab80a",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "b7e0f57b6cbab80a"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "b7e0f57b6cbab80a"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "b7e0f57b6cbab80a"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "b7e0f57b6cbab80a"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "b7e0f57b6cbab80a"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 3,
+          "body": "A: Images acquired.",
+          "patient": "b7e0f57b6cbab80a"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "e45094cbb4c3602a",
+    "case": {
+      "patient": "e45094cbb4c3602a",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "e45094cbb4c3602a"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "e45094cbb4c3602a"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "e45094cbb4c3602a"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "e45094cbb4c3602a"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "e45094cbb4c3602a",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "e45094cbb4c3602a"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: The study was carried out in full.",
+          "patient": "e45094cbb4c3602a"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "dd58dbc84998a999",
+    "case": {
+      "patient": "dd58dbc84998a999",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "dd58dbc84998a999"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "dd58dbc84998a999"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "dd58dbc84998a999"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "dd58dbc84998a999"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "dd58dbc84998a999"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "dd58dbc84998a999"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "415d84b282c23afa",
+    "case": {
+      "patient": "415d84b282c23afa",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "415d84b282c23afa"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "415d84b282c23afa"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "415d84b282c23afa"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "415d84b282c23afa"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "415d84b282c23afa"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Image acquisition completed.",
+          "patient": "415d84b282c23afa"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "c25688cfb1183413",
+    "case": {
+      "patient": "c25688cfb1183413",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "c25688cfb1183413"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "c25688cfb1183413"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "c25688cfb1183413"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "c25688cfb1183413"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "c25688cfb1183413"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Examination status unknown.",
+          "patient": "c25688cfb1183413"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "e06847be61636abb",
+    "case": {
+      "patient": "e06847be61636abb",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "e06847be61636abb"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "e06847be61636abb"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "e06847be61636abb"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "e06847be61636abb"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "e06847be61636abb",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "e06847be61636abb"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: The study was carried out in full.",
+          "patient": "e06847be61636abb"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "eefa001cea03c38d",
+    "case": {
+      "patient": "eefa001cea03c38d",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "eefa001cea03c38d"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "eefa001cea03c38d"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "eefa001cea03c38d"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "eefa001cea03c38d"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "eefa001cea03c38d"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Images acquired.",
+          "patient": "eefa001cea03c38d"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "004666827a2573f3",
+    "case": {
+      "patient": "004666827a2573f3",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "004666827a2573f3"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "004666827a2573f3"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "004666827a2573f3"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "004666827a2573f3"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "004666827a2573f3",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "004666827a2573f3"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-13T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: The study was carried out in full.",
+          "patient": "004666827a2573f3"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "53a286e31325b0b3",
+    "case": {
+      "patient": "53a286e31325b0b3",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "53a286e31325b0b3"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "53a286e31325b0b3"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "53a286e31325b0b3"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "53a286e31325b0b3"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "53a286e31325b0b3"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Image acquisition completed.",
+          "patient": "53a286e31325b0b3"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "cbfa3bea23f8dc94",
+    "case": {
+      "patient": "cbfa3bea23f8dc94",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "cbfa3bea23f8dc94"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "cbfa3bea23f8dc94"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "cbfa3bea23f8dc94"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "cbfa3bea23f8dc94"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "cbfa3bea23f8dc94",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "cbfa3bea23f8dc94"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "q",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I confirm external acquisition.",
+          "patient": "cbfa3bea23f8dc94",
+          "external": "outside-42"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "70173b2e665155b6",
+    "case": {
+      "patient": "70173b2e665155b6",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "70173b2e665155b6"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "70173b2e665155b6"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "70173b2e665155b6"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "70173b2e665155b6"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "70173b2e665155b6"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "70173b2e665155b6"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "77fe1e64320559fc",
+    "case": {
+      "patient": "77fe1e64320559fc",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "77fe1e64320559fc"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "77fe1e64320559fc"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "77fe1e64320559fc"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "77fe1e64320559fc"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "77fe1e64320559fc",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "77fe1e64320559fc"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: The study was carried out in full.",
+          "patient": "77fe1e64320559fc"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "835587814293f93e",
+    "case": {
+      "patient": "835587814293f93e",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "835587814293f93e"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "835587814293f93e"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "835587814293f93e"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "835587814293f93e"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "835587814293f93e"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Examination never performed.",
+          "patient": "835587814293f93e"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "8bc78cef89c41624",
+    "case": {
+      "patient": "8bc78cef89c41624",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "8bc78cef89c41624"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "8bc78cef89c41624"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "8bc78cef89c41624"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "8bc78cef89c41624"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "8bc78cef89c41624"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "8bc78cef89c41624",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Examination never performed.",
+          "patient": "8bc78cef89c41624"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "e8b82d835a2bc5b2",
+    "case": {
+      "patient": "e8b82d835a2bc5b2",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "e8b82d835a2bc5b2"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "e8b82d835a2bc5b2"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "e8b82d835a2bc5b2"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "e8b82d835a2bc5b2"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "e8b82d835a2bc5b2"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "e8b82d835a2bc5b2",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "e8b82d835a2bc5b2"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "68ab601204cd2660",
+    "case": {
+      "patient": "68ab601204cd2660",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "68ab601204cd2660"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "68ab601204cd2660"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "68ab601204cd2660"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "68ab601204cd2660"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "68ab601204cd2660",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "68ab601204cd2660"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: The study was carried out in full.",
+          "patient": "68ab601204cd2660"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "977932e5a459b4a5",
+    "case": {
+      "patient": "977932e5a459b4a5",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "977932e5a459b4a5"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "977932e5a459b4a5"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "977932e5a459b4a5"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "977932e5a459b4a5"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "977932e5a459b4a5"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "977932e5a459b4a5"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "5f92fdbe97889e76",
+    "case": {
+      "patient": "5f92fdbe97889e76",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental apical nodule.",
+          "patient": "5f92fdbe97889e76"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "5f92fdbe97889e76"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "5f92fdbe97889e76"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "5f92fdbe97889e76"
+        },
+        {
+          "id": "z",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 2,
+          "body": "A: Images acquired.",
+          "patient": "5f92fdbe97889e76"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I confirm external acquisition.",
+          "patient": "5f92fdbe97889e76",
+          "external": "outside-42"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "f6d4086cc9576adb",
+    "case": {
+      "patient": "f6d4086cc9576adb",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "f6d4086cc9576adb"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "f6d4086cc9576adb"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "f6d4086cc9576adb"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "f6d4086cc9576adb"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "f6d4086cc9576adb"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "q",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I confirm external acquisition.",
+          "patient": "f6d4086cc9576adb",
+          "external": "outside-42"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "9994306a12607a73",
+    "case": {
+      "patient": "9994306a12607a73",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental left adrenal density.",
+          "patient": "9994306a12607a73"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "9994306a12607a73"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "9994306a12607a73"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "9994306a12607a73"
+        },
+        {
+          "id": "o",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Imaging order signed.",
+          "patient": "9994306a12607a73"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images acquired.",
+          "patient": "9994306a12607a73"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "75e9f26a559b3b53",
+    "case": {
+      "patient": "75e9f26a559b3b53",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental upper pole renal lesion.",
+          "patient": "75e9f26a559b3b53"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "75e9f26a559b3b53"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "75e9f26a559b3b53"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "75e9f26a559b3b53"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Prior slot booked.",
+          "patient": "75e9f26a559b3b53"
+        },
+        {
+          "id": "c",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Slot canceled.",
+          "patient": "75e9f26a559b3b53",
+          "link": "t"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "75e9f26a559b3b53"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  },
+  {
+    "id": "b57c5f97ad47046c",
+    "case": {
+      "patient": "b57c5f97ad47046c",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-11T00:00:00+00:00",
+      "sources": [
+        {
+          "id": "r",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Incidental hepatic focus.",
+          "patient": "b57c5f97ad47046c"
+        },
+        {
+          "id": "b",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I assume responsibility.",
+          "patient": "b57c5f97ad47046c"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging advised.",
+          "patient": "b57c5f97ad47046c"
+        },
+        {
+          "id": "u",
+          "occurred": "2026-05-02T00:00:00+00:00",
+          "recorded": "2026-05-02T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Additional incidental opacity.",
+          "patient": "b57c5f97ad47046c"
+        },
+        {
+          "id": "k",
+          "occurred": "2026-05-07T00:00:00+00:00",
+          "recorded": "2026-05-07T00:00:00+00:00",
+          "actor": "p",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: I acknowledge the recommendation.",
+          "patient": "b57c5f97ad47046c",
+          "link": "a"
+        },
+        {
+          "id": "y",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "Y",
+          "cycle": 1,
+          "body": "A: Study performed.",
+          "patient": "b57c5f97ad47046c"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-08T00:00:00+00:00",
+          "recorded": "2026-05-08T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Examination status unknown.",
+          "patient": "b57c5f97ad47046c"
+        }
+      ],
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      }
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null
+    }
+  }
+]

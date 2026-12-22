@@ -115,3 +115,7 @@ Run `python -m research.phase4g` for frozen dependency replay and `python -m res
 ## IEEE ICHI 2027 Systems short paper
 
 [Focused question, event contract, agent diagram, annotation and schedule](docs/ichi_short.md). Use `python -m research.short_results` to reproduce the paired pilot from saved responses. The draft benchmark is unscored. The prior Phase 4f archive remains separate. Never run commercial collection on external data.
+
+### Pre-freeze comparison
+
+[Acquisition benchmark and independent reviewer guide](evaluation/short_v2/README.md). Run `python -m unittest discover -s tests -p test_short_v2.py` for offline checks. The versioned draft is unscored.

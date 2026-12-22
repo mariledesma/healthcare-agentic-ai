@@ -250,3 +250,5 @@ results/radiology/*/collection.lock
 **/subjects.txt
 **/*.prepare.json
 **/*.score.json
+evaluation/short_v2/*/private*.json
+review_completed/

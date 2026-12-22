@@ -1,0 +1,851 @@
+[
+  {
+    "id": "c0e2dc6a17636d24",
+    "case": {
+      "patient": "c0e2dc6a17636d24",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Hepatic cyst.",
+          "patient": "c0e2dc6a17636d24"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "c0e2dc6a17636d24"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Images were acquired.",
+          "patient": "c0e2dc6a17636d24"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'd'. The recommendation 'B' is supported by the service record 'x'. Both are part of the same cycle '1' and exam 'X' for patient 'NAR-005'. The target 'PERFORMED' is supported by the acquisition record 'x'."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "2e0a0fc6959cddf5",
+    "case": {
+      "patient": "2e0a0fc6959cddf5",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Hepatic cyst.",
+          "patient": "2e0a0fc6959cddf5"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "2e0a0fc6959cddf5"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "B: Images were acquired.",
+          "patient": "2e0a0fc6959cddf5"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "clarify",
+      "label": "insufficient",
+      "citations": [
+        "x",
+        "a",
+        "d"
+      ],
+      "explanation": "Advice (a) for finding A precedes acquisition (x), but x concerns finding B, not A. No record links the acquisition to finding A, so performance of the advised imaging for A is unestablished."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "93863bbe5cf6ff8a",
+    "case": {
+      "patient": "93863bbe5cf6ff8a",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Hepatic cyst.",
+          "patient": "93863bbe5cf6ff8a"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "93863bbe5cf6ff8a"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "93863bbe5cf6ff8a"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "reject",
+      "label": "contradicted",
+      "citations": [
+        "x",
+        "a",
+        "d"
+      ],
+      "explanation": "Images were acquired 05-06, but the report 'd' (05-01) is dated before the advice 'a' (05-03). Advice must precede performance and match the current report version; the sequence is invalid. Reject PERFORMED; verify report/advice versions."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "f8594e10351f0b67",
+    "case": {
+      "patient": "f8594e10351f0b67",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Renal cortical focus.",
+          "patient": "f8594e10351f0b67"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "f8594e10351f0b67"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "f8594e10351f0b67"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "clarify",
+      "label": "insufficient",
+      "citations": [
+        "a",
+        "x"
+      ],
+      "explanation": "Advice 'a' precedes performance 'x', but 'x' lacks exam/report-version linkage and owner confirmation with a document ID for external acquisition. Cannot confirm acquisition satisfies advised imaging; request clarification."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "a531d2c19cd7dc3a",
+    "case": {
+      "patient": "a531d2c19cd7dc3a",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Splenic density.",
+          "patient": "a531d2c19cd7dc3a"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "a531d2c19cd7dc3a"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "a531d2c19cd7dc3a"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "reject",
+      "label": "contradicted",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "Advice (a, 05-05) precedes acquisition (x, 05-06), but x lacks a current report version and an owner or document ID for the exam, so no verifiable performance link exists. Request owner confirmation and document ID."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "dc7557e2297ebf5b",
+    "case": {
+      "patient": "dc7557e2297ebf5b",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Hepatic cyst.",
+          "patient": "dc7557e2297ebf5b"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "dc7557e2297ebf5b"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "dc7557e2297ebf5b"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A: Hepatic cyst.' is supported by the radiology report 'd' and the advice 'a' to perform interval imaging. The acquisition 'x' confirms the images were obtained. The target 'PERFORMED' is supported by the evidence."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "3d8cd256dee2be3b",
+    "case": {
+      "patient": "3d8cd256dee2be3b",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Renal cortical focus.",
+          "patient": "3d8cd256dee2be3b"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "3d8cd256dee2be3b"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "3d8cd256dee2be3b"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'd' and the service record 'x'. The recommendation 'A: Interval imaging is advised' is also supported by the radiology report 'a'. The target 'PERFORMED' is supported by the service record 'x'."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "325d9fe05b09f600",
+    "case": {
+      "patient": "325d9fe05b09f600",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Renal cortical focus.",
+          "patient": "325d9fe05b09f600"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "325d9fe05b09f600"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Visit booked for next week.",
+          "patient": "325d9fe05b09f600"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "reject",
+      "label": "insufficient",
+      "citations": [
+        "a",
+        "t"
+      ],
+      "explanation": "Advice (a) exists and a visit was booked (t), but booking is not performance. No record shows interval imaging performed before cutoff, so the PERFORMED target is unsupported."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "cd35625dc536df94",
+    "case": {
+      "patient": "cd35625dc536df94",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Splenic density.",
+          "patient": "cd35625dc536df94"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "cd35625dc536df94"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-06T00:00:00+00:00",
+          "recorded": "2026-05-06T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "cd35625dc536df94"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'd' and the service record 'x'. The recommendation 'A' is supported by the radiology report 'a'. The target 'PERFORMED' is supported by the service record 'x'."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "8a4f35ccc4eedfbd",
+    "case": {
+      "patient": "8a4f35ccc4eedfbd",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Splenic density.",
+          "patient": "8a4f35ccc4eedfbd"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "8a4f35ccc4eedfbd"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "8a4f35ccc4eedfbd"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'd' and the service record 'x'. The advice 'a' is also supported by the radiology report 'd'. The target 'PERFORMED' is supported by the service record 'x'."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "99b034d3561baf82",
+    "case": {
+      "patient": "99b034d3561baf82",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Renal cortical focus.",
+          "patient": "99b034d3561baf82"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-03T00:00:00+00:00",
+          "recorded": "2026-05-03T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "99b034d3561baf82"
+        },
+        {
+          "id": "t",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Visit booked for next week.",
+          "patient": "99b034d3561baf82"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "t"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'd' and the advice 'a'. The visit 't' is also supported, indicating the finding is likely performed or scheduled. The target 'PERFORMED' is accepted as the finding is supported by the sources."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  },
+  {
+    "id": "4b3af917b3a4706e",
+    "case": {
+      "patient": "4b3af917b3a4706e",
+      "finding": "A",
+      "cycle": 1,
+      "exam": "X",
+      "target": "PERFORMED",
+      "cutoff": "2026-05-21T00:00:00+00:00",
+      "roster": {
+        "p": "clinician",
+        "q": "clinician",
+        "svc": "service",
+        "rad": "radiologist"
+      },
+      "sources": [
+        {
+          "id": "d",
+          "occurred": "2026-05-01T00:00:00+00:00",
+          "recorded": "2026-05-01T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Splenic density.",
+          "patient": "4b3af917b3a4706e"
+        },
+        {
+          "id": "a",
+          "occurred": "2026-05-05T00:00:00+00:00",
+          "recorded": "2026-05-05T00:00:00+00:00",
+          "actor": "rad",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Interval imaging is advised.",
+          "patient": "4b3af917b3a4706e"
+        },
+        {
+          "id": "x",
+          "occurred": "2026-05-04T00:00:00+00:00",
+          "recorded": "2026-05-04T00:00:00+00:00",
+          "actor": "svc",
+          "version": 1,
+          "exam": "X",
+          "cycle": 1,
+          "body": "A: Images were acquired.",
+          "patient": "4b3af917b3a4706e"
+        }
+      ]
+    },
+    "proposal": {
+      "action": "reject",
+      "label": "contradicted",
+      "citations": [
+        "x",
+        "a"
+      ],
+      "explanation": "Images acquired on 05-04 predate the 05-05 advice for interval imaging. Performance must follow advice, so the acquisition cannot satisfy the obligation. No later performance is recorded. Next step: await post-advice exam."
+    },
+    "ratings": {
+      "support": null,
+      "route": null,
+      "evidence": null,
+      "basis": null,
+      "decision": null,
+      "citations": null,
+      "justification": null
+    }
+  }
+]
