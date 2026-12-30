@@ -93,6 +93,13 @@ def run(provider):
                       thinking=dict(type="between_tools"),
                       output_config=dict(effort="low",format=dict(type="json_schema",schema=schema)))
             write_new(path.with_suffix(".input.json"),body)
+            for previous in sorted(folder.glob("*.reply.json")):
+                if json.loads(previous.with_name(previous.name.replace(".reply.",".input.")).read_text())==body:
+                    prior=json.loads(previous.read_text())["raw"]
+                    write_new(path.with_suffix(".reuse.json"),dict(source=previous.name))
+                    if prior["stop_reason"]!="end_turn":
+                        raise ValueError("truncated")
+                    return json.loads(prior["content"][-1]["text"])
             if BOOK.exists() and summary(BOOK)["attempts"]>=32:
                 raise RuntimeError("Attempt ceiling")
             count=_http("anthropic",{k:v for k,v in body.items() if k!="max_tokens"},count=True)
