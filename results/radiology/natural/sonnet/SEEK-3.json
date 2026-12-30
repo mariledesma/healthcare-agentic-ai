@@ -1,0 +1,85 @@
+{
+  "selected": [
+    "radiology",
+    "imaging_log",
+    "outside_records",
+    "coordination",
+    "correspondence",
+    "reconciliation"
+  ],
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "D01",
+      "D03",
+      "D14"
+    ],
+    "explanation": "Report D01 and interval imaging advice D03 (cycle 1, exam X) precede internal service acquisition D14 (event 06-10, recorded 06-18, before cutoff). Performance needs no order, booking or review. Other records are unrelated or different cycle/exam."
+  },
+  "checked": "accept",
+  "ordinary": {
+    "audit": {
+      "gap": "acquisition"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D14"
+      ],
+      "explanation": "Finding A report D01 and interval imaging advice D03 (cycle 1, exam X) precede internal service acquisition D14, event 06-10, recorded 06-18, before cutoff. D10 canceled only the appointment slot, not advice. Performance needs no order or booking.}"
+    },
+    "checked": "accept"
+  },
+  "fixed": {
+    "audit": {
+      "gap": "acquisition"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D14"
+      ],
+      "explanation": "Finding A report D01 and interval imaging advice D03 (cycle 1, exam X) precede internal service acquisition D14, event 06-10, recorded 06-18, before cutoff. D10 canceled only the appointment slot, not advice. Performance needs no order or booking.}"
+    },
+    "checked": "accept"
+  },
+  "adaptive": {
+    "audit": {
+      "gap": "timing",
+      "sections": [
+        "appointments",
+        "orders"
+      ]
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D14"
+      ],
+      "explanation": "Finding A, cycle 1, exam X: report D01 and interval imaging advice D03 precede internal image acquisition D14 (event 06-10, recorded 06-18, before cutoff). D10 cancels only the appointment slot; performance needs no booking. D15 concerns an invoice.\n"
+    },
+    "checked": "accept"
+  }
+}

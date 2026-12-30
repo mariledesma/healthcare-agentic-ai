@@ -1,0 +1,36 @@
+{
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011CiYVE5HjkLpnh34w2wBPr",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"action\":\"human_review\",\"label\":\"conflicting\",\"citations\":[\"D01\",\"D03\",\"D14\",\"D15\"],\"explanation\":\"Active advice D03 on finding A precedes local acquisition D14 (before cutoff), but D15 later states the exam was never performed. Direct conflict between service records; refer to human review.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3667,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "seconds": 2.579611228997237
+}

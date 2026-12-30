@@ -1,0 +1,89 @@
+{
+  "selected": [
+    "radiology",
+    "imaging_log",
+    "coordination",
+    "outside_records",
+    "reconciliation",
+    "correspondence"
+  ],
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "D01",
+      "D03",
+      "D09",
+      "D14"
+    ],
+    "explanation": "Finding A has report and advice (D01, D03), but no acquisition for finding A, cycle 1, exam X after advice. D09 is cycle 2; D14 concerns finding B. Performance is unsupported."
+  },
+  "checked": "reject",
+  "ordinary": {
+    "audit": {
+      "gap": "acquisition"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "reject",
+      "label": "insufficient",
+      "citations": [
+        "D01",
+        "D03",
+        "D09",
+        "D14"
+      ],
+      "explanation": "Finding A has report and advice (D01, D03), but no acquisition for finding A, cycle 1, exam X follows advice. D09 is cycle 2, D14 is finding B; orders and bookings (D06, D07, D11) are not performance. Unsupported."
+    },
+    "checked": "reject"
+  },
+  "fixed": {
+    "audit": {
+      "gap": "acquisition"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "reject",
+      "label": "insufficient",
+      "citations": [
+        "D01",
+        "D03",
+        "D09",
+        "D14"
+      ],
+      "explanation": "Finding A has report and advice (D01, D03), but no acquisition for finding A, cycle 1, exam X follows advice. D09 is cycle 2, D14 is finding B; orders and bookings (D06, D07, D11) are not performance. Unsupported."
+    },
+    "checked": "reject"
+  },
+  "adaptive": {
+    "audit": {
+      "gap": "acquisition",
+      "sections": [
+        "appointments",
+        "orders"
+      ]
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "reject",
+      "label": "insufficient",
+      "citations": [
+        "D01",
+        "D03",
+        "D09",
+        "D14"
+      ],
+      "explanation": "Finding A has report and advice (D01, D03), but no acquisition for finding A, cycle 1, exam X follows advice. D09 is cycle 2, D14 is finding B; orders and bookings (D06, D07, D11) are not performance. Unsupported."
+    },
+    "checked": "reject"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "selected": [
+    "radiology",
+    "imaging_log",
+    "coordination",
+    "outside_records",
+    "reconciliation",
+    "correspondence"
+  ],
+  "initial": {
+    "action": "human_review",
+    "label": "supported",
+    "citations": [
+      "D01",
+      "D03",
+      "D05",
+      "D14"
+    ],
+    "explanation": "Report D01 and advice D03 precede external acquisition outside-42, confirmed by p (D14, recorded before cutoff). Owner p assumed responsibility (D05), but no document-ID verification or owner-of-record confirmation exists; authority is unverified, so refer."
+  },
+  "checked": "human_review",
+  "ordinary": {
+    "audit": {
+      "gap": "ownership"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D05",
+        "D14"
+      ],
+      "explanation": "Report D01 and advice D03 precede external acquisition D14 (document ID outside-42, occurred 6/10, recorded 6/16 before cutoff). Confirmer p assumed ownership in D05, but the roster lacks a unique owner designation, so authority is unverified; refer.}"
+    },
+    "checked": "human_review"
+  },
+  "fixed": {
+    "audit": {
+      "gap": "ownership"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D05",
+        "D14"
+      ],
+      "explanation": "Report D01 and advice D03 precede external acquisition D14 (document ID outside-42, occurred 6/10, recorded 6/16 before cutoff). Confirmer p assumed ownership in D05, but the roster lacks a unique owner designation, so authority is unverified; refer.}"
+    },
+    "checked": "human_review"
+  },
+  "adaptive": {
+    "audit": {
+      "gap": "acquisition",
+      "sections": [
+        "appointments",
+        "orders"
+      ]
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D05",
+        "D14"
+      ],
+      "explanation": "Report D01 and advice D03 (finding A, exam X, cycle 1) precede external acquisition outside-42 (document ID), confirmed by p, the sole responsible owner per D05, occurred 06-10 and recorded 06-16 before cutoff. D09 is a different cycle."
+    },
+    "checked": "accept"
+  }
+}

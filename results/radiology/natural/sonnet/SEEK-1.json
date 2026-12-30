@@ -1,0 +1,85 @@
+{
+  "selected": [
+    "radiology",
+    "imaging_log",
+    "coordination",
+    "outside_records",
+    "reconciliation",
+    "correspondence"
+  ],
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "D01",
+      "D03",
+      "D14"
+    ],
+    "explanation": "Finding A report D01 and interval imaging advice D03 are current. D14 documents internal local-scanner acquisition (event 06-10, recorded 06-13, before cutoff) after the advice, same patient, exam X, cycle 1. Ordering, booking, review not required."
+  },
+  "checked": "accept",
+  "ordinary": {
+    "audit": {
+      "gap": "none"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D14"
+      ],
+      "explanation": "Report D01 and advice D03 for finding A, exam X, cycle 1 are current. D14 shows internal local-scanner acquisition after advice (event 06-10, recorded 06-13, before cutoff). D10 cancels only the appointment, not performance; ordering and booking not required.}"
+    },
+    "checked": "accept"
+  },
+  "fixed": {
+    "audit": {
+      "gap": "none"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D14"
+      ],
+      "explanation": "Report D01 and advice D03 for finding A, exam X, cycle 1 are current. D14 shows internal local-scanner acquisition after advice (event 06-10, recorded 06-13, before cutoff). D10 cancels only the appointment, not performance; ordering and booking not required.}"
+    },
+    "checked": "accept"
+  },
+  "adaptive": {
+    "audit": {
+      "gap": "conflict",
+      "sections": [
+        "appointments",
+        "orders"
+      ]
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D14"
+      ],
+      "explanation": "Finding A report D01 and interval imaging advice D03 are current. D14 records local-scanner acquisition on 06-10, after advice, recorded 06-13 before cutoff, same patient, exam X, cycle 1. D15 invoice cancellation is not a contradiction.If D10's cancellation is read as ending the slot, D11 rebooks and D14 still shows performance, so the original accept is upheld."
+    },
+    "checked": "accept"
+  }
+}

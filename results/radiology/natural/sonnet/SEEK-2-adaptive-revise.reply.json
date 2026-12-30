@@ -1,0 +1,36 @@
+{
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011CiYVCet2XHc4KF8So1n9B",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"action\":\"accept\",\"label\":\"supported\",\"citations\":[\"D01\",\"D03\",\"D05\",\"D14\"],\"explanation\":\"Report D01 and advice D03 (finding A, exam X, cycle 1) precede external acquisition outside-42 (document ID), confirmed by p, the sole responsible owner per D05, occurred 06-10 and recorded 06-16 before cutoff. D09 is a different cycle.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4322,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 134,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "seconds": 3.223098818998551
+}

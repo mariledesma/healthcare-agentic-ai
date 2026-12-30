@@ -162,3 +162,7 @@ Private offline HTML, matching, adjudication, joint outcomes and history/family 
 ## Controlled evidence omissions · December 30
 
 [Four new development pairs](missed.md). Both models restored 2/3 valid states blocked by the initial veto. Checked full-context reconsideration restored 3/3 with Sonnet and 0/3 with MedGemma. The tracker was exact on 8/8. Offline replay matched both archives and 259 tests passed.
+
+## Voluntary retrieval · December 30, 2026
+
+[Longer development charts and equal-slot controls](natural.md). Both models retrieved the required evidence in all six histories. Conditional recovery was unobservable. All six original MedGemma proposals truncated. Compact follow-ups are separate. Replay matched and 264 tests passed.

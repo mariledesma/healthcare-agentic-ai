@@ -53,3 +53,23 @@ class TestNatural(unittest.TestCase):
             self.assertEqual(len(task["sources"]), 16)
             self.assertEqual({s["section"] for s in task["sources"]}, set(ORDER))
             self.assertTrue(all(s["recorded"] <= task["cutoff"] for s in task["sources"]))
+
+    def test_failure_is_not_a_negative_decision(self):
+        task = next(histories())
+        metrics = assess(1, task, {"error":"truncated"})
+        self.assertIsNone(metrics["initial"]["checked"])
+        for arm in ARMS:
+            s = score([metrics], arm)
+            self.assertEqual(s["failed"], [1,1])
+            self.assertEqual(s["restored"], [0,0])
+            self.assertEqual(s["recovered"], [0,0])
+
+    def test_archived_arms_and_equal_budgets(self):
+        import json
+        from research.natural_run import ROOT, collect
+        for provider in ("sonnet","local","compact"):
+            folder = ROOT / provider
+            self.assertEqual(len(list(collect(provider))), 6)
+            for path in folder.glob("*.input.json"):
+                body = json.loads(path.read_text())
+                self.assertEqual(body.get("max_tokens", body.get("options",{}).get("num_predict")), 512)

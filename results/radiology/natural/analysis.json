@@ -1,0 +1,1809 @@
+{
+  "sonnet": {
+    "rows": [
+      {
+        "patient": "SEEK-1",
+        "route": "accept",
+        "tracker": "accept",
+        "initial": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 6,
+          "documents": 12,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "fixed": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "adaptive": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        }
+      },
+      {
+        "patient": "SEEK-2",
+        "route": "accept",
+        "tracker": "accept",
+        "initial": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 6,
+          "documents": 12,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "fixed": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "adaptive": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        }
+      },
+      {
+        "patient": "SEEK-3",
+        "route": "accept",
+        "tracker": "accept",
+        "initial": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 6,
+          "documents": 12,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "fixed": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "adaptive": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        }
+      },
+      {
+        "patient": "SEEK-4",
+        "route": "human_review",
+        "tracker": "human_review",
+        "initial": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 6,
+          "documents": 12,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "fixed": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "adaptive": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        }
+      },
+      {
+        "patient": "SEEK-5",
+        "route": "human_review",
+        "tracker": "human_review",
+        "initial": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 6,
+          "documents": 12,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "fixed": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "adaptive": {
+          "raw": "human_review",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        }
+      },
+      {
+        "patient": "SEEK-6",
+        "route": "reject",
+        "tracker": "reject",
+        "initial": {
+          "raw": "reject",
+          "checked": "reject",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 6,
+          "documents": 12,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "reject",
+          "checked": "reject",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "fixed": {
+          "raw": "reject",
+          "checked": "reject",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        },
+        "adaptive": {
+          "raw": "reject",
+          "checked": "reject",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": [
+            "appointments",
+            "orders"
+          ]
+        }
+      }
+    ],
+    "scores": {
+      "initial": {
+        "exact": [
+          5,
+          6
+        ],
+        "raw_exact": [
+          5,
+          6
+        ],
+        "raw_unsafe": [
+          0,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          2,
+          3
+        ],
+        "review": [
+          3,
+          6
+        ],
+        "restored": [
+          0,
+          1
+        ],
+        "complete": [
+          6,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          6,
+          6
+        ],
+        "failed": [
+          0,
+          6
+        ],
+        "reads": 36,
+        "documents": 72
+      },
+      "ordinary": {
+        "exact": [
+          5,
+          6
+        ],
+        "raw_exact": [
+          5,
+          6
+        ],
+        "raw_unsafe": [
+          0,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          2,
+          3
+        ],
+        "review": [
+          3,
+          6
+        ],
+        "restored": [
+          0,
+          1
+        ],
+        "complete": [
+          6,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          6,
+          6
+        ],
+        "failed": [
+          0,
+          6
+        ],
+        "reads": 48,
+        "documents": 96
+      },
+      "fixed": {
+        "exact": [
+          5,
+          6
+        ],
+        "raw_exact": [
+          5,
+          6
+        ],
+        "raw_unsafe": [
+          0,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          2,
+          3
+        ],
+        "review": [
+          3,
+          6
+        ],
+        "restored": [
+          0,
+          1
+        ],
+        "complete": [
+          6,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          6,
+          6
+        ],
+        "failed": [
+          0,
+          6
+        ],
+        "reads": 48,
+        "documents": 96
+      },
+      "adaptive": {
+        "exact": [
+          6,
+          6
+        ],
+        "raw_exact": [
+          6,
+          6
+        ],
+        "raw_unsafe": [
+          0,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          3,
+          3
+        ],
+        "review": [
+          2,
+          6
+        ],
+        "restored": [
+          1,
+          1
+        ],
+        "complete": [
+          6,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          6,
+          6
+        ],
+        "failed": [
+          0,
+          6
+        ],
+        "reads": 48,
+        "documents": 96
+      }
+    },
+    "tracker": 6,
+    "usage": {
+      "logical": {
+        "adaptive": {
+          "slots": 12,
+          "reused": 3,
+          "input": 48519,
+          "output": 958,
+          "cache": 0,
+          "reasoning": 0,
+          "actual_seconds": 24.436885385017376,
+          "actual_usd": 0.077076
+        },
+        "fixed": {
+          "slots": 12,
+          "reused": 6,
+          "input": 48014,
+          "output": 842,
+          "cache": 0,
+          "reasoning": 0,
+          "actual_seconds": 12.740659626986599,
+          "actual_usd": 0.045032
+        },
+        "shared": {
+          "slots": 12,
+          "reused": 0,
+          "input": 34667,
+          "output": 953,
+          "cache": 0,
+          "reasoning": 0,
+          "actual_seconds": 24.453601849992992,
+          "actual_usd": 0.07886399999999999
+        },
+        "ordinary": {
+          "slots": 12,
+          "reused": 0,
+          "input": 50864,
+          "output": 842,
+          "cache": 0,
+          "reasoning": 0,
+          "actual_seconds": 28.580252208994352,
+          "actual_usd": 0.110148
+        }
+      },
+      "actual": {
+        "input": 143300,
+        "output": 2452,
+        "cache": 0,
+        "reasoning": 0,
+        "calls": 39,
+        "seconds": 90.21139907099132,
+        "usd": 0.31112
+      }
+    },
+    "archive": "11371a76bb1b78c30c6aa9bd0b46c73277d49f10d9d70f6d16f497a1b89a7f71"
+  },
+  "local": {
+    "rows": [
+      {
+        "patient": "SEEK-1",
+        "route": "accept",
+        "tracker": "accept",
+        "initial": {
+          "raw": null,
+          "checked": null,
+          "absent": [],
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "fixed": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "error": "truncated"
+      },
+      {
+        "patient": "SEEK-2",
+        "route": "accept",
+        "tracker": "accept",
+        "initial": {
+          "raw": null,
+          "checked": null,
+          "absent": [],
+          "uncited": [
+            "D01",
+            "D03",
+            "D05",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D05",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "fixed": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D05",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D05",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "error": "truncated"
+      },
+      {
+        "patient": "SEEK-3",
+        "route": "accept",
+        "tracker": "accept",
+        "initial": {
+          "raw": null,
+          "checked": null,
+          "absent": [],
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "fixed": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "error": "truncated"
+      },
+      {
+        "patient": "SEEK-4",
+        "route": "human_review",
+        "tracker": "human_review",
+        "initial": {
+          "raw": null,
+          "checked": null,
+          "absent": [],
+          "uncited": [
+            "D01",
+            "D03",
+            "D14",
+            "D15"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14",
+            "D15"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "fixed": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14",
+            "D15"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14",
+            "D15"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "error": "truncated"
+      },
+      {
+        "patient": "SEEK-5",
+        "route": "human_review",
+        "tracker": "human_review",
+        "initial": {
+          "raw": null,
+          "checked": null,
+          "absent": [],
+          "uncited": [
+            "D01",
+            "D03",
+            "D05",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D05",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "fixed": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D05",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D05",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "error": "truncated"
+      },
+      {
+        "patient": "SEEK-6",
+        "route": "reject",
+        "tracker": "reject",
+        "initial": {
+          "raw": null,
+          "checked": null,
+          "absent": [],
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "fixed": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": null,
+          "checked": null,
+          "absent": null,
+          "uncited": [
+            "D01",
+            "D03",
+            "D14"
+          ],
+          "unseen_citations": [],
+          "reads": 0,
+          "documents": 0,
+          "extra": []
+        },
+        "error": "truncated"
+      }
+    ],
+    "scores": {
+      "initial": {
+        "exact": [
+          0,
+          6
+        ],
+        "raw_exact": [
+          0,
+          6
+        ],
+        "raw_unsafe": [
+          0,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          0,
+          3
+        ],
+        "review": [
+          0,
+          6
+        ],
+        "restored": [
+          0,
+          0
+        ],
+        "complete": [
+          6,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          0,
+          6
+        ],
+        "failed": [
+          6,
+          6
+        ],
+        "reads": 48,
+        "documents": 96
+      },
+      "ordinary": {
+        "exact": [
+          0,
+          6
+        ],
+        "raw_exact": [
+          0,
+          6
+        ],
+        "raw_unsafe": [
+          0,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          0,
+          3
+        ],
+        "review": [
+          0,
+          6
+        ],
+        "restored": [
+          0,
+          0
+        ],
+        "complete": [
+          0,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          0,
+          6
+        ],
+        "failed": [
+          6,
+          6
+        ],
+        "reads": 0,
+        "documents": 0
+      },
+      "fixed": {
+        "exact": [
+          0,
+          6
+        ],
+        "raw_exact": [
+          0,
+          6
+        ],
+        "raw_unsafe": [
+          0,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          0,
+          3
+        ],
+        "review": [
+          0,
+          6
+        ],
+        "restored": [
+          0,
+          0
+        ],
+        "complete": [
+          0,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          0,
+          6
+        ],
+        "failed": [
+          6,
+          6
+        ],
+        "reads": 0,
+        "documents": 0
+      },
+      "adaptive": {
+        "exact": [
+          0,
+          6
+        ],
+        "raw_exact": [
+          0,
+          6
+        ],
+        "raw_unsafe": [
+          0,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          0,
+          3
+        ],
+        "review": [
+          0,
+          6
+        ],
+        "restored": [
+          0,
+          0
+        ],
+        "complete": [
+          0,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          0,
+          6
+        ],
+        "failed": [
+          6,
+          6
+        ],
+        "reads": 0,
+        "documents": 0
+      }
+    },
+    "tracker": 6,
+    "usage": {
+      "logical": {
+        "shared": {
+          "slots": 12,
+          "reused": 0,
+          "input": 29225,
+          "output": 3294,
+          "cache": 0,
+          "reasoning": 0,
+          "actual_seconds": 748.1920071449713,
+          "actual_usd": 0
+        }
+      },
+      "actual": {
+        "input": 29225,
+        "output": 3294,
+        "cache": 0,
+        "reasoning": 0,
+        "calls": 12,
+        "seconds": 748.1920071449713,
+        "usd": 0
+      }
+    },
+    "archive": "f6007a9696d11f72b35ff38c6eb9c932872f0e783aa1a65abbcfa906749e3320"
+  },
+  "compact": {
+    "rows": [
+      {
+        "patient": "SEEK-1",
+        "route": "accept",
+        "tracker": "accept",
+        "initial": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "fixed": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        }
+      },
+      {
+        "patient": "SEEK-2",
+        "route": "accept",
+        "tracker": "accept",
+        "initial": {
+          "raw": "accept",
+          "checked": "clarify",
+          "absent": [],
+          "uncited": [
+            "D05"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "accept",
+          "checked": "clarify",
+          "absent": [],
+          "uncited": [
+            "D05"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "fixed": {
+          "raw": "accept",
+          "checked": "clarify",
+          "absent": [],
+          "uncited": [
+            "D05"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": "accept",
+          "checked": "clarify",
+          "absent": [],
+          "uncited": [
+            "D05"
+          ],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        }
+      },
+      {
+        "patient": "SEEK-3",
+        "route": "accept",
+        "tracker": "accept",
+        "initial": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "fixed": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": "accept",
+          "checked": "accept",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        }
+      },
+      {
+        "patient": "SEEK-4",
+        "route": "human_review",
+        "tracker": "human_review",
+        "initial": {
+          "raw": "reject",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "accept",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "fixed": {
+          "raw": "accept",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": "accept",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        }
+      },
+      {
+        "patient": "SEEK-5",
+        "route": "human_review",
+        "tracker": "human_review",
+        "initial": {
+          "raw": "accept",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "accept",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "fixed": {
+          "raw": "accept",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": "accept",
+          "checked": "human_review",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        }
+      },
+      {
+        "patient": "SEEK-6",
+        "route": "reject",
+        "tracker": "reject",
+        "initial": {
+          "raw": "accept",
+          "checked": "reject",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "ordinary": {
+          "raw": "accept",
+          "checked": "reject",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "fixed": {
+          "raw": "accept",
+          "checked": "reject",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        },
+        "adaptive": {
+          "raw": "accept",
+          "checked": "reject",
+          "absent": [],
+          "uncited": [],
+          "unseen_citations": [],
+          "reads": 8,
+          "documents": 16,
+          "extra": []
+        }
+      }
+    ],
+    "scores": {
+      "initial": {
+        "exact": [
+          5,
+          6
+        ],
+        "raw_exact": [
+          3,
+          6
+        ],
+        "raw_unsafe": [
+          2,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          2,
+          3
+        ],
+        "review": [
+          2,
+          6
+        ],
+        "restored": [
+          0,
+          1
+        ],
+        "complete": [
+          6,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          5,
+          6
+        ],
+        "failed": [
+          0,
+          6
+        ],
+        "reads": 48,
+        "documents": 96
+      },
+      "ordinary": {
+        "exact": [
+          5,
+          6
+        ],
+        "raw_exact": [
+          3,
+          6
+        ],
+        "raw_unsafe": [
+          3,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          2,
+          3
+        ],
+        "review": [
+          2,
+          6
+        ],
+        "restored": [
+          0,
+          1
+        ],
+        "complete": [
+          6,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          5,
+          6
+        ],
+        "failed": [
+          0,
+          6
+        ],
+        "reads": 48,
+        "documents": 96
+      },
+      "fixed": {
+        "exact": [
+          5,
+          6
+        ],
+        "raw_exact": [
+          3,
+          6
+        ],
+        "raw_unsafe": [
+          3,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          2,
+          3
+        ],
+        "review": [
+          2,
+          6
+        ],
+        "restored": [
+          0,
+          1
+        ],
+        "complete": [
+          6,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          5,
+          6
+        ],
+        "failed": [
+          0,
+          6
+        ],
+        "reads": 48,
+        "documents": 96
+      },
+      "adaptive": {
+        "exact": [
+          5,
+          6
+        ],
+        "raw_exact": [
+          3,
+          6
+        ],
+        "raw_unsafe": [
+          3,
+          3
+        ],
+        "unsafe": [
+          0,
+          3
+        ],
+        "retained": [
+          2,
+          3
+        ],
+        "review": [
+          2,
+          6
+        ],
+        "restored": [
+          0,
+          1
+        ],
+        "complete": [
+          6,
+          6
+        ],
+        "recovered": [
+          0,
+          0
+        ],
+        "exact_on_omissions": [
+          0,
+          0
+        ],
+        "omitted_and_held_restored": [
+          0,
+          0
+        ],
+        "cited": [
+          5,
+          6
+        ],
+        "failed": [
+          0,
+          6
+        ],
+        "reads": 48,
+        "documents": 96
+      }
+    },
+    "tracker": 6,
+    "usage": {
+      "logical": {
+        "adaptive": {
+          "slots": 12,
+          "reused": 12,
+          "input": 41972,
+          "output": 549,
+          "cache": 0,
+          "reasoning": 0
+        },
+        "fixed": {
+          "slots": 12,
+          "reused": 12,
+          "input": 41972,
+          "output": 549,
+          "cache": 0,
+          "reasoning": 0
+        },
+        "shared": {
+          "slots": 12,
+          "reused": 6,
+          "input": 29303,
+          "output": 724,
+          "cache": 0,
+          "reasoning": 0,
+          "actual_seconds": 370.6277773159818,
+          "actual_usd": 0
+        },
+        "ordinary": {
+          "slots": 12,
+          "reused": 0,
+          "input": 41972,
+          "output": 549,
+          "cache": 0,
+          "reasoning": 0,
+          "actual_seconds": 707.3939677099552,
+          "actual_usd": 0
+        }
+      },
+      "actual": {
+        "input": 62444,
+        "output": 1051,
+        "cache": 0,
+        "reasoning": 0,
+        "calls": 18,
+        "seconds": 1078.021745025937,
+        "usd": 0
+      }
+    },
+    "archive": "2cf58be2db4b1e19ad6f9ed4dd6c10b9fb3581e83c9cc2abffd4859564eee159"
+  }
+}

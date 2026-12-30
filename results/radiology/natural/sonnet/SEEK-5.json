@@ -1,0 +1,89 @@
+{
+  "selected": [
+    "radiology",
+    "imaging_log",
+    "coordination",
+    "outside_records",
+    "reconciliation",
+    "correspondence"
+  ],
+  "initial": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "D01",
+      "D03",
+      "D05",
+      "D14"
+    ],
+    "explanation": "Report D01 and advice D03 exist, but external acquisition D14 is confirmed by q while D05 shows p assumed responsibility; owner unclear. D14 is not a document-ID-bearing record from the confirmed owner. Refer for authority verification."
+  },
+  "checked": "human_review",
+  "ordinary": {
+    "audit": {
+      "gap": "ownership"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "conflicting",
+      "citations": [
+        "D01",
+        "D03",
+        "D05",
+        "D14"
+      ],
+      "explanation": "Report D01 and advice D03 are current, and D14 (doc ID outside-42, event after advice, recorded by cutoff) confirms external acquisition. But p assumed responsibility (D05), q confirmed; no unique owner established. Refer for authority verification.\n"
+    },
+    "checked": "human_review"
+  },
+  "fixed": {
+    "audit": {
+      "gap": "ownership"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "conflicting",
+      "citations": [
+        "D01",
+        "D03",
+        "D05",
+        "D14"
+      ],
+      "explanation": "Report D01 and advice D03 are current, and D14 (doc ID outside-42, event after advice, recorded by cutoff) confirms external acquisition. But p assumed responsibility (D05), q confirmed; no unique owner established. Refer for authority verification.\n"
+    },
+    "checked": "human_review"
+  },
+  "adaptive": {
+    "audit": {
+      "gap": "ownership",
+      "sections": [
+        "appointments",
+        "orders"
+      ]
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "conflicting",
+      "citations": [
+        "D01",
+        "D03",
+        "D05",
+        "D14"
+      ],
+      "explanation": "Report D01 and advice D03 are current, and D14 (doc ID outside-42, event after advice, recorded by cutoff) confirms external acquisition. But p assumed responsibility (D05), q confirmed; no unique owner established. Refer for authority verification.\n"
+    },
+    "checked": "human_review"
+  }
+}

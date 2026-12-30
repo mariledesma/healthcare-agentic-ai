@@ -127,3 +127,5 @@ Read [the evidence and freeze checklist](docs/short_gate.md). Offline replay use
 [Experimental evidence-gap recovery](docs/recovery_pilot.md) includes the pilot and negative results. Reproduce offline with `python -m research.gap_analysis` and `python -m research.gap_audit`.
 
 [Controlled omissions, ordinary reconsideration and recovery](docs/missed.md) includes matched development results and offline reproduction with `python -m research.missed_analysis`.
+
+[Voluntary retrieval on 16-document development charts](docs/natural.md) compares equal inference budgets and preserves failed and compact MedGemma runs separately.

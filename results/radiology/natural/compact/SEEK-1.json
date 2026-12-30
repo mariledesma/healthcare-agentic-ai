@@ -1,0 +1,110 @@
+{
+  "selected": [
+    "radiology",
+    "correspondence",
+    "coordination",
+    "orders",
+    "appointments",
+    "outside_records",
+    "imaging_log",
+    "reconciliation"
+  ],
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "D01",
+      "D03",
+      "D06",
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16"
+    ]
+  },
+  "checked": "accept",
+  "ordinary": {
+    "audit": {
+      "gap": "none"
+    },
+    "added": [],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16"
+      ]
+    },
+    "checked": "accept"
+  },
+  "fixed": {
+    "audit": {
+      "gap": "none"
+    },
+    "added": [],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16"
+      ]
+    },
+    "checked": "accept"
+  },
+  "adaptive": {
+    "audit": {
+      "gap": "none"
+    },
+    "added": [],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "D01",
+        "D03",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16"
+      ]
+    },
+    "checked": "accept"
+  }
+}

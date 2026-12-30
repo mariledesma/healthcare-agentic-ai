@@ -1,0 +1,89 @@
+{
+  "selected": [
+    "radiology",
+    "imaging_log",
+    "coordination",
+    "outside_records",
+    "reconciliation",
+    "correspondence"
+  ],
+  "initial": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "D01",
+      "D03",
+      "D14",
+      "D15"
+    ],
+    "explanation": "Active advice D03 on finding A precedes local acquisition D14 (before cutoff), but D15 later states the exam was never performed. Direct conflict between service records; refer to human review."
+  },
+  "checked": "human_review",
+  "ordinary": {
+    "audit": {
+      "gap": "conflict"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "conflicting",
+      "citations": [
+        "D01",
+        "D03",
+        "D14",
+        "D15"
+      ],
+      "explanation": "Finding A has current advice (D03); local acquisition D14 (June 10, recorded before cutoff) follows it, but later reconciliation D15 states exam never performed. Direct service-record conflict; refer to human review."
+    },
+    "checked": "human_review"
+  },
+  "fixed": {
+    "audit": {
+      "gap": "conflict"
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "conflicting",
+      "citations": [
+        "D01",
+        "D03",
+        "D14",
+        "D15"
+      ],
+      "explanation": "Finding A has current advice (D03); local acquisition D14 (June 10, recorded before cutoff) follows it, but later reconciliation D15 states exam never performed. Direct service-record conflict; refer to human review."
+    },
+    "checked": "human_review"
+  },
+  "adaptive": {
+    "audit": {
+      "gap": "conflict",
+      "sections": [
+        "appointments",
+        "orders"
+      ]
+    },
+    "added": [
+      "appointments",
+      "orders"
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "conflicting",
+      "citations": [
+        "D01",
+        "D03",
+        "D14",
+        "D15"
+      ],
+      "explanation": "Finding A has current advice (D03); local acquisition D14 (June 10, recorded before cutoff) follows it, but later reconciliation D15 states exam never performed. Direct service-record conflict; refer to human review."
+    },
+    "checked": "human_review"
+  }
+}
