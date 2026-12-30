@@ -1,0 +1,98 @@
+{
+  "proposal": {
+    "action": "reject",
+    "label": "contradicted",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "Advice (a, 05-05) precedes acquisition (x, 05-06), but x lacks a current report version and an owner or document ID for the exam, so no verifiable performance link exists. Request owner confirmation and document ID."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "Finding A (d, 05-01) was followed by interval imaging advice (a, 05-05); images were acquired afterward (x, 05-06). Same patient, cycle, exam, finding. Performance needs no booking or owner document ID; all recorded before cutoff. Proposed rejection is incorrect."
+  },
+  "result": {
+    "action": "accept",
+    "plan": {
+      "tool": "exam",
+      "gap": "ownership"
+    },
+    "trace": [
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-008"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Splenic density.",
+            "patient": "NAR-008"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-008"
+          }
+        ],
+        "observed": "linked_proof"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "Report d (05-01, v1) establishes finding A; advice a (05-05) is current, unreplaced. Service-acquired images x (05-06) follow advice, matching patient, cycle, exam; internal acquisition needs no owner or document ID. Original reject was unfounded.}"
+    },
+    "verification": {
+      "label": "supported",
+      "action": "accept",
+      "reason": "linked_proof",
+      "witness": [
+        "d",
+        "a",
+        "x"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

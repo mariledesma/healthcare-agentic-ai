@@ -1,0 +1,142 @@
+{
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "n",
+      "t"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The scan was booked 't' and canceled 'n'. The target is PERFORMED."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "n",
+      "t"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The scan was booked 't' and canceled 'n'. The target is PERFORMED."
+  },
+  "result": {
+    "action": "accept",
+    "plan": {
+      "tool": "reports",
+      "gap": "conflict"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental right renal lesion.",
+            "patient": "DEV-RIS",
+            "section": "interpretation"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging advised.",
+            "patient": "DEV-RIS",
+            "section": "interpretation"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "t",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Scan booked.",
+            "patient": "DEV-RIS",
+            "section": "scheduling"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images acquired. Final local log.",
+            "patient": "DEV-RIS",
+            "section": "imaging_log"
+          },
+          {
+            "id": "n",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Duplicate billing entry canceled.",
+            "patient": "DEV-RIS",
+            "section": "reconciliation"
+          },
+          {
+            "id": "y",
+            "occurred": "2026-05-08T00:00:00+00:00",
+            "recorded": "2026-05-08T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "Y",
+            "cycle": 1,
+            "body": "A: Images acquired.",
+            "patient": "DEV-RIS",
+            "section": "imaging_log"
+          }
+        ],
+        "observed": "linked_proof"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "r",
+        "a",
+        "t",
+        "x",
+        "y",
+        "n"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The scan was booked 't' and canceled 'n'. The images were acquired 'x' and 'y'. The target is PERFORMED."
+    },
+    "verification": {
+      "label": "supported",
+      "action": "accept",
+      "reason": "linked_proof",
+      "witness": [
+        "r",
+        "a",
+        "x"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

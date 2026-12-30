@@ -1,0 +1,37 @@
+{
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd' and the service record 'x'. The recommendation 'A' is supported by the radiology report 'a'. The target 'PERFORMED' is supported by the service record 'x'."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd'. The recommendation 'A' is supported by the radiology report 'a'. The target 'PERFORMED' is supported by the service record 'x'."
+  },
+  "result": {
+    "action": "accept",
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'd' and the service record 'x'. The recommendation 'A' is supported by the radiology report 'a'. The target 'PERFORMED' is supported by the service record 'x'."
+    },
+    "trace": [],
+    "stop": "verified"
+  }
+}

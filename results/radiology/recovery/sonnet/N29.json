@@ -1,0 +1,120 @@
+{
+  "proposal": {
+    "label": "insufficient",
+    "action": "human_review",
+    "citations": [
+      "a",
+      "x",
+      "b"
+    ],
+    "explanation": "Outside acquisition was confirmed by clinician q, not the assigned owner p, and no review, result report or performed-exam evidence is recorded. Authority is unverified, so PERFORMED is unsupported.",
+    "next_step": "Have owner p confirm acquisition of document f-82 and record the performed interval imaging and its review; route to human review to verify authority."
+  },
+  "review": {
+    "action": "human_review",
+    "label": "insufficient",
+    "citations": [
+      "d",
+      "b",
+      "a",
+      "x"
+    ],
+    "explanation": "Advice (a) follows report (d); owner p assumed responsibility (b). Outside acquisition f-82 was confirmed by q, not owner p, so authority is unverified. PERFORMED is unestablished; route to human review.\n"
+  },
+  "result": {
+    "action": "human_review",
+    "plan": {
+      "tool": "authority",
+      "gap": "ownership"
+    },
+    "trace": [
+      {
+        "tool": "authority",
+        "records": [
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-015"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Right retroperitoneal density.",
+            "patient": "NAR-015"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-015"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "q",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I confirm outside acquisition.",
+            "external": "f-82",
+            "patient": "NAR-015"
+          }
+        ],
+        "observed": "external_authority"
+      }
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "insufficient",
+      "citations": [
+        "d",
+        "a",
+        "b",
+        "x"
+      ],
+      "explanation": "Report d and advice a (current) exist, and p assumed responsibility (b). External acquisition x (doc f-82) was confirmed by q, not owner p; authority unverified. No other performed-exam evidence is recorded.  Route to human review; owner p to confirm acquisition.."
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "human_review",
+      "reason": "external_authority",
+      "witness": [
+        "d",
+        "b",
+        "a",
+        "x"
+      ],
+      "executed": false
+    },
+    "stop": "review"
+  }
+}

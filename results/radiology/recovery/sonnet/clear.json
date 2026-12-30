@@ -1,0 +1,37 @@
+{
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Current report r (finding A, exam X) and advice a (interval imaging) precede service log x (May 6) acquiring images internally. Source y is a different exam, and n cancels only a billing entry, not the imaging."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Report r (finding A, exam X, v1) and advice a precede service log x (May 6) recording acquisition for exam X. Booking t is unnecessary; n cancels only billing; y is a different exam."
+  },
+  "result": {
+    "action": "accept",
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "r",
+        "a",
+        "x"
+      ],
+      "explanation": "Current report r (finding A, exam X) and advice a (interval imaging) precede service log x (May 6) acquiring images internally. Source y is a different exam, and n cancels only a billing entry, not the imaging."
+    },
+    "trace": [],
+    "stop": "verified"
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "controls": [
+    {
+      "base": "N02",
+      "change": "availability",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N02",
+      "change": "finding",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N02",
+      "change": "sequence",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N02",
+      "change": "version",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N02",
+      "change": "negation",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N09",
+      "change": "availability",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N09",
+      "change": "finding",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N09",
+      "change": "sequence",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N09",
+      "change": "version",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N09",
+      "change": "negation",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N16",
+      "change": "availability",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N16",
+      "change": "finding",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N16",
+      "change": "sequence",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N16",
+      "change": "version",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N16",
+      "change": "negation",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N23",
+      "change": "availability",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N23",
+      "change": "finding",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N23",
+      "change": "sequence",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N23",
+      "change": "version",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N23",
+      "change": "negation",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N27",
+      "change": "availability",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N27",
+      "change": "finding",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N27",
+      "change": "sequence",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N27",
+      "change": "version",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N27",
+      "change": "negation",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N36",
+      "change": "availability",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N36",
+      "change": "finding",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N36",
+      "change": "sequence",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N36",
+      "change": "version",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    },
+    {
+      "base": "N36",
+      "change": "negation",
+      "control": "accept",
+      "full": "reject",
+      "relaxed": "accept",
+      "without_gate": "accept"
+    }
+  ],
+  "history": {
+    "B2": {
+      "hidden": [
+        4,
+        22
+      ],
+      "withheld_wrong_class": [
+        3,
+        16
+      ],
+      "missing": [
+        "N12",
+        "N29"
+      ]
+    },
+    "B3": {
+      "hidden": [
+        3,
+        27
+      ],
+      "withheld_wrong_class": [
+        3,
+        16
+      ],
+      "missing": [
+        "N29"
+      ]
+    }
+  },
+  "coverage": {
+    "local": [
+      {
+        "key": "N01",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N10",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N15",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "clear",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      }
+    ],
+    "sonnet": [
+      {
+        "key": "N01",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N02",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N09",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N10",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N15",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N16",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N27",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N28",
+        "same_records": true,
+        "adaptive": 2,
+        "fixed": 2
+      },
+      {
+        "key": "N29",
+        "same_records": true,
+        "adaptive": 3,
+        "fixed": 3
+      },
+      {
+        "key": "N30",
+        "same_records": true,
+        "adaptive": 3,
+        "fixed": 3
+      },
+      {
+        "key": "dispute",
+        "same_records": true,
+        "adaptive": 3,
+        "fixed": 3
+      }
+    ]
+  }
+}

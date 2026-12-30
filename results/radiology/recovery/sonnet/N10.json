@@ -1,0 +1,97 @@
+{
+  "proposal": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "x",
+      "a",
+      "d"
+    ],
+    "explanation": "Advice (a) for finding A precedes acquisition (x), but x concerns finding B, not A. No record links the acquisition to finding A, so performance of the advised imaging for A is unestablished."
+  },
+  "review": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "x",
+      "d"
+    ],
+    "explanation": "Advice (a) for finding A was current at cutoff. Acquisition (x) is recorded for finding B only; no record links it to A. Performance for A is unestablished; clarify whether the acquired images cover A."
+  },
+  "result": {
+    "action": "clarify",
+    "plan": {
+      "tool": "exam",
+      "gap": "lineage"
+    },
+    "trace": [
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "B: Images were acquired.",
+            "patient": "NAR-005"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Hepatic cyst.",
+            "patient": "NAR-005"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-005"
+          }
+        ],
+        "observed": "no_current_witness"
+      }
+    ],
+    "revision": {
+      "action": "clarify",
+      "label": "insufficient",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "Report d (A: hepatic cyst) and advice a (05-03) are current, but acquisition x (05-06) concerns finding B, not A. No record shows imaging performed for finding A. Original disposition retained; confirm A's acquisition."
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_current_witness",
+      "witness": [
+        "d",
+        "a"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

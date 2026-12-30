@@ -1,0 +1,36 @@
+{
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011CiYKEBbqXQJ4shMaqSs6R",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"action\":\"clarify\",\"label\":\"insufficient\",\"citations\":[\"d\",\"a\",\"o\",\"x\"],\"explanation\":\"Cycle 1 report d and advice a are current, but the only acquisition x (2026-05-06) is cycle 2; order o is not performance. No cycle 1 performance after advice is recorded, so insufficient. Request cycle 1 confirmation.}\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1983,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 122,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "seconds": 2.2197354520030785
+}

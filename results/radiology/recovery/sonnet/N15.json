@@ -1,0 +1,96 @@
+{
+  "proposal": {
+    "action": "reject",
+    "label": "contradicted",
+    "citations": [
+      "x",
+      "a"
+    ],
+    "explanation": "Images acquired on 05-04 predate the 05-05 advice for interval imaging. Performance must follow advice, so the acquisition cannot satisfy the obligation. No later performance is recorded. Next step: await post-advice exam."
+  },
+  "review": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "x",
+      "a"
+    ],
+    "explanation": "Acquisition x (05-04) predates advice a (05-05); performance must follow advice, so it cannot count. No post-advice performance is recorded. Rejection is right, but the label should be insufficient, not contradicted. Next step: await post-advice exam.}"
+  },
+  "result": {
+    "action": "reject",
+    "plan": {
+      "tool": "reports",
+      "gap": "lineage"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Splenic density.",
+            "patient": "NAR-008"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-008"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-008"
+          }
+        ],
+        "observed": "no_prior_advice"
+      }
+    ],
+    "revision": {
+      "action": "reject",
+      "label": "insufficient",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "Advice for interval imaging (a) was issued 05-05; the only acquisition (x) occurred 05-04, before advice, so cannot count. No post-advice performance recorded; absence is insufficient, not contradiction. Await post-advice exam.\u200b"
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_prior_advice",
+      "witness": [
+        "d",
+        "x",
+        "a"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

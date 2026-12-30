@@ -1,0 +1,98 @@
+{
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd' and the service record 'x'. The advice 'a' is also supported by the radiology report 'd'. The target 'PERFORMED' is supported by the service record 'x'."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd'. The advice 'a' is supported by the radiology report 'd'. The target 'PERFORMED' is supported by the service record 'x'."
+  },
+  "result": {
+    "action": "reject",
+    "plan": {
+      "tool": "reports",
+      "gap": "conflict"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Splenic density.",
+            "patient": "NAR-008"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-008"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-008"
+          }
+        ],
+        "observed": "no_prior_advice"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'd' and the service record 'x'. The advice 'a' is also supported by the radiology report 'd'. The target 'PERFORMED' is supported by the service record 'x'."
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_prior_advice",
+      "witness": [
+        "d",
+        "x",
+        "a"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

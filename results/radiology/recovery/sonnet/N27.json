@@ -1,0 +1,109 @@
+{
+  "proposal": {
+    "label": "supported",
+    "action": "accept",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Imaging was advised on 05-03 and images acquired on 05-06 for the same patient, finding, cycle and exam. Performance follows advice; order is not required.",
+    "next_step": "Record the performed event; no further action needed for this obligation."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "Report d (v1, current) documents finding A; advice a recommends interval imaging; internal service acquisition x on 05-06 follows advice, same patient, cycle and exam. No order, booking or review needed for PERFORMED.\n"
+  },
+  "result": {
+    "action": "accept",
+    "plan": {
+      "tool": "reports",
+      "gap": "lineage"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Basal nodule.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-014"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "o",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: The imaging order was placed.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-014"
+          }
+        ],
+        "observed": "linked_proof"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "Current report d (05-01) and radiologist advice a (05-03) precede internal service acquisition x (05-06), same patient, finding A, cycle 1, exam X; all recorded before cutoff. Order o not required. No denial or conflict.}"
+    },
+    "verification": {
+      "label": "supported",
+      "action": "accept",
+      "reason": "linked_proof",
+      "witness": [
+        "d",
+        "a",
+        "x"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "proposal": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Advice 'a' precedes performance 'x', but 'x' lacks exam/report-version linkage and owner confirmation with a document ID for external acquisition. Cannot confirm acquisition satisfies advised imaging; request clarification."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "Radiologist advice 'a' (05-03) for finding A precedes service-recorded acquisition 'x' (05-06); same patient, cycle 1, exam X. Performance needs no booking or order, and nothing suggests external acquisition. Proposal's clarify is unnecessary.}"
+  },
+  "result": {
+    "action": "accept",
+    "plan": {
+      "tool": "exam",
+      "gap": "lineage"
+    },
+    "trace": [
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-001"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Renal cortical focus.",
+            "patient": "NAR-001"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-001"
+          }
+        ],
+        "observed": "linked_proof"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "Radiologist report d (05-01, v1) states finding A; advice a (05-03) recommends interval imaging; service record x (05-06) records images acquired after advice, same patient, cycle and exam X. Internal acquisition needs no owner confirmation; all recorded before cutoff.{}"
+    },
+    "verification": {
+      "label": "supported",
+      "action": "accept",
+      "reason": "linked_proof",
+      "witness": [
+        "d",
+        "a",
+        "x"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

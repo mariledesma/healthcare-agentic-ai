@@ -1,0 +1,147 @@
+{
+  "proposal": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "x",
+      "n",
+      "r",
+      "a",
+      "y"
+    ],
+    "explanation": "Report r and advice a are current, and log x records acquisition after advice. But reconciliation n later states examination X never performed, a current disagreement. Log y concerns a different exam (Y). Refer to human review."
+  },
+  "review": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "r",
+      "a",
+      "x",
+      "n",
+      "y"
+    ],
+    "explanation": "Report r and advice a are current. Log x records exam X acquired after advice, but later reconciliation n denies X was performed. Log y concerns different exam Y. Current disagreement needs human review.}"
+  },
+  "result": {
+    "action": "human_review",
+    "plan": {
+      "tool": "disputes",
+      "gap": "conflict"
+    },
+    "trace": [
+      {
+        "tool": "disputes",
+        "records": [
+          {
+            "id": "n",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Examination never performed.",
+            "patient": "DEV-RIS",
+            "section": "reconciliation"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental right renal lesion.",
+            "patient": "DEV-RIS",
+            "section": "interpretation"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging advised.",
+            "patient": "DEV-RIS",
+            "section": "interpretation"
+          }
+        ],
+        "observed": "explicit_opposition"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "t",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Scan booked.",
+            "patient": "DEV-RIS",
+            "section": "scheduling"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images acquired. Final local log.",
+            "patient": "DEV-RIS",
+            "section": "imaging_log"
+          },
+          {
+            "id": "y",
+            "occurred": "2026-05-08T00:00:00+00:00",
+            "recorded": "2026-05-08T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "Y",
+            "cycle": 1,
+            "body": "A: Images acquired.",
+            "patient": "DEV-RIS",
+            "section": "imaging_log"
+          }
+        ],
+        "observed": "explicit_opposition"
+      }
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "conflicting",
+      "citations": [
+        "r",
+        "a",
+        "x",
+        "n"
+      ],
+      "explanation": "Report r and advice a are current; log x (05-06) records acquisition after advice (05-02). But reconciliation n (05-07) states exam never performed, a current disagreement. Log y is exam Y, unrelated. Refer to human review."
+    },
+    "verification": {
+      "label": "conflicting",
+      "action": "human_review",
+      "reason": "explicit_opposition",
+      "witness": [
+        "x",
+        "n"
+      ],
+      "executed": false
+    },
+    "stop": "review"
+  }
+}

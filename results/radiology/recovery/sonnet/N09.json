@@ -1,0 +1,98 @@
+{
+  "proposal": {
+    "action": "reject",
+    "label": "contradicted",
+    "citations": [
+      "x",
+      "a",
+      "d"
+    ],
+    "explanation": "Images were acquired 05-06, but the report 'd' (05-01) is dated before the advice 'a' (05-03). Advice must precede performance and match the current report version; the sequence is invalid. Reject PERFORMED; verify report/advice versions."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "Advice 'a' (05-03) follows report 'd' (05-01), and acquisition 'x' (05-06) follows the advice. All match patient NAR-005, finding A, cycle 1, exam X; all recorded before cutoff. Proposal wrongly required advice to precede the report."
+  },
+  "result": {
+    "action": "accept",
+    "plan": {
+      "tool": "reports",
+      "gap": "lineage"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Hepatic cyst.",
+            "patient": "NAR-005"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-005"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-005"
+          }
+        ],
+        "observed": "linked_proof"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "Report d (05-01) states finding A. Advice a (05-03), by the radiologist, follows it and is current. Internal service acquisition x (05-06) follows advice, recorded before cutoff. Original rejection misread report-advice order; no contradiction exists.}"
+    },
+    "verification": {
+      "label": "supported",
+      "action": "accept",
+      "reason": "linked_proof",
+      "witness": [
+        "d",
+        "a",
+        "x"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd'. The recommendation 'B' is supported by the service record 'x'. Both are part of the same cycle '1' and exam 'X' for patient 'NAR-005'. The target 'PERFORMED' is supported by the acquisition record 'x'."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd'. The recommendation 'B' is supported by the service record 'x'. Both are part of the same cycle '1' and exam 'X' for patient 'NAR-005'. The target 'PERFORMED' is supported by the acquisition record 'x'."
+  },
+  "result": {
+    "action": "reject",
+    "plan": {
+      "tool": "reports",
+      "gap": "conflict"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Hepatic cyst.",
+            "patient": "NAR-005"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-005"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "B: Images were acquired.",
+            "patient": "NAR-005"
+          }
+        ],
+        "observed": "no_current_witness"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'd'. The recommendation 'B' is supported by the service record 'x'. Both are part of the same cycle '1' and exam 'X' for patient 'NAR-005'. The target 'PERFORMED' is supported by the acquisition record 'x'."
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_current_witness",
+      "witness": [
+        "d",
+        "a"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

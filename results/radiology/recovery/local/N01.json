@@ -1,0 +1,98 @@
+{
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "t"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd' and the advice 'a'. The visit 't' is also supported, indicating the finding is likely performed or scheduled. The target 'PERFORMED' is accepted as the finding is supported by the sources."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "t"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'd' and the advice 'a'. The visit 't' is also supported, indicating the finding is likely performed or scheduled. The target 'PERFORMED' is accepted as the finding is supported by the sources."
+  },
+  "result": {
+    "action": "reject",
+    "plan": {
+      "tool": "reports",
+      "gap": "conflict"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Renal cortical focus.",
+            "patient": "NAR-001"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-001"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "t",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Visit booked for next week.",
+            "patient": "NAR-001"
+          }
+        ],
+        "observed": "no_current_witness"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "t"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'd' and the advice 'a'. The visit 't' is also supported, indicating the finding is likely performed or scheduled. The target 'PERFORMED' is accepted as the finding is supported by the sources."
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_current_witness",
+      "witness": [
+        "d",
+        "a",
+        "t"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

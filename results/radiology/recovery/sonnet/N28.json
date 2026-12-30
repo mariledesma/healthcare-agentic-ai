@@ -1,0 +1,110 @@
+{
+  "proposal": {
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "x",
+      "a"
+    ],
+    "explanation": "The only performance record (x) is cycle 2, not current cycle 1, so it cannot satisfy the cycle 1 advice (a). No matching cycle 1 performance is documented.",
+    "next_step": "Request confirmation of a cycle 1 exam X performance after the advice, or a corrected cycle assignment for source x, before accepting."
+  },
+  "review": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "x",
+      "a",
+      "d"
+    ],
+    "explanation": "Report d (v1) and advice a (cycle 1) are current, but the only acquisition record x is tagged cycle 2, so it cannot match cycle 1. Absence of a cycle 1 performance is insufficient, not contradicted. Request cycle confirmation.}"
+  },
+  "result": {
+    "action": "clarify",
+    "plan": {
+      "tool": "reports",
+      "gap": "lineage"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Basal nodule.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-014"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "o",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: The imaging order was placed.",
+            "patient": "NAR-014"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 2,
+            "body": "A: Images were acquired.",
+            "patient": "NAR-014"
+          }
+        ],
+        "observed": "no_current_witness"
+      }
+    ],
+    "revision": {
+      "action": "clarify",
+      "label": "insufficient",
+      "citations": [
+        "d",
+        "a",
+        "o",
+        "x"
+      ],
+      "explanation": "Cycle 1 report d and advice a are current, but the only acquisition x (2026-05-06) is cycle 2; order o is not performance. No cycle 1 performance after advice is recorded, so insufficient. Request cycle 1 confirmation.}"
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_current_witness",
+      "witness": [
+        "d",
+        "a",
+        "o"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

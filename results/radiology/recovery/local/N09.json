@@ -1,0 +1,37 @@
+{
+  "proposal": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A: Hepatic cyst.' is supported by the radiology report 'd' and the advice 'a' to perform interval imaging. The acquisition 'x' confirms the images were obtained. The target 'PERFORMED' is supported by the evidence."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A: Hepatic cyst.' is supported by the radiology report 'd' and the advice 'a' to perform interval imaging. The acquisition 'x' confirms the images were obtained. The target 'PERFORMED' is supported by the evidence."
+  },
+  "result": {
+    "action": "accept",
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "d",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A: Hepatic cyst.' is supported by the radiology report 'd' and the advice 'a' to perform interval imaging. The acquisition 'x' confirms the images were obtained. The target 'PERFORMED' is supported by the evidence."
+    },
+    "trace": [],
+    "stop": "verified"
+  }
+}

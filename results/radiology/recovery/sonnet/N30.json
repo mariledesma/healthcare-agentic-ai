@@ -1,0 +1,119 @@
+{
+  "proposal": {
+    "label": "insufficient",
+    "action": "clarify",
+    "citations": [
+      "a",
+      "x"
+    ],
+    "explanation": "Interval imaging was advised (a) and an outside acquisition was confirmed (x), but no performance event exists. The acquisition lacks a document ID, and no source records the imaging as performed.",
+    "next_step": "Obtain the external document ID and confirmation that the interval imaging was performed after the advice, then re-evaluate."
+  },
+  "review": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "d",
+      "a",
+      "b",
+      "x"
+    ],
+    "explanation": "Current report d (v1) and advice a (May 3) exist. Owner p, who assumed responsibility in b, confirmed outside acquisition with document ID f-82 in x on May 6, after advice, recorded before cutoff. The proposal's missing-ID claim is wrong.\n"
+  },
+  "result": {
+    "action": "clarify",
+    "plan": {
+      "tool": "exam",
+      "gap": "occurrence"
+    },
+    "trace": [
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-06T00:00:00+00:00",
+            "recorded": "2026-05-06T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I confirm outside acquisition.",
+            "external": "f-82",
+            "patient": "NAR-015"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "d",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Right retroperitoneal density.",
+            "patient": "NAR-015"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Interval imaging is advised.",
+            "patient": "NAR-015"
+          }
+        ],
+        "observed": "external_authority"
+      },
+      {
+        "tool": "authority",
+        "records": [
+          {
+            "id": "b",
+            "occurred": "2026-05-02T00:00:00+00:00",
+            "recorded": "2026-05-02T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility for tracking.",
+            "patient": "NAR-015"
+          }
+        ],
+        "observed": "linked_proof"
+      }
+    ],
+    "revision": {
+      "action": "clarify",
+      "label": "insufficient",
+      "citations": [
+        "d",
+        "a",
+        "x",
+        "b"
+      ],
+      "explanation": "Report d (05-01) and advice a (05-03) are current. Clinician p confirmed outside acquisition (x, 05-06) with external ID f-82. But x is not a performance record, and b (05-02) predates advice a; owner confirmation is unestablished. Obtain performance evidence and owner confirmation.\n"
+    },
+    "verification": {
+      "label": "supported",
+      "action": "accept",
+      "reason": "linked_proof",
+      "witness": [
+        "d",
+        "a",
+        "b",
+        "x"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

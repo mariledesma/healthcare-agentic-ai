@@ -154,3 +154,7 @@ Post hoc replay with research.short_parity.compare using the archived review as 
 The first local free-text planning response truncated. An exploratory MedGemma run using categorical gap options completed one of two episodes. Both stopped without retrieving the imaging log. In the unopposed case the agent accepted on four documents, misreading a billing cancellation as scan cancellation. The event veto sought clarification while independent and model reconsideration accepted. Treat this as a candidate unsupported justification until independent assessment. The disputed answer exhausted 512 tokens and downstream controls were unattempted. Preserve the failed raw response. Eleven sensitivity generations, 12,735 input and 1,021 output tokens. No comparative efficacy estimate.
 
 Private offline HTML, matching, adjudication, joint outcomes and history/family bootstrap implemented. 249 software tests passed. Candidate inventory is explicitly provisional. No reviewer decisions collected.
+
+## Evidence-gap recovery pilot · d3a1cac
+
+[Protocol, failures, ablations and results](recovery_pilot.md). 255 tests passed. Selected Sonnet states improved from 5/12 exact under veto to 9/12 after recovery versus 10/12 with ordinary reconsideration. Local recovery 7/7 versus veto 6/7. Both tied or trailed deterministic reconstruction. No advantage over fixed retrieval in evidence coverage. Keep recovery exploratory. Existing prospective roster and reserve untouched. No human judgments collected.
