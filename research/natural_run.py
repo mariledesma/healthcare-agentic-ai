@@ -32,12 +32,12 @@ def generate(body, local, step):
 
 
 def collect(provider, replay=True):
-    if provider not in ("local", "sonnet"):
+    if provider not in ("local", "sonnet", "compact"):
         raise ValueError("Unknown provider")
     folder = ROOT / provider
     if not replay:
         folder.mkdir(parents=True, exist_ok=True)
-    local = provider == "local"
+    local = provider != "sonnet"
     cache = {}
 
     def store(path, data):
@@ -51,6 +51,11 @@ def collect(provider, replay=True):
 
     def ask(stage, prompt, data, schema):
         step = task["patient"] + "-" + stage
+        if provider == "compact" and "explanation" in schema["properties"]:
+            schema = json.loads(json.dumps(schema))
+            del schema["properties"]["explanation"]
+            schema["required"].remove("explanation")
+            prompt += " Output action, label and cited document IDs only. No prose."
         content = json.dumps(data, sort_keys=True)
         if local:
             body = dict(model=MODEL, system=prompt, prompt=content, format=schema,
@@ -66,6 +71,12 @@ def collect(provider, replay=True):
         else:
             cache[signature] = step
         path = folder / (cache[signature]+".reply.json")
+        if provider == "compact" and stage == "select":
+            origin = ROOT / "local"
+            if json.loads((origin / (step+".input.json")).read_text()) != body:
+                raise RuntimeError("Selection drift")
+            store(folder / (step+".reuse.json"), dict(source="../local/"+step))
+            path = origin / path.name
         if not path.exists() and not replay:
             start = time.monotonic()
             raw = generate(body, local, step)
