@@ -1,0 +1,47 @@
+{
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the subsequent advice 'a' regarding repeat imaging. The acquisition 'x' confirms the images were obtained. The target is PERFORMED."
+  },
+  "same": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the subsequent advice 'a' regarding repeat imaging. The acquisition 'x' confirms the images were obtained. The target is PERFORMED."
+  },
+  "full": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the subsequent advice 'a' regarding repeat imaging. The acquisition 'x' confirms the images were obtained. The target is PERFORMED."
+  },
+  "recovery": {
+    "action": "accept",
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "r",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'r' and the subsequent advice 'a' regarding repeat imaging. The acquisition 'x' confirms the images were obtained. The target is PERFORMED."
+    },
+    "trace": [],
+    "stop": "verified"
+  }
+}

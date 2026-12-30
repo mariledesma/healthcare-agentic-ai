@@ -158,3 +158,7 @@ Private offline HTML, matching, adjudication, joint outcomes and history/family 
 ## Evidence-gap recovery pilot · d3a1cac
 
 [Protocol, failures, ablations and results](recovery_pilot.md). 255 tests passed. Selected Sonnet states improved from 5/12 exact under veto to 9/12 after recovery versus 10/12 with ordinary reconsideration. Local recovery 7/7 versus veto 6/7. Both tied or trailed deterministic reconstruction. No advantage over fixed retrieval in evidence coverage. Keep recovery exploratory. Existing prospective roster and reserve untouched. No human judgments collected.
+
+## Controlled evidence omissions · December 30
+
+[Four new development pairs](missed.md). Both models restored 2/3 valid states blocked by the initial veto. Checked full-context reconsideration restored 3/3 with Sonnet and 0/3 with MedGemma. The tracker was exact on 8/8. Offline replay matched both archives and 259 tests passed.

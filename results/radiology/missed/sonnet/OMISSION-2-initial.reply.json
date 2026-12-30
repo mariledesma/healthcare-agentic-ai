@@ -1,0 +1,36 @@
+{
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011CiYU5S4HTVZESaXakFtpi",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"action\":\"clarify\",\"label\":\"insufficient\",\"citations\":[\"r\",\"x\"],\"explanation\":\"Report r has finding A, and service x records internal acquisition, but no advice record exists, so acquisition cannot be shown to follow active advice. Performance is not credited; locate current advice.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1602,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 93,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "seconds": 1.840653866995126
+}

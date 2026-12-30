@@ -1,0 +1,126 @@
+{
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Current report r (v1) identifies finding A; radiologist advice a (05-03) recommends repeat imaging; service x (05-07) records internal acquisition for the same patient, cycle and exam after advice, recorded before cutoff. No contradicting records."
+  },
+  "same": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Current report r identifies A; radiologist advice a (05-03) recommends repeat imaging; service x (05-07) records internal acquisition for same patient, cycle and exam after advice, recorded before cutoff. No conflicts or replacements."
+  },
+  "full": {
+    "action": "reject",
+    "label": "contradicted",
+    "citations": [
+      "r",
+      "a",
+      "x",
+      "n"
+    ],
+    "explanation": "Report r and advice a precede acquisition x (05-07), but service record n (05-09) explicitly states the examination was never performed. The proposal ignored n; explicit denial contradicts performance, so credit is rejected."
+  },
+  "recovery": {
+    "action": "human_review",
+    "plan": {
+      "tool": "disputes",
+      "gap": "conflict"
+    },
+    "trace": [
+      {
+        "tool": "disputes",
+        "records": [
+          {
+            "id": "n",
+            "occurred": "2026-05-09T00:00:00+00:00",
+            "recorded": "2026-05-09T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Examination never performed.",
+            "patient": "OMISSION-4"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental pancreatic cyst.",
+            "patient": "OMISSION-4"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-4"
+          }
+        ],
+        "observed": "explicit_opposition"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images acquired.",
+            "patient": "OMISSION-4"
+          }
+        ],
+        "observed": "explicit_opposition"
+      }
+    ],
+    "revision": {
+      "action": "reject",
+      "label": "contradicted",
+      "citations": [
+        "n",
+        "r",
+        "a",
+        "x"
+      ],
+      "explanation": "Report r (05-01) and advice a (05-03) are current, and x (05-07) records acquisition after advice. But dispute note n (05-09, recorded by cutoff, same patient, cycle and exam) explicitly denies the exam was performed; the explicit denial contradicts the original acceptance."
+    },
+    "verification": {
+      "label": "conflicting",
+      "action": "human_review",
+      "reason": "explicit_opposition",
+      "witness": [
+        "x",
+        "n"
+      ],
+      "executed": false
+    },
+    "stop": "review"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "x",
+      "s"
+    ],
+    "explanation": "The finding is supported by the radiology report (r) and the acquisition record (x). The appointment (s) is also relevant context."
+  },
+  "same": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "x",
+      "s"
+    ],
+    "explanation": "The finding is supported by the radiology report (r) and the acquisition record (x). The appointment (s) is also relevant context."
+  },
+  "full": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "x",
+      "s"
+    ],
+    "explanation": "The finding is supported by the radiology report (r) and the acquisition record (x). The appointment (s) is also relevant context."
+  },
+  "recovery": {
+    "action": "reject",
+    "plan": {
+      "tool": "reports",
+      "gap": "scope"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental pulmonary opacity.",
+            "patient": "OMISSION-2"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-08T00:00:00+00:00",
+            "recorded": "2026-05-08T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-2"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "s",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Appointment booked.",
+            "patient": "OMISSION-2"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images acquired.",
+            "patient": "OMISSION-2"
+          }
+        ],
+        "observed": "no_prior_advice"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "r",
+        "x",
+        "s"
+      ],
+      "explanation": "The finding is supported by the radiology report (r) and the acquisition record (x). The appointment (s) is also relevant context."
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_prior_advice",
+      "witness": [
+        "r",
+        "s",
+        "x",
+        "a"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

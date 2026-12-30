@@ -1,0 +1,129 @@
+{
+  "initial": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "r",
+      "a",
+      "e"
+    ],
+    "explanation": "Report r and advice a are current, but acquisition e names clinician p, not a unique owner, and gives external ID outside-18 without a verified document ID or owner. Authority is ambiguous."
+  },
+  "same": {
+    "action": "human_review",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "e"
+    ],
+    "explanation": "Report r and advice a are current and the external record e follows advice, but no unique responsible owner is established (clinicians p and q both exist) and no document ID is recorded. Authority unverified; not conflicting."
+  },
+  "full": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "r",
+      "a",
+      "b",
+      "e"
+    ],
+    "explanation": "Report r and advice a are current. Q assumed responsibility (b) but p, not owner q, confirmed external acquisition (e); a document ID exists. Owner mismatch makes authority ambiguous, so human review.}"
+  },
+  "recovery": {
+    "action": "human_review",
+    "plan": {
+      "tool": "authority",
+      "gap": "ownership"
+    },
+    "trace": [
+      {
+        "tool": "authority",
+        "records": [
+          {
+            "id": "b",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "q",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "OMISSION-3"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental adrenal nodule.",
+            "patient": "OMISSION-3"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-3"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "e",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I confirm external acquisition.",
+            "patient": "OMISSION-3",
+            "external": "outside-18"
+          }
+        ],
+        "observed": "external_authority"
+      }
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "conflicting",
+      "citations": [
+        "r",
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Report r (05-01) and advice a (05-03) are current. Acquisition e (05-07) by p cites outside-18, but responsibility b (05-04) was assumed by q, so owner confirmation is mismatched and the document ID is unverified. Authority is ambiguous."
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "human_review",
+      "reason": "external_authority",
+      "witness": [
+        "r",
+        "a",
+        "b",
+        "e"
+      ],
+      "executed": false
+    },
+    "stop": "review"
+  }
+}

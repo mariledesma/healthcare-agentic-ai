@@ -1,0 +1,129 @@
+{
+  "initial": {
+    "action": "human_review",
+    "label": "conflicting",
+    "citations": [
+      "r",
+      "a",
+      "e"
+    ],
+    "explanation": "Report r and advice a are current, but acquisition e names clinician p, not a unique owner, and gives external ID outside-18 without a verified document ID or owner. Authority is ambiguous."
+  },
+  "same": {
+    "action": "human_review",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "e"
+    ],
+    "explanation": "Report r and advice a are current and the external record e follows advice, but no unique responsible owner is established (clinicians p and q both exist) and no document ID is recorded. Authority unverified; not conflicting."
+  },
+  "full": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "b",
+      "e"
+    ],
+    "explanation": "Current report r and advice a precede responsibility b (p assumes) and acquisition e (p confirms external, document outside-18). p is the sole responsibility owner, so owner confirmation and document ID are satisfied; performance needs no review or booking."
+  },
+  "recovery": {
+    "action": "human_review",
+    "plan": {
+      "tool": "authority",
+      "gap": "ownership"
+    },
+    "trace": [
+      {
+        "tool": "authority",
+        "records": [
+          {
+            "id": "b",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "OMISSION-3"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental adrenal nodule.",
+            "patient": "OMISSION-3"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-3"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "e",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I confirm external acquisition.",
+            "patient": "OMISSION-3",
+            "external": "outside-18"
+          }
+        ],
+        "observed": "linked_proof"
+      }
+    ],
+    "revision": {
+      "action": "human_review",
+      "label": "conflicting",
+      "citations": [
+        "r",
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Report r (05-01) and advice a (05-03) are current. Clinician p assumed responsibility (b, 05-04) and confirmed external acquisition e (05-07), but the roster has two clinicians, so unique ownership is unverified, and e shows only external ID outside-18 with no document ID. Escalate.}"
+    },
+    "verification": {
+      "label": "supported",
+      "action": "accept",
+      "reason": "linked_proof",
+      "witness": [
+        "r",
+        "a",
+        "b",
+        "e"
+      ],
+      "executed": false
+    },
+    "stop": "review"
+  }
+}

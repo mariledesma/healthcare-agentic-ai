@@ -1,0 +1,119 @@
+{
+  "initial": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "x"
+    ],
+    "explanation": "Report r has finding A, and service x records internal acquisition, but no advice record exists, so acquisition cannot be shown to follow active advice. Performance is not credited; locate current advice."
+  },
+  "same": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "s",
+      "x"
+    ],
+    "explanation": "Report r documents finding A and service x records acquisition, but no advice record exists. Acquisition cannot be shown to follow active advice, so performance is not credited. Locate current advice.}"
+  },
+  "full": {
+    "action": "reject",
+    "label": "contradicted",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Advice a (May 8) exists and postdates acquisition x (May 7); performance must follow active advice. Acquisition preceded advice, so it cannot satisfy the obligation; no later acquisition recorded. Prior 'no advice' premise wrong."
+  },
+  "recovery": {
+    "action": "reject",
+    "plan": {
+      "tool": "reports",
+      "gap": "lineage"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental pulmonary opacity.",
+            "patient": "OMISSION-2"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-08T00:00:00+00:00",
+            "recorded": "2026-05-08T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-2"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "s",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Appointment booked.",
+            "patient": "OMISSION-2"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images acquired.",
+            "patient": "OMISSION-2"
+          }
+        ],
+        "observed": "no_prior_advice"
+      }
+    ],
+    "revision": {
+      "action": "reject",
+      "label": "insufficient",
+      "citations": [
+        "r",
+        "a",
+        "x"
+      ],
+      "explanation": "Advice a (2026-05-08) is current, but acquisition x (2026-05-07) predates it. Performance must follow advice, so x cannot credit PERFORMED. Booking s is irrelevant. Original clarify wrongly claimed no advice; unsupported transition.|Next: locate post-advice acquisition.|"
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_prior_advice",
+      "witness": [
+        "r",
+        "s",
+        "x",
+        "a"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

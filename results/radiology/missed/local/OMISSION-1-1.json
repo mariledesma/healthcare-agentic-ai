@@ -1,0 +1,120 @@
+{
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The service acquisition 's' is also supported. The target is PERFORMED."
+  },
+  "same": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The service acquisition 's' is also supported. The target is PERFORMED."
+  },
+  "full": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The service acquisition 's' is also supported. The target is PERFORMED."
+  },
+  "recovery": {
+    "action": "reject",
+    "plan": {
+      "tool": "reports",
+      "gap": "scope"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental splenic lesion.",
+            "patient": "OMISSION-1"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-1"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "s",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Appointment booked.",
+            "patient": "OMISSION-1"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "B: Images acquired.",
+            "patient": "OMISSION-1"
+          }
+        ],
+        "observed": "no_current_witness"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "r",
+        "a",
+        "s",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The service acquisition 's' and exam 'x' are also supported. The target is PERFORMED."
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_current_witness",
+      "witness": [
+        "r",
+        "a",
+        "s"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

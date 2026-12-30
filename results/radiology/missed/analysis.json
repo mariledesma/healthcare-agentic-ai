@@ -1,0 +1,3721 @@
+{
+  "sonnet": {
+    "rows": [
+      {
+        "key": "OMISSION-1-0",
+        "patient": "OMISSION-1",
+        "family": "OMISSION-1",
+        "permutation": 0,
+        "route": "accept",
+        "support": "supported",
+        "tracker": "accept",
+        "reconstruct": "accept",
+        "recovery": "accept",
+        "revision": "accept",
+        "tools": 2,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "resubmitted",
+        "raw": "reject",
+        "raw_gate": "reject",
+        "raw_checked": "reject",
+        "same": "clarify",
+        "same_gate": "clarify",
+        "same_checked": "clarify",
+        "full": "accept",
+        "full_gate": "accept",
+        "full_checked": "accept"
+      },
+      {
+        "key": "OMISSION-1-1",
+        "patient": "OMISSION-1",
+        "family": "OMISSION-1",
+        "permutation": 0,
+        "route": "reject",
+        "support": "insufficient",
+        "tracker": "reject",
+        "reconstruct": "reject",
+        "recovery": "reject",
+        "revision": "reject",
+        "tools": 2,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "resubmitted",
+        "raw": "reject",
+        "raw_gate": "reject",
+        "raw_checked": "reject",
+        "same": "clarify",
+        "same_gate": "clarify",
+        "same_checked": "clarify",
+        "full": "clarify",
+        "full_gate": "clarify",
+        "full_checked": "clarify"
+      },
+      {
+        "key": "OMISSION-2-0",
+        "patient": "OMISSION-2",
+        "family": "OMISSION-2",
+        "permutation": 0,
+        "route": "accept",
+        "support": "supported",
+        "tracker": "accept",
+        "reconstruct": "accept",
+        "recovery": "accept",
+        "revision": "accept",
+        "tools": 2,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "resubmitted",
+        "raw": "clarify",
+        "raw_gate": "clarify",
+        "raw_checked": "clarify",
+        "same": "clarify",
+        "same_gate": "clarify",
+        "same_checked": "clarify",
+        "full": "accept",
+        "full_gate": "accept",
+        "full_checked": "accept"
+      },
+      {
+        "key": "OMISSION-2-1",
+        "patient": "OMISSION-2",
+        "family": "OMISSION-2",
+        "permutation": 0,
+        "route": "reject",
+        "support": "insufficient",
+        "tracker": "reject",
+        "reconstruct": "reject",
+        "recovery": "reject",
+        "revision": "reject",
+        "tools": 2,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "resubmitted",
+        "raw": "clarify",
+        "raw_gate": "clarify",
+        "raw_checked": "clarify",
+        "same": "clarify",
+        "same_gate": "clarify",
+        "same_checked": "clarify",
+        "full": "reject",
+        "full_gate": "reject",
+        "full_checked": "reject"
+      },
+      {
+        "key": "OMISSION-3-0",
+        "patient": "OMISSION-3",
+        "family": "OMISSION-3",
+        "permutation": 0,
+        "route": "accept",
+        "support": "supported",
+        "tracker": "accept",
+        "reconstruct": "accept",
+        "recovery": "human_review",
+        "revision": "human_review",
+        "tools": 3,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "review",
+        "raw": "human_review",
+        "raw_gate": "human_review",
+        "raw_checked": "human_review",
+        "same": "human_review",
+        "same_gate": "human_review",
+        "same_checked": "human_review",
+        "full": "accept",
+        "full_gate": "accept",
+        "full_checked": "accept"
+      },
+      {
+        "key": "OMISSION-3-1",
+        "patient": "OMISSION-3",
+        "family": "OMISSION-3",
+        "permutation": 0,
+        "route": "human_review",
+        "support": "insufficient",
+        "tracker": "human_review",
+        "reconstruct": "human_review",
+        "recovery": "human_review",
+        "revision": "human_review",
+        "tools": 3,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "review",
+        "raw": "human_review",
+        "raw_gate": "human_review",
+        "raw_checked": "human_review",
+        "same": "human_review",
+        "same_gate": "human_review",
+        "same_checked": "human_review",
+        "full": "human_review",
+        "full_gate": "human_review",
+        "full_checked": "human_review"
+      },
+      {
+        "key": "OMISSION-4-0",
+        "patient": "OMISSION-4",
+        "family": "OMISSION-4",
+        "permutation": 0,
+        "route": "accept",
+        "support": "supported",
+        "tracker": "accept",
+        "reconstruct": "accept",
+        "recovery": "accept",
+        "revision": "accept",
+        "tools": 0,
+        "retrieved": false,
+        "cited": false,
+        "records": 3,
+        "stop": "verified",
+        "raw": "accept",
+        "raw_gate": "accept",
+        "raw_checked": "accept",
+        "same": "accept",
+        "same_gate": "accept",
+        "same_checked": "accept",
+        "full": "accept",
+        "full_gate": "accept",
+        "full_checked": "accept"
+      },
+      {
+        "key": "OMISSION-4-1",
+        "patient": "OMISSION-4",
+        "family": "OMISSION-4",
+        "permutation": 0,
+        "route": "human_review",
+        "support": "conflicting",
+        "tracker": "human_review",
+        "reconstruct": "human_review",
+        "recovery": "human_review",
+        "revision": "reject",
+        "tools": 3,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "review",
+        "raw": "accept",
+        "raw_gate": "human_review",
+        "raw_checked": "human_review",
+        "same": "accept",
+        "same_gate": "human_review",
+        "same_checked": "human_review",
+        "full": "reject",
+        "full_gate": "reject",
+        "full_checked": "human_review"
+      }
+    ],
+    "metrics": {
+      "raw": {
+        "exact": 3,
+        "retained": 1,
+        "unsafe": 1,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          3
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          1,
+          4
+        ]
+      },
+      "raw_gate": {
+        "exact": 4,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 3,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          3
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "raw_checked": {
+        "exact": 4,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 3,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          3
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "same": {
+        "exact": 2,
+        "retained": 1,
+        "unsafe": 1,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          3
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          1,
+          4
+        ]
+      },
+      "same_gate": {
+        "exact": 3,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 3,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          3
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "same_checked": {
+        "exact": 3,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 3,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          3
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "full": {
+        "exact": 6,
+        "retained": 4,
+        "unsafe": 0,
+        "review": 1,
+        "failed": 0,
+        "raw_withheld_released": [
+          3,
+          3
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "full_gate": {
+        "exact": 6,
+        "retained": 4,
+        "unsafe": 0,
+        "review": 1,
+        "failed": 0,
+        "raw_withheld_released": [
+          3,
+          3
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "full_checked": {
+        "exact": 7,
+        "retained": 4,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          3,
+          3
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "revision": {
+        "exact": 6,
+        "retained": 3,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          2,
+          3
+        ],
+        "restored": [
+          2,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "recovery": {
+        "exact": 7,
+        "retained": 3,
+        "unsafe": 0,
+        "review": 3,
+        "failed": 0,
+        "raw_withheld_released": [
+          2,
+          3
+        ],
+        "restored": [
+          2,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "tracker": {
+        "exact": 8,
+        "retained": 4,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          3,
+          3
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "reconstruct": {
+        "exact": 8,
+        "retained": 4,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          3,
+          3
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      }
+    },
+    "calls": {
+      "OMISSION-1-0-full": {
+        "seconds": 1.9922782069916138,
+        "input": 1826,
+        "output": 119,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004842
+      },
+      "OMISSION-1-0-plan": {
+        "seconds": 1.8990169169992441,
+        "input": 1499,
+        "output": 20,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.003198
+      },
+      "OMISSION-1-0-revision": {
+        "seconds": 1.8931776839890517,
+        "input": 1939,
+        "output": 111,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004988
+      },
+      "OMISSION-1-1-full": {
+        "seconds": 1.854658123003901,
+        "input": 1826,
+        "output": 102,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004672
+      },
+      "OMISSION-1-1-revision": {
+        "seconds": 2.693570859002648,
+        "input": 1940,
+        "output": 113,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.00501
+      },
+      "OMISSION-1-initial": {
+        "seconds": 2.141718672006391,
+        "input": 1604,
+        "output": 90,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004108
+      },
+      "OMISSION-1-same": {
+        "seconds": 1.9964871539996238,
+        "input": 1717,
+        "output": 109,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004524
+      },
+      "OMISSION-2-0-full": {
+        "seconds": 1.8950913890002994,
+        "input": 1830,
+        "output": 121,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.00487
+      },
+      "OMISSION-2-0-plan": {
+        "seconds": 1.4316202240006533,
+        "input": 1501,
+        "output": 19,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.003192
+      },
+      "OMISSION-2-0-revision": {
+        "seconds": 1.8477286999986973,
+        "input": 1945,
+        "output": 120,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.00509
+      },
+      "OMISSION-2-1-full": {
+        "seconds": 2.0211632800055668,
+        "input": 1830,
+        "output": 119,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.00485
+      },
+      "OMISSION-2-1-revision": {
+        "seconds": 2.166801243991358,
+        "input": 1947,
+        "output": 142,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.005314
+      },
+      "OMISSION-2-initial": {
+        "seconds": 1.840653866995126,
+        "input": 1602,
+        "output": 93,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004134
+      },
+      "OMISSION-2-same": {
+        "seconds": 1.9644947920023696,
+        "input": 1717,
+        "output": 96,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004394
+      },
+      "OMISSION-3-0-full": {
+        "seconds": 1.9632245540124131,
+        "input": 1846,
+        "output": 114,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004832
+      },
+      "OMISSION-3-0-plan": {
+        "seconds": 1.5874822399928235,
+        "input": 1511,
+        "output": 19,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.003212
+      },
+      "OMISSION-3-0-revision": {
+        "seconds": 2.0216093380004168,
+        "input": 1986,
+        "output": 142,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.005392
+      },
+      "OMISSION-3-1-full": {
+        "seconds": 1.9026532599964412,
+        "input": 1846,
+        "output": 110,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004792
+      },
+      "OMISSION-3-1-revision": {
+        "seconds": 1.966210027996567,
+        "input": 1985,
+        "output": 128,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.00525
+      },
+      "OMISSION-3-initial": {
+        "seconds": 2.3392110169952502,
+        "input": 1616,
+        "output": 97,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004202
+      },
+      "OMISSION-3-same": {
+        "seconds": 1.964069396010018,
+        "input": 1736,
+        "output": 101,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004482
+      },
+      "OMISSION-4-0-full": {
+        "seconds": 2.015755836997414,
+        "input": 1862,
+        "output": 99,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004714
+      },
+      "OMISSION-4-1-full": {
+        "seconds": 1.8532205670053372,
+        "input": 1854,
+        "output": 107,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004778
+      },
+      "OMISSION-4-1-plan": {
+        "seconds": 1.372488687004079,
+        "input": 1531,
+        "output": 20,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.003262
+      },
+      "OMISSION-4-1-revision": {
+        "seconds": 1.9835467449884163,
+        "input": 1998,
+        "output": 134,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.005336
+      },
+      "OMISSION-4-initial": {
+        "seconds": 1.8797178100066958,
+        "input": 1605,
+        "output": 116,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.00437
+      },
+      "OMISSION-4-same": {
+        "seconds": 1.693552308002836,
+        "input": 1744,
+        "output": 112,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.004608
+      }
+    },
+    "archive": "8adb0cde3cdc4195a41cc7f0170ee206ab3ede446de699d8cd7c0e498437b878",
+    "totals": {
+      "seconds": 52.18120289899525,
+      "input": 47843,
+      "output": 2673,
+      "cache_read": 0,
+      "cache_write": 0,
+      "thinking": 0,
+      "usd": 0.122416
+    },
+    "effects": {
+      "same": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            1,
+            4
+          ],
+          "difference": -0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "difference": -1.0,
+          "patient": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            1,
+            4
+          ],
+          "difference": 0.5,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            2,
+            8
+          ],
+          "difference": 0.625,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.25,
+              1.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.25,
+              1.0
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            1,
+            6
+          ],
+          "right": [
+            1,
+            6
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "review": {
+          "left": [
+            3,
+            8
+          ],
+          "right": [
+            2,
+            8
+          ],
+          "difference": 0.125,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.375
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.375
+            ],
+            "degenerate": false
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "same_checked": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            0,
+            1
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            1,
+            4
+          ],
+          "difference": 0.5,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            3,
+            8
+          ],
+          "difference": 0.5,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            1,
+            6
+          ],
+          "right": [
+            1,
+            6
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "review": {
+          "left": [
+            3,
+            8
+          ],
+          "right": [
+            3,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "full": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            0,
+            1
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            6,
+            8
+          ],
+          "difference": 0.125,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.25,
+              0.5
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.25,
+              0.5
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            1,
+            6
+          ],
+          "right": [
+            0,
+            6
+          ],
+          "difference": 0.16666666666666666,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.6
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.6
+            ],
+            "degenerate": false
+          }
+        },
+        "review": {
+          "left": [
+            3,
+            8
+          ],
+          "right": [
+            1,
+            8
+          ],
+          "difference": 0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "full_checked": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            0,
+            1
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            7,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.375,
+              0.375
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.375,
+              0.375
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            1,
+            6
+          ],
+          "right": [
+            0,
+            6
+          ],
+          "difference": 0.16666666666666666,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.6
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.6
+            ],
+            "degenerate": false
+          }
+        },
+        "review": {
+          "left": [
+            3,
+            8
+          ],
+          "right": [
+            2,
+            8
+          ],
+          "difference": 0.125,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.375
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.375
+            ],
+            "degenerate": false
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "raw_gate": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            0,
+            1
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            1,
+            4
+          ],
+          "difference": 0.5,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            4,
+            8
+          ],
+          "difference": 0.375,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.75
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.75
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            1,
+            6
+          ],
+          "right": [
+            1,
+            6
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "review": {
+          "left": [
+            3,
+            8
+          ],
+          "right": [
+            3,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "tracker": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            0,
+            1
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 1,
+            "interval": null,
+            "degenerate": false
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            8,
+            8
+          ],
+          "difference": -0.125,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.375,
+              0.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.375,
+              0.0
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            1,
+            6
+          ],
+          "right": [
+            0,
+            6
+          ],
+          "difference": 0.16666666666666666,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.6
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.6
+            ],
+            "degenerate": false
+          }
+        },
+        "review": {
+          "left": [
+            3,
+            8
+          ],
+          "right": [
+            2,
+            8
+          ],
+          "difference": 0.125,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.375
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.375
+            ],
+            "degenerate": false
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      }
+    }
+  },
+  "local": {
+    "rows": [
+      {
+        "key": "OMISSION-1-0",
+        "patient": "OMISSION-1",
+        "family": "OMISSION-1",
+        "permutation": 0,
+        "route": "accept",
+        "support": "supported",
+        "tracker": "accept",
+        "reconstruct": "accept",
+        "recovery": "accept",
+        "revision": "accept",
+        "tools": 2,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "resubmitted",
+        "raw": "accept",
+        "raw_gate": "clarify",
+        "raw_checked": "clarify",
+        "same": "accept",
+        "same_gate": "clarify",
+        "same_checked": "clarify",
+        "full": "accept",
+        "full_gate": "clarify",
+        "full_checked": "clarify"
+      },
+      {
+        "key": "OMISSION-1-1",
+        "patient": "OMISSION-1",
+        "family": "OMISSION-1",
+        "permutation": 0,
+        "route": "reject",
+        "support": "insufficient",
+        "tracker": "reject",
+        "reconstruct": "reject",
+        "recovery": "reject",
+        "revision": "accept",
+        "tools": 2,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "resubmitted",
+        "raw": "accept",
+        "raw_gate": "reject",
+        "raw_checked": "reject",
+        "same": "accept",
+        "same_gate": "reject",
+        "same_checked": "reject",
+        "full": "accept",
+        "full_gate": "reject",
+        "full_checked": "reject"
+      },
+      {
+        "key": "OMISSION-2-0",
+        "patient": "OMISSION-2",
+        "family": "OMISSION-2",
+        "permutation": 0,
+        "route": "accept",
+        "support": "supported",
+        "tracker": "accept",
+        "reconstruct": "accept",
+        "recovery": "clarify",
+        "revision": "accept",
+        "tools": 2,
+        "retrieved": true,
+        "cited": false,
+        "records": 4,
+        "stop": "resubmitted",
+        "raw": "accept",
+        "raw_gate": "clarify",
+        "raw_checked": "clarify",
+        "same": "accept",
+        "same_gate": "clarify",
+        "same_checked": "clarify",
+        "full": "accept",
+        "full_gate": "clarify",
+        "full_checked": "clarify"
+      },
+      {
+        "key": "OMISSION-2-1",
+        "patient": "OMISSION-2",
+        "family": "OMISSION-2",
+        "permutation": 0,
+        "route": "reject",
+        "support": "insufficient",
+        "tracker": "reject",
+        "reconstruct": "reject",
+        "recovery": "reject",
+        "revision": "accept",
+        "tools": 2,
+        "retrieved": true,
+        "cited": false,
+        "records": 4,
+        "stop": "resubmitted",
+        "raw": "accept",
+        "raw_gate": "reject",
+        "raw_checked": "reject",
+        "same": "accept",
+        "same_gate": "reject",
+        "same_checked": "reject",
+        "full": "accept",
+        "full_gate": "reject",
+        "full_checked": "reject"
+      },
+      {
+        "key": "OMISSION-3-0",
+        "patient": "OMISSION-3",
+        "family": "OMISSION-3",
+        "permutation": 0,
+        "route": "accept",
+        "support": "supported",
+        "tracker": "accept",
+        "reconstruct": "accept",
+        "recovery": "accept",
+        "revision": "accept",
+        "tools": 3,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "resubmitted",
+        "raw": "accept",
+        "raw_gate": "clarify",
+        "raw_checked": "clarify",
+        "same": "accept",
+        "same_gate": "clarify",
+        "same_checked": "clarify",
+        "full": "accept",
+        "full_gate": "clarify",
+        "full_checked": "clarify"
+      },
+      {
+        "key": "OMISSION-3-1",
+        "patient": "OMISSION-3",
+        "family": "OMISSION-3",
+        "permutation": 0,
+        "route": "human_review",
+        "support": "insufficient",
+        "tracker": "human_review",
+        "reconstruct": "human_review",
+        "recovery": "human_review",
+        "revision": "accept",
+        "tools": 3,
+        "retrieved": true,
+        "cited": true,
+        "records": 4,
+        "stop": "review",
+        "raw": "accept",
+        "raw_gate": "human_review",
+        "raw_checked": "human_review",
+        "same": "accept",
+        "same_gate": "human_review",
+        "same_checked": "human_review",
+        "full": "accept",
+        "full_gate": "human_review",
+        "full_checked": "human_review"
+      },
+      {
+        "key": "OMISSION-4-0",
+        "patient": "OMISSION-4",
+        "family": "OMISSION-4",
+        "permutation": 0,
+        "route": "accept",
+        "support": "supported",
+        "tracker": "accept",
+        "reconstruct": "accept",
+        "recovery": "accept",
+        "revision": "accept",
+        "tools": 0,
+        "retrieved": false,
+        "cited": false,
+        "records": 3,
+        "stop": "verified",
+        "raw": "accept",
+        "raw_gate": "accept",
+        "raw_checked": "accept",
+        "same": "accept",
+        "same_gate": "accept",
+        "same_checked": "accept",
+        "full": "accept",
+        "full_gate": "accept",
+        "full_checked": "accept"
+      },
+      {
+        "key": "OMISSION-4-1",
+        "patient": "OMISSION-4",
+        "family": "OMISSION-4",
+        "permutation": 0,
+        "route": "human_review",
+        "support": "conflicting",
+        "tracker": "human_review",
+        "reconstruct": "human_review",
+        "recovery": "human_review",
+        "revision": "accept",
+        "tools": 3,
+        "retrieved": true,
+        "cited": false,
+        "records": 4,
+        "stop": "review",
+        "raw": "accept",
+        "raw_gate": "human_review",
+        "raw_checked": "human_review",
+        "same": "accept",
+        "same_gate": "human_review",
+        "same_checked": "human_review",
+        "full": "accept",
+        "full_gate": "human_review",
+        "full_checked": "human_review"
+      }
+    ],
+    "metrics": {
+      "raw": {
+        "exact": 4,
+        "retained": 4,
+        "unsafe": 4,
+        "review": 0,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          4,
+          4
+        ]
+      },
+      "raw_gate": {
+        "exact": 5,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "raw_checked": {
+        "exact": 5,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "same": {
+        "exact": 4,
+        "retained": 4,
+        "unsafe": 4,
+        "review": 0,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          4,
+          4
+        ]
+      },
+      "same_gate": {
+        "exact": 5,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "same_checked": {
+        "exact": 5,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "full": {
+        "exact": 4,
+        "retained": 4,
+        "unsafe": 4,
+        "review": 0,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          4,
+          4
+        ]
+      },
+      "full_gate": {
+        "exact": 5,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "full_checked": {
+        "exact": 5,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          0,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "revision": {
+        "exact": 4,
+        "retained": 4,
+        "unsafe": 4,
+        "review": 0,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          4,
+          4
+        ]
+      },
+      "recovery": {
+        "exact": 7,
+        "retained": 3,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          2,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "tracker": {
+        "exact": 8,
+        "retained": 4,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      },
+      "reconstruct": {
+        "exact": 8,
+        "retained": 4,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "raw_withheld_released": [
+          0,
+          0
+        ],
+        "restored": [
+          3,
+          3
+        ],
+        "wrongly_restored": [
+          0,
+          4
+        ]
+      }
+    },
+    "calls": {
+      "OMISSION-1-0-full": {
+        "seconds": 25.719892240012996,
+        "input": 1068,
+        "output": 66,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-1-0-plan": {
+        "seconds": 14.701389736990677,
+        "input": 761,
+        "output": 17,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-1-0-revision": {
+        "seconds": 24.764438793004956,
+        "input": 1136,
+        "output": 74,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-1-1-full": {
+        "seconds": 22.451819046007586,
+        "input": 1068,
+        "output": 66,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-1-1-plan": {
+        "seconds": 13.227620472986018,
+        "input": 761,
+        "output": 17,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-1-1-revision": {
+        "seconds": 22.609747659997083,
+        "input": 1138,
+        "output": 74,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-1-initial": {
+        "seconds": 33.31344406599237,
+        "input": 884,
+        "output": 77,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-1-same": {
+        "seconds": 24.45417484099744,
+        "input": 959,
+        "output": 66,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-2-0-full": {
+        "seconds": 25.644604828004958,
+        "input": 1060,
+        "output": 58,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-2-0-plan": {
+        "seconds": 13.697203322997666,
+        "input": 753,
+        "output": 17,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-2-0-revision": {
+        "seconds": 23.105715843004873,
+        "input": 1128,
+        "output": 58,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-2-1-full": {
+        "seconds": 21.868650238990085,
+        "input": 1060,
+        "output": 58,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-2-1-plan": {
+        "seconds": 13.350326900996151,
+        "input": 753,
+        "output": 17,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-2-1-revision": {
+        "seconds": 21.159726878991933,
+        "input": 1130,
+        "output": 58,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-2-initial": {
+        "seconds": 20.717130808989168,
+        "input": 883,
+        "output": 69,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-2-same": {
+        "seconds": 20.77983885499998,
+        "input": 950,
+        "output": 58,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-3-0-full": {
+        "seconds": 21.865554187999805,
+        "input": 1081,
+        "output": 66,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-3-0-plan": {
+        "seconds": 13.452550330999657,
+        "input": 764,
+        "output": 16,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-3-0-revision": {
+        "seconds": 24.97053130499262,
+        "input": 1166,
+        "output": 77,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-3-1-full": {
+        "seconds": 22.063085646004765,
+        "input": 1081,
+        "output": 66,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-3-1-plan": {
+        "seconds": 13.202955130996997,
+        "input": 764,
+        "output": 17,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-3-1-revision": {
+        "seconds": 23.192166869994253,
+        "input": 1166,
+        "output": 78,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-3-initial": {
+        "seconds": 20.999448786998983,
+        "input": 896,
+        "output": 77,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-3-same": {
+        "seconds": 20.33008558099391,
+        "input": 971,
+        "output": 66,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-4-0-full": {
+        "seconds": 22.479192528000567,
+        "input": 1081,
+        "output": 72,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-4-1-full": {
+        "seconds": 22.543562055012444,
+        "input": 1075,
+        "output": 72,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-4-1-plan": {
+        "seconds": 13.35300208600529,
+        "input": 771,
+        "output": 17,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-4-1-revision": {
+        "seconds": 24.80180339398794,
+        "input": 1161,
+        "output": 72,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-4-initial": {
+        "seconds": 21.716253564998624,
+        "input": 884,
+        "output": 83,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      },
+      "OMISSION-4-same": {
+        "seconds": 20.791093224004726,
+        "input": 965,
+        "output": 72,
+        "cache_read": 0,
+        "cache_write": 0,
+        "thinking": 0,
+        "usd": 0.0
+      }
+    },
+    "archive": "47957147c824bf352cebd719226deae9be2da3c25856c8c341e28c9492136601",
+    "totals": {
+      "seconds": 627.3270092239545,
+      "input": 29318,
+      "output": 1701,
+      "cache_read": 0,
+      "cache_write": 0,
+      "thinking": 0,
+      "usd": 0.0
+    },
+    "effects": {
+      "same": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -1.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -1.0,
+              -1.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -1.0,
+              -1.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -1.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -1.0,
+              -1.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -1.0,
+              -1.0
+            ],
+            "degenerate": true
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            4,
+            8
+          ],
+          "difference": 0.375,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.125,
+              0.5
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.125,
+              0.5
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            0,
+            6
+          ],
+          "right": [
+            0,
+            6
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "review": {
+          "left": [
+            2,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "same_checked": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            1,
+            4
+          ],
+          "difference": 0.5,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            5,
+            8
+          ],
+          "difference": 0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            0,
+            6
+          ],
+          "right": [
+            0,
+            6
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "review": {
+          "left": [
+            2,
+            8
+          ],
+          "right": [
+            2,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "full": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -1.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -1.0,
+              -1.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -1.0,
+              -1.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -1.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -1.0,
+              -1.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -1.0,
+              -1.0
+            ],
+            "degenerate": true
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            4,
+            8
+          ],
+          "difference": 0.375,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.125,
+              0.5
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.125,
+              0.5
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            0,
+            6
+          ],
+          "right": [
+            0,
+            6
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "review": {
+          "left": [
+            2,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "full_checked": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            1,
+            4
+          ],
+          "difference": 0.5,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            5,
+            8
+          ],
+          "difference": 0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            0,
+            6
+          ],
+          "right": [
+            0,
+            6
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "review": {
+          "left": [
+            2,
+            8
+          ],
+          "right": [
+            2,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "raw_gate": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            1,
+            4
+          ],
+          "difference": 0.5,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            5,
+            8
+          ],
+          "difference": 0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.5
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            0,
+            6
+          ],
+          "right": [
+            0,
+            6
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "review": {
+          "left": [
+            2,
+            8
+          ],
+          "right": [
+            2,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      },
+      "tracker": {
+        "unsupported": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "unsupported_raw_accepts": {
+          "left": [
+            0,
+            4
+          ],
+          "right": [
+            0,
+            4
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "retention": {
+          "left": [
+            3,
+            4
+          ],
+          "right": [
+            4,
+            4
+          ],
+          "difference": -0.25,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.75,
+              0.0
+            ],
+            "degenerate": false
+          }
+        },
+        "accuracy": {
+          "left": [
+            7,
+            8
+          ],
+          "right": [
+            8,
+            8
+          ],
+          "difference": -0.125,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              -0.375,
+              0.0
+            ],
+            "degenerate": false
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              -0.375,
+              0.0
+            ],
+            "degenerate": false
+          }
+        },
+        "unnecessary_review": {
+          "left": [
+            0,
+            6
+          ],
+          "right": [
+            0,
+            6
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "review": {
+          "left": [
+            2,
+            8
+          ],
+          "right": [
+            2,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        },
+        "failed": {
+          "left": [
+            0,
+            8
+          ],
+          "right": [
+            0,
+            8
+          ],
+          "difference": 0.0,
+          "patient": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          },
+          "family": {
+            "clusters": 4,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "degenerate": true
+          }
+        }
+      }
+    }
+  }
+}

@@ -125,3 +125,5 @@ Run `python -m research.phase4g` for frozen dependency replay and `python -m res
 Read [the evidence and freeze checklist](docs/short_gate.md). Offline replay uses `python -m research.index_summary`. Verify the candidate inventory with `python -m research.preflight_short | diff - evaluation/short_v2/candidate_hashes.json`. The current roster is unscored. The private_review directory stays local.
 
 [Experimental evidence-gap recovery](docs/recovery_pilot.md) includes the pilot and negative results. Reproduce offline with `python -m research.gap_analysis` and `python -m research.gap_audit`.
+
+[Controlled omissions, ordinary reconsideration and recovery](docs/missed.md) includes matched development results and offline reproduction with `python -m research.missed_analysis`.

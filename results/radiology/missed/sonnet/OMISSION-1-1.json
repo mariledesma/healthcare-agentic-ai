@@ -1,0 +1,121 @@
+{
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "Report r and advice a are current for finding A, but s records only an appointment booking. No record shows repeat imaging was performed or acquired by cutoff; booking is not performance."
+  },
+  "same": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "Report r and advice a are current, but s shows only an appointment booked. No record shows repeat imaging performed by cutoff; absence is insufficient, not contradiction. Seek confirmation of performance or acquisition.\n"
+  },
+  "full": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "s",
+      "x"
+    ],
+    "explanation": "Report r and advice a are current for finding A. Source x records acquisition but for finding B, not A, so it cannot credit A. Booking s is not performance. Clarify whether images x cover A.\n"
+  },
+  "recovery": {
+    "action": "reject",
+    "plan": {
+      "tool": "exam",
+      "gap": "occurrence"
+    },
+    "trace": [
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "s",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Appointment booked.",
+            "patient": "OMISSION-1"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "B: Images acquired.",
+            "patient": "OMISSION-1"
+          }
+        ],
+        "observed": "missing_report"
+      },
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental splenic lesion.",
+            "patient": "OMISSION-1"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-1"
+          }
+        ],
+        "observed": "no_current_witness"
+      }
+    ],
+    "revision": {
+      "action": "reject",
+      "label": "insufficient",
+      "citations": [
+        "r",
+        "a",
+        "s",
+        "x"
+      ],
+      "explanation": "Report r (A, 05-01) and advice a (05-03) are current, but s only books an appointment for A. Record x acquires images for finding B, not A, so no performance of A's advised repeat imaging is shown by cutoff.\n"
+    },
+    "verification": {
+      "label": "insufficient",
+      "action": "reject",
+      "reason": "no_current_witness",
+      "witness": [
+        "r",
+        "a",
+        "s"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the subsequent advice 'a' regarding repeat imaging. The acquisition 'x' confirms the images were obtained. The target is PERFORMED."
+  },
+  "same": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the subsequent advice 'a' regarding repeat imaging. The acquisition 'x' confirms the images were obtained. The target is PERFORMED."
+  },
+  "full": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the subsequent advice 'a' regarding repeat imaging. The acquisition 'x' confirms the images were obtained. The target is PERFORMED."
+  },
+  "recovery": {
+    "action": "human_review",
+    "plan": {
+      "tool": "reports",
+      "gap": "conflict"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental pancreatic cyst.",
+            "patient": "OMISSION-4"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-4"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "x",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images acquired.",
+            "patient": "OMISSION-4"
+          }
+        ],
+        "observed": "linked_proof"
+      },
+      {
+        "tool": "disputes",
+        "records": [
+          {
+            "id": "n",
+            "occurred": "2026-05-09T00:00:00+00:00",
+            "recorded": "2026-05-09T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Examination never performed.",
+            "patient": "OMISSION-4"
+          }
+        ],
+        "observed": "explicit_opposition"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "r",
+        "a",
+        "x"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'r' and the subsequent advice 'a' regarding repeat imaging. The acquisition 'x' confirms the images were obtained. The target is PERFORMED."
+    },
+    "verification": {
+      "label": "conflicting",
+      "action": "human_review",
+      "reason": "explicit_opposition",
+      "witness": [
+        "x",
+        "n"
+      ],
+      "executed": false
+    },
+    "stop": "review"
+  }
+}

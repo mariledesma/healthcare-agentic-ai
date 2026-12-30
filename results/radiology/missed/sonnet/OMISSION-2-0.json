@@ -1,0 +1,118 @@
+{
+  "initial": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "x"
+    ],
+    "explanation": "Report r has finding A, and service x records internal acquisition, but no advice record exists, so acquisition cannot be shown to follow active advice. Performance is not credited; locate current advice."
+  },
+  "same": {
+    "action": "clarify",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "s",
+      "x"
+    ],
+    "explanation": "Report r documents finding A and service x records acquisition, but no advice record exists. Acquisition cannot be shown to follow active advice, so performance is not credited. Locate current advice.}"
+  },
+  "full": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Advice record 'a' exists: radiologist advised repeat imaging on 05-03 after current report 'r'. Service acquisition 'x' on 05-07 follows advice, same patient, finding, cycle and exam. The original proposal wrongly claimed no advice."
+  },
+  "recovery": {
+    "action": "accept",
+    "plan": {
+      "tool": "reports",
+      "gap": "lineage"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental pulmonary opacity.",
+            "patient": "OMISSION-2"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-2"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "s",
+            "occurred": "2026-05-05T00:00:00+00:00",
+            "recorded": "2026-05-05T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Appointment booked.",
+            "patient": "OMISSION-2"
+          },
+          {
+            "id": "x",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "svc",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Images acquired.",
+            "patient": "OMISSION-2"
+          }
+        ],
+        "observed": "linked_proof"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "r",
+        "a",
+        "x"
+      ],
+      "explanation": "Report r (05-01) documents finding A; radiologist advice a (05-03, current, v1) recommends repeat imaging; service x (05-07) records internal acquisition after advice, recorded before cutoff. Booking s is not required. Original clarify missed advice a."
+    },
+    "verification": {
+      "label": "supported",
+      "action": "accept",
+      "reason": "linked_proof",
+      "witness": [
+        "r",
+        "a",
+        "x"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}

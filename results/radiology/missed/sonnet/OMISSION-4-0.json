@@ -1,0 +1,47 @@
+{
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Current report r (v1) identifies finding A; radiologist advice a (05-03) recommends repeat imaging; service x (05-07) records internal acquisition for the same patient, cycle and exam after advice, recorded before cutoff. No contradicting records."
+  },
+  "same": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Current report r identifies A; radiologist advice a (05-03) recommends repeat imaging; service x (05-07) records internal acquisition for same patient, cycle and exam after advice, recorded before cutoff. No conflicts or replacements."
+  },
+  "full": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "x"
+    ],
+    "explanation": "Current report r identifies finding A; advice a precedes acquisition x by service (internal), same patient, cycle, exam. Cancellation n targets a prior slot, not performance; booking is unnecessary."
+  },
+  "recovery": {
+    "action": "accept",
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "r",
+        "a",
+        "x"
+      ],
+      "explanation": "Current report r (v1) identifies finding A; radiologist advice a (05-03) recommends repeat imaging; service x (05-07) records internal acquisition for the same patient, cycle and exam after advice, recorded before cutoff. No contradicting records."
+    },
+    "trace": [],
+    "stop": "verified"
+  }
+}

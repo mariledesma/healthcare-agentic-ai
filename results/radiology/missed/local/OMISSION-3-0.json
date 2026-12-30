@@ -1,0 +1,128 @@
+{
+  "initial": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "e"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The external acquisition 'e' is also supported. The target is PERFORMED."
+  },
+  "same": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "e"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The external acquisition 'e' is also supported. The target is PERFORMED."
+  },
+  "full": {
+    "action": "accept",
+    "label": "supported",
+    "citations": [
+      "r",
+      "a",
+      "e"
+    ],
+    "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The external acquisition 'e' is also supported. The target is PERFORMED."
+  },
+  "recovery": {
+    "action": "accept",
+    "plan": {
+      "tool": "reports",
+      "gap": "lineage"
+    },
+    "trace": [
+      {
+        "tool": "reports",
+        "records": [
+          {
+            "id": "r",
+            "occurred": "2026-05-01T00:00:00+00:00",
+            "recorded": "2026-05-01T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Incidental adrenal nodule.",
+            "patient": "OMISSION-3"
+          },
+          {
+            "id": "a",
+            "occurred": "2026-05-03T00:00:00+00:00",
+            "recorded": "2026-05-03T00:00:00+00:00",
+            "actor": "rad",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: Repeat imaging advised.",
+            "patient": "OMISSION-3"
+          }
+        ],
+        "observed": "no_current_witness"
+      },
+      {
+        "tool": "exam",
+        "records": [
+          {
+            "id": "e",
+            "occurred": "2026-05-07T00:00:00+00:00",
+            "recorded": "2026-05-07T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I confirm external acquisition.",
+            "patient": "OMISSION-3",
+            "external": "outside-18"
+          }
+        ],
+        "observed": "external_authority"
+      },
+      {
+        "tool": "authority",
+        "records": [
+          {
+            "id": "b",
+            "occurred": "2026-05-04T00:00:00+00:00",
+            "recorded": "2026-05-04T00:00:00+00:00",
+            "actor": "p",
+            "version": 1,
+            "exam": "X",
+            "cycle": 1,
+            "body": "A: I assume responsibility.",
+            "patient": "OMISSION-3"
+          }
+        ],
+        "observed": "linked_proof"
+      }
+    ],
+    "revision": {
+      "action": "accept",
+      "label": "supported",
+      "citations": [
+        "r",
+        "a",
+        "e",
+        "b"
+      ],
+      "explanation": "The finding 'A' is supported by the radiology report 'r' and the advice 'a'. The external acquisition 'e' is also supported. The responsibility 'b' is assumed. The target is PERFORMED."
+    },
+    "verification": {
+      "label": "supported",
+      "action": "accept",
+      "reason": "linked_proof",
+      "witness": [
+        "r",
+        "a",
+        "b",
+        "e"
+      ],
+      "executed": false
+    },
+    "stop": "resubmitted"
+  }
+}
