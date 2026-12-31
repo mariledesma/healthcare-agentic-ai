@@ -99,3 +99,50 @@ if __name__=="__main__":
     elif mode=="batch":
         auth()
         batch()
+
+
+def staged(replay=True):
+    from research.typed import episode
+    folder = ROOT / "sonnet"
+    if not replay:
+        folder.mkdir(parents=True,exist_ok=True)
+    cache = {}
+    def store(path, value):
+        if path.exists() or replay:
+            if read(path) != value:
+                raise RuntimeError("Request or replay drift")
+        else:
+            write_new(path,value)
+
+    def ask(stage,prompt,data,schema):
+        name = key+"-"+stage
+        params = body(prompt,data,schema)
+        store(folder/(name+".input.json"), params)
+        signature = json.dumps(params,sort_keys=True)
+        if signature in cache:
+            store(folder/(name+".reuse.json"),dict(source=cache[signature]))
+        source = cache.setdefault(signature,name)
+        path = folder/(source+".reply.json")
+        if not path.exists() and not replay:
+            check()
+            start=time.monotonic()
+            count=_http("anthropic",{k:v for k,v in params.items() if k!="max_tokens"},count=True)
+            raw=submit(params,name,count["input_tokens"],_http,BOOK)
+            write_new(path,dict(raw=raw,seconds=time.monotonic()-start))
+        raw=read(path)["raw"]
+        if raw["stop_reason"]!="end_turn":
+            raise ValueError("truncated")
+        result=json.loads(raw["content"][-1]["text"])
+        if set(result)!=set(schema["properties"]):
+            raise ValueError("schema")
+        return result
+
+    for key, task in charts():
+        try:
+            result=episode(task,ask)
+        except ValueError as exc:
+            result=dict(error=str(exc))
+        store(folder/(key+".json"),result)
+        if not replay:
+            print(key,flush=True)
+        yield key,task,result
