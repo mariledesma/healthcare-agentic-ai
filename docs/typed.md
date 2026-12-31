@@ -7,3 +7,7 @@ Recovery calibration starts with report and booking visible. Compare identical i
 ### Post hoc tool-description diagnostic
 
 All ten generic and typed investigations stopped without reading. Keep them intact. On TEXT-1a, 2a, 3b and 5a (positive, denial, hedge, opposition), change only the generic and typed planning instructions together to describe actual tools and the goal of investigating an apparently justified withholding. Reuse original initial and full responses. Same free stop, two-read ceiling, revision and gate. This cannot separate goal wording from tool description or estimate out-of-sample accuracy. Same shared spending ledger and cap.
+
+### Primary transport rehearsal only
+
+Use the original six natural histories with the two archived initial proposals per history (Sonnet and compact MedGemma). Only the seven approvals get two verifier prompts each. Reuse existing operational routes. Only two unsupported approvals. Compare binary release on matched inputs, no rescue. Do not estimate justification for compact outputs. Batch limit 14, combined worst reservation including already billed stages $0.681412. No new primary data.

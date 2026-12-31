@@ -25,7 +25,7 @@ def check():
     prior = [summary(p) for p in ROOT.parent.glob("*/sonnet_spend.jsonl") if p != BOOK]
     current = summary(BOOK) if BOOK.exists() else {}
     # Hold ten full standard reservations even after batch settlement.
-    if (any(p["pending"] for p in prior) or current.get("pending") or
+    if ((ROOT/"veto"/"reservation.json").exists() or any(p["pending"] for p in prior) or current.get("pending") or
             abs(sum(p["accounted_usd"] for p in prior)-1.690814)>1e-7 or
             current.get("accounted_usd",0)+11*RESERVE/SCALE > LIMIT):
         raise RuntimeError("Check spending and outstanding calls")
