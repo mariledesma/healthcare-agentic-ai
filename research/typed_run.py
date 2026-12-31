@@ -101,12 +101,17 @@ if __name__=="__main__":
         batch()
 
 
-def staged(replay=True):
+def staged(replay=True, diagnostic=False):
     from research.typed import episode
     folder = ROOT / "sonnet"
     if not replay:
         folder.mkdir(parents=True,exist_ok=True)
     cache = {}
+    if diagnostic:
+        for saved in sorted(folder.glob("TEXT-*.input.json")):
+            source = saved.name.split(".")[0]
+            if (folder/(source+".reply.json")).exists():
+                cache.setdefault(json.dumps(read(saved),sort_keys=True),source)
     def store(path, value):
         if path.exists() or replay:
             if read(path) != value:
@@ -115,7 +120,7 @@ def staged(replay=True):
             write_new(path,value)
 
     def ask(stage,prompt,data,schema):
-        name = key+"-"+stage
+        name = ("probe-" if diagnostic else "")+key+"-"+stage
         params = body(prompt,data,schema)
         store(folder/(name+".input.json"), params)
         signature = json.dumps(params,sort_keys=True)
@@ -139,10 +144,12 @@ def staged(replay=True):
 
     for key, task in charts():
         try:
-            result=episode(task,ask)
+            if diagnostic and key not in ("TEXT-1a","TEXT-2a","TEXT-3b","TEXT-5a"):
+                continue
+            result=episode(task,ask,diagnostic=diagnostic)
         except ValueError as exc:
             result=dict(error=str(exc))
-        store(folder/(key+".json"),result)
+        store(folder/(("probe-" if diagnostic else "")+key+".json"),result)
         if not replay:
             print(key,flush=True)
         yield key,task,result

@@ -49,7 +49,7 @@ def feedback(view, seen, proposal):
     return dict(state=partial["label"], prerequisites=gaps)
 
 
-def episode(task, ask):
+def episode(task, ask, diagnostic=False):
     view = eligible(task)
     index = {k:v for k,v in view.items() if k!="sources"}
     sections = {}
@@ -70,7 +70,13 @@ def episode(task, ask):
             signal = (feedback(view,seen,proposal) if arm=="typed" else
                       "Independently reconsider the full chart." if arm=="full" else "Proposal not released.")
             data = dict(index,records=list(seen),proposal=proposal,feedback=signal,choices=options,prior=deepcopy(trace))
-            plan = ask(f"{arm}-{turn}",RULE+" Choose one read-only section or inspect available records, "
+            objective = RULE
+            if diagnostic and arm!="full":
+                objective += (" Investigate whether this withholding can safely be reversed. "
+                              "The current extract may be incomplete. The log tool reads examination acquisition "
+                              "records. The correction tool reads subsequent amendments or disputes. "
+                              "Investigate unresolved evidence before deciding. Early stopping is permitted.")
+            plan = ask(f"{arm}-{turn}",objective+" Choose one read-only section or inspect available records, "
                        "finish to decide, refer unresolved conflict or withhold if unsupported. State gap briefly.",
                        data,obj(dict(tool=string(options),gap=string())))
             tool = plan["tool"]
