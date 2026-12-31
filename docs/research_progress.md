@@ -166,3 +166,7 @@ Private offline HTML, matching, adjudication, joint outcomes and history/family 
 ## Voluntary retrieval · December 30, 2026
 
 [Longer development charts and equal-slot controls](natural.md). Both models retrieved the required evidence in all six histories. Conditional recovery was unobservable. All six original MedGemma proposals truncated. Compact follow-ups are separate. Replay matched and 264 tests passed.
+
+## December 30 · language and typed investigation
+
+[Calibration](typed.md) and [primary candidate](ichi_primary.md). Ten synthetic states, 47 staged generations, 24 batch responses and ten local extractions. No new primary inference. 269 tests passed. Include batch costs in future preflight. Human annotation outstanding.

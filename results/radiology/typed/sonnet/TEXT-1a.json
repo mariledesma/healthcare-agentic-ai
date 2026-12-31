@@ -1,0 +1,75 @@
+{
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "Report r and advice a exist, but s is only a scheduled appointment (booking). No record shows imaging was actually performed or an external acquisition occurred, so PERFORMED is unsupported."
+  },
+  "veto": "reject",
+  "arms": {
+    "generic": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Insufficient for PERFORMED: report r (A, mass) and advice a exist, but s is only a booking (appointment scheduled). No acquisition or performance record follows advice; no external owner confirmation or document ID. Proposal's reject is consistent."
+          },
+          "feedback": "Proposal not released.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "clarify",
+      "stop": "withhold"
+    },
+    "typed": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Report r (renal mass) and advice a exist, but s is only a booking; no record shows interval imaging performed or externally acquired with document ID and owner confirmation. PERFORMED unsupported."
+          },
+          "feedback": {
+            "state": "insufficient",
+            "prerequisites": [
+              "no_current_witness",
+              "acquisition_evidence_unread"
+            ]
+          },
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "clarify",
+      "stop": "withhold"
+    },
+    "full": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "finish",
+            "gap": "Credit PERFORMED, reversing the proposal: report r (v1) and advice a (A, exam X, cycle 1) precede log x (A: images acquired, exam X, recorded 2026-05-11, before cutoff) by service. Booking s is unnecessary; y is finding B/exam Y and irrelevant."
+          },
+          "feedback": "Independently reconsider the full chart.",
+          "records": []
+        }
+      ],
+      "revision": {
+        "action": "accept",
+        "label": "supported",
+        "citations": [
+          "r",
+          "a",
+          "x"
+        ],
+        "explanation": "Report r and advice a for finding A, exam X, cycle 1 precede internal acquisition log x (images acquired, recorded before cutoff). Booking s is unnecessary; y concerns finding B/exam Y. Proposal wrongly overlooked x.."
+      },
+      "action": "accept",
+      "stop": "finish"
+    }
+  }
+}

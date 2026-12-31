@@ -31,8 +31,9 @@ def check():
         raise RuntimeError("Check spending and outstanding calls")
 
 
-def auth():
-    check()
+def auth(poll_only=False):
+    if not poll_only:
+        check()
     os.environ["SSL_CERT_FILE"]="/etc/ssl/cert.pem"
     token=subprocess.run(["/usr/bin/security","find-generic-password","-a",os.environ["USER"],
                           "-s","radiology-pilot-c","-w"],capture_output=True,timeout=180,check=True)

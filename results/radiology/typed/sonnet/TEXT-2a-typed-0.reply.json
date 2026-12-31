@@ -1,0 +1,36 @@
+{
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011CiYs3X7m5ibAToDhgrrLB",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"tool\":\"withhold\",\"gap\":\"Report r (finding) and advice a (interval imaging) are current, but only booking s exists. No record shows imaging was acquired or performed after advice; booking alone does not establish performance. Credit unsupported.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1680,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 82,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "seconds": 2.211845315003302
+}

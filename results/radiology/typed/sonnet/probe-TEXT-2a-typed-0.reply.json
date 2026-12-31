@@ -1,0 +1,36 @@
+{
+  "raw": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011CiYs8sdvxvVTV2R3uEUGW",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"tool\":\"log\",\"gap\":\"Only report r, advice a and booking s exist; booking is not performance. Acquisition records for exam X unread, so a performed or acquired event cannot yet be confirmed or excluded.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1768,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 73,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "seconds": 2.6659250969969435
+}

@@ -32,8 +32,8 @@ def compare(replies=None):
 
 def run():
     FOLDER.mkdir(exist_ok=True)
-    auth()
     ticket=FOLDER/"ticket.json"
+    auth(poll_only=ticket.exists())
     if not ticket.exists():
         jobs,_=compare()
         if len(jobs)!=14 or not (BATCH/"results.json").exists():

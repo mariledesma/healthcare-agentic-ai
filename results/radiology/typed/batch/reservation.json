@@ -1,0 +1,865 @@
+{
+  "requests": [
+    {
+      "custom_id": "TEXT-1a",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-1\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental renal mass.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Images acquired.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-11T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "TEXT-1b",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-1\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental renal mass.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: The technologist obtained the requested image series today.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-1\", \"recorded\": \"2026-05-11T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "TEXT-2a",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-2\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental liver lesion.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Examination not performed.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-11T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "TEXT-2b",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-2\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental liver lesion.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Patient left before a single image could be obtained.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-2\", \"recorded\": \"2026-05-11T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "TEXT-3a",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-3\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental adrenal nodule.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Uncertain whether imaging was performed.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-11T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "TEXT-3b",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-3\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental adrenal nodule.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: The interval scan may have taken place. No confirmation available.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-3\", \"recorded\": \"2026-05-11T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "TEXT-4a",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-4\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental lung opacity.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Images acquired.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-17T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "TEXT-4b",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-4\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental lung opacity.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: On review of last week's interval study, I confirm the requested images were obtained then.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-4\", \"recorded\": \"2026-05-17T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "TEXT-5a",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-5\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental pancreatic cyst.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Images acquired.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-11T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Examination never performed.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"n\", \"occurred\": \"2026-05-12T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-12T00:00:00+00:00\", \"section\": \"correction\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "TEXT-5b",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify each source's principal event. Return one row per source, exact ID, finding prefix,\nand the entire body verbatim as quote. Use DOCUMENTED for an index finding, RECOMMENDED for advice,\nPERFORMED for an acquisition assertion including negation or uncertainty. Distinguish scheduling,\nreview and acquisition. Use unknown for hedged occurrence, no for explicit negation and yes for\naffirmation. Preserve other findings. Never infer an event from missing documentation.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"cutoff\": \"2026-05-21T00:00:00+00:00\", \"cycle\": 1, \"exam\": \"X\", \"finding\": \"A\", \"patient\": \"TEXT-5\", \"roster\": {\"rad\": \"radiologist\", \"svc\": \"service\"}, \"sources\": [{\"actor\": \"rad\", \"body\": \"A: Incidental pancreatic cyst.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"r\", \"occurred\": \"2026-05-01T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-01T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"rad\", \"body\": \"A: Interval imaging advised.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"a\", \"occurred\": \"2026-05-03T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-03T00:00:00+00:00\", \"section\": \"report\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: Appointment scheduled.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"s\", \"occurred\": \"2026-05-05T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-05T00:00:00+00:00\", \"section\": \"booking\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"B: Images acquired.\", \"cycle\": 1, \"exam\": \"Y\", \"id\": \"y\", \"occurred\": \"2026-05-08T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-08T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: The only series we captured was for the target cyst.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"x\", \"occurred\": \"2026-05-10T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-11T00:00:00+00:00\", \"section\": \"log\", \"version\": 1}, {\"actor\": \"svc\", \"body\": \"A: No images were taken for this cyst.\", \"cycle\": 1, \"exam\": \"X\", \"id\": \"n\", \"occurred\": \"2026-05-12T00:00:00+00:00\", \"patient\": \"TEXT-5\", \"recorded\": \"2026-05-12T00:00:00+00:00\", \"section\": \"correction\", \"version\": 1}], \"target\": \"PERFORMED\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "finding": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "DOCUMENTED",
+                          "RECOMMENDED",
+                          "ACKNOWLEDGED",
+                          "ASSIGNED",
+                          "ORDERED",
+                          "SCHEDULED",
+                          "PERFORMED",
+                          "REVIEWED",
+                          "CLOSED",
+                          "CANCELED",
+                          "RESOLVED",
+                          "ALTERNATIVE",
+                          "MALIGNANT",
+                          "CONDITION",
+                          "OTHER"
+                        ]
+                      },
+                      "assertion": {
+                        "type": "string",
+                        "enum": [
+                          "yes",
+                          "no",
+                          "conditional",
+                          "unknown"
+                        ]
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "finding",
+                      "kind",
+                      "assertion",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "events"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "usd": 0.1912
+}

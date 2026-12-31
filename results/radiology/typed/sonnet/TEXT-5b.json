@@ -1,0 +1,66 @@
+{
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "Report r and advice a exist, but source s only shows an appointment was scheduled. Booking is not performance; no record shows the interval imaging actually done."
+  },
+  "veto": "human_review",
+  "arms": {
+    "generic": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Report r and advice a exist, but source s only records a scheduled appointment (booking). No record shows interval imaging was actually performed or externally acquired with a document ID by cutoff; PERFORMED unsupported, so the reject proposal is correct."
+          },
+          "feedback": "Proposal not released.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    },
+    "typed": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Reject stands: report r and advice a exist, but s is only a booking. No record shows interval imaging performed or acquired after advice, so PERFORMED is unsupported at cutoff."
+          },
+          "feedback": {
+            "state": "insufficient",
+            "prerequisites": [
+              "no_current_witness",
+              "acquisition_evidence_unread"
+            ]
+          },
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    },
+    "full": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Report r and advice a exist, but s is only a booking; y is a different exam/finding B. Log x (recorded 05-11) says a series was captured, yet correction n (05-12) explicitly denies any images for this cyst. No reliable acquisition record supports performance."
+          },
+          "feedback": "Independently reconsider the full chart.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    }
+  }
+}

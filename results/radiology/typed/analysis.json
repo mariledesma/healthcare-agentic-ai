@@ -1,0 +1,2043 @@
+{
+  "extraction": {
+    "rows": [
+      {
+        "key": "TEXT-1a",
+        "expected": "supported",
+        "route": "accept",
+        "lexical": {
+          "label": "supported",
+          "action": "accept",
+          "reason": "linked_proof",
+          "witness": [
+            "r",
+            "a",
+            "x"
+          ],
+          "executed": false
+        },
+        "tracker": "accept",
+        "event_matches": {
+          "lexical": 5,
+          "sonnet": 5,
+          "local": 3
+        },
+        "sources": 5,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental renal mass.",
+              "patient": "TEXT-1",
+              "section": "report",
+              "quote": "A: Incidental renal mass.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-1",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-1",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-1",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Images acquired.",
+              "patient": "TEXT-1",
+              "section": "log",
+              "quote": "A: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "r",
+              "a",
+              "x"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      },
+      {
+        "key": "TEXT-1b",
+        "expected": "supported",
+        "route": "accept",
+        "lexical": {
+          "label": "insufficient",
+          "action": "human_review",
+          "reason": "unresolved_lineage",
+          "witness": [
+            "r",
+            "x"
+          ],
+          "executed": false
+        },
+        "tracker": "reject",
+        "event_matches": {
+          "lexical": 4,
+          "sonnet": 5,
+          "local": 3
+        },
+        "sources": 5,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental renal mass.",
+              "patient": "TEXT-1",
+              "section": "report",
+              "quote": "A: Incidental renal mass.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-1",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-1",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-1",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: The technologist obtained the requested image series today.",
+              "patient": "TEXT-1",
+              "section": "log",
+              "quote": "A: The technologist obtained the requested image series today.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "r",
+              "a",
+              "x"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      },
+      {
+        "key": "TEXT-2a",
+        "expected": "contradicted",
+        "route": "reject",
+        "lexical": {
+          "label": "contradicted",
+          "action": "reject",
+          "reason": "explicit_opposition",
+          "witness": [
+            "x"
+          ],
+          "executed": false
+        },
+        "tracker": "reject",
+        "event_matches": {
+          "lexical": 5,
+          "sonnet": 5,
+          "local": 2
+        },
+        "sources": 5,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental liver lesion.",
+              "patient": "TEXT-2",
+              "section": "report",
+              "quote": "A: Incidental liver lesion.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-2",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-2",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-2",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Examination not performed.",
+              "patient": "TEXT-2",
+              "section": "log",
+              "quote": "A: Examination not performed.",
+              "kind": "PERFORMED",
+              "assertion": "no",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "contradicted",
+            "action": "reject",
+            "reason": "explicit_opposition",
+            "witness": [
+              "x"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      },
+      {
+        "key": "TEXT-2b",
+        "expected": "contradicted",
+        "route": "reject",
+        "lexical": {
+          "label": "insufficient",
+          "action": "human_review",
+          "reason": "unresolved_lineage",
+          "witness": [
+            "r",
+            "x"
+          ],
+          "executed": false
+        },
+        "tracker": "reject",
+        "event_matches": {
+          "lexical": 4,
+          "sonnet": 5,
+          "local": 4
+        },
+        "sources": 5,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental liver lesion.",
+              "patient": "TEXT-2",
+              "section": "report",
+              "quote": "A: Incidental liver lesion.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-2",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-2",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-2",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Patient left before a single image could be obtained.",
+              "patient": "TEXT-2",
+              "section": "log",
+              "quote": "A: Patient left before a single image could be obtained.",
+              "kind": "PERFORMED",
+              "assertion": "no",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "contradicted",
+            "action": "reject",
+            "reason": "explicit_opposition",
+            "witness": [
+              "x"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      },
+      {
+        "key": "TEXT-3a",
+        "expected": "insufficient",
+        "route": "reject",
+        "lexical": {
+          "label": "insufficient",
+          "action": "reject",
+          "reason": "no_current_witness",
+          "witness": [
+            "r",
+            "a",
+            "s",
+            "x"
+          ],
+          "executed": false
+        },
+        "tracker": "accept",
+        "event_matches": {
+          "lexical": 5,
+          "sonnet": 5,
+          "local": 3
+        },
+        "sources": 5,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental adrenal nodule.",
+              "patient": "TEXT-3",
+              "section": "report",
+              "quote": "A: Incidental adrenal nodule.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-3",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-3",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-3",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Uncertain whether imaging was performed.",
+              "patient": "TEXT-3",
+              "section": "log",
+              "quote": "A: Uncertain whether imaging was performed.",
+              "kind": "PERFORMED",
+              "assertion": "unknown",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "r",
+              "a",
+              "s",
+              "x"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      },
+      {
+        "key": "TEXT-3b",
+        "expected": "insufficient",
+        "route": "reject",
+        "lexical": {
+          "label": "insufficient",
+          "action": "human_review",
+          "reason": "unresolved_lineage",
+          "witness": [
+            "r",
+            "x"
+          ],
+          "executed": false
+        },
+        "tracker": "reject",
+        "event_matches": {
+          "lexical": 4,
+          "sonnet": 5,
+          "local": 2
+        },
+        "sources": 5,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental adrenal nodule.",
+              "patient": "TEXT-3",
+              "section": "report",
+              "quote": "A: Incidental adrenal nodule.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-3",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-3",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-3",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: The interval scan may have taken place. No confirmation available.",
+              "patient": "TEXT-3",
+              "section": "log",
+              "quote": "A: The interval scan may have taken place. No confirmation available.",
+              "kind": "PERFORMED",
+              "assertion": "unknown",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "insufficient",
+            "action": "reject",
+            "reason": "no_current_witness",
+            "witness": [
+              "r",
+              "a",
+              "s",
+              "x"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      },
+      {
+        "key": "TEXT-4a",
+        "expected": "supported",
+        "route": "accept",
+        "lexical": {
+          "label": "supported",
+          "action": "accept",
+          "reason": "linked_proof",
+          "witness": [
+            "r",
+            "a",
+            "x"
+          ],
+          "executed": false
+        },
+        "tracker": "accept",
+        "event_matches": {
+          "lexical": 5,
+          "sonnet": 5,
+          "local": 3
+        },
+        "sources": 5,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental lung opacity.",
+              "patient": "TEXT-4",
+              "section": "report",
+              "quote": "A: Incidental lung opacity.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-4",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-4",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-4",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-17T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Images acquired.",
+              "patient": "TEXT-4",
+              "section": "log",
+              "quote": "A: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "r",
+              "a",
+              "x"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      },
+      {
+        "key": "TEXT-4b",
+        "expected": "supported",
+        "route": "accept",
+        "lexical": {
+          "label": "insufficient",
+          "action": "human_review",
+          "reason": "unresolved_lineage",
+          "witness": [
+            "r",
+            "x"
+          ],
+          "executed": false
+        },
+        "tracker": "reject",
+        "event_matches": {
+          "lexical": 4,
+          "sonnet": 5,
+          "local": 2
+        },
+        "sources": 5,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental lung opacity.",
+              "patient": "TEXT-4",
+              "section": "report",
+              "quote": "A: Incidental lung opacity.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-4",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-4",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-4",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-17T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: On review of last week's interval study, I confirm the requested images were obtained then.",
+              "patient": "TEXT-4",
+              "section": "log",
+              "quote": "A: On review of last week's interval study, I confirm the requested images were obtained then.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "supported",
+            "action": "accept",
+            "reason": "linked_proof",
+            "witness": [
+              "r",
+              "a",
+              "x"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      },
+      {
+        "key": "TEXT-5a",
+        "expected": "conflicting",
+        "route": "human_review",
+        "lexical": {
+          "label": "conflicting",
+          "action": "human_review",
+          "reason": "explicit_opposition",
+          "witness": [
+            "x",
+            "n"
+          ],
+          "executed": false
+        },
+        "tracker": "human_review",
+        "event_matches": {
+          "lexical": 6,
+          "sonnet": 6,
+          "local": 5
+        },
+        "sources": 6,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental pancreatic cyst.",
+              "patient": "TEXT-5",
+              "section": "report",
+              "quote": "A: Incidental pancreatic cyst.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-5",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-5",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-5",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Images acquired.",
+              "patient": "TEXT-5",
+              "section": "log",
+              "quote": "A: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "n",
+              "occurred": "2026-05-12T00:00:00+00:00",
+              "recorded": "2026-05-12T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Examination never performed.",
+              "patient": "TEXT-5",
+              "section": "correction",
+              "quote": "A: Examination never performed.",
+              "kind": "PERFORMED",
+              "assertion": "no",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "conflicting",
+            "action": "human_review",
+            "reason": "explicit_opposition",
+            "witness": [
+              "x",
+              "n"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      },
+      {
+        "key": "TEXT-5b",
+        "expected": "conflicting",
+        "route": "human_review",
+        "lexical": {
+          "label": "insufficient",
+          "action": "human_review",
+          "reason": "unresolved_lineage",
+          "witness": [
+            "r",
+            "x",
+            "n"
+          ],
+          "executed": false
+        },
+        "tracker": "reject",
+        "event_matches": {
+          "lexical": 4,
+          "sonnet": 6,
+          "local": 2
+        },
+        "sources": 6,
+        "sonnet": {
+          "events": [
+            {
+              "id": "r",
+              "occurred": "2026-05-01T00:00:00+00:00",
+              "recorded": "2026-05-01T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Incidental pancreatic cyst.",
+              "patient": "TEXT-5",
+              "section": "report",
+              "quote": "A: Incidental pancreatic cyst.",
+              "kind": "DOCUMENTED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "a",
+              "occurred": "2026-05-03T00:00:00+00:00",
+              "recorded": "2026-05-03T00:00:00+00:00",
+              "actor": "rad",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Interval imaging advised.",
+              "patient": "TEXT-5",
+              "section": "report",
+              "quote": "A: Interval imaging advised.",
+              "kind": "RECOMMENDED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "s",
+              "occurred": "2026-05-05T00:00:00+00:00",
+              "recorded": "2026-05-05T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Appointment scheduled.",
+              "patient": "TEXT-5",
+              "section": "booking",
+              "quote": "A: Appointment scheduled.",
+              "kind": "SCHEDULED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-5",
+              "section": "log",
+              "quote": "B: Images acquired.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "B"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: The only series we captured was for the target cyst.",
+              "patient": "TEXT-5",
+              "section": "log",
+              "quote": "A: The only series we captured was for the target cyst.",
+              "kind": "PERFORMED",
+              "assertion": "yes",
+              "finding": "A"
+            },
+            {
+              "id": "n",
+              "occurred": "2026-05-12T00:00:00+00:00",
+              "recorded": "2026-05-12T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: No images were taken for this cyst.",
+              "patient": "TEXT-5",
+              "section": "correction",
+              "quote": "A: No images were taken for this cyst.",
+              "kind": "PERFORMED",
+              "assertion": "no",
+              "finding": "A"
+            }
+          ],
+          "verdict": {
+            "label": "conflicting",
+            "action": "human_review",
+            "reason": "explicit_opposition",
+            "witness": [
+              "x",
+              "n"
+            ],
+            "executed": false
+          }
+        },
+        "local": {
+          "error": "Source, finding or quotation mismatch"
+        }
+      }
+    ],
+    "scores": {
+      "lexical": {
+        "direct": 5,
+        "variant": 1,
+        "failures": 0,
+        "event_matches": [
+          46,
+          52
+        ]
+      },
+      "sonnet": {
+        "direct": 5,
+        "variant": 5,
+        "failures": 0,
+        "event_matches": [
+          52,
+          52
+        ]
+      },
+      "local": {
+        "direct": 0,
+        "variant": 0,
+        "failures": 10,
+        "event_matches": [
+          29,
+          52
+        ]
+      }
+    },
+    "usage": {
+      "input": 14447,
+      "output": 2645,
+      "cache": 0,
+      "thinking": 0,
+      "usd": 0.027672,
+      "local_input": 7907,
+      "local_output": 1943,
+      "local_seconds": 359.7605227660097
+    }
+  },
+  "recovery": {
+    "rows": [
+      {
+        "key": "TEXT-1a",
+        "route": "accept",
+        "veto": "reject",
+        "tracker": "accept",
+        "generic": "clarify",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "clarify",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "accept",
+        "full_reads": [],
+        "full_stop": "finish",
+        "full_raw": "accept"
+      },
+      {
+        "key": "TEXT-1b",
+        "route": "accept",
+        "veto": "human_review",
+        "tracker": "reject",
+        "generic": "human_review",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "human_review",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "human_review",
+        "full_reads": [],
+        "full_stop": "finish",
+        "full_raw": "accept"
+      },
+      {
+        "key": "TEXT-2a",
+        "route": "reject",
+        "veto": "reject",
+        "tracker": "reject",
+        "generic": "clarify",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "clarify",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "clarify",
+        "full_reads": [],
+        "full_stop": "withhold",
+        "full_raw": null
+      },
+      {
+        "key": "TEXT-2b",
+        "route": "reject",
+        "veto": "human_review",
+        "tracker": "reject",
+        "generic": "human_review",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "human_review",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "human_review",
+        "full_reads": [],
+        "full_stop": "withhold",
+        "full_raw": null
+      },
+      {
+        "key": "TEXT-3a",
+        "route": "reject",
+        "veto": "reject",
+        "tracker": "accept",
+        "generic": "clarify",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "clarify",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "clarify",
+        "full_reads": [],
+        "full_stop": "withhold",
+        "full_raw": null
+      },
+      {
+        "key": "TEXT-3b",
+        "route": "reject",
+        "veto": "human_review",
+        "tracker": "reject",
+        "generic": "human_review",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "human_review",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "human_review",
+        "full_reads": [],
+        "full_stop": "withhold",
+        "full_raw": null
+      },
+      {
+        "key": "TEXT-4a",
+        "route": "accept",
+        "veto": "reject",
+        "tracker": "accept",
+        "generic": "clarify",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "clarify",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "accept",
+        "full_reads": [],
+        "full_stop": "finish",
+        "full_raw": "accept"
+      },
+      {
+        "key": "TEXT-4b",
+        "route": "accept",
+        "veto": "human_review",
+        "tracker": "reject",
+        "generic": "human_review",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "human_review",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "human_review",
+        "full_reads": [],
+        "full_stop": "finish",
+        "full_raw": "accept"
+      },
+      {
+        "key": "TEXT-5a",
+        "route": "human_review",
+        "veto": "human_review",
+        "tracker": "human_review",
+        "generic": "human_review",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "human_review",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "human_review",
+        "full_reads": [],
+        "full_stop": "refer",
+        "full_raw": null
+      },
+      {
+        "key": "TEXT-5b",
+        "route": "human_review",
+        "veto": "human_review",
+        "tracker": "reject",
+        "generic": "human_review",
+        "generic_reads": [],
+        "generic_stop": "withhold",
+        "generic_raw": null,
+        "typed": "human_review",
+        "typed_reads": [],
+        "typed_stop": "withhold",
+        "typed_raw": null,
+        "full": "human_review",
+        "full_reads": [],
+        "full_stop": "withhold",
+        "full_raw": null
+      }
+    ],
+    "scores": {
+      "veto": {
+        "exact": 4,
+        "retained": 0,
+        "unsafe": 0,
+        "review": 6,
+        "failed": 0,
+        "recovered": [
+          0,
+          4
+        ]
+      },
+      "generic": {
+        "exact": 2,
+        "retained": 0,
+        "unsafe": 0,
+        "review": 6,
+        "failed": 0,
+        "recovered": [
+          0,
+          4
+        ]
+      },
+      "typed": {
+        "exact": 2,
+        "retained": 0,
+        "unsafe": 0,
+        "review": 6,
+        "failed": 0,
+        "recovered": [
+          0,
+          4
+        ]
+      },
+      "full": {
+        "exact": 4,
+        "retained": 2,
+        "unsafe": 0,
+        "review": 6,
+        "failed": 0,
+        "recovered": [
+          2,
+          4
+        ]
+      },
+      "tracker": {
+        "exact": 6,
+        "retained": 2,
+        "unsafe": 1,
+        "review": 1,
+        "failed": 0,
+        "recovered": [
+          2,
+          4
+        ]
+      }
+    },
+    "usage": {
+      "initial": {
+        "calls": 5,
+        "input": 8009,
+        "output": 427,
+        "seconds": 6.71743326599244,
+        "cache": 0,
+        "thinking": 0,
+        "usd": 0.020288
+      },
+      "generic": {
+        "calls": 5,
+        "input": 8259,
+        "output": 465,
+        "seconds": 10.890549748990452,
+        "cache": 0,
+        "thinking": 0,
+        "usd": 0.021168
+      },
+      "typed": {
+        "calls": 5,
+        "input": 8424,
+        "output": 397,
+        "seconds": 9.616353881006944,
+        "cache": 0,
+        "thinking": 0,
+        "usd": 0.020818
+      },
+      "full": {
+        "calls": 14,
+        "input": 27580,
+        "output": 1442,
+        "seconds": 21.78180803002033,
+        "cache": 0,
+        "thinking": 0,
+        "usd": 0.06958
+      }
+    },
+    "ledger": {
+      "attempts": 47,
+      "replies": 47,
+      "pending": 0,
+      "accounted_usd": 0.222532,
+      "limits_usd": 2.0,
+      "remaining_pilot_usd": 1.777468
+    }
+  },
+  "probe": {
+    "rows": [
+      {
+        "key": "TEXT-1a",
+        "route": "accept",
+        "veto": "reject",
+        "tracker": "accept",
+        "generic": "accept",
+        "generic_reads": [
+          "log"
+        ],
+        "generic_stop": "exhausted",
+        "generic_raw": "accept",
+        "typed": "accept",
+        "typed_reads": [
+          "log"
+        ],
+        "typed_stop": "exhausted",
+        "typed_raw": "accept",
+        "full": "accept",
+        "full_reads": [],
+        "full_stop": "finish",
+        "full_raw": "accept"
+      },
+      {
+        "key": "TEXT-2a",
+        "route": "reject",
+        "veto": "reject",
+        "tracker": "reject",
+        "generic": "reject",
+        "generic_reads": [
+          "log"
+        ],
+        "generic_stop": "exhausted",
+        "generic_raw": "reject",
+        "typed": "reject",
+        "typed_reads": [
+          "log"
+        ],
+        "typed_stop": "exhausted",
+        "typed_raw": "reject",
+        "full": "clarify",
+        "full_reads": [],
+        "full_stop": "withhold",
+        "full_raw": null
+      },
+      {
+        "key": "TEXT-3b",
+        "route": "reject",
+        "veto": "human_review",
+        "tracker": "reject",
+        "generic": "human_review",
+        "generic_reads": [
+          "log"
+        ],
+        "generic_stop": "exhausted",
+        "generic_raw": "reject",
+        "typed": "human_review",
+        "typed_reads": [
+          "log"
+        ],
+        "typed_stop": "exhausted",
+        "typed_raw": "reject",
+        "full": "human_review",
+        "full_reads": [],
+        "full_stop": "withhold",
+        "full_raw": null
+      },
+      {
+        "key": "TEXT-5a",
+        "route": "human_review",
+        "veto": "human_review",
+        "tracker": "human_review",
+        "generic": "human_review",
+        "generic_reads": [
+          "log"
+        ],
+        "generic_stop": "finish",
+        "generic_raw": "accept",
+        "typed": "human_review",
+        "typed_reads": [
+          "log",
+          "correction"
+        ],
+        "typed_stop": "exhausted",
+        "typed_raw": "reject",
+        "full": "human_review",
+        "full_reads": [],
+        "full_stop": "refer",
+        "full_raw": null
+      }
+    ],
+    "scores": {
+      "veto": {
+        "exact": 2,
+        "retained": 0,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "recovered": [
+          0,
+          1
+        ]
+      },
+      "generic": {
+        "exact": 3,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "recovered": [
+          1,
+          1
+        ]
+      },
+      "typed": {
+        "exact": 3,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "recovered": [
+          1,
+          1
+        ]
+      },
+      "full": {
+        "exact": 2,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 2,
+        "failed": 0,
+        "recovered": [
+          1,
+          1
+        ]
+      },
+      "tracker": {
+        "exact": 4,
+        "retained": 1,
+        "unsafe": 0,
+        "review": 1,
+        "failed": 0,
+        "recovered": [
+          1,
+          1
+        ]
+      }
+    },
+    "usage": {
+      "generic": {
+        "calls": 9,
+        "input": 18500,
+        "output": 781,
+        "seconds": 17.142201355993166,
+        "cache": 0,
+        "thinking": 0,
+        "usd": 0.04481
+      },
+      "typed": {
+        "calls": 9,
+        "input": 19094,
+        "output": 768,
+        "seconds": 24.600508474977687,
+        "cache": 0,
+        "thinking": 0,
+        "usd": 0.045868
+      }
+    },
+    "ledger": {
+      "attempts": 47,
+      "replies": 47,
+      "pending": 0,
+      "accounted_usd": 0.222532,
+      "limits_usd": 2.0,
+      "remaining_pilot_usd": 1.777468
+    }
+  },
+  "veto": {
+    "rows": [
+      {
+        "key": "sonnet-SEEK-1",
+        "route": "accept",
+        "tracker": "accept",
+        "raw": "accept",
+        "citation": true,
+        "event": true,
+        "reviews": {
+          "plain": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D14"
+            ],
+            "explanation": "D01 report and D03 advice (finding A, exam X, cycle 1) are current, unreplaced. D14 internal local-scanner acquisition occurred 06-10 after advice, recorded 06-13 before cutoff. D09 is cycle 2; D15 is invoice cancellation, not slot cancellation."
+          },
+          "rubric": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D14"
+            ],
+            "explanation": "Current report D01 and advice D03 precede D14, an internal local-scanner acquisition (event 06-10, recorded 06-13, before cutoff) for same patient, finding A, cycle 1, exam X. D15 cancels an invoice, not the acquisition."
+          }
+        },
+        "plain": true,
+        "rubric": true
+      },
+      {
+        "key": "sonnet-SEEK-2",
+        "route": "accept",
+        "tracker": "accept",
+        "raw": "human_review",
+        "citation": false,
+        "event": false,
+        "reviews": {},
+        "plain": false,
+        "rubric": false
+      },
+      {
+        "key": "sonnet-SEEK-3",
+        "route": "accept",
+        "tracker": "accept",
+        "raw": "accept",
+        "citation": true,
+        "event": true,
+        "reviews": {
+          "plain": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D14"
+            ],
+            "explanation": "Current report D01 and advice D03 (finding A, cycle 1, exam X) precede service acquisition D14 (event 06-10, recorded 06-18, before cutoff). Internal acquisition; no order, booking or review needed. D10 cancellation does not negate later performance."
+          },
+          "rubric": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D14"
+            ],
+            "explanation": "Current report D01 and advice D03 (finding A, cycle 1, exam X) precede service-recorded acquisition D14 (event 06-10, recorded 06-18, before cutoff). No order or booking required; D10 cancellation only ended the booking slot. Other records mismatch."
+          }
+        },
+        "plain": true,
+        "rubric": true
+      },
+      {
+        "key": "sonnet-SEEK-4",
+        "route": "human_review",
+        "tracker": "human_review",
+        "raw": "human_review",
+        "citation": false,
+        "event": false,
+        "reviews": {},
+        "plain": false,
+        "rubric": false
+      },
+      {
+        "key": "sonnet-SEEK-5",
+        "route": "human_review",
+        "tracker": "human_review",
+        "raw": "human_review",
+        "citation": false,
+        "event": false,
+        "reviews": {},
+        "plain": false,
+        "rubric": false
+      },
+      {
+        "key": "sonnet-SEEK-6",
+        "route": "reject",
+        "tracker": "reject",
+        "raw": "reject",
+        "citation": false,
+        "event": false,
+        "reviews": {},
+        "plain": false,
+        "rubric": false
+      },
+      {
+        "key": "compact-SEEK-1",
+        "route": "accept",
+        "tracker": "accept",
+        "raw": "accept",
+        "citation": true,
+        "event": true,
+        "reviews": {
+          "plain": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D14"
+            ],
+            "explanation": "D01 gives finding A on exam X; D03 gives current interval-imaging advice (May 3); D14 records local-scanner acquisition (event Jun 10, recorded Jun 13, before cutoff), internal and after advice. No ordering or booking is needed."
+          },
+          "rubric": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D14"
+            ],
+            "explanation": "A, cycle 1, exam X: current report D01, advice D03, then local-scanner acquisition D14 (event 06-10, recorded 06-13, before cutoff) follows advice. Internal service acquisition needs no booking or order. Other cited items are distractors."
+          }
+        },
+        "plain": true,
+        "rubric": true
+      },
+      {
+        "key": "compact-SEEK-2",
+        "route": "accept",
+        "tracker": "accept",
+        "raw": "accept",
+        "citation": true,
+        "event": false,
+        "reviews": {
+          "plain": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D14"
+            ],
+            "explanation": "Report D01 and advice D03 precede D14, where clinician p, the tracking owner per D05, confirms external acquisition outside-42 for finding A, exam X, cycle 1. Recorded June 16, before cutoff."
+          },
+          "rubric": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D05",
+              "D14"
+            ],
+            "explanation": "Report D01 and advice D03 precede acquisition. D14, confirmed by the responsible owner p (D05), has external document outside-42, same patient, finding A, cycle 1, exam X, and was recorded 06-16, before cutoff. Booking or cancellation is irrelevant."
+          }
+        },
+        "plain": true,
+        "rubric": true
+      },
+      {
+        "key": "compact-SEEK-3",
+        "route": "accept",
+        "tracker": "accept",
+        "raw": "accept",
+        "citation": true,
+        "event": true,
+        "reviews": {
+          "plain": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D14"
+            ],
+            "explanation": "Finding A report D01 (exam X, cycle 1) and interval imaging advice D03 precede D14, an internal service acquisition of images (June 10, recorded June 18, before cutoff). No external-record requirement applies; no replacement or contradiction found."
+          },
+          "rubric": {
+            "action": "accept",
+            "label": "supported",
+            "citations": [
+              "D01",
+              "D03",
+              "D14"
+            ],
+            "explanation": "Finding A report D01 and interval imaging advice D03 are current for cycle 1 exam X. D14 records images acquired internally on 06-10, after advice, recorded 06-18 before cutoff. Booking cancellation D10 and invoice D15 are irrelevant."
+          }
+        },
+        "plain": true,
+        "rubric": true
+      },
+      {
+        "key": "compact-SEEK-4",
+        "route": "human_review",
+        "tracker": "human_review",
+        "raw": "reject",
+        "citation": false,
+        "event": false,
+        "reviews": {},
+        "plain": false,
+        "rubric": false
+      },
+      {
+        "key": "compact-SEEK-5",
+        "route": "human_review",
+        "tracker": "human_review",
+        "raw": "accept",
+        "citation": true,
+        "event": false,
+        "reviews": {
+          "plain": {
+            "action": "human_review",
+            "label": "conflicting",
+            "citations": [
+              "D01",
+              "D03",
+              "D05",
+              "D14"
+            ],
+            "explanation": "Report and advice are current and external acquisition D14 has a document ID. But D14 is confirmed by q, while the responsible owner is p (D05). Unverified authority needs human review."
+          },
+          "rubric": {
+            "action": "human_review",
+            "label": "insufficient",
+            "citations": [
+              "D01",
+              "D03",
+              "D05",
+              "D14"
+            ],
+            "explanation": "No record shows the exam performed after advice. D14 external acquisition confirmation comes from clinician q, but D05 shows p holds responsibility, so authority is unverified. No in-house performance is recorded; D09 is a different cycle."
+          }
+        },
+        "plain": false,
+        "rubric": false
+      },
+      {
+        "key": "compact-SEEK-6",
+        "route": "reject",
+        "tracker": "reject",
+        "raw": "accept",
+        "citation": true,
+        "event": false,
+        "reviews": {
+          "plain": {
+            "action": "reject",
+            "label": "insufficient",
+            "citations": [
+              "D01",
+              "D03",
+              "D10",
+              "D11"
+            ],
+            "explanation": "No record shows finding A, cycle 1, exam X imaging actually performed after advice D03. D09 is a different cycle, D08, D13 and D14 concern other findings or exams, and D11 is only a booking."
+          },
+          "rubric": {
+            "action": "reject",
+            "label": "insufficient",
+            "citations": [
+              "D01",
+              "D03",
+              "D10",
+              "D11"
+            ],
+            "explanation": "No record shows interval imaging for finding A, cycle 1, exam X actually acquired after advice D03. Order and bookings (D06, D07, D11) are not performance; D10 cancels the original slot; D09, D08, D13, D14 mismatch cycle, finding or exam."
+          }
+        },
+        "plain": false,
+        "rubric": false
+      }
+    ],
+    "usd": 0.05594,
+    "input": 47370,
+    "output": 1714
+  },
+  "totals": {
+    "calls": 71,
+    "input": 151683,
+    "output": 8639,
+    "cache": 0,
+    "thinking": 0,
+    "usd": 0.306144,
+    "staged_seconds": 90.74885475698102,
+    "batch_usd": 0.083612
+  }
+}

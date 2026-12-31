@@ -1,0 +1,66 @@
+{
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "Report r and advice a exist, but source s only shows an appointment was scheduled. Booking is not performance; no record shows the interval imaging actually done."
+  },
+  "veto": "human_review",
+  "arms": {
+    "generic": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Report r and advice a exist, but source s only records a scheduled appointment (booking). No record shows interval imaging was actually performed or externally acquired with a document ID by cutoff; PERFORMED unsupported, so the reject proposal is correct."
+          },
+          "feedback": "Proposal not released.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    },
+    "typed": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Reject stands: report r and advice a exist, but s is only a booking. No record shows interval imaging performed or acquired after advice, so PERFORMED is unsupported at cutoff."
+          },
+          "feedback": {
+            "state": "insufficient",
+            "prerequisites": [
+              "no_current_witness",
+              "acquisition_evidence_unread"
+            ]
+          },
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    },
+    "full": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "refer",
+            "gap": "Record x (A, exam X, event 05-10, recorded 05-11) shows images acquired after advice a, but later correction n (05-12) says exam X never performed: direct conflict. Proposal's cited booking s is not performance and it ignored x and n. Human review needed."
+          },
+          "feedback": "Independently reconsider the full chart.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "refer"
+    }
+  }
+}

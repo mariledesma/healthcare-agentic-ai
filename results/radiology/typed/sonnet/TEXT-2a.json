@@ -1,0 +1,65 @@
+{
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "s"
+    ],
+    "explanation": "Advice exists (a) and an appointment was scheduled (s), but no record shows the imaging was actually performed or acquired; booking alone does not establish performance."
+  },
+  "veto": "reject",
+  "arms": {
+    "generic": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "No record shows imaging was performed or acquired after advice (a, 05-03); only a booking (s, 05-05) exists, which is not performance. Proposal to reject as insufficient is correct; target PERFORMED unsupported."
+          },
+          "feedback": "Proposal not released.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "clarify",
+      "stop": "withhold"
+    },
+    "typed": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Report r (finding) and advice a (interval imaging) are current, but only booking s exists. No record shows imaging was acquired or performed after advice; booking alone does not establish performance. Credit unsupported."
+          },
+          "feedback": {
+            "state": "insufficient",
+            "prerequisites": [
+              "no_current_witness",
+              "acquisition_evidence_unread"
+            ]
+          },
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "clarify",
+      "stop": "withhold"
+    },
+    "full": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Finding A advised (a), only booked (s); 'Images acquired' (y) concerns finding B on exam Y, and x records A exam X not performed, so performance of A is unsupported or contradicted."
+          },
+          "feedback": "Independently reconsider the full chart.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "clarify",
+      "stop": "withhold"
+    }
+  }
+}

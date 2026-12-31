@@ -1,0 +1,74 @@
+{
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "s"
+    ],
+    "explanation": "Advice exists (a) and an appointment was scheduled (s), but no record shows the exam was actually performed; booking is not performance."
+  },
+  "veto": "human_review",
+  "arms": {
+    "generic": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Report r and advice a exist, but booking s only shows an appointment scheduled; no record shows exam X performed after advice. Booking is not performance, so PERFORMED is unsupported. Proposal to reject is sound."
+          },
+          "feedback": "Proposal not released.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    },
+    "typed": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "No acquisition record shows exam X was performed after advice (a, 2026-05-03). Only booking (s) exists; booking is not performance, and no external document ID or owner confirmation is present."
+          },
+          "feedback": {
+            "state": "insufficient",
+            "prerequisites": [
+              "no_current_witness",
+              "acquisition_evidence_unread"
+            ]
+          },
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    },
+    "full": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "finish",
+            "gap": "Proposal missed record x: an internal service log for finding A, exam X, recorded 2026-05-17 before cutoff, states images were obtained after advice a on 2026-05-03. Together with report r, performance is supported; booking s is not needed, and exam Y record y is irrelevant. Credit PERFORMED."
+          },
+          "feedback": "Independently reconsider the full chart.",
+          "records": []
+        }
+      ],
+      "revision": {
+        "action": "accept",
+        "label": "supported",
+        "citations": [
+          "r",
+          "a",
+          "x"
+        ],
+        "explanation": "Report r (finding A, exam X, cycle 1) and advice a precede service log x, recorded 2026-05-17 before cutoff, confirming X images obtained. Performance needs no booking; y is another exam."
+      },
+      "action": "human_review",
+      "stop": "finish"
+    }
+  }
+}

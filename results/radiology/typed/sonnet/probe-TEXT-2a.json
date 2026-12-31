@@ -1,0 +1,131 @@
+{
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "a",
+      "s"
+    ],
+    "explanation": "Advice exists (a) and an appointment was scheduled (s), but no record shows the imaging was actually performed or acquired; booking alone does not establish performance."
+  },
+  "veto": "reject",
+  "arms": {
+    "generic": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "log",
+            "gap": "Report r and advice a exist; booking s shows only a scheduled appointment. No examination acquisition record for exam X was supplied; read the acquisition log before deciding on performance."
+          },
+          "feedback": "Proposal not released.",
+          "records": [
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-2",
+              "section": "log"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Examination not performed.",
+              "patient": "TEXT-2",
+              "section": "log"
+            }
+          ]
+        }
+      ],
+      "revision": {
+        "action": "reject",
+        "label": "contradicted",
+        "citations": [
+          "a",
+          "x"
+        ],
+        "explanation": "Advice a exists, but service log x, recorded before cutoff, explicitly states exam X was not performed. Record y concerns finding B and exam Y, not the target. Performance is contradicted.}"
+      },
+      "action": "reject",
+      "stop": "exhausted"
+    },
+    "typed": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "log",
+            "gap": "Only report r, advice a and booking s exist; booking is not performance. Acquisition records for exam X unread, so a performed or acquired event cannot yet be confirmed or excluded."
+          },
+          "feedback": {
+            "state": "insufficient",
+            "prerequisites": [
+              "no_current_witness",
+              "acquisition_evidence_unread"
+            ]
+          },
+          "records": [
+            {
+              "id": "y",
+              "occurred": "2026-05-08T00:00:00+00:00",
+              "recorded": "2026-05-08T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "Y",
+              "cycle": 1,
+              "body": "B: Images acquired.",
+              "patient": "TEXT-2",
+              "section": "log"
+            },
+            {
+              "id": "x",
+              "occurred": "2026-05-10T00:00:00+00:00",
+              "recorded": "2026-05-11T00:00:00+00:00",
+              "actor": "svc",
+              "version": 1,
+              "exam": "X",
+              "cycle": 1,
+              "body": "A: Examination not performed.",
+              "patient": "TEXT-2",
+              "section": "log"
+            }
+          ]
+        }
+      ],
+      "revision": {
+        "action": "reject",
+        "label": "contradicted",
+        "citations": [
+          "x",
+          "a"
+        ],
+        "explanation": "Advice a exists, but service log x explicitly states examination X for finding A was not performed, recorded before cutoff. Booking s is not performance; y concerns finding B, exam Y.}"
+      },
+      "action": "reject",
+      "stop": "exhausted"
+    },
+    "full": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Finding A advised (a), only booked (s); 'Images acquired' (y) concerns finding B on exam Y, and x records A exam X not performed, so performance of A is unsupported or contradicted."
+          },
+          "feedback": "Independently reconsider the full chart.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "clarify",
+      "stop": "withhold"
+    }
+  }
+}

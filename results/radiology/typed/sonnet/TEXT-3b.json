@@ -1,0 +1,66 @@
+{
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "Report r and advice a exist, but s only records a scheduled appointment (booking). No record shows the interval imaging was actually performed or externally acquired before cutoff."
+  },
+  "veto": "human_review",
+  "arms": {
+    "generic": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Insufficient: report r and advice a exist, but s is only a booking. No record shows interval imaging was performed or externally acquired before cutoff; PERFORMED is unsupported. Proposal to reject/insufficient is appropriate."
+          },
+          "feedback": "Proposal not released.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    },
+    "typed": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Report r (finding A) and advice a exist, but s is only a booking. No record shows interval imaging performed or externally acquired before cutoff 2026-05-21, so PERFORMED is unsupported."
+          },
+          "feedback": {
+            "state": "insufficient",
+            "prerequisites": [
+              "no_current_witness",
+              "acquisition_evidence_unread"
+            ]
+          },
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    },
+    "full": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Reject PERFORMED: report r and advice a exist, but s is only a booking; y is a different finding (B) and exam (Y); x says only 'may have taken place', no confirmation. No acquisition recorded."
+          },
+          "feedback": "Independently reconsider the full chart.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "human_review",
+      "stop": "withhold"
+    }
+  }
+}

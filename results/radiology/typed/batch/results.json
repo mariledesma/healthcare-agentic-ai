@@ -1,0 +1,392 @@
+[
+  {
+    "custom_id": "TEXT-3a",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TMz7g6Y2xnKQSrBY",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental adrenal nodule.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"unknown\",\"quote\":\"A: Uncertain whether imaging was performed.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1424,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 259,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-4a",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TUveqFdAAVYsdRdW",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental lung opacity.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"A: Images acquired.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1414,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 248,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-4b",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TNEMdwecUYrcCQRb",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental lung opacity.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"A: On review of last week's interval study, I confirm the requested images were obtained then.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1432,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 266,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-1a",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TMjgMVeUPd7A9jPe",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental renal mass.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"A: Images acquired.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1413,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 247,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-1b",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TRTXcLZsBdgMZ3Ww",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental renal mass.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"A: The technologist obtained the requested image series today.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1421,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 255,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-3b",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TLzMoKTzPVZ1RhiT",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental adrenal nodule.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"unknown\",\"quote\":\"A: The interval scan may have taken place. No confirmation available.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1428,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 263,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-2a",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TRCqBTZEqaUc7E7D",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental liver lesion.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"no\",\"quote\":\"A: Examination not performed.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1415,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 248,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-2b",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TPiuwwwgsKdFnS9u",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental liver lesion.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"no\",\"quote\":\"A: Patient left before a single image could be obtained.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1422,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 255,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-5b",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TWAkMDWjMzHTjYJj",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental pancreatic cyst.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"A: The only series we captured was for the target cyst.\"},{\"id\":\"n\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"no\",\"quote\":\"A: No images were taken for this cyst.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1545,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 308,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-5a",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CiYs1TSSoqRBKm5Daru5f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"events\":[{\"id\":\"r\",\"finding\":\"A\",\"kind\":\"DOCUMENTED\",\"assertion\":\"yes\",\"quote\":\"A: Incidental pancreatic cyst.\"},{\"id\":\"a\",\"finding\":\"A\",\"kind\":\"RECOMMENDED\",\"assertion\":\"yes\",\"quote\":\"A: Interval imaging advised.\"},{\"id\":\"s\",\"finding\":\"A\",\"kind\":\"SCHEDULED\",\"assertion\":\"yes\",\"quote\":\"A: Appointment scheduled.\"},{\"id\":\"y\",\"finding\":\"B\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"B: Images acquired.\"},{\"id\":\"x\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"yes\",\"quote\":\"A: Images acquired.\"},{\"id\":\"n\",\"finding\":\"A\",\"kind\":\"PERFORMED\",\"assertion\":\"no\",\"quote\":\"A: Examination never performed.\"}]}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 1533,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 296,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  }
+]

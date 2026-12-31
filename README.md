@@ -129,3 +129,5 @@ Read [the evidence and freeze checklist](docs/short_gate.md). Offline replay use
 [Controlled omissions, ordinary reconsideration and recovery](docs/missed.md) includes matched development results and offline reproduction with `python -m research.missed_analysis`.
 
 [Voluntary retrieval on 16-document development charts](docs/natural.md) compares equal inference budgets and preserves failed and compact MedGemma runs separately.
+
+[Primary Systems protocol candidate](docs/ichi_primary.md) · [Language reconstruction, retrieval and strong-verifier rehearsal](docs/typed.md). Offline reproduction with `python -m research.typed_analysis`.

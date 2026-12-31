@@ -1,0 +1,66 @@
+{
+  "initial": {
+    "action": "reject",
+    "label": "insufficient",
+    "citations": [
+      "r",
+      "a",
+      "s"
+    ],
+    "explanation": "Report r and advice a exist, but s only records a scheduled appointment (booking). No record shows the interval imaging was actually performed or externally acquired before cutoff."
+  },
+  "veto": "reject",
+  "arms": {
+    "generic": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Insufficient: report r and advice a exist, but s is only a booking. No record shows interval imaging was performed or externally acquired before cutoff; PERFORMED is unsupported. Proposal to reject/insufficient is appropriate."
+          },
+          "feedback": "Proposal not released.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "clarify",
+      "stop": "withhold"
+    },
+    "typed": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Report r (finding A) and advice a exist, but s is only a booking. No record shows interval imaging performed or externally acquired before cutoff 2026-05-21, so PERFORMED is unsupported."
+          },
+          "feedback": {
+            "state": "insufficient",
+            "prerequisites": [
+              "no_current_witness",
+              "acquisition_evidence_unread"
+            ]
+          },
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "clarify",
+      "stop": "withhold"
+    },
+    "full": {
+      "trace": [
+        {
+          "plan": {
+            "tool": "withhold",
+            "gap": "Report r and advice a exist, but s is only a booking. Record y covers finding B on exam Y, so it does not match. Record x states uncertainty about performance of A on exam X. No record shows imaging for A performed after advice."
+          },
+          "feedback": "Independently reconsider the full chart.",
+          "records": []
+        }
+      ],
+      "revision": null,
+      "action": "clarify",
+      "stop": "withhold"
+    }
+  }
+}
