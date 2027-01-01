@@ -1,0 +1,18 @@
+{
+  "id": "msgbatch_01UodAa1jyDNvJ2xr5jUepuJ",
+  "type": "message_batch",
+  "processing_status": "in_progress",
+  "request_counts": {
+    "processing": 12,
+    "succeeded": 0,
+    "errored": 0,
+    "canceled": 0,
+    "expired": 0
+  },
+  "ended_at": null,
+  "created_at": "2027-01-01T20:02:56.851584+00:00",
+  "expires_at": "2027-01-02T20:02:56.851584+00:00",
+  "archived_at": null,
+  "cancel_initiated_at": null,
+  "results_url": null
+}

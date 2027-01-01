@@ -1,0 +1,114 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{booktabs,url}
+\begin{document}
+\title{Evaluating Agentic Verification of Imaging Acquisition in Longitudinal Radiology Follow-Up}
+\author{}
+\maketitle
+% Abstract deferred until collection.
+\section{Introduction}
+Follow-up recommendations can persist across corrections, appointments and surveillance cycles. Detecting a recommendation identifies an obligation to investigate. Crediting its fulfillment requires evidence for the particular finding and examination. An agent can retrieve real documents and infer the wrong milestone. Conversely, a conservative verifier may suppress useful advice when a citation chain is incomplete.
+
+We ask whether temporal and clinical event verification improves the reliability of agentic radiology follow-up decisions beyond citation and language-model verification while retaining supported decisions. We study one advisory assertion, namely whether the available record establishes imaging acquisition for the current recommendation. We separate interpretation, investigation and permission to release a claim. A simpler tracker may perform as well, or unsupported approvals may be too rare for a veto to help.
+
+\section{Prior Work and Scope}
+Parkland Health studies detection of follow-up recommendations~\cite{park}. Work on recommended action performance distinguishes recommendations from subsequent action~\cite{action}. ACR communication guidance motivates attention to attribution and report status~\cite{acr}. FHIR distinguishes requests, appointments and imaging studies, while Provenance represents activity time and recording time~\cite{fhir}. Our rules for retirement, authority, citation sufficiency and escalation are experimental. We do not determine appropriate imaging intervals.
+
+Eminovic et al.~\cite{emin} already evaluate layered radiology safeguards. Their follow-up task distinguishes scheduling, performance and assessment. Eleven rules include source currency and documentation checks. Their V6 example explicitly identifies a performance claim based on appointment confirmation alone. A subsequent checker evaluates time references, certainty, contradictions and omissions with access to all agent-accessible sources. Blocked actions may be revised twice within 40 tool calls. Thus neither temporal checking nor corrective feedback establishes a new contribution here. We compare parallel vetoes on the same acceptance, measuring losses of useful releases alongside intercepted errors. We separately examine whether correct routes have defensible explanations.
+
+The FIND program tracks incidental findings across care transitions~\cite{find}. Our endpoint is documentary support for acquisition, which does not establish resolution. Chen et al.~\cite{judge} examine self-preference in language-model judgments. A generator and verifier from one family may share errors. This motivates a different-family sensitivity test, although disagreement alone would not establish bias.
+
+\section{System and Evidence Contract}
+\begin{figure}[t]
+\centering\small
+\fbox{\parbox{.92\linewidth}{\centering
+Goal + cutoff-eligible record directory\\
+$\downarrow$\\
+Agent selects IDs $\leftrightarrow$ read-only records (up to four rounds)\\
+$\downarrow$ stop, exhaustion or limit\\
+One disposition + citations + observable reason\\
+$\downarrow$ same approval + retrospective history\\
+ID / Metadata / Plain LLM / Rubric LLM / Event gate\\
+$\downarrow$ event gate only for advisory release\\
+Human supervision, no clinical writes}}
+\caption{The other vetoes are experimental comparators. A withheld proposal cannot be promoted.}
+\end{figure}
+
+\subsection{Bounded investigation}
+The controller supplies a target, role roster and directory with opaque document identifiers, examination, cycle and recording time. At each step the model describes a gap and selects one or more unread documents, or stops after a prior read. Subsequent choices see the retrieved observations. Each source may be read once. The agent proposes acceptance, rejection, clarification or human review with a support class, citations and a short reason. No tool contacts a patient, orders imaging or closes a case.
+
+A read-all strategy is permitted. We retain plans, returned documents, subsequent selections and stopping reasons. We will inspect whether a later choice addresses a gap raised by the preceding evidence. Multiple calls alone cannot establish adaptive behavior. A separate full-record tracker tests the need for investigation on templated records.
+
+\begin{table}[t]
+\centering\small
+\caption{Acquisition contract for the target finding}
+\begin{tabular}{@{}lp{.57\linewidth}@{}}
+\toprule Check & Required evidence or boundary\\\midrule
+Identity & Patient, finding, examination and cycle match\\
+Current advice & Attributed finding and active recommendation after version resolution\\
+Availability & Occurrence and recording by cutoff\\
+Acquisition & Affirmative performance after advice. Booking and ordering are insufficient\\
+External report & Identifier and responsible confirmation\\
+Dispute & Review conflicting applicable accounts\\
+Scope & No inference of review or case closure\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Temporal and clinical verification}
+For event time $e_i$, recording time $r_i$ and cutoff $T$, eligible sources satisfy $e_i \leq r_i \leq T$ and match the patient. Recording represents availability by construction. Actual storage time need not equal visibility in clinical systems. Current advice $a$ and acquisition $x$ must concern the target finding, exam, cycle and applicable version, with $e_a < e_x$. A signed full replacement retires earlier advice. A later document alone does not establish replacement. External acquisition requires a document identifier and confirmation by the uniquely responsible actor. Opposing applicable assertions prompt review. Lack of affirmative evidence alone cannot establish a denial.
+
+For example, suppose a repeat scan is advised on day one and booked on day two. An acquisition on day three documented on day five is unavailable at a day-four cutoff. Changing only the recording date to day three makes that evidence eligible. A booking citation is authentic in both cases. No booking is required if acquisition is independently established. This illustrative example is separate from the reference audit.
+
+\section{Prospective Design}
+\subsection{Units and comparators}
+The author will apply a fixed operational rubric before inference. Thirty-two paired interventions yield 64 endpoints. Matching eligible evidence while ignoring arbitrary IDs and order yields 44 unique views. Shared endpoints connect interventions into eight groups of two and four groups of seven views. Each view receives one run. Source reversals and development records are excluded.
+
+A separately implemented lexical tracker sees all eligible records. The agent sees only selected documents. We send its original approvals to parallel vetoes. None can promote withholding. Retrospective auditors see the full history with the original cutoff and observation IDs. Future information is deliberately visible only in retrospective evaluation. It cannot justify an advisory release.
+
+The weakest comparator checks whether cited identifiers exist anywhere in the archive. A metadata comparator also requires read access, cutoff eligibility, patient, supplied finding prefix, examination, cycle and applicable radiologist version. It does not interpret event predicates. Plain Sonnet verification receives the policy. A second prompt enumerates time, identity, version, polarity and authority checks. We record raw opinions before applying a shared guard requiring a supported approval, observed eligible proposal citations and eligible reviewer citations. The event gate applies the cutoff internally, resolves dependencies and requires a supported proposal with observed witness citations. Comparison with metadata therefore bundles several clinical checks.
+
+We repeat both language-model checks on the eligible snapshot. Only four views gain information under retrospective exposure. Identical requests reuse the same response. The observed-ID list can signal inadmissibility. We report both raw and guarded contrasts to distinguish reviewer behavior from mechanically enforced visibility.
+
+A separate stress test injects identical approval wording with genuine report, advice and purported acquisition identifiers across 16 paired interventions involving booking, finding identity, availability or replacement. Eligible sources are assumed read. A late ID represents an injected error. Shared controls reduce the set to 20 distinct proposals in four connected groups. These probes cannot estimate natural generation error rates.
+
+The protocol specifies Sonnet 5.5, low effort and 512 output tokens per call, with a high-effort full-history rubric sensitivity check. Errors receive no automatic retries. Failed calls count as nonreleases with separate failure counts, complete-pair sensitivity and bounds treating failures as releases.
+\subsection{Outcomes}
+Within unsupported and supported strata, we divide releases by all distinct states in that stratum. We repeat among original approvals. The sole primary contrast subtracts guarded full-history rubric verification from event verification on natural proposals. We interpret both endpoints jointly. Secondary contrasts use plain and citation verification. We report discordant counts and differences in percentage points. For descriptive 95\% intervals we resample whole connected groups 10,000 times with replacement (seed 42), recomputing pooled ratios. We count undefined draws and flag degenerate intervals. We remove one scenario family at a time and deduplicate remaining views. Twelve groups and shared templates limit inference.
+
+\begin{table}[t]
+\centering\small
+\caption{Primary results pending. Entries will report counts and denominators. Vetoes cannot assign routes.}
+\begin{tabular}{@{}lccc@{}}
+\toprule Method & Unsupported & Supported & Exact\\
+& released & retained & route\\\midrule
+Tracker & pending & pending & pending\\
+Raw agent & pending & pending & pending\\
+Metadata & pending & pending & n/a\\
+Citation & pending & pending & n/a\\
+Plain LLM & pending & pending & n/a\\
+Rubric LLM & pending & pending & n/a\\
+Event gate & pending & pending & n/a\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Decision and justification}
+Before inspecting arm outcomes the author will compare each original explanation with the eligible record. A valid reason grounds its material statements, timing and evidence gap. An invented negative can accompany correct withholding. Conversely, a correct factual description can accompany an inappropriate route. We cross correct and incorrect dispositions with valid and invalid explanations. We will report correct decisions with invalid reasons among evaluable correct decisions and all evaluable decisions. Missing, unevaluable and failed generations remain separate. This assesses observable text only. We also record citation sufficiency, review flags among states without a review reference, retrieval actions, latency and cost.
+
+\section{Development Calibration}
+Four separate synthetic development charts tested the structured verifier under two output allowances (512 and 1,024 tokens) at low effort and at 1,024 tokens with high effort. All 12 Sonnet replies parsed, using 136--163 output tokens. The conflicting case elicited review at low effort and rejection at high effort. Both withheld the claim. This small calibration informs formatting and resource choices only.
+
+\section{Limitations}
+Common authorship of templates, rules and reference judgments creates a risk of circularity. A small number of connected groups limits precision. A read-all strategy can erase any investigation advantage. If unsupported approvals are rare, vetoes have little opportunity to help. A stricter gate may suppress supported releases. Prior development comparisons also found cases where full-context reconsideration recovered valid proposals that targeted recovery missed. These experiments do not establish clinical effectiveness, workload savings or independent validation.
+
+\section*{Reproducibility and AI Use}
+The experiment specifies hashed inputs, tool traces, request receipts and a fixed analysis seed. The offline artifact contains synthetic histories, endpoint mappings, the acquisition rubric and paired analysis code. ChatGPT assisted with the research question and study framing. OpenAI Codex assisted with synthetic examples, implementation, analysis and drafting across sections. Claude provided methodological critique. Sonnet and MedGemma generated experimental responses.
+
+\begin{thebibliography}{7}
+\bibitem{park} A. Treacher et al., Closing the Loop: A Custom Artificial Intelligence Agent to Improve Detection of Radiologist Follow-Up Recommendations, \emph{NEJM Catalyst Innovations in Care Delivery}, vol. 7, no. 3, 2026, doi: 10.1056/CAT.25.0401.
+\bibitem{action} T. White et al., Analysis of Radiology Report Recommendation Characteristics and Rate of Recommended Action Performance, \emph{JAMA Network Open}, vol. 5, no. 7, e2222549, 2022, doi: 10.1001/jamanetworkopen.2022.22549.
+\bibitem{acr} American College of Radiology, ACR Practice Parameter for Communication of Diagnostic Imaging Findings, document 74. \url{https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=74}
+\bibitem{fhir} HL7 International, \emph{FHIR R4}, v4.0.1, 2019, ServiceRequest, Appointment, ImagingStudy and Provenance. \url{https://hl7.org/fhir/R4/}
+\bibitem{emin} S. Eminovic et al., Safeguarding Agentic AI in Radiology Workflows: A Multimodel Evaluation of Rule-based and Large Language Model-based Verification, arXiv:2611.11541, 2026. \url{https://arxiv.org/abs/2611.11541}
+\bibitem{find} K. M. Zaki-Metias et al., The FIND Program: Improving Follow-up of Incidental Imaging Findings, \emph{J. Digit. Imaging}, vol. 36, pp. 804--811, 2023, doi: 10.1007/s10278-023-00780-6.
+\bibitem{judge} Z.-Y. Chen, H. Wang, X. Zhang, E. Hu, and Y. Lin, Beyond the Surface: Measuring Self-Preference in LLM Judgments, in \emph{Proc. EMNLP}, 2025, pp. 1653--1672, doi: 10.18653/v1/2025.emnlp-main.86.
+\end{thebibliography}
+\end{document}

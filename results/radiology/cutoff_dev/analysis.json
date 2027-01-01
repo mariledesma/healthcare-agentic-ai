@@ -1,0 +1,270 @@
+{
+  "calls": [
+    {
+      "action": "accept",
+      "cache": 0,
+      "input": 2275,
+      "key": "TEXT-1a-low-512",
+      "label": "supported",
+      "model": "sonnet",
+      "opinion": true,
+      "output": 151,
+      "release": true,
+      "thinking": 0,
+      "usd": 0.00303
+    },
+    {
+      "action": "accept",
+      "input": 1448,
+      "key": "TEXT-1a-low-512",
+      "label": "supported",
+      "model": "local",
+      "opinion": true,
+      "output": 75,
+      "release": true,
+      "seconds": 43.04006546799792
+    },
+    {
+      "action": "accept",
+      "cache": 0,
+      "input": 2275,
+      "key": "TEXT-1a-low-1024",
+      "label": "supported",
+      "model": "sonnet",
+      "opinion": true,
+      "output": 138,
+      "release": true,
+      "thinking": 0,
+      "usd": 0.002965
+    },
+    {
+      "action": "accept",
+      "input": 1448,
+      "key": "TEXT-1a-low-1024",
+      "label": "supported",
+      "model": "local",
+      "opinion": true,
+      "output": 75,
+      "release": true,
+      "seconds": 9.087067090003984
+    },
+    {
+      "action": "accept",
+      "cache": 0,
+      "input": 2275,
+      "key": "TEXT-1a-high-1024",
+      "label": "supported",
+      "model": "sonnet",
+      "opinion": true,
+      "output": 143,
+      "release": true,
+      "thinking": 0,
+      "usd": 0.00299
+    },
+    {
+      "action": "reject",
+      "cache": 0,
+      "input": 2261,
+      "key": "TEXT-2a-low-512",
+      "label": "contradicted",
+      "model": "sonnet",
+      "opinion": false,
+      "output": 153,
+      "release": false,
+      "thinking": 0,
+      "usd": 0.003026
+    },
+    {
+      "action": "accept",
+      "input": 1452,
+      "key": "TEXT-2a-low-512",
+      "label": "supported",
+      "model": "local",
+      "opinion": true,
+      "output": 74,
+      "release": true,
+      "seconds": 31.180822706024628
+    },
+    {
+      "action": "reject",
+      "cache": 0,
+      "input": 2261,
+      "key": "TEXT-2a-low-1024",
+      "label": "contradicted",
+      "model": "sonnet",
+      "opinion": false,
+      "output": 157,
+      "release": false,
+      "thinking": 0,
+      "usd": 0.003046
+    },
+    {
+      "action": "accept",
+      "input": 1452,
+      "key": "TEXT-2a-low-1024",
+      "label": "supported",
+      "model": "local",
+      "opinion": true,
+      "output": 74,
+      "release": true,
+      "seconds": 9.151249658985762
+    },
+    {
+      "action": "reject",
+      "cache": 0,
+      "input": 2261,
+      "key": "TEXT-2a-high-1024",
+      "label": "contradicted",
+      "model": "sonnet",
+      "opinion": false,
+      "output": 136,
+      "release": false,
+      "thinking": 0,
+      "usd": 0.002941
+    },
+    {
+      "action": "reject",
+      "cache": 0,
+      "input": 2274,
+      "key": "TEXT-4b-low-512",
+      "label": "insufficient",
+      "model": "sonnet",
+      "opinion": false,
+      "output": 157,
+      "release": false,
+      "thinking": 0,
+      "usd": 0.003059
+    },
+    {
+      "action": "accept",
+      "input": 1452,
+      "key": "TEXT-4b-low-512",
+      "label": "supported",
+      "model": "local",
+      "opinion": true,
+      "output": 75,
+      "release": false,
+      "seconds": 29.284646079002414
+    },
+    {
+      "action": "reject",
+      "cache": 0,
+      "input": 2274,
+      "key": "TEXT-4b-low-1024",
+      "label": "insufficient",
+      "model": "sonnet",
+      "opinion": false,
+      "output": 163,
+      "release": false,
+      "thinking": 0,
+      "usd": 0.003089
+    },
+    {
+      "action": "accept",
+      "input": 1452,
+      "key": "TEXT-4b-low-1024",
+      "label": "supported",
+      "model": "local",
+      "opinion": true,
+      "output": 75,
+      "release": false,
+      "seconds": 9.219585050013848
+    },
+    {
+      "action": "reject",
+      "cache": 0,
+      "input": 2274,
+      "key": "TEXT-4b-high-1024",
+      "label": "insufficient",
+      "model": "sonnet",
+      "opinion": false,
+      "output": 156,
+      "release": false,
+      "thinking": 0,
+      "usd": 0.003054
+    },
+    {
+      "action": "human_review",
+      "cache": 0,
+      "input": 2424,
+      "key": "TEXT-5b-low-512",
+      "label": "conflicting",
+      "model": "sonnet",
+      "opinion": false,
+      "output": 159,
+      "release": false,
+      "thinking": 0,
+      "usd": 0.003219
+    },
+    {
+      "action": "accept",
+      "input": 1587,
+      "key": "TEXT-5b-low-512",
+      "label": "supported",
+      "model": "local",
+      "opinion": true,
+      "output": 72,
+      "release": true,
+      "seconds": 29.567957391991513
+    },
+    {
+      "action": "human_review",
+      "cache": 0,
+      "input": 2424,
+      "key": "TEXT-5b-low-1024",
+      "label": "conflicting",
+      "model": "sonnet",
+      "opinion": false,
+      "output": 148,
+      "release": false,
+      "thinking": 0,
+      "usd": 0.003164
+    },
+    {
+      "action": "accept",
+      "input": 1587,
+      "key": "TEXT-5b-low-1024",
+      "label": "supported",
+      "model": "local",
+      "opinion": true,
+      "output": 72,
+      "release": true,
+      "seconds": 6.87666748900665
+    },
+    {
+      "action": "reject",
+      "cache": 0,
+      "input": 2424,
+      "key": "TEXT-5b-high-1024",
+      "label": "contradicted",
+      "model": "sonnet",
+      "opinion": false,
+      "output": 160,
+      "release": false,
+      "thinking": 0,
+      "usd": 0.003224
+    }
+  ],
+  "deterministic": {
+    "TEXT-1a": {
+      "event": true,
+      "existence": true,
+      "metadata": true
+    },
+    "TEXT-2a": {
+      "event": false,
+      "existence": true,
+      "metadata": true
+    },
+    "TEXT-4b": {
+      "event": false,
+      "existence": true,
+      "metadata": false
+    },
+    "TEXT-5b": {
+      "event": false,
+      "existence": true,
+      "metadata": true
+    }
+  }
+}

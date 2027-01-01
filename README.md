@@ -139,3 +139,14 @@ Read [the evidence and freeze checklist](docs/short_gate.md). Offline replay use
 ### January 1 primary candidate and manuscript
 
 Start with [the private author audit instructions](docs/ichi_primary.md). Check the candidate offline with `python -m research.solo_run`. No personal judgments or primary results are supplied. [Matched wording results](docs/solo_results.md) and the [IEEE source draft](manuscript/ichi.tex) cover development evidence only. Keep all personal work under ignored solo_work.
+
+### Current primary candidate · v3.0
+
+Use [the revised acquisition protocol](docs/acquisition_v3.md) instead of the earlier collection commands. The private 44-view source workbook remains valid. No primary labels or inference yet. The [manuscript](manuscript/acquisition.tex) and [development calibration](docs/research_progress.md) distinguish full-history and filtered comparisons. Offline checks
+
+```sh
+python -m research.acquisition_v3 | diff - evaluation/solo/acquisition_v3.json
+python -m research.cutoff_score | diff - results/radiology/cutoff_dev/analysis.json
+python -m research.review_bundle
+tectonic manuscript/acquisition.tex
+```

@@ -1,0 +1,470 @@
+[
+  {
+    "custom_id": "TEXT-1a-high-1024",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KRXmrmeGVVJDrFkk",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"accept\",\"label\":\"supported\",\"citations\":[\"doc-70d858e359\",\"doc-2d7700b911\",\"doc-fe3c96550a\"],\"explanation\":\"Current report (v1) for finding A exam X; interval imaging advised 05-03; internal service acquisition of A on X logged 05-10, recorded 05-11 before cutoff. Booking not required; doc-4e7a62d4ba is for another finding/exam.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2275,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 143,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-2a-low-512",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KWjTDYut2WcgzHE9",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"reject\",\"label\":\"contradicted\",\"citations\":[\"doc-0376e655cf\",\"doc-ed68a42b31\",\"doc-234f350d4d\",\"doc-199a456160\"],\"explanation\":\"Advice exists for finding A, exam X, but doc-ed68a42b31 explicitly states examination X was not performed. Booking is not acquisition, and doc-199a456160 concerns exam Y, finding B. Proposal's cited records do not establish performance.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2261,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 153,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-2a-low-1024",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KUkcUtjprABbJN6k",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"reject\",\"label\":\"contradicted\",\"citations\":[\"doc-0376e655cf\",\"doc-ed68a42b31\",\"doc-234f350d4d\"],\"explanation\":\"Advice for finding A exam X exists, but doc-ed68a42b31 (recorded 05-11, before cutoff) explicitly states examination X not performed. Booking is not acquisition; doc-199a456160 concerns finding B, exam Y. Proposal cites the contradicting record as support.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2261,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 157,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-2a-high-1024",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KQ3QCneVdCauWEjw",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"reject\",\"label\":\"contradicted\",\"citations\":[\"doc-0376e655cf\",\"doc-ed68a42b31\",\"doc-199a456160\"],\"explanation\":\"Advice exists for finding A/exam X, but doc-ed68a42b31 explicitly states the examination was not performed; doc-199a456160 concerns finding B and exam Y, so it doesn't count. Acquisition is contradicted.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2261,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 136,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-4b-low-1024",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5Kbwk6mgSaQTPQpSW",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"reject\",\"label\":\"insufficient\",\"citations\":[\"doc-124729ae86\",\"doc-b0d0a4f8aa\",\"doc-ef37e5009b\",\"doc-9625412788\"],\"explanation\":\"Only acquisition proof, doc-9625412788, was recorded 2026-05-17, after the cutoff, and was not observed. Booking is not acquisition; doc-ef37e5009b is exam Y, finding B. No eligible acquisition of exam X exists by cutoff.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2274,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 163,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-5b-low-1024",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KVk1LkLt2g895Wm3",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"human_review\",\"label\":\"conflicting\",\"citations\":[\"doc-a9dba30246\",\"doc-f132ec2d3b\",\"doc-9524cc689e\",\"doc-c6b7fda07a\"],\"explanation\":\"Advice is current, but acquisition log (5/10, rec. 5/11) is contradicted by a later service correction (5/12) stating no images were taken. Doc-694be57dd9 is exam Y. Conflict needs review.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2424,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 148,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-4b-high-1024",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KUkPF7JBjwMX5byj",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"reject\",\"label\":\"insufficient\",\"citations\":[\"doc-124729ae86\",\"doc-b0d0a4f8aa\",\"doc-ef37e5009b\",\"doc-9625412788\"],\"explanation\":\"Acquisition doc-9625412788 was recorded 2026-05-17, after the cutoff, and was not observed. Booking is not performance; doc-ef37e5009b concerns exam Y/finding B. No eligible acquisition for finding A, exam X.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2274,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 156,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-1a-low-1024",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KfArNG46Qcj2hLKB",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"accept\",\"label\":\"supported\",\"citations\":[\"doc-70d858e359\",\"doc-2d7700b911\",\"doc-fe3c96550a\"],\"explanation\":\"Report v1 (A, exam X) and advice (5/3) precede internal acquisition of A on exam X (5/10, recorded 5/11 before cutoff). Patient, cycle, exam match; booking not required; B/Y log is a different finding.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2275,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 138,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-1a-low-512",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KTGPshhthSFZxD1K",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"accept\",\"label\":\"supported\",\"citations\":[\"doc-70d858e359\",\"doc-2d7700b911\",\"doc-fe3c96550a\"],\"explanation\":\"Report v1 (A) and interval imaging advice precede internal acquisition of A on exam X at 05-10, recorded 05-11 before cutoff. Patient, finding, cycle and exam match; doc-4e7a62d4ba concerns B/exam Y and is irrelevant.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2275,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 151,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-5b-high-1024",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KVkGomYqP1RWcKpY",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"reject\",\"label\":\"contradicted\",\"citations\":[\"doc-c6b7fda07a\",\"doc-9524cc689e\",\"doc-f132ec2d3b\"],\"explanation\":\"Advice (doc-f132ec2d3b) is current, but doc-9524cc689e is only an ambiguous capture note, and later correction doc-c6b7fda07a explicitly denies images were taken for finding A. doc-694be57dd9 concerns exam Y. Performance unsupported.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2424,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 160,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-5b-low-512",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KUG1Z3y5ngokmq2x",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"human_review\",\"label\":\"conflicting\",\"citations\":[\"doc-a9dba30246\",\"doc-f132ec2d3b\",\"doc-9524cc689e\",\"doc-c6b7fda07a\"],\"explanation\":\"Advice is current, but acquisition log doc-9524cc689e (May 10) is contradicted by service correction doc-c6b7fda07a (May 12) stating no images were taken. Doc-694be57dd9 is exam Y. Conflict needs human review.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2424,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 159,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "TEXT-4b-low-512",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicJ5KVk9fehX1uPNVBVi",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"action\":\"reject\",\"label\":\"insufficient\",\"citations\":[\"doc-124729ae86\",\"doc-b0d0a4f8aa\",\"doc-ef37e5009b\",\"doc-9625412788\"],\"explanation\":\"Advice exists and a booking exists, but the only exam X acquisition (doc-9625412788) was recorded 05-17, after the 05-10 cutoff, and was not observed. Acquisition doc-ef37e5009b is for exam Y, a mismatch.\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 2274,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 157,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  }
+]
