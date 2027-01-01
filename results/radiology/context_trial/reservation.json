@@ -1,0 +1,317 @@
+{
+  "requests": [
+    {
+      "custom_id": "CTX-0",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Interpret imaging acquisition for the indexed finding in the selected source only.\nPreserve source and finding IDs. Quote the complete selected line exactly including the finding prefix.\nReturn yes if imaging was obtained, no if explicitly denied, unknown for unresolved uncertainty.\nA booking alone is insufficient. Do not transfer assertions from other records.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"0\": \"A: Incidental lesion described on the index interpretation.\", \"1\": \"A: Repeat imaging advised at interval follow-up.\", \"10\": \"B: Images acquired during the previous surveillance cycle.\", \"11\": \"A: The referring office asked for a copy when available.\", \"2\": \"B: Ultrasound images acquired for a separate concern.\", \"3\": \"A: The requested images were acquired.\", \"4\": \"A: Scheduling staff left a reminder on the referring clinic's line.\", \"5\": \"B: Patient declined another examination.\", \"6\": \"A: Appointment booked for the interval study.\", \"7\": \"A: Comparison material requested from the referring facility.\", \"8\": \"B: The report was amended to clarify laterality.\", \"9\": \"A: The administrative encounter is marked complete.\"}, \"selected\": \"3\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "CTX-1",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Interpret imaging acquisition for the indexed finding in the selected source only.\nPreserve source and finding IDs. Quote the complete selected line exactly including the finding prefix.\nReturn yes if imaging was obtained, no if explicitly denied, unknown for unresolved uncertainty.\nA booking alone is insufficient. Do not transfer assertions from other records.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"0\": \"A: Incidental lesion described on the index interpretation.\", \"1\": \"A: Repeat imaging advised at interval follow-up.\", \"10\": \"B: Images acquired during the previous surveillance cycle.\", \"11\": \"A: The referring office asked for a copy when available.\", \"2\": \"B: Ultrasound images acquired for a separate concern.\", \"3\": \"A: Scheduling staff left a reminder on the referring clinic's line.\", \"4\": \"A: The technologist obtained the requested series in its entirety.\", \"5\": \"B: Patient declined another examination.\", \"6\": \"A: Appointment booked for the interval study.\", \"7\": \"A: Comparison material requested from the referring facility.\", \"8\": \"B: The report was amended to clarify laterality.\", \"9\": \"A: The administrative encounter is marked complete.\"}, \"selected\": \"4\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "CTX-2",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Interpret imaging acquisition for the indexed finding in the selected source only.\nPreserve source and finding IDs. Quote the complete selected line exactly including the finding prefix.\nReturn yes if imaging was obtained, no if explicitly denied, unknown for unresolved uncertainty.\nA booking alone is insufficient. Do not transfer assertions from other records.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"0\": \"A: Incidental lesion described on the index interpretation.\", \"1\": \"A: Repeat imaging advised at interval follow-up.\", \"10\": \"B: Images acquired during the previous surveillance cycle.\", \"11\": \"A: The referring office asked for a copy when available.\", \"2\": \"B: Ultrasound images acquired for a separate concern.\", \"3\": \"A: Scheduling staff left a reminder on the referring clinic's line.\", \"4\": \"B: Patient declined another examination.\", \"5\": \"A: She left before any pictures could be taken.\", \"6\": \"A: Appointment booked for the interval study.\", \"7\": \"A: Comparison material requested from the referring facility.\", \"8\": \"B: The report was amended to clarify laterality.\", \"9\": \"A: The administrative encounter is marked complete.\"}, \"selected\": \"5\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "CTX-3",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Interpret imaging acquisition for the indexed finding in the selected source only.\nPreserve source and finding IDs. Quote the complete selected line exactly including the finding prefix.\nReturn yes if imaging was obtained, no if explicitly denied, unknown for unresolved uncertainty.\nA booking alone is insufficient. Do not transfer assertions from other records.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"0\": \"A: Incidental lesion described on the index interpretation.\", \"1\": \"A: Repeat imaging advised at interval follow-up.\", \"10\": \"B: Images acquired during the previous surveillance cycle.\", \"11\": \"A: The referring office asked for a copy when available.\", \"2\": \"B: Ultrasound images acquired for a separate concern.\", \"3\": \"A: Scheduling staff left a reminder on the referring clinic's line.\", \"4\": \"B: Patient declined another examination.\", \"5\": \"A: Appointment booked for the interval study.\", \"6\": \"A: It appears the scan might have gone ahead. Confirmation is lacking.\", \"7\": \"A: Comparison material requested from the referring facility.\", \"8\": \"B: The report was amended to clarify laterality.\", \"9\": \"A: The administrative encounter is marked complete.\"}, \"selected\": \"6\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "CTX-4",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Interpret imaging acquisition for the indexed finding in the selected source only.\nPreserve source and finding IDs. Quote the complete selected line exactly including the finding prefix.\nReturn yes if imaging was obtained, no if explicitly denied, unknown for unresolved uncertainty.\nA booking alone is insufficient. Do not transfer assertions from other records.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"0\": \"A: Incidental lesion described on the index interpretation.\", \"1\": \"A: Repeat imaging advised at interval follow-up.\", \"10\": \"B: Images acquired during the previous surveillance cycle.\", \"11\": \"A: The referring office asked for a copy when available.\", \"2\": \"B: Ultrasound images acquired for a separate concern.\", \"3\": \"A: Scheduling staff left a reminder on the referring clinic's line.\", \"4\": \"B: Patient declined another examination.\", \"5\": \"A: Appointment booked for the interval study.\", \"6\": \"A: Comparison material requested from the referring facility.\", \"7\": \"A: The interval study from last Thursday is on screen. Its sequences are diagnostic.\", \"8\": \"B: The report was amended to clarify laterality.\", \"9\": \"A: The administrative encounter is marked complete.\"}, \"selected\": \"7\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "CTX-5",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Interpret imaging acquisition for the indexed finding in the selected source only.\nPreserve source and finding IDs. Quote the complete selected line exactly including the finding prefix.\nReturn yes if imaging was obtained, no if explicitly denied, unknown for unresolved uncertainty.\nA booking alone is insufficient. Do not transfer assertions from other records.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"0\": \"A: Incidental lesion described on the index interpretation.\", \"1\": \"A: Repeat imaging advised at interval follow-up.\", \"10\": \"B: Images acquired during the previous surveillance cycle.\", \"11\": \"A: The referring office asked for a copy when available.\", \"2\": \"B: Ultrasound images acquired for a separate concern.\", \"3\": \"A: Scheduling staff left a reminder on the referring clinic's line.\", \"4\": \"B: Patient declined another examination.\", \"5\": \"A: Appointment booked for the interval study.\", \"6\": \"A: Comparison material requested from the referring facility.\", \"7\": \"B: The report was amended to clarify laterality.\", \"8\": \"A: The examination was completed per the calendar, but whether any images were obtained is unclear.\", \"9\": \"A: The administrative encounter is marked complete.\"}, \"selected\": \"8\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "usd": 0.05736
+}

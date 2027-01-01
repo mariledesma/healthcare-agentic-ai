@@ -1,0 +1,236 @@
+[
+  {
+    "custom_id": "CTX-0",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicFUEmXY86JFztpxMVse",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":\"3\",\"finding\":\"A\",\"quote\":\"A: The requested images were acquired.\",\"assertion\":\"yes\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 692,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 39,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "CTX-5",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicFUEf5V3WuHEUWVJZRT",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":\"8\",\"finding\":\"A\",\"quote\":\"A: The examination was completed per the calendar, but whether any images were obtained is unclear.\",\"assertion\":\"unknown\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 709,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 57,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "CTX-3",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicFUEpzoWC6q9sbmQ3NM",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":\"6\",\"finding\":\"A\",\"quote\":\"A: It appears the scan might have gone ahead. Confirmation is lacking.\",\"assertion\":\"unknown\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 707,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 55,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "CTX-4",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicFUEkXix8mBup6LQyW6",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":\"7\",\"finding\":\"A\",\"quote\":\"A: The interval study from last Thursday is on screen. Its sequences are diagnostic.\",\"assertion\":\"yes\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 710,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 57,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "CTX-2",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicFUEgZpPPwQrZVE79bD",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":\"5\",\"finding\":\"A\",\"quote\":\"A: She left before any pictures could be taken.\",\"assertion\":\"no\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 695,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 41,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  },
+  {
+    "custom_id": "CTX-1",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "model": "claude-sonnet-5-5",
+        "id": "msg_011CicFUEgp4zs818A6A5W38",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":\"4\",\"finding\":\"A\",\"quote\":\"A: The technologist obtained the requested series in its entirety.\",\"assertion\":\"yes\"}"
+          }
+        ],
+        "container": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "stop_details": null,
+        "usage": {
+          "input_tokens": 700,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 47,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "service_tier": "batch",
+          "inference_geo": "global",
+          "speed": "standard"
+        },
+        "diagnostics": null
+      }
+    }
+  }
+]

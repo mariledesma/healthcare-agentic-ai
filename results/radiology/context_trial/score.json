@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "key": "CTX-0",
+      "expected": "yes",
+      "lexical": "yes",
+      "local": null,
+      "sonnet": "yes"
+    },
+    {
+      "key": "CTX-1",
+      "expected": "yes",
+      "lexical": "unknown",
+      "local": null,
+      "sonnet": "yes"
+    },
+    {
+      "key": "CTX-2",
+      "expected": "no",
+      "lexical": "unknown",
+      "local": null,
+      "sonnet": "no"
+    },
+    {
+      "key": "CTX-3",
+      "expected": "unknown",
+      "lexical": "unknown",
+      "local": null,
+      "sonnet": "unknown"
+    },
+    {
+      "key": "CTX-4",
+      "expected": "yes",
+      "lexical": "unknown",
+      "local": null,
+      "sonnet": "yes"
+    },
+    {
+      "key": "CTX-5",
+      "expected": "unknown",
+      "lexical": "unknown",
+      "local": "no",
+      "sonnet": "unknown"
+    }
+  ],
+  "usage": {
+    "input": 4213,
+    "output": 296,
+    "cache": 0,
+    "thinking": 0,
+    "local_input": 1613,
+    "local_output": 220,
+    "local_seconds": 65.86065718799364,
+    "usd": 0.005693
+  },
+  "correct": {
+    "lexical": 3,
+    "local": 0,
+    "sonnet": 6
+  }
+}

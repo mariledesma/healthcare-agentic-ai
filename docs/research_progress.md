@@ -174,3 +174,7 @@ Private offline HTML, matching, adjudication, joint outcomes and history/family 
 ## January 1 · pre-freeze dependence audit
 
 [Primary v1.0](ichi_primary.md) preserves 32 intervention pairs but recognizes 44 unique views in 12 connected groups. The pinned synthetic-archive audit found no matching full record sets and eight reused source sentences. No claim of external independence. The prior 64-row forms are superseded for future rating only. [MTSU preparation](mtsu/START.md) and two private 44-item forms prepared, no human data, no inference or freeze. All 273 software tests passed. The full archive scan is separate from unit tests.
+
+## January 1 · single-author design supersedes all recruitment plans
+
+[Current protocol](ichi_primary.md), [clinical traceability](solo_sources.md), [results](solo_results.md). No external evaluation team. Prior materials are archived only. Rubric hash committed before any primary inference. Source labels pending author audit. 44 unique views, 32 interventions, 12 dependent groups. Six synthetic context probes, 279 software tests passed. Include both older batch charges and $0.005693 in future balance calculations. No official outcomes or clinical validation.

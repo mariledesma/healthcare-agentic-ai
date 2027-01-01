@@ -4,6 +4,10 @@ Working paper: **Evidence-Grounded Governance of Agentic AI for Closed-Loop Mana
 
 This branch studies whether structured, temporal evidence permits an agent's proposed workflow state. The implementation combines a bounded deterministic controller with local model generation and model-assisted semantic checks. It is a research prototype, not a clinically validated tracker. It accepts independently synthetic records only and executes no clinical actions.
 
+## Active design · solo v2
+
+Use the [single-author protocol](docs/ichi_primary.md), [fixed rubric](evaluation/solo/rubric.md), [source matrix](docs/solo_sources.md) and [development results](docs/solo_results.md). Run `python -m research.primary_ready`. The 44 distinct views preserve 32 matched comparisons and 12 groups. All previous recruitment, review kit and inter-rater instructions are historical only. No recruitment, clinical validation claims or external records in primary inference.
+
 ## Mac research checkout
 
 Open this folder directly in Codex. This linked worktree uses the existing sibling Python environment. Check the branch and divergence before pulling. Use the pull command on a clean compatible tree.
@@ -118,7 +122,7 @@ Run `python -m research.phase4g` for frozen dependency replay and `python -m res
 
 ### Pre-freeze comparison
 
-[Acquisition benchmark and independent reviewer guide](evaluation/short_v2/README.md). Run `python -m unittest discover -s tests -p test_short_v2.py` for offline checks. The versioned draft is unscored.
+[Historical acquisition benchmark](evaluation/short_v2/README.md). Run `python -m unittest discover -s tests -p test_short_v2.py` for offline checks. The versioned draft is unscored.
 
 ## Indexed development study and private review
 
@@ -130,8 +134,4 @@ Read [the evidence and freeze checklist](docs/short_gate.md). Offline replay use
 
 [Voluntary retrieval on 16-document development charts](docs/natural.md) compares equal inference budgets and preserves failed and compact MedGemma runs separately.
 
-[Primary Systems protocol candidate](docs/ichi_primary.md) · [Language reconstruction, retrieval and strong-verifier rehearsal](docs/typed.md). Offline reproduction with `python -m research.typed_analysis`.
-
-## Current pre-freeze protocol
-
-Use [primary v1.0](docs/ichi_primary.md), [MTSU draft checklist](docs/mtsu/START.md) and [coordinator instructions](evaluation/primary_v1/coordinator.md). Original v2 materials remain historical. Reproduce the pinned audit with `python -m research.primary_audit | diff - evaluation/primary_v1/audit.json`. Run `python -m research.primary_ready` only in the coordinator checkout with private blank forms. Do not distribute the old 64-row forms or publish returned ratings.
+[Current Systems protocol](docs/ichi_primary.md) · [Language reconstruction, retrieval and strong-verifier rehearsal](docs/typed.md). Offline reproduction with `python -m research.typed_analysis`.

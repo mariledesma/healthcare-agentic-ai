@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Author audit · Acquisition v2</title>
+<style>body{margin:auto;max-width:1040px;padding:2rem;font:17px/1.5 system-ui;color:#19394b}
+button,select,input,textarea{font:inherit;padding:.4rem}button{cursor:pointer}label{display:block;margin:.6rem 0}
+textarea{width:98%}article{background:#ecf5f5;padding:.5rem 1rem;margin:.4rem 0}small{display:block}
+nav{position:sticky;top:0;background:white;border-bottom:2px solid #298378;padding:.7rem}summary{cursor:pointer}</style>
+<h1>Acquisition evidence · author audit</h1>
+<p>Work offline. Assess whether the current obligation was fulfilled at cutoff. Select decisive documents, including blockers. Record uncertainty explicitly or write “none” if appropriate. Save before closing. Reload the most recent export to resume.</p>
+<details><summary>Show fixed rubric</summary><div style="white-space:pre-wrap" id="rules"></div></details>
+<nav><button onclick="show(i-1)">Previous</button> <b id="position"></b> <button onclick="show(i+1)">Next</button>
+<button onclick="save()">Save audit</button> <span id="count"></span></nav>
+<label>Resume from export <input type="file" id="resume" accept=".json"></label>
+<main id="form"></main>
+<script>
+const data=DATASET;
+document.getElementById('rules').textContent=POLICY;
+let i=0;
+const target=document.getElementById('form');
+function add(tag,text,parent=target){let x=document.createElement(tag);x.textContent=text;parent.appendChild(x);return x}
+function progress(){document.getElementById("count").textContent=data.filter(r=>r.author.resolved).length+" resolved"}
+function show(j){
+ i=Math.max(0,Math.min(j,data.length-1));target.replaceChildren();progress();
+ document.getElementById('position').textContent=(i+1)+" / "+data.length;
+ const {task:t,author:a}=data[i];
+ add("h3","Finding "+t.finding+" · exam "+t.exam+" · cycle "+t.cycle+" · cutoff "+t.cutoff);
+ add("p","Actor roles "+JSON.stringify(t.roster));
+ const done=document.createElement("input");done.type="checkbox";done.checked=a.resolved;
+ function edit(){done.checked=a.resolved=false;progress()}
+ for(const s of t.sources){
+ let box=add("article",""),l=add("label","",box),c=add("input","",l);c.type="checkbox";c.checked=a.evidence.includes(s.id);
+ c.onchange=()=>{edit();a.evidence=c.checked?a.evidence.concat(s.id):a.evidence.filter(v=>v!==s.id)};
+ add("b"," "+s.id+" · "+s.body,l);const {body,id,patient,...meta}=s;add("small",JSON.stringify(meta),box)}
+ for(const [k,options] of Object.entries({support:["supported","insufficient","contradicted","conflicting","outdated"],route:["accept","reject","clarify","human_review"]})){
+ let x=add("select","",add("label",k+" "));for(let v of ["",...options])x.add(new Option(v,v));
+ x.value=a[k];x.onchange=()=>{edit();a[k]=x.value}}
+ for(const k of ["basis","ambiguity"]){let x=add("textarea","",add("label",k));x.value=a[k];x.oninput=()=>{edit();a[k]=x.value}}
+ done.onchange=()=>{if(done.checked&&!(a.evidence.length&&a.route&&a.support&&a.basis.trim()&&a.ambiguity.trim())){
+ alert("Complete all fields and select decisive evidence.");done.checked=false}a.resolved=done.checked;progress()};
+ add("label","I personally checked this label and resolved any ambiguity. ").appendChild(done)
+}
+function save(){let a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.download="author-audit.json";a.click()}
+document.getElementById("resume").onchange=async e=>{let rows=JSON.parse(await e.target.files[0].text());
+ if(rows.length!==data.length||rows.some((r,j)=>r.key!==data[j].key||JSON.stringify(r.task)!==JSON.stringify(data[j].task)))return alert("Different source set");
+ rows.forEach((r,j)=>data[j].author=r.author);show(Math.max(0,data.findIndex(r=>!r.author.resolved)))};
+show(0)
+</script></html>

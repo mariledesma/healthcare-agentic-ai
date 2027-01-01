@@ -1,19 +1,20 @@
-"""No inference or authorization. Verify dependencies without exposing private ratings."""
+"""No inference or authorization. Verify dependencies without accessing model results."""
 import json
 from pathlib import Path
 from hashlib import sha256
 from research.primary_audit import inventory
-from research.primary_review import ROOT, PUBLIC, verify
-from research.review_kit import read
+from research.solo_reference import checked, identity, WORK
+from research.provenance import digest
+PUBLIC=Path("evaluation/primary_v1")
 from research.short_v2 import build
 
 FILES = ["research/"+name+".py" for name in (
-    "primary_audit","primary_review","primary_ready","primary_stats","short_v2","short_parity","typed","short_agent",
+    "primary_audit","solo_agent","solo_results","solo_reference","primary_ready","primary_stats","short_v2","short_parity","typed","short_agent",
     "phase4f_design","phase4f_proof","phase4g","missed_analysis","gap_recovery","short_statistics",
-    "review_kit","short_agreement","short_review","radiology")]
+    "radiology")]
 FILES += ["evaluation/short_v2/design.json","evaluation/primary_v1/audit.json",
-          "evaluation/primary_v1/reader.md","evaluation/primary_v1/coordinator.md",
-          "docs/ichi_primary.md","research/reader.html"]
+          "evaluation/solo/rubric.md","docs/solo_sources.md",
+          "docs/ichi_primary.md"]
 
 
 def locked_inputs():
@@ -42,15 +43,21 @@ def expand(labels):
 
 def status():
     states,info=inventory()
-    report=read(PUBLIC/"audit.json")
+    report=json.loads((PUBLIC/"audit.json").read_text())
     if json.loads(json.dumps(info))!={k:report[k] for k in info}:
         raise ValueError("Audit mismatch")
-    verify(ROOT)
+    checked()
+    lock=WORK/"reference.lock.json"
+    pending=["provider configuration and spending lock", "investigator provenance attestation"]
+    if lock.exists():
+        record=json.loads(lock.read_text())
+        if record["identity"]!=identity() or record["hash"]!=digest(record["labels"]):
+            raise ValueError("Reference lock drift")
+        expand(record["labels"])
+    else:
+        pending.insert(0,"personal source audit and label lock")
     return dict(status="NOT FROZEN",unique_states=len(states),clusters=len(info["components"]),
-                human_authorization="requires documented MTSU decision",
-                pending=["faculty and investigator signoff","provenance attestation",
-                         "independent source adjudication","provider, controller and budget lock"],
-                candidates=locked_inputs())
+                pending=pending, candidates=locked_inputs())
 
 
 if __name__=="__main__":

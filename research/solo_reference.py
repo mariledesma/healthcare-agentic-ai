@@ -53,12 +53,20 @@ def prepare():
     write_new(WORK/"audit.json",rows)
 
 
+def workbook():
+    template=Path(__file__).with_name("solo_audit.html").read_text()
+    rows=[dict(r,author=dict(support="",route="",evidence=[],basis="",ambiguity="",resolved=False))
+          for r in checked()]
+    with (WORK/"author.html").open("x") as out:
+        out.write(template.replace("DATASET",json.dumps(rows)).replace("POLICY",json.dumps(RULES.read_text())))
+
+
 def freeze():
-    labels=validate(json.loads((WORK/"audit.json").read_text()))
+    labels=validate(json.loads((WORK/"author-audit.json").read_text()))
     write_new(WORK/"reference.lock.json",dict(origin="single-author synthetic reference",identity=identity(),
               utc=datetime.now(timezone.utc).isoformat(),labels=labels,hash=digest(labels)))
 
 
 if __name__=="__main__":
     import sys
-    {"prepare":prepare,"lock-author-audit":freeze}[sys.argv[1]]()
+    {"prepare":prepare,"workbook":workbook,"lock-author-audit":freeze}[sys.argv[1]]()
