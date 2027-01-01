@@ -1,0 +1,55 @@
+{
+  "input": "515a9c89bd004bf4a2ac71e53fa506e735c25fcbf1b179c7db633a71d846bc22",
+  "pairs": [
+    [
+      "paraphrase",
+      "yes",
+      "The scan was performed today.",
+      "The technologist captured every requested sequence today."
+    ],
+    [
+      "indirect",
+      "yes",
+      "Images were acquired yesterday.",
+      "Yesterday's requested series is now on my workstation for comparison."
+    ],
+    [
+      "negation",
+      "no",
+      "The scan was not performed.",
+      "The patient departed before the first image could be obtained."
+    ],
+    [
+      "interruption",
+      "no",
+      "No images were acquired. Examination never performed.",
+      "The device failed before scanning began. No image data exist."
+    ],
+    [
+      "hedge",
+      "unknown",
+      "Uncertain whether imaging was performed.",
+      "The interval study might have taken place. This remains unconfirmed."
+    ],
+    [
+      "ambiguity",
+      "unknown",
+      "Whether the exam was performed is unknown.",
+      "The visit was closed administratively. Imaging status cannot be determined."
+    ],
+    [
+      "distractor",
+      "yes",
+      "Interval imaging performed as requested.",
+      "Today's image set for this target is complete and ready for interpretation."
+    ],
+    [
+      "tentative",
+      "unknown",
+      "Acquisition status unknown after transfer.",
+      "The referring office thinks images may exist, but cannot verify this."
+    ]
+  ],
+  "primary": "Polarity accuracy direct versus structured. Also require exact ID, finding, PERFORMED and selected quote for strict reconstruction. Missing/malformed count against accuracy. Lexical non-PERFORMED maps to unknown. Report both-correct pairs and invariance. Group by eight pairs. Indexed synthetic context, not retrieval.",
+  "max_usd": 0.306
+}
