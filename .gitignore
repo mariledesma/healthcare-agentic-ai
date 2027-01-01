@@ -253,3 +253,5 @@ results/radiology/*/collection.lock
 evaluation/short_v2/*/private*.json
 review_completed/
 /private_review/
+
+/solo_work/
