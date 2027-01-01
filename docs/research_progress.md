@@ -170,3 +170,7 @@ Private offline HTML, matching, adjudication, joint outcomes and history/family 
 ## December 30 · language and typed investigation
 
 [Calibration](typed.md) and [primary candidate](ichi_primary.md). Ten synthetic states, 47 staged generations, 24 batch responses and ten local extractions. No new primary inference. 269 tests passed. Include batch costs in future preflight. Human annotation outstanding.
+
+## January 1 · pre-freeze dependence audit
+
+[Primary v1.0](ichi_primary.md) preserves 32 intervention pairs but recognizes 44 unique views in 12 connected groups. The pinned synthetic-archive audit found no matching full record sets and eight reused source sentences. No claim of external independence. The prior 64-row forms are superseded for future rating only. [MTSU preparation](mtsu/START.md) and two private 44-item forms prepared, no human data, no inference or freeze. All 273 software tests passed. The full archive scan is separate from unit tests.

@@ -131,3 +131,7 @@ Read [the evidence and freeze checklist](docs/short_gate.md). Offline replay use
 [Voluntary retrieval on 16-document development charts](docs/natural.md) compares equal inference budgets and preserves failed and compact MedGemma runs separately.
 
 [Primary Systems protocol candidate](docs/ichi_primary.md) · [Language reconstruction, retrieval and strong-verifier rehearsal](docs/typed.md). Offline reproduction with `python -m research.typed_analysis`.
+
+## Current pre-freeze protocol
+
+Use [primary v1.0](docs/ichi_primary.md), [MTSU draft checklist](docs/mtsu/START.md) and [coordinator instructions](evaluation/primary_v1/coordinator.md). Original v2 materials remain historical. Reproduce the pinned audit with `python -m research.primary_audit | diff - evaluation/primary_v1/audit.json`. Run `python -m research.primary_ready` only in the coordinator checkout with private blank forms. Do not distribute the old 64-row forms or publish returned ratings.

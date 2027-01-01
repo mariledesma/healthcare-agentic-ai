@@ -1,0 +1,5 @@
+# Transfer notes for the current MTSU consent template, only if required
+
+Use the office-designated written or online form. Preserve every mandatory element. Confirm whether consent documentation, a waiver or a personnel agreement applies. No waiver is assumed. Do not use this sheet to obtain consent.
+
+Use the title, purpose, contacts, eligibility, two rounds, estimated duration and adjudication role in Study.md. Describe coded ratings and rationales, voluntary participation and ability to skip, fatigue, discomfort, small-group identification risk, no guaranteed benefit and the option not to participate. Confirm compensation and any costs. State who can access records, secure return process, whether partial responses may be retained, how and until when to withdraw, retention and destruction, dissemination, future use and limits of confidentiality. No external AI processing of ratings. Explain the approved process for questions, complaints, rights, consent confirmation and receiving a copy. Include required current institutional contacts and approval identifiers. No signature collection in the rating tool.

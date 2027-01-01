@@ -1,0 +1,15 @@
+Subject: Request for MTSU determination before independent synthetic-record annotation
+
+Dear Office of Research Compliance,
+
+I am an MTSU graduate student in [department] working with [faculty advisor]. I am preparing an IEEE ICHI Systems short paper on whether evidence checks improve AI-generated radiology follow-up proposals.
+
+The existing software experiments use invented records only. I propose two adult reviewers and an independent adjudicator to apply a written evidence policy to 44 unique synthetic snapshots, then assess up to 44 simulated proposals each. We would retain coded ratings, short evidence rationales and disagreement resolutions, report aggregate agreement and model performance, and avoid evaluating individual reviewer skill. No patients, real records, interventions, demographic survey or recordings are involved. With such a small team, confidentiality cannot be guaranteed.
+
+Before any invitations or annotation, could you advise whether these activities require a human-subjects submission or another written determination? Should the annotators and adjudicator be treated as research personnel, collaborators or participants? What roles, training, faculty certification, consent, data storage, external permissions and document approvals apply? May the second-round instrument be reviewed using a synthetic example before final model proposals exist?
+
+I have attached the draft protocol and materials. I will wait for the applicable written authorization before proceeding.
+
+Thank you,
+[Student name, MTSU contact]
+[Faculty advisor, MTSU contact]
