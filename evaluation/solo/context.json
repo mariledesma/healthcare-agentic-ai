@@ -1,0 +1,14 @@
+{
+  "requests": "d1c471284a215b5cfbd6487d1e4f389af5975e66112e5bf852fa0b11435eb247",
+  "expected": [
+    "yes",
+    "yes",
+    "no",
+    "unknown",
+    "yes",
+    "unknown"
+  ],
+  "endpoint": "Exact polarity of indexed scan, with exact quote, ID and finding. Lexical non-performance kind maps to unknown. One shared template, no inference on primary.",
+  "estimated_usd": 0.01,
+  "cap": 0.06
+}
