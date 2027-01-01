@@ -9,12 +9,12 @@ PUBLIC=Path("evaluation/primary_v1")
 from research.short_v2 import build
 
 FILES = ["research/"+name+".py" for name in (
-    "primary_audit","solo_agent","solo_results","solo_reference","primary_ready","primary_stats","short_v2","short_parity","typed","short_agent",
+    "primary_audit","solo_run","solo_agent","typed_run","wording","solo_results","solo_reference","primary_ready","primary_stats","short_v2","short_parity","typed","short_agent",
     "phase4f_design","phase4f_proof","phase4g","missed_analysis","gap_recovery","short_statistics",
-    "radiology")]
+    "radiology","provenance","verification_study","pilot_d","radnli_local")]
 FILES += ["evaluation/short_v2/design.json","evaluation/primary_v1/audit.json",
           "evaluation/solo/rubric.md","docs/solo_sources.md",
-          "docs/ichi_primary.md"]
+          "docs/ichi_primary.md","llm/sonnet_budget.py","llm/pilot_transport.py","evaluation/solo/rubric_lock.json"]
 
 
 def locked_inputs():
@@ -56,7 +56,11 @@ def status():
         expand(record["labels"])
     else:
         pending.insert(0,"personal source audit and label lock")
-    return dict(status="NOT FROZEN",unique_states=len(states),clusters=len(info["components"]),
+    if (WORK/"protocol.lock.json").exists():
+        from research.solo_run import guard
+        guard()
+        pending=[]
+    return dict(status="NOT FROZEN" if pending else "LOCK VERIFIED",unique_states=len(states),clusters=len(info["components"]),
                 pending=pending, candidates=locked_inputs())
 
 

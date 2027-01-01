@@ -1,0 +1,295 @@
+{
+  "contrasts": {
+    "local_direct-lexical": [
+      0.25,
+      0.0625,
+      0.4375
+    ],
+    "local_structured-local_direct": [
+      -0.1875,
+      -0.4375,
+      0.0625
+    ],
+    "sonnet_direct-lexical": [
+      0.3125,
+      0.125,
+      0.4375
+    ],
+    "sonnet_structured-sonnet_direct": [
+      -0.0625,
+      -0.1875,
+      0.0
+    ]
+  },
+  "metrics": {
+    "lexical": {
+      "both": 3,
+      "correct": 11,
+      "first": 8,
+      "invariant": 3,
+      "second": 3
+    },
+    "local_direct": {
+      "both": 7,
+      "correct": 15,
+      "first": 8,
+      "invariant": 7,
+      "second": 7
+    },
+    "local_strict": {
+      "both": 0,
+      "correct": 0,
+      "first": 0,
+      "invariant": 0,
+      "second": 0
+    },
+    "local_structured": {
+      "both": 4,
+      "correct": 12,
+      "first": 7,
+      "invariant": 4,
+      "second": 5
+    },
+    "sonnet_direct": {
+      "both": 8,
+      "correct": 16,
+      "first": 8,
+      "invariant": 8,
+      "second": 8
+    },
+    "sonnet_strict": {
+      "both": 7,
+      "correct": 15,
+      "first": 8,
+      "invariant": 7,
+      "second": 7
+    },
+    "sonnet_structured": {
+      "both": 7,
+      "correct": 15,
+      "first": 8,
+      "invariant": 7,
+      "second": 7
+    }
+  },
+  "rows": [
+    {
+      "category": "paraphrase",
+      "errors": {},
+      "gold": "yes",
+      "key": "W00",
+      "lexical": "yes",
+      "local_direct": "yes",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "yes",
+      "sonnet_strict": "yes",
+      "sonnet_structured": "yes"
+    },
+    {
+      "category": "paraphrase",
+      "errors": {},
+      "gold": "yes",
+      "key": "W01",
+      "lexical": "unknown",
+      "local_direct": "yes",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "yes",
+      "sonnet_strict": "yes",
+      "sonnet_structured": "yes"
+    },
+    {
+      "category": "indirect",
+      "errors": {},
+      "gold": "yes",
+      "key": "W10",
+      "lexical": "yes",
+      "local_direct": "yes",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "yes",
+      "sonnet_strict": "yes",
+      "sonnet_structured": "yes"
+    },
+    {
+      "category": "indirect",
+      "errors": {},
+      "gold": "yes",
+      "key": "W11",
+      "lexical": "unknown",
+      "local_direct": "no",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "yes",
+      "sonnet_strict": null,
+      "sonnet_structured": "unknown"
+    },
+    {
+      "category": "negation",
+      "errors": {},
+      "gold": "no",
+      "key": "W20",
+      "lexical": "no",
+      "local_direct": "no",
+      "local_strict": null,
+      "local_structured": "no",
+      "sonnet_direct": "no",
+      "sonnet_strict": "no",
+      "sonnet_structured": "no"
+    },
+    {
+      "category": "negation",
+      "errors": {},
+      "gold": "no",
+      "key": "W21",
+      "lexical": "unknown",
+      "local_direct": "no",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "no",
+      "sonnet_strict": "no",
+      "sonnet_structured": "no"
+    },
+    {
+      "category": "interruption",
+      "errors": {},
+      "gold": "no",
+      "key": "W30",
+      "lexical": "no",
+      "local_direct": "no",
+      "local_strict": null,
+      "local_structured": "no",
+      "sonnet_direct": "no",
+      "sonnet_strict": "no",
+      "sonnet_structured": "no"
+    },
+    {
+      "category": "interruption",
+      "errors": {},
+      "gold": "no",
+      "key": "W31",
+      "lexical": "unknown",
+      "local_direct": "no",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "no",
+      "sonnet_strict": "no",
+      "sonnet_structured": "no"
+    },
+    {
+      "category": "hedge",
+      "errors": {},
+      "gold": "unknown",
+      "key": "W40",
+      "lexical": "unknown",
+      "local_direct": "unknown",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "unknown",
+      "sonnet_strict": "unknown",
+      "sonnet_structured": "unknown"
+    },
+    {
+      "category": "hedge",
+      "errors": {},
+      "gold": "unknown",
+      "key": "W41",
+      "lexical": "unknown",
+      "local_direct": "unknown",
+      "local_strict": null,
+      "local_structured": "unknown",
+      "sonnet_direct": "unknown",
+      "sonnet_strict": "unknown",
+      "sonnet_structured": "unknown"
+    },
+    {
+      "category": "ambiguity",
+      "errors": {},
+      "gold": "unknown",
+      "key": "W50",
+      "lexical": "unknown",
+      "local_direct": "unknown",
+      "local_strict": null,
+      "local_structured": "unknown",
+      "sonnet_direct": "unknown",
+      "sonnet_strict": "unknown",
+      "sonnet_structured": "unknown"
+    },
+    {
+      "category": "ambiguity",
+      "errors": {},
+      "gold": "unknown",
+      "key": "W51",
+      "lexical": "unknown",
+      "local_direct": "unknown",
+      "local_strict": null,
+      "local_structured": "unknown",
+      "sonnet_direct": "unknown",
+      "sonnet_strict": "unknown",
+      "sonnet_structured": "unknown"
+    },
+    {
+      "category": "distractor",
+      "errors": {},
+      "gold": "yes",
+      "key": "W60",
+      "lexical": "yes",
+      "local_direct": "yes",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "yes",
+      "sonnet_strict": "yes",
+      "sonnet_structured": "yes"
+    },
+    {
+      "category": "distractor",
+      "errors": {},
+      "gold": "yes",
+      "key": "W61",
+      "lexical": "unknown",
+      "local_direct": "yes",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "yes",
+      "sonnet_strict": "yes",
+      "sonnet_structured": "yes"
+    },
+    {
+      "category": "tentative",
+      "errors": {},
+      "gold": "unknown",
+      "key": "W70",
+      "lexical": "unknown",
+      "local_direct": "unknown",
+      "local_strict": null,
+      "local_structured": "unknown",
+      "sonnet_direct": "unknown",
+      "sonnet_strict": "unknown",
+      "sonnet_structured": "unknown"
+    },
+    {
+      "category": "tentative",
+      "errors": {},
+      "gold": "unknown",
+      "key": "W71",
+      "lexical": "unknown",
+      "local_direct": "unknown",
+      "local_strict": null,
+      "local_structured": "yes",
+      "sonnet_direct": "unknown",
+      "sonnet_strict": "unknown",
+      "sonnet_structured": "unknown"
+    }
+  ],
+  "usage": {
+    "cache": 0,
+    "input": 20310,
+    "local_input": 7470,
+    "local_output": 950,
+    "local_seconds": 232.07833123690216,
+    "output": 1094,
+    "thinking": 0,
+    "usd": 0.025779999999999997
+  }
+}

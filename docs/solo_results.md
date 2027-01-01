@@ -21,3 +21,29 @@ python -m research.context_score | diff - results/radiology/context_trial/score.
 python -m research.solo_replay | diff - evaluation/solo/development_replay.json
 python -m research.primary_ready
 ```
+
+## Matched wording extension · January 1, 2027
+
+Design 3e581f5 preceded collection. [Inputs and outcome definitions](../evaluation/solo/wording.json), [individual results](../results/radiology/wording/analysis.json), [draft](../manuscript/ichi.tex). Eight new synthetic assertions each have two phrasings within a ten-line distractor chart. Position varies by pair and stays fixed within a pair. All methods know the target line. Lexical extraction gets the line alone. Both model conditions receive the whole indexed chart. One template and intended synthetic labels limit interpretation. Do not pool with the six earlier records or infer selective retrieval.
+
+| Method | Original | Reworded | Correct on both | Strict reconstruction |
+|---|---:|---:|---:|---:|
+| Lexical | 8/8 | 3/8 | 3/8 | — |
+| MedGemma direct | 8/8 | 7/8 | 7/8 | — |
+| MedGemma structured | 7/8 | 5/8 | 4/8 | 0/16 |
+| Sonnet direct | 8/8 | 8/8 | 8/8 | — |
+| Sonnet structured | 8/8 | 7/8 | 7/8 | 15/16 |
+
+Each method's invariant count equaled its both-correct count. Descriptive percentage-point differences and percentile 95% intervals resample eight wording pairs, 10,000 draws with seed 42. Sonnet direct minus lexical +31.25 [12.5,43.75], local direct minus lexical +25 [6.25,43.75]. Structured minus direct was −6.25 [−18.75,0] for Sonnet and −18.75 [−43.75,6.25] locally. These intervals do not account for template reuse. No superiority claim.
+
+Both direct models exceeded the supplied-line lexical heuristic on rewordings. Lexical missed all three rephrased affirmatives and both rephrased denials, mapping them to unknown. Its uncertain matches may reflect default behavior. On W11, direct Sonnet affirmed acquisition, structured Sonnet was uncertain and direct MedGemma denied it. Availability of a requested series on a workstation is an indirect cue with debatable equivalence. Retain the planned affirmative label. Strict reconstruction requires correct polarity, event, ID, finding and exact quote. MedGemma missed 14 source IDs, 14 finding codes, one quote and one event type (overlapping). Some replies put a finding in the source field. Semantic understanding and schema binding are separable. No malformed or truncated responses in 64.
+
+Sonnet 5.5 Batch 32/32 complete in about 61 s elapsed, 20,310 input, 1,094 output, zero cache and thinking tokens reported. US$0.025780 at [Batch prices](https://platform.claude.com/docs/en/about-claude/pricing). Prior standard ledgers $1.913346 plus prior batches $0.089305 and this batch give $2.028431 estimated total. No unsettled generation found. Remaining $2.971569 assumes $5 and no outside activity. MedGemma 1.5 4B via Ollama, 32/32 completed, 7,470 input, 950 output, 232.08 summed seconds. Batch wall time and serial inference time are not comparable.
+
+Offline reproduction from the project root with the research environment active
+
+```sh
+python -m research.wording_score | diff - results/radiology/wording/analysis.json
+python -m research.solo_run | diff - evaluation/solo/primary_candidate.json
+tectonic manuscript/ichi.tex
+```

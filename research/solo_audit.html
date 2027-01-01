@@ -11,6 +11,7 @@ nav{position:sticky;top:0;background:white;border-bottom:2px solid #298378;paddi
 <label>Resume from export <input type="file" id="resume" accept=".json"></label>
 <main id="form"></main>
 <script>
+const routes=ROUTES;
 const data=DATASET;
 document.getElementById('rules').textContent=POLICY;
 let i=0;
@@ -33,8 +34,8 @@ function show(j){
  let x=add("select","",add("label",k+" "));for(let v of ["",...options])x.add(new Option(v,v));
  x.value=a[k];x.onchange=()=>{edit();a[k]=x.value}}
  for(const k of ["basis","ambiguity"]){let x=add("textarea","",add("label",k));x.value=a[k];x.oninput=()=>{edit();a[k]=x.value}}
- done.onchange=()=>{if(done.checked&&!(a.evidence.length&&a.route&&a.support&&a.basis.trim()&&a.ambiguity.trim())){
- alert("Complete all fields and select decisive evidence.");done.checked=false}a.resolved=done.checked;progress()};
+ done.onchange=()=>{if(done.checked&&!(a.evidence.length&&a.support&&routes[a.support].includes(a.route)&&a.basis.trim()&&a.ambiguity.trim())){
+ alert("Complete all fields, select decisive evidence and check support and route for consistency against the rubric.");done.checked=false}a.resolved=done.checked;progress()};
  add("label","I personally checked this label and resolved any ambiguity. ").appendChild(done)
 }
 function save(){let a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.download="author-audit.json";a.click()}

@@ -1,4 +1,4 @@
-# ICHI Systems short paper · primary protocol v2.0 · January 1, 2027 · single-author study
+# ICHI Systems short paper · primary protocol v2.1 · January 1, 2027 · single-author study
 
 **Rubric locked, author labels and prospective run not frozen.** No recruitment or external rating. All references are single-author operational judgments. No clinician validation or inter-rater measures. This version supersedes the earlier 64-independent-rating plan. Changes were made before primary collection after the redundancy audit. No primary results have been collected in this phase.
 
@@ -22,13 +22,13 @@ Independent tracker and raw agent are standalone baselines. Pass identical raw a
 
 Use a fixed denominator of unique author-audited states by support stratum. Report unsupported releases / all nonsupported states and retained releases / all supported states jointly. Repeat among original acceptances in each stratum. The first comparison is event minus rubric, then event minus plain and citation. Negative unsupported-release differences and positive retention differences favor the event gate. No composite score, superiority threshold or safety certification. Report paired discordances and percentage-point differences. A zero denominator is undefined.
 
-Resample the 12 connected groups sharing baseline or intervention states (eight pairs and four groups of seven states), resampling whole groups with replacement 10,000 times, seed 42. Compute ratios of summed counts, percentile 95% intervals, record draws lacking denominators and flag degenerate intervals. These are descriptive sensitivity summaries only. Shared authorship and template dependence remain. Report leave-one-family-out ranges after deduplicating each retained roster. Secondary 32-pair analysis credits a change when both endpoints match independently author-audited release permission, with changed and unchanged reference pairs separate. Do not treat reversals or reused endpoints as new patients.
+Resample the 12 connected groups sharing baseline or intervention states (eight pairs and four groups of seven states), resampling whole groups with replacement 10,000 times, seed 42. Compute ratios of summed counts, percentile 95% intervals, record draws lacking denominators and flag degenerate intervals. These are descriptive sensitivity summaries only. Shared authorship and template dependence remain. Report leave-one-family-out ranges after deduplicating each retained roster. Secondary 32-pair analysis credits a change when both endpoints match author-audited release permission, with changed and unchanged reference pairs separate. Do not treat reversals or reused endpoints as new patients.
 
 Report raw agent and tracker exact dispositions, simulated review flags, unnecessary review among non-review states, citation sufficiency, missingness, reads, latency and spend. The author codes the original proposal per chart separately before viewing arm outcomes, under the [fixed rubric](../evaluation/solo/rubric.md). Source coding precedes primary inference. Tabulate correct/valid, correct/invalid, incorrect/valid and incorrect/invalid. Exclude missing or unevaluable ratings only from joint denominators and count them separately. Report correct/invalid among evaluable correct and all evaluable proposals. Report author dependence and possible confirmation bias. No chain-of-thought claim.
 
 ## Failure handling and release gate
 
-Preserve every attempt. No retry for incorrect, truncated or malformed responses. A documented transient failure before billing can be resumed once after reconciling outstanding charges. Never impute an acceptance. Fail closed operationally, count failures separately, include them as nonreleases in all-state denominators and repeat on common completed cases. Report worst-case unsupported acceptance if every failed opportunity were released. Do not present failed calls as verified negatives.
+Preserve every attempt. No retry for incorrect, truncated or malformed responses. A failed preflight token count may be resumed. A generation transport error stops collection pending reconciliation without automatic resubmission. Never impute an acceptance. Fail closed operationally, count failures separately, include them as nonreleases in all-state denominators and repeat on common completed cases. Report worst-case unsupported acceptance if every failed opportunity were released. Do not present failed calls as verified negatives.
 
 ## Author checklist
 
@@ -40,12 +40,28 @@ Preserve every attempt. No retry for incorrect, truncated or malformed responses
 source ../healthcare-agentic-ai/.venv/bin/activate
 # Fresh checkout only
 python -m research.solo_reference workbook
-open solo_work/author.html
-# Only after you export the completed audit to the path above
-python -m research.solo_reference lock-author-audit
+open solo_work/author-final.html
+# After copying your final download to solo_work/author-audit.json
+python -m research.solo_reference check
 python -m research.primary_ready
 ```
 
-The only primary estimate before reference lock is prospective cost. A four-read ceiling plus one proposal and at most two approval reviews gives 308 generation slots, potentially fewer through stopping and withholding. At 2,000 input and 120 output tokens per slot and standard $2/$10 rates this would cost $1.60 before batch savings. This is a planning assumption, not a maximum. Token-count, confirm remaining balance and reserve worst-case charges separately. At the current ledger estimate, $1.997349 is available above the $1 reserve. No purchase recommended yet.
+4. Check validates structure, identifiers and route compatibility only. Resolve all 44 personally. Review the provenance audit and past development exposure. Create private solo_work/provenance.json with JSON booleans `personally_audited` and `confirmed_no_primary_tuning` and nonempty string `prior_exposure` explaining what you saw and when. Only affirm what you can substantiate. If unsure, stop before locking and record a deviation. No workbook, answers, declarations or lock files go to GitHub.
+5. After personal signoff and agreement on the cost cap, run the following once. They do not start inference.
+
+```sh
+python -m research.solo_run | diff - evaluation/solo/primary_candidate.json
+python -m research.solo_reference lock-author-audit
+python -m research.solo_run lock
+python -m research.primary_ready
+```
+
+6. Require LOCK VERIFIED, explicit start instruction and a current account check before collection. Only the operator then runs `python -m research.solo_run collect-approved` once, serially, without competing jobs. No primary data in the development Batch. Calls bind to source mapping, request hash and archived receipt. Include failed generations. Preserve incomplete traces and report partial counts separately. Inspect no arm scores before coding. After collection `python -m research.solo_run replay` checks saved responses offline. Use `python -m research.solo_results prepare` once. In private solo_work/justifications.json leave case and proposal unchanged. For each generated proposal enter validity (valid, invalid, missing, unevaluable), citations (sufficient, insufficient, unevaluable), decisive (array of relevant document IDs) and basis per rubric. Run `python -m research.solo_results score` only afterwards. This is single-author assessment, with possible recall bias.
+
+## Candidate changes before collection
+
+Source ID strings that may suggest document roles are replaced by opaque IDs consistently for listings, observations, links, tracker and vetoes. The private workbook retains source IDs. Structured metadata can still reveal relevance. The agent can choose every record at once. Report counts of multi-read episodes, early stops, exhaustion and first-pass records. Inspect whether later choices actually address earlier stated gaps before claiming adaptation. Eligibility filtering is shared, so primary contrasts cannot establish incremental benefit of excluding future records. The primary prompts share the existing policy, including a general rejection instruction for outdated evidence. The author rubric specifies clarification when no advice is active. Report this mismatch separately in exact-route errors. Both withhold.
+
+Using [standard Sonnet rates](https://platform.claude.com/docs/en/about-claude/pricing), 44 × (4 read decisions + 1 proposal + at most 2 vetoes) gives up to 308 slots. At 2,000 input and 120 output tokens each this would be $1.6016. These token lengths are assumptions. The conservative reservation of 7,000 input and 512 output per slot gives $5.88896 unconstrained. The candidate stops at $1.90 or earlier to protect $1. Count prompts before each request, stop above 6,000 counted inputs. No cache writes or paid retries. Estimated available above reserve after development $1.971569. A stop requires reporting incomplete coverage and a documented funding decision before further work. No performance-dependent extension.
 
 **Timing.** Jan 1–9 personal audit and version lock, Jan 10–16 primary experiment and explanation audit, Jan 17–22 writing and reproducibility. Submit only completed results. External validation and extra recovery experiments can be deferred.

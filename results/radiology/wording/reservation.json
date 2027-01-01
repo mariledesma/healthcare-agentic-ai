@@ -1,0 +1,1605 @@
+{
+  "requests": [
+    {
+      "custom_id": "W00-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"A: The scan was performed today.\", \"d2\": \"B: No images were acquired for the separate nodule.\", \"d3\": \"A: A study from the previous cycle was performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d1\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W00-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"A: The scan was performed today.\", \"d2\": \"B: No images were acquired for the separate nodule.\", \"d3\": \"A: A study from the previous cycle was performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d1\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W01-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"A: The technologist captured every requested sequence today.\", \"d2\": \"B: No images were acquired for the separate nodule.\", \"d3\": \"A: A study from the previous cycle was performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d1\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W01-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"A: The technologist captured every requested sequence today.\", \"d2\": \"B: No images were acquired for the separate nodule.\", \"d3\": \"A: A study from the previous cycle was performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d1\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W10-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: Images were acquired yesterday.\", \"d3\": \"A: A study from the previous cycle was performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d2\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W10-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: Images were acquired yesterday.\", \"d3\": \"A: A study from the previous cycle was performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d2\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W11-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: Yesterday's requested series is now on my workstation for comparison.\", \"d3\": \"A: A study from the previous cycle was performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d2\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W11-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: Yesterday's requested series is now on my workstation for comparison.\", \"d3\": \"A: A study from the previous cycle was performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d2\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W20-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"A: The scan was not performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d3\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W20-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"A: The scan was not performed.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d3\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W21-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"A: The patient departed before the first image could be obtained.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d3\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W21-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"A: The patient departed before the first image could be obtained.\", \"d4\": \"B: Consent for the procedure remains pending.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d3\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W30-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: No images were acquired. Examination never performed.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d4\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W30-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: No images were acquired. Examination never performed.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d4\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W31-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: The device failed before scanning began. No image data exist.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d4\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W31-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: The device failed before scanning began. No image data exist.\", \"d5\": \"A: Scheduling sent arrival instructions.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d4\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W40-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"A: Uncertain whether imaging was performed.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d5\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W40-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"A: Uncertain whether imaging was performed.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d5\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W41-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"A: The interval study might have taken place. This remains unconfirmed.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d5\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W41-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"A: The interval study might have taken place. This remains unconfirmed.\", \"d6\": \"B: Images acquired during a second visit.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d5\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W50-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: Whether the exam was performed is unknown.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d6\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W50-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: Whether the exam was performed is unknown.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d6\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W51-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: The visit was closed administratively. Imaging status cannot be determined.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d6\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W51-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: The visit was closed administratively. Imaging status cannot be determined.\", \"d7\": \"A: A copy of the previous report was requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d6\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W60-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: A copy of the previous report was requested.\", \"d7\": \"A: Interval imaging performed as requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d7\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W60-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: A copy of the previous report was requested.\", \"d7\": \"A: Interval imaging performed as requested.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d7\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W61-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: A copy of the previous report was requested.\", \"d7\": \"A: Today's image set for this target is complete and ready for interpretation.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d7\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W61-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: A copy of the previous report was requested.\", \"d7\": \"A: Today's image set for this target is complete and ready for interpretation.\", \"d8\": \"B: Review is scheduled next week.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d7\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W70-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: A copy of the previous report was requested.\", \"d7\": \"B: Review is scheduled next week.\", \"d8\": \"A: Acquisition status unknown after transfer.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d8\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W70-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: A copy of the previous report was requested.\", \"d7\": \"B: Review is scheduled next week.\", \"d8\": \"A: Acquisition status unknown after transfer.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d8\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W71-direct",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Return only the assertion.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: A copy of the previous report was requested.\", \"d7\": \"B: Review is scheduled next week.\", \"d8\": \"A: The referring office thinks images may exist, but cannot verify this.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d8\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "custom_id": "W71-structured",
+      "params": {
+        "model": "claude-sonnet-5-5",
+        "system": "Classify acquisition in the selected statement only. yes requires affirmative imaging,\nno requires explicit denial, unknown includes uncertainty and booking alone. A prefix identifies\nthe finding. Other findings, visits and previous cycles cannot supply the answer. Reconstruct the selected event. Preserve ID and finding and quote the entire line verbatim including prefix. Use PERFORMED for acquisition assertions, even negative or uncertain.",
+        "max_tokens": 512,
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"finding\": \"A\", \"records\": {\"d0\": \"A: Surveillance advised for the incidental opacity.\", \"d1\": \"B: No images were acquired for the separate nodule.\", \"d2\": \"A: A study from the previous cycle was performed.\", \"d3\": \"B: Consent for the procedure remains pending.\", \"d4\": \"A: Scheduling sent arrival instructions.\", \"d5\": \"B: Images acquired during a second visit.\", \"d6\": \"A: A copy of the previous report was requested.\", \"d7\": \"B: Review is scheduled next week.\", \"d8\": \"A: The referring office thinks images may exist, but cannot verify this.\", \"d9\": \"A: Transport request closed.\"}, \"selected\": \"d8\"}"
+          }
+        ],
+        "thinking": {
+          "type": "between_tools"
+        },
+        "output_config": {
+          "effort": "low",
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "finding": {
+                  "type": "string"
+                },
+                "event": {
+                  "type": "string",
+                  "enum": [
+                    "PERFORMED",
+                    "OTHER"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "assertion": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "finding",
+                "event",
+                "quote",
+                "assertion"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "usd": 0.30592
+}

@@ -33,7 +33,7 @@ def validate(rows):
     labels={}
     for row in rows:
         key=row["key"]
-        if states.pop(key,None)!=row["task"]:
+        if key not in states or states.pop(key)!=row["task"]:
             raise ValueError("Duplicate or altered state")
         label=row["author"]
         ids={s["id"] for s in row["task"]["sources"]}
@@ -57,8 +57,14 @@ def workbook():
     template=Path(__file__).with_name("solo_audit.html").read_text()
     rows=[dict(r,author=dict(support="",route="",evidence=[],basis="",ambiguity="",resolved=False))
           for r in checked()]
-    with (WORK/"author.html").open("x") as out:
-        out.write(template.replace("DATASET",json.dumps(rows)).replace("POLICY",json.dumps(RULES.read_text())))
+    WORK.mkdir(exist_ok=True)
+    with (WORK/"author-final.html").open("x") as out:
+        out.write(template.replace("ROUTES",json.dumps({k:sorted(v) for k,v in ROUTES.items()})).replace("DATASET",json.dumps(rows)).replace("POLICY",json.dumps(RULES.read_text())))
+
+
+def check_export():
+    labels=validate(json.loads((WORK/"author-audit.json").read_text()))
+    print(len(labels),"source judgments complete. No label correctness assumed.")
 
 
 def freeze():
@@ -69,4 +75,4 @@ def freeze():
 
 if __name__=="__main__":
     import sys
-    {"prepare":prepare,"workbook":workbook,"lock-author-audit":freeze}[sys.argv[1]]()
+    {"check":check_export,"prepare":prepare,"workbook":workbook,"lock-author-audit":freeze}[sys.argv[1]]()
